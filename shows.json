@@ -202,6 +202,10 @@
     },
     {
       "family": "other",
+      "slug": "comedy"
+    },
+    {
+      "family": "other",
       "slug": "country"
     },
     {
@@ -247,6 +251,10 @@
     {
       "family": "other",
       "slug": "garage-rock"
+    },
+    {
+      "family": "other",
+      "slug": "gospel"
     },
     {
       "family": "other",
@@ -351,6 +359,10 @@
     {
       "family": "other",
       "slug": "visual-kei"
+    },
+    {
+      "family": "other",
+      "slug": "world"
     }
   ],
   "scopes": {
@@ -623,11 +635,14 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "grindcore",
+            "sludge-metal"
+          ],
           "headliner": true,
           "name": "Friendship",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -644,10 +659,12 @@
       "date": "2026-12-06",
       "doors": "6:30 PM",
       "genres": [
+        "grindcore",
+        "sludge-metal",
         "indie-rock"
       ],
       "id": "show-le-poisson-rouge-71690",
-      "label": "OTHER",
+      "label": "METAL?",
       "night": "Sunday, December 6",
       "particulars": [
         "$25",
@@ -656,7 +673,7 @@
       "tickets": "https://lpr.com/lpr_events/fcc26nyc/",
       "title": "Friendship & Charlotte Cornfield",
       "venue": "le-poisson-rouge",
-      "verdict": "other"
+      "verdict": "possible"
     },
     {
       "acts": [
@@ -847,11 +864,14 @@
           "time": "8:00 PM"
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "drone",
+            "ambient"
+          ],
           "headliner": false,
           "name": "Low Noon",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -899,7 +919,9 @@
       "doors": "7:00 PM",
       "genres": [
         "stoner-rock",
+        "ambient",
         "art-rock",
+        "drone",
         "garage-rock",
         "psychedelic-rock",
         "rock",
@@ -1030,11 +1052,14 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "metalcore",
+            "post-hardcore"
+          ],
           "headliner": false,
           "name": "Zoume",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -1081,13 +1106,15 @@
       "date": "2026-12-06",
       "doors": "7:00 PM",
       "genres": [
+        "metalcore",
+        "post-hardcore",
         "punk",
         "alternative",
         "hip-hop",
         "rock"
       ],
       "id": "show-trans-pecos-196032",
-      "label": "HEAVY",
+      "label": "METAL?",
       "night": "Sunday, December 6",
       "particulars": [
         "All ages"
@@ -1095,7 +1122,7 @@
       "tickets": "https://tickets.venuepilot.com/e/zoume-l-punk-caitlin-starr-cyderian-son-subi-against-the-world-2026-12-06-trans-pecos-ridgewood-queen-502f37",
       "title": "Zoume / L-Punk / Caitlin Starr / Cyderian Son / Subi Against the World",
       "venue": "trans-pecos",
-      "verdict": "heavy"
+      "verdict": "possible"
     },
     {
       "acts": [
@@ -1110,11 +1137,14 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "sludge-metal",
+            "mathcore"
+          ],
           "headliner": false,
           "name": "Pal",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -1131,17 +1161,19 @@
       "date": "2026-12-06",
       "doors": "7:30 PM",
       "genres": [
+        "mathcore",
+        "sludge-metal",
         "thrash-metal",
         "rock"
       ],
       "id": "show-tv-eye-43490288",
-      "label": "METAL?",
+      "label": "METAL",
       "night": "Sunday, December 6",
       "particulars": [],
       "tickets": "https://www.songkick.com/concerts/43490288-95-bulls-at-tv-eye",
       "title": "95 Bulls",
       "venue": "tv-eye",
-      "verdict": "possible"
+      "verdict": "metal"
     },
     {
       "acts": [
@@ -1277,29 +1309,30 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "hardcore"
           ],
           "headliner": false,
           "name": "Slowpoke",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2026-12-06",
       "doors": "8:00 PM",
       "genres": [
+        "hardcore",
         "rock"
       ],
       "id": "show-mercury-lounge-k7vGF_4lDuuPw",
-      "label": "OTHER",
+      "label": "HEAVY",
       "night": "Sunday, December 6",
       "particulars": [],
       "tickets": "https://www.ticketmaster.com/the-well-besche-lucas-lusher-johnny-new-york-new-york-12-06-2026/event/0000655AFB34D972",
       "title": "The Well: Besche, Lucas Lusher, Johnny Zarfati, Slowpoke",
       "venue": "mercury-lounge",
-      "verdict": "other"
+      "verdict": "heavy"
     },
     {
       "acts": [
@@ -1668,11 +1701,13 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "synthpop"
+          ],
           "headliner": false,
           "name": "Plastic",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -1710,7 +1745,8 @@
       "doors": "7:30 PM",
       "genres": [
         "alternative",
-        "jazz"
+        "jazz",
+        "synthpop"
       ],
       "id": "show-cassette-6ae39b91f7133b000180aa7b",
       "label": "OTHER",
@@ -1863,13 +1899,13 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "alternative"
+            "techno"
           ],
           "headliner": true,
           "name": "misc.",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -1896,7 +1932,8 @@
       "date": "2026-12-07",
       "doors": "9:00 PM",
       "genres": [
-        "alternative"
+        "alternative",
+        "techno"
       ],
       "id": "show-mercury-lounge-k7vGF_p5sKmyN",
       "label": "OTHER",
@@ -1910,13 +1947,14 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "post-hardcore",
+            "metalcore"
           ],
           "headliner": true,
           "name": "UNDERØATH",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -2003,21 +2041,22 @@
         {
           "filing": "strong",
           "genres": [
-            "metal"
+            "deathcore"
           ],
           "headliner": true,
           "name": "Bodysnatcher",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
           "filing": "strong",
           "genres": [
-            "metal"
+            "hardcore",
+            "metalcore"
           ],
           "headliner": false,
           "name": "Gideon",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
@@ -2050,6 +2089,7 @@
         "death-metal",
         "deathcore",
         "metal",
+        "metalcore",
         "hardcore"
       ],
       "id": "show-gramercy-theatre-k7vGF_2XnVLhX",
@@ -2192,27 +2232,36 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "ambient",
+            "folk"
+          ],
           "headliner": false,
           "name": "BCMC",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "post-rock"
+          ],
           "headliner": false,
           "name": "Gift Horse",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2026-12-08",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "ambient",
+        "folk",
+        "post-rock"
+      ],
       "id": "show-union-pool-6ac6c3e8f8dd130001cd09c5",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Tuesday, December 8",
       "particulars": [
         "$24.42",
@@ -2221,7 +2270,7 @@
       "tickets": "https://dice.fm/event/g5v2m2-bcmc-gift-horse-record-release-8th-dec-union-pool-new-york-tickets",
       "title": "BCMC • GIFT HORSE *Record Release*",
       "venue": "union-pool",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -2285,11 +2334,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
           "headliner": false,
           "name": "Class",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -2315,6 +2366,7 @@
       "doors": "7:00 PM",
       "genres": [
         "alternative",
+        "pop",
         "rock"
       ],
       "id": "show-the-broadway-6b12ee22fc0ea62341be3dbe",
@@ -2411,11 +2463,13 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "ambient"
+          ],
           "headliner": false,
           "name": "Moon Mullins",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -2442,6 +2496,7 @@
       "date": "2026-12-08",
       "doors": "7:30 PM",
       "genres": [
+        "ambient",
         "jazz"
       ],
       "id": "show-cassette-6afcb2a1d936250001ff8c04",
@@ -2460,25 +2515,29 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "post-hardcore"
+          ],
           "headliner": true,
           "name": "Porcelain",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2026-12-08",
       "doors": "7:30 PM",
-      "genres": [],
+      "genres": [
+        "post-hardcore"
+      ],
       "id": "show-tv-eye-43438365",
-      "label": "UNKNOWN",
+      "label": "HEAVY",
       "night": "Tuesday, December 8",
       "particulars": [],
       "tickets": "https://www.songkick.com/concerts/43438365-porcelain-tx-at-tv-eye",
       "title": "Porcelain (TX)",
       "venue": "tv-eye",
-      "verdict": "unknown"
+      "verdict": "heavy"
     },
     {
       "acts": [
@@ -2606,20 +2665,20 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "alternative"
+            "indie-pop"
           ],
           "headliner": false,
           "name": "Kristiane",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2026-12-09",
       "doors": "6:00 PM",
       "genres": [
-        "alternative",
+        "indie-pop",
         "pop"
       ],
       "id": "show-mercury-lounge-k7vGF_K51c5-y",
@@ -2701,13 +2760,14 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "soul",
+            "singer-songwriter"
           ],
           "headliner": true,
           "name": "Eloise",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -2725,7 +2785,8 @@
       "doors": "7:00 PM",
       "genres": [
         "folk",
-        "rock"
+        "singer-songwriter",
+        "soul"
       ],
       "id": "show-warsaw-k7vGF_C0kAYHa",
       "label": "OTHER",
@@ -2767,11 +2828,14 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "hardcore",
+            "screamo"
+          ],
           "headliner": false,
           "name": "Do no harm",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -2796,10 +2860,12 @@
       "date": "2026-12-09",
       "doors": "7:00 PM",
       "genres": [
+        "hardcore",
+        "screamo",
         "alternative"
       ],
       "id": "show-trans-pecos-201439",
-      "label": "OTHER",
+      "label": "HEAVY",
       "night": "Wednesday, December 9",
       "particulars": [
         "All ages"
@@ -2807,7 +2873,7 @@
       "tickets": "https://tickets.venuepilot.com/e/7pm-limiter-2026-12-09-trans-pecos-ridgewood-queens-2d8b35",
       "title": "LIMITER: sonofmidi, Do no harm, djLE, JET RED!",
       "venue": "trans-pecos",
-      "verdict": "other"
+      "verdict": "heavy"
     },
     {
       "acts": [],
@@ -3128,13 +3194,13 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "country"
           ],
           "headliner": true,
           "name": "Puss N Boots",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -3161,9 +3227,9 @@
       "date": "2026-12-09",
       "doors": "8:00 PM",
       "genres": [
+        "country",
         "folk",
-        "jazz",
-        "rock"
+        "jazz"
       ],
       "id": "show-brooklyn-bowl-k7vGF_3nXW0Vy",
       "label": "OTHER",
@@ -3331,33 +3397,42 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "grindcore",
+            "hardcore"
+          ],
           "headliner": true,
           "name": "Deaf Club",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "mathcore"
+          ],
           "headliner": false,
           "name": "Thin",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2026-12-10",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "grindcore",
+        "mathcore",
+        "hardcore"
+      ],
       "id": "show-tv-eye-43443348",
-      "label": "UNKNOWN",
+      "label": "METAL",
       "night": "Thursday, December 10",
       "particulars": [],
       "tickets": "https://www.songkick.com/concerts/43443348-deaf-club-at-tv-eye",
       "title": "Deaf Club",
       "venue": "tv-eye",
-      "verdict": "unknown"
+      "verdict": "metal"
     },
     {
       "acts": [
@@ -3487,11 +3562,14 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "indie-rock",
+            "pop"
+          ],
           "headliner": false,
           "name": "MANAS",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -3508,7 +3586,9 @@
       "date": "2026-12-10",
       "doors": "7:00 PM",
       "genres": [
-        "jazz"
+        "indie-rock",
+        "jazz",
+        "pop"
       ],
       "id": "show-union-pool-6aa9becea469040001bec8d2",
       "label": "OTHER",
@@ -3568,19 +3648,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "singer-songwriter"
+          ],
           "headliner": true,
           "name": "Steven Page",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2026-12-10",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "singer-songwriter"
+      ],
       "id": "show-le-poisson-rouge-71345",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Thursday, December 10",
       "particulars": [
         "$30-$50",
@@ -3589,7 +3673,7 @@
       "tickets": "https://lpr.com/lpr_events/spt26nyc/",
       "title": "Steven Page",
       "venue": "le-poisson-rouge",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -3929,11 +4013,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "gospel"
+          ],
           "headliner": false,
           "name": "Justifications",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -3945,7 +4031,8 @@
         "metal",
         "metalcore",
         "thrash-metal",
-        "hardcore"
+        "hardcore",
+        "gospel"
       ],
       "id": "show-saint-vitus-6ab3071ca3414e000117fbe8",
       "label": "METAL",
@@ -4006,11 +4093,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "blues"
+          ],
           "headliner": false,
           "name": "Handsome Jack",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -4020,6 +4109,7 @@
         "doom-metal",
         "stoner-metal",
         "stoner-rock",
+        "blues",
         "psychedelic-rock",
         "rock"
       ],
@@ -4048,18 +4138,21 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "pop"
+          ],
           "headliner": false,
           "name": "pinponpanpon",
-          "note": "Not classified yet",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
       "date": "2026-12-11",
       "doors": "6:30 PM",
       "genres": [
-        "hip-hop"
+        "hip-hop",
+        "pop"
       ],
       "id": "show-webster-hall-1570678",
       "label": "OTHER",
@@ -4116,11 +4209,13 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "hard-rock"
+          ],
           "headliner": true,
           "name": "Baby Jane",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -4134,9 +4229,11 @@
       ],
       "date": "2026-12-11",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "hard-rock"
+      ],
       "id": "show-the-meadows-1592043",
-      "label": "UNKNOWN",
+      "label": "HEAVY",
       "night": "Friday, December 11",
       "particulars": [
         "All ages"
@@ -4144,7 +4241,7 @@
       "tickets": "https://www.axs.com/events/1592043/baby-jane-s-winter-forever-tour-tickets",
       "title": "Baby Jane's Winter Forever Tour",
       "venue": "the-meadows",
-      "verdict": "unknown"
+      "verdict": "heavy"
     },
     {
       "acts": [
@@ -4221,11 +4318,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "hip-hop"
+          ],
           "headliner": false,
           "name": "Gorilla Glue",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -4386,11 +4485,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "black-metal"
+          ],
           "headliner": false,
           "name": "Svet",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -4404,9 +4505,11 @@
       ],
       "date": "2026-12-11",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "black-metal"
+      ],
       "id": "show-trans-pecos-206511",
-      "label": "UNKNOWN",
+      "label": "METAL?",
       "night": "Friday, December 11",
       "particulars": [
         "All ages"
@@ -4414,7 +4517,7 @@
       "tickets": "https://tickets.venuepilot.com/e/silk-album-release-with-sappers-svet-and-le-bang-2026-12-11-trans-pecos-ridgewood-queens-1ce24a",
       "title": "Silk album release with Sappers, Svet, and Le Bang",
       "venue": "trans-pecos",
-      "verdict": "unknown"
+      "verdict": "possible"
     },
     {
       "acts": [
@@ -4695,19 +4798,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "pop"
+          ],
           "headliner": true,
           "name": "f5ve",
-          "note": "Not classified yet",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
       "date": "2026-12-11",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "pop"
+      ],
       "id": "show-brooklyn-steel-1645190",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Friday, December 11",
       "particulars": [
         "16+"
@@ -4715,16 +4822,18 @@
       "tickets": "https://www.axs.com/events/1645190/f5ve-tickets",
       "title": "f5ve",
       "venue": "brooklyn-steel",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
           "headliner": false,
           "name": "Halo3",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -4789,33 +4898,42 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
           "headliner": true,
           "name": "Matar",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "death-metal",
+            "powerviolence"
+          ],
           "headliner": false,
           "name": "Ulcer",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2026-12-11",
       "doors": "7:30 PM",
-      "genres": [],
+      "genres": [
+        "death-metal",
+        "powerviolence",
+        "electronic"
+      ],
       "id": "show-tv-eye-43411743",
-      "label": "UNKNOWN",
+      "label": "METAL?",
       "night": "Friday, December 11",
       "particulars": [],
       "tickets": "https://www.songkick.com/concerts/43411743-matar-at-tv-eye",
       "title": "Matar",
       "venue": "tv-eye",
-      "verdict": "unknown"
+      "verdict": "possible"
     },
     {
       "acts": [
@@ -4902,21 +5020,23 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "gospel",
+            "folk"
           ],
           "headliner": false,
           "name": "The Remnants",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2026-12-11",
       "doors": "9:00 PM",
       "genres": [
-        "pop",
-        "rock"
+        "folk",
+        "gospel",
+        "pop"
       ],
       "id": "show-mercury-lounge-k7vGF_pU_iaaH",
       "label": "OTHER",
@@ -4957,11 +5077,13 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "post-punk"
+          ],
           "headliner": false,
           "name": "Fifth Column",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -4975,9 +5097,11 @@
       ],
       "date": "2026-12-11",
       "doors": "10:30 PM",
-      "genres": [],
+      "genres": [
+        "post-punk"
+      ],
       "id": "show-alphaville-6afe37542d01250001715374",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Friday, December 11",
       "particulars": [
         "$13.06",
@@ -4987,7 +5111,7 @@
       "tickets": "https://dice.fm/event/pgo97w--fifth-column-liveright-11th-dec-alphaville-new-york-tickets",
       "title": "Fifth Column, Liveright",
       "venue": "alphaville",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -5039,11 +5163,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
           "headliner": false,
           "name": "Angel Money",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -5122,11 +5248,14 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "experimental",
+            "pop"
+          ],
           "headliner": false,
           "name": "Creep-P",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -5150,19 +5279,25 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "electronic",
+            "dance",
+            "techno"
+          ],
           "headliner": false,
           "name": "Kittenhouse",
-          "note": "Not classified yet",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
           "headliner": false,
           "name": "alottadogs",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -5170,7 +5305,11 @@
       "doors": "11:00 PM",
       "genres": [
         "black-metal",
-        "electronic"
+        "dance",
+        "electronic",
+        "experimental",
+        "pop",
+        "techno"
       ],
       "id": "show-trans-pecos-206521",
       "label": "METAL?",
@@ -5324,11 +5463,14 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "metal",
+            "deathcore"
+          ],
           "headliner": false,
           "name": "Burial For The Living",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -5354,6 +5496,7 @@
       "doors": "5:00 PM",
       "genres": [
         "black-metal",
+        "deathcore",
         "doom-metal",
         "heavy-metal",
         "metal",
@@ -5536,18 +5679,21 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "pop"
+          ],
           "headliner": false,
           "name": "pinponpanpon",
-          "note": "Not classified yet",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
       "date": "2026-12-12",
       "doors": "6:30 PM",
       "genres": [
-        "hip-hop"
+        "hip-hop",
+        "pop"
       ],
       "id": "show-webster-hall-1570689",
       "label": "OTHER",
@@ -5663,25 +5809,29 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "jazz"
+          ],
           "headliner": false,
           "name": "Go Home",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2026-12-12",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "jazz"
+      ],
       "id": "show-the-broadway-6ab6d3a4915ab2532ec75b09",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Saturday, December 12",
       "particulars": [],
       "tickets": "https://www.thebroadway.nyc/showcalendar/lapeche-endearments",
       "title": "Lapeche & Endearments w/ Go Home",
       "venue": "the-broadway",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [],
@@ -5724,11 +5874,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "thrash-metal"
+          ],
           "headliner": false,
           "name": "Deceptor",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -5986,19 +6138,25 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "ambient",
+            "hip-hop"
+          ],
           "headliner": false,
           "name": "chinapoet",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "experimental",
+            "pop"
+          ],
           "headliner": false,
           "name": "$quib",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -6016,7 +6174,10 @@
       "doors": "7:00 PM",
       "genres": [
         "hardcore",
-        "experimental"
+        "ambient",
+        "experimental",
+        "hip-hop",
+        "pop"
       ],
       "id": "show-trans-pecos-208701",
       "label": "HEAVY",
@@ -6233,25 +6394,29 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "world"
+          ],
           "headliner": true,
           "name": "Wang Leehom",
-          "note": "Not classified yet",
+          "note": "Filed under this genre by the ticket seller",
           "time": null
         }
       ],
       "date": "2026-12-12",
       "doors": "8:00 PM",
-      "genres": [],
+      "genres": [
+        "world"
+      ],
       "id": "show-barclays-center-1AdZZ_8GkH0XWal",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Saturday, December 12",
       "particulars": [],
       "tickets": "https://www.ticketmaster.com/wang-leehom-the-best-place-ii-brooklyn-new-york-12-12-2026/event/3000650F24FBD26B",
       "title": "WANG LEEHOM - \"THE BEST PLACE II\" WORLD TOUR",
       "venue": "barclays-center",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -6700,11 +6865,14 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "noise-rock",
+            "sludge-metal"
+          ],
           "headliner": false,
           "name": "Whores",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -6718,21 +6886,25 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "noise-rock"
+          ],
           "headliner": false,
           "name": "Foreign Body",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2026-12-13",
       "doors": "6:00 PM",
       "genres": [
+        "sludge-metal",
+        "noise-rock",
         "punk"
       ],
       "id": "show-saint-vitus-6abc09e08639b10001c7edd0",
-      "label": "HEAVY",
+      "label": "METAL?",
       "night": "Sunday, December 13",
       "particulars": [
         "$32.84",
@@ -6742,7 +6914,7 @@
       "tickets": "https://dice.fm/event/wwnv2x-whores-venus-twins-foreign-body-13th-dec-saint-vitus-new-york-city-tickets",
       "title": "Whores, Venus Twins, Foreign Body",
       "venue": "saint-vitus",
-      "verdict": "heavy"
+      "verdict": "possible"
     },
     {
       "acts": [
@@ -7123,11 +7295,14 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "electronic",
+            "dance"
+          ],
           "headliner": false,
           "name": "CubeNatural",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -7141,11 +7316,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "techno"
+          ],
           "headliner": false,
           "name": "rainsdeaf",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -7164,7 +7341,9 @@
       "genres": [
         "hardcore",
         "alternative",
-        "electronic"
+        "dance",
+        "electronic",
+        "techno"
       ],
       "id": "show-gold-sounds-6b0b35f3fa635d0001f2cc51",
       "label": "HEAVY",
@@ -7353,20 +7532,20 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "pop"
           ],
           "headliner": true,
           "name": "Rozes",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2026-12-14",
       "doors": "6:00 PM",
       "genres": [
-        "rock"
+        "pop"
       ],
       "id": "show-mercury-lounge-k7vGF_4BNRFVe",
       "label": "OTHER",
@@ -7455,18 +7634,24 @@
           "time": "8:30 PM"
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "punk",
+            "hardcore",
+            "emo"
+          ],
           "headliner": false,
           "name": "Mayakovsky",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": "7:45 PM"
         }
       ],
       "date": "2026-12-14",
       "doors": "7:00 PM",
       "genres": [
+        "hardcore",
         "punk",
+        "emo",
         "post-rock"
       ],
       "id": "show-gold-sounds-6afd4fe035994c00011354de",
@@ -7501,11 +7686,13 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "punk"
+          ],
           "headliner": false,
           "name": "EBBA",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -7532,11 +7719,12 @@
       "date": "2026-12-14",
       "doors": "7:30 PM",
       "genres": [
+        "punk",
         "rock",
         "singer-songwriter"
       ],
       "id": "show-cassette-6b0c3c6361634900012a9c8b",
-      "label": "OTHER",
+      "label": "HEAVY",
       "night": "Monday, December 14",
       "particulars": [
         "$18.04",
@@ -7546,7 +7734,7 @@
       "tickets": "https://dice.fm/event/8v3dpr-ebba-aggie-miller-maya-keren-14th-dec-cassette-new-york-city-tickets",
       "title": "EBBA, AGGIE MILLER, MAYA KEREN",
       "venue": "cassette",
-      "verdict": "other"
+      "verdict": "heavy"
     },
     {
       "acts": [
@@ -8265,11 +8453,13 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "hip-hop"
+          ],
           "headliner": false,
           "name": "GDP",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -8293,11 +8483,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "hip-hop"
+          ],
           "headliner": false,
           "name": "Teller Bank$",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -8639,19 +8831,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "hardcore"
+          ],
           "headliner": false,
           "name": "108",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "hardcore"
+          ],
           "headliner": false,
           "name": "Outburst",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -8665,18 +8861,22 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "progressive-rock"
+          ],
           "headliner": false,
           "name": "Ache",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2026-12-17",
       "doors": "6:00 PM",
       "genres": [
-        "black-metal"
+        "black-metal",
+        "hardcore",
+        "progressive-rock"
       ],
       "id": "show-saint-vitus-6abc1f2aa566420001bccd87",
       "label": "METAL?",
@@ -8704,13 +8904,14 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
+            "dark-ambient",
             "rock"
           ],
           "headliner": false,
           "name": "Wormburner",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -8737,6 +8938,7 @@
       "date": "2026-12-17",
       "doors": "6:30 PM",
       "genres": [
+        "dark-ambient",
         "rock"
       ],
       "id": "show-mercury-lounge-k7vGF_4rT9jpb",
@@ -8778,11 +8980,14 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "singer-songwriter",
+            "pop"
+          ],
           "headliner": true,
           "name": "Jon McLaughlin",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -8799,7 +9004,8 @@
       "date": "2026-12-17",
       "doors": "6:30 PM",
       "genres": [
-        "pop"
+        "pop",
+        "singer-songwriter"
       ],
       "id": "show-le-poisson-rouge-71772",
       "label": "OTHER",
@@ -8965,19 +9171,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "hip-hop"
+          ],
           "headliner": false,
           "name": "Maz",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "hip-hop"
+          ],
           "headliner": false,
           "name": "SYTE",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -8997,6 +9207,7 @@
       "doors": "7:30 PM",
       "genres": [
         "punk",
+        "hip-hop",
         "indie-pop",
         "pop",
         "rnb"
@@ -9025,11 +9236,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "metalcore"
+          ],
           "headliner": false,
           "name": "Sleeptalker",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -9056,11 +9269,12 @@
       "date": "2026-12-17",
       "doors": "7:30 PM",
       "genres": [
+        "metalcore",
         "thrash-metal",
         "singer-songwriter"
       ],
       "id": "show-gold-sounds-6af9fd3143605700011ebb4f",
-      "label": "METAL?",
+      "label": "METAL",
       "night": "Thursday, December 17",
       "particulars": [
         "$15",
@@ -9070,7 +9284,7 @@
       "tickets": "https://dice.fm/event/99ex99-ryan-pennock-the-real-friends-sleeptalker-deathblow-nick-chiapparino-17th-dec-gold-sounds-new-york-tickets",
       "title": "Ryan Pennock & The Real Friends // Sleeptalker // Deathblow // Nick Chiapparino",
       "venue": "gold-sounds",
-      "verdict": "possible"
+      "verdict": "metal"
     },
     {
       "acts": [
@@ -9279,23 +9493,24 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "alternative"
+            "pop-punk",
+            "hardcore"
           ],
           "headliner": false,
           "name": "Koyo",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "hardcore"
           ],
           "headliner": false,
           "name": "Initiate",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -9306,7 +9521,6 @@
         "hardcore",
         "post-hardcore",
         "screamo",
-        "alternative",
         "emo",
         "pop-punk",
         "rock"
@@ -9336,11 +9550,14 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "emo",
+            "post-hardcore"
+          ],
           "headliner": false,
           "name": "Garden Variety",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -9673,18 +9890,21 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "reggae"
+          ],
           "headliner": false,
           "name": "Early Worm",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2026-12-18",
       "doors": "7:30 PM",
       "genres": [
-        "folk"
+        "folk",
+        "reggae"
       ],
       "id": "show-cassette-6af6169399929c0001ead7ff",
       "label": "OTHER",
@@ -9815,19 +10035,20 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "dance"
           ],
           "headliner": false,
           "name": "Supersonic",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2026-12-18",
       "doors": "8:00 PM",
       "genres": [
+        "dance",
         "rock"
       ],
       "id": "show-brooklyn-bowl-k7vGF_oNKwDoL",
@@ -9872,11 +10093,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "indie-pop"
+          ],
           "headliner": false,
           "name": "The Notes",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -9884,6 +10107,7 @@
       "doors": "8:00 PM",
       "genres": [
         "alternative",
+        "indie-pop",
         "rock"
       ],
       "id": "show-the-broadway-6afd184b206c9d4e67ad6742",
@@ -10010,27 +10234,42 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "electronic",
+            "hip-hop"
+          ],
           "headliner": true,
           "name": "LYNY",
-          "note": "Not classified yet",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "alternative",
+            "metal",
+            "rock",
+            "post-hardcore"
+          ],
           "headliner": false,
           "name": "No Signal",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2026-12-18",
       "doors": "9:00 PM",
-      "genres": [],
+      "genres": [
+        "metal",
+        "post-hardcore",
+        "alternative",
+        "electronic",
+        "hip-hop",
+        "rock"
+      ],
       "id": "show-brooklyn-steel-1622811",
-      "label": "UNKNOWN",
+      "label": "METAL?",
       "night": "Friday, December 18",
       "particulars": [
         "18+"
@@ -10038,7 +10277,7 @@
       "tickets": "https://www.axs.com/events/1622811/lyny-tickets",
       "title": "LYNY",
       "venue": "brooklyn-steel",
-      "verdict": "unknown"
+      "verdict": "possible"
     },
     {
       "acts": [
@@ -10358,23 +10597,23 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "hardcore"
           ],
           "headliner": false,
           "name": "One Step Closer",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "hardcore"
           ],
           "headliner": false,
           "name": "Initiate",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -10638,48 +10877,56 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "world"
+          ],
           "headliner": true,
           "name": "Joé Dwet Filé",
-          "note": "Not classified yet",
+          "note": "Filed under this genre by the ticket seller",
           "time": null
         }
       ],
       "date": "2026-12-19",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "world"
+      ],
       "id": "show-barclays-center-17GZv0G6G3QugK4",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Saturday, December 19",
       "particulars": [],
       "tickets": "https://www.ticketmaster.com/joe-dwet-file-brooklyn-new-york-12-19-2026/event/300064C49A3754D5",
       "title": "Joé Dwet Filé",
       "venue": "barclays-center",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "world"
+          ],
           "headliner": true,
           "name": "Kes",
-          "note": "Not classified yet",
+          "note": "Filed under this genre by the ticket seller",
           "time": null
         }
       ],
       "date": "2026-12-19",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "world"
+      ],
       "id": "show-brooklyn-paramount-k7vGF_fwWdE9V",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Saturday, December 19",
       "particulars": [],
       "tickets": "https://www.ticketmaster.com/kesmas-brooklyn-new-york-12-19-2026/event/0000654CBD0E75F4",
       "title": "KESmas",
       "venue": "brooklyn-paramount",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -10709,11 +10956,15 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "dark-ambient",
+            "noise",
+            "industrial"
+          ],
           "headliner": false,
           "name": "SAVAK",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -10738,10 +10989,13 @@
       "date": "2026-12-19",
       "doors": "7:30 PM",
       "genres": [
+        "industrial",
+        "noise",
+        "dark-ambient",
         "rock"
       ],
       "id": "show-gold-sounds-6b02017ef8420a000119b165",
-      "label": "OTHER",
+      "label": "HEAVY",
       "night": "Saturday, December 19",
       "particulars": [
         "$15",
@@ -10751,7 +11005,7 @@
       "tickets": "https://dice.fm/event/kxpdb9-savak-the-midnight-confessions-jgrazi-19th-dec-gold-sounds-new-york-tickets",
       "title": "SAVAK // The Midnight Confessions // J'Grazi",
       "venue": "gold-sounds",
-      "verdict": "other"
+      "verdict": "heavy"
     },
     {
       "acts": [
@@ -10838,11 +11092,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "jazz"
+          ],
           "headliner": false,
           "name": "Samora Pinderhughes",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -10861,7 +11117,8 @@
       "genres": [
         "electronic",
         "experimental",
-        "indie-rock"
+        "indie-rock",
+        "jazz"
       ],
       "id": "show-pioneer-works-43289922",
       "label": "OTHER",
@@ -11284,21 +11541,25 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "post-hardcore",
+            "alternative"
+          ],
           "headliner": false,
           "name": "Held.",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2026-12-20",
       "doors": "6:00 PM",
       "genres": [
+        "post-hardcore",
         "alternative"
       ],
       "id": "show-saint-vitus-6aceb0a6cb03a70001fe9e36",
-      "label": "OTHER",
+      "label": "HEAVY",
       "night": "Sunday, December 20",
       "particulars": [
         "$59.89",
@@ -11309,7 +11570,7 @@
       "tickets": "https://dice.fm/event/3o83gg-ls-dunes-held-20th-dec-saint-vitus-new-york-city-tickets",
       "title": "L.S. Dunes, Held.",
       "venue": "saint-vitus",
-      "verdict": "other"
+      "verdict": "heavy"
     },
     {
       "acts": [
@@ -11402,11 +11663,14 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "electronic",
+            "experimental"
+          ],
           "headliner": false,
           "name": "Eyas",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -11421,7 +11685,9 @@
       "date": "2026-12-20",
       "doors": "7:00 PM",
       "genres": [
-        "alternative"
+        "alternative",
+        "electronic",
+        "experimental"
       ],
       "id": "show-cassette-6ae258f8f3fab6000178f0fb",
       "label": "OTHER",
@@ -11455,13 +11721,13 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "reggae"
           ],
           "headliner": true,
           "name": "Patrice Roberts",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -11494,11 +11760,14 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "avant-garde-metal",
+            "death-metal"
+          ],
           "headliner": false,
           "name": "Sarmat",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -11525,6 +11794,7 @@
       "date": "2026-12-20",
       "doors": "7:00 PM",
       "genres": [
+        "avant-garde-metal",
         "black-metal",
         "death-metal"
       ],
@@ -12045,13 +12315,13 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "alternative"
+            "rock"
           ],
           "headliner": false,
           "name": "The Fools",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -12200,19 +12470,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "gospel"
+          ],
           "headliner": true,
           "name": "Harlem Gospel Choir",
-          "note": "Not classified yet",
+          "note": "Filed under this genre by the ticket seller",
           "time": null
         }
       ],
       "date": "2026-12-24",
       "doors": "8:00 PM",
-      "genres": [],
+      "genres": [
+        "gospel"
+      ],
       "id": "show-sony-hall-k7vGF_3D2YmaA",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Thursday, December 24",
       "particulars": [
         "All ages"
@@ -12220,24 +12494,28 @@
       "tickets": "https://www.ticketmaster.com/the-world-famous-harlem-gospel-choir-new-york-new-york-12-24-2026/event/0000652ECFC2E245",
       "title": "The World Famous Harlem Gospel Choir - Christmas Eve Show",
       "venue": "sony-hall",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "gospel"
+          ],
           "headliner": true,
           "name": "Harlem Gospel Choir",
-          "note": "Not classified yet",
+          "note": "Filed under this genre by the ticket seller",
           "time": null
         }
       ],
       "date": "2026-12-25",
       "doors": "8:00 PM",
-      "genres": [],
+      "genres": [
+        "gospel"
+      ],
       "id": "show-sony-hall-k7vGF_3DjvOx9",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Friday, December 25",
       "particulars": [
         "All ages"
@@ -12245,7 +12523,7 @@
       "tickets": "https://www.ticketmaster.com/the-world-famous-harlem-gospel-choir-new-york-new-york-12-25-2026/event/0000652EDC060897",
       "title": "The World Famous Harlem Gospel Choir - Christmas Show",
       "venue": "sony-hall",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [],
@@ -12317,19 +12595,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "gospel"
+          ],
           "headliner": true,
           "name": "Harlem Gospel Choir",
-          "note": "Not classified yet",
+          "note": "Filed under this genre by the ticket seller",
           "time": null
         }
       ],
       "date": "2026-12-26",
       "doors": "8:00 PM",
-      "genres": [],
+      "genres": [
+        "gospel"
+      ],
       "id": "show-sony-hall-k7vGF_9N8oB10",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Saturday, December 26",
       "particulars": [
         "All ages"
@@ -12337,7 +12619,7 @@
       "tickets": "https://www.ticketmaster.com/harlem-gospel-choir-new-york-new-york-12-26-2026/event/00006578D047A2A4",
       "title": "Harlem Gospel Choir",
       "venue": "sony-hall",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -12474,26 +12756,32 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "shoegaze"
+          ],
           "headliner": false,
           "name": "soft spot",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
           "headliner": false,
           "name": "Flatliner",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2026-12-27",
       "doors": "7:30 PM",
       "genres": [
-        "alternative"
+        "alternative",
+        "electronic",
+        "shoegaze"
       ],
       "id": "show-gold-sounds-6ae23e73c68aac000187765b",
       "label": "OTHER",
@@ -12511,19 +12799,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "gospel"
+          ],
           "headliner": true,
           "name": "Harlem Gospel Choir",
-          "note": "Not classified yet",
+          "note": "Filed under this genre by the ticket seller",
           "time": null
         }
       ],
       "date": "2026-12-27",
       "doors": "8:00 PM",
-      "genres": [],
+      "genres": [
+        "gospel"
+      ],
       "id": "show-sony-hall-k7vGF_9N83Q1J",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Sunday, December 27",
       "particulars": [
         "All ages"
@@ -12531,7 +12823,7 @@
       "tickets": "https://www.ticketmaster.com/harlem-gospel-choir-new-york-new-york-12-27-2026/event/00006578D049A2A6",
       "title": "Harlem Gospel Choir",
       "venue": "sony-hall",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -12901,21 +13193,21 @@
         {
           "filing": "strong",
           "genres": [
-            "rock"
+            "reggae"
           ],
           "headliner": false,
           "name": "Serani",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "reggae"
           ],
           "headliner": false,
           "name": "Rupee",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
@@ -13004,8 +13296,7 @@
       "genres": [
         "hip-hop",
         "reggae",
-        "rnb",
-        "rock"
+        "rnb"
       ],
       "id": "show-barclays-center-1AdZZ_fGkU0rgtY",
       "label": "OTHER",
@@ -13068,11 +13359,13 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "industrial"
+          ],
           "headliner": true,
           "name": "Militia",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -13089,16 +13382,17 @@
       "date": "2026-12-30",
       "doors": "7:30 PM",
       "genres": [
+        "industrial",
         "dance"
       ],
       "id": "show-tv-eye-43557649",
-      "label": "OTHER",
+      "label": "HEAVY",
       "night": "Wednesday, December 30",
       "particulars": [],
       "tickets": "https://www.songkick.com/concerts/43557649-militia-at-tv-eye",
       "title": "Militia",
       "venue": "tv-eye",
-      "verdict": "other"
+      "verdict": "heavy"
     },
     {
       "acts": [
@@ -13181,11 +13475,14 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "pop",
+            "electronic"
+          ],
           "headliner": true,
           "name": "Dylan Brady",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -13202,7 +13499,8 @@
       "date": "2026-12-30",
       "doors": "10:30 PM",
       "genres": [
-        "electronic"
+        "electronic",
+        "pop"
       ],
       "id": "show-elsewhere-6afe08071ffc5300017f7d74",
       "label": "OTHER",
@@ -13411,19 +13709,23 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "punk"
+          ],
           "headliner": false,
           "name": "Mala Vista",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
           "headliner": false,
           "name": "Stones",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -13454,11 +13756,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "world"
+          ],
           "headliner": false,
           "name": "Dr. Srimix",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -13483,7 +13787,8 @@
       "date": "2026-12-31",
       "doors": "8:00 PM",
       "genres": [
-        "electronic"
+        "electronic",
+        "world"
       ],
       "id": "show-racket-1680083",
       "label": "OTHER",
@@ -13678,19 +13983,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
           "headliner": true,
           "name": "William Black",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2026-12-31",
       "doors": "10:00 PM",
-      "genres": [],
+      "genres": [
+        "electronic"
+      ],
       "id": "show-brooklyn-steel-1610753",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Thursday, December 31",
       "particulars": [
         "21+"
@@ -13698,7 +14007,7 @@
       "tickets": "https://www.axs.com/events/1610753/william-black-new-year-s-eve-tickets",
       "title": "William Black New Year's Eve",
       "venue": "brooklyn-steel",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -13721,27 +14030,36 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
           "headliner": false,
           "name": "MARTA",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "folk",
+            "alternative"
+          ],
           "headliner": false,
           "name": "SORAYA",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "indie-rock",
+            "rock",
+            "alternative"
+          ],
           "headliner": false,
           "name": "Glass Halo",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -13753,11 +14071,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "pop-punk"
+          ],
           "headliner": false,
           "name": "Valencia",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -13798,8 +14118,13 @@
       "date": "2026-12-31",
       "doors": "10:30 PM",
       "genres": [
+        "alternative",
         "dance",
-        "electronic"
+        "electronic",
+        "folk",
+        "indie-rock",
+        "pop-punk",
+        "rock"
       ],
       "id": "show-elsewhere-6ac3eb856c20d30001932c50",
       "label": "OTHER",
@@ -13855,11 +14180,13 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "punk"
+          ],
           "headliner": true,
           "name": "M.O.T.O.",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -13873,11 +14200,14 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "experimental",
+            "pop-punk"
+          ],
           "headliner": false,
           "name": "Nancy",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -13895,7 +14225,9 @@
       "doors": "7:00 PM",
       "genres": [
         "punk",
-        "hip-hop"
+        "experimental",
+        "hip-hop",
+        "pop-punk"
       ],
       "id": "show-trans-pecos-202088",
       "label": "HEAVY",
@@ -14122,40 +14454,44 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "alternative"
+            "punk",
+            "rock"
           ],
           "headliner": true,
           "name": "At Risk",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "shoegaze",
+            "indie-rock"
           ],
           "headliner": false,
           "name": "Sky Castles",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-01-02",
       "doors": "9:00 PM",
       "genres": [
-        "alternative",
-        "rock"
+        "punk",
+        "indie-rock",
+        "rock",
+        "shoegaze"
       ],
       "id": "show-mercury-lounge-k7vGF_pKIKYOf",
-      "label": "OTHER",
+      "label": "HEAVY",
       "night": "Saturday, January 2",
       "particulars": [],
       "tickets": "https://www.ticketmaster.com/two-headed-girl-sky-castles-at-new-york-new-york-01-02-2027/event/00006564E84F0814",
       "title": "Two Headed Girl, Sky Castles, At Risk, Desk Job",
       "venue": "mercury-lounge",
-      "verdict": "other"
+      "verdict": "heavy"
     },
     {
       "acts": [
@@ -14218,19 +14554,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "indie-rock"
+          ],
           "headliner": true,
           "name": "The Breaks",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-01-02",
       "doors": "11:30 PM",
-      "genres": [],
+      "genres": [
+        "indie-rock"
+      ],
       "id": "show-le-poisson-rouge-72409",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Saturday, January 2",
       "particulars": [
         "$35-$75",
@@ -14239,7 +14579,7 @@
       "tickets": "https://lpr.com/lpr_events/breaks27nyc/",
       "title": "The Breaks",
       "venue": "le-poisson-rouge",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [],
@@ -14299,33 +14639,44 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "hardcore",
+            "punk"
+          ],
           "headliner": true,
           "name": "Torso",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "punk",
+            "hardcore",
+            "house"
+          ],
           "headliner": false,
           "name": "Warboy",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-01-03",
       "doors": "8:00 PM",
-      "genres": [],
+      "genres": [
+        "hardcore",
+        "punk",
+        "house"
+      ],
       "id": "show-tv-eye-43508595",
-      "label": "UNKNOWN",
+      "label": "HEAVY",
       "night": "Sunday, January 3",
       "particulars": [],
       "tickets": "https://www.songkick.com/concerts/43508595-torso-at-tv-eye",
       "title": "Torso",
       "venue": "tv-eye",
-      "verdict": "unknown"
+      "verdict": "heavy"
     },
     {
       "acts": [
@@ -14653,13 +15004,13 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "electronic"
           ],
           "headliner": false,
           "name": "Lorraine",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -14670,7 +15021,7 @@
         "metalcore",
         "emoviolence",
         "screamo",
-        "rock"
+        "electronic"
       ],
       "id": "show-bowery-ballroom-k7vGF_9dQdGfJ",
       "label": "METAL",
@@ -14700,13 +15051,13 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "death-metal"
           ],
           "headliner": false,
           "name": "Entheos",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -14772,11 +15123,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "punk"
+          ],
           "headliner": false,
           "name": "Mala Vista",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -14793,16 +15146,17 @@
       "date": "2027-01-07",
       "doors": "7:30 PM",
       "genres": [
+        "punk",
         "rock"
       ],
       "id": "show-tv-eye-43504646",
-      "label": "OTHER",
+      "label": "HEAVY",
       "night": "Thursday, January 7",
       "particulars": [],
       "tickets": "https://www.songkick.com/concerts/43504646-metalleg-at-tv-eye",
       "title": "Metalleg",
       "venue": "tv-eye",
-      "verdict": "other"
+      "verdict": "heavy"
     },
     {
       "acts": [
@@ -14925,19 +15279,24 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "emo",
+            "math-rock"
+          ],
           "headliner": false,
           "name": "Snowing",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "emo"
+          ],
           "headliner": false,
           "name": "Combat",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -14946,6 +15305,7 @@
       "genres": [
         "emo",
         "indie-rock",
+        "math-rock",
         "post-rock"
       ],
       "id": "show-saint-vitus-6aeaa38e16528500019ea93b",
@@ -15055,25 +15415,30 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "goth-rock",
+            "gothic-metal"
+          ],
           "headliner": false,
           "name": "Lilith",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-01-08",
       "doors": "7:30 PM",
       "genres": [
+        "gothic-metal",
         "electronic",
+        "goth-rock",
         "hip-hop",
         "rnb",
         "soul",
         "synthpop"
       ],
       "id": "show-gold-sounds-6b0dbba75807d50001ed81f5",
-      "label": "OTHER",
+      "label": "METAL?",
       "night": "Friday, January 8",
       "particulars": [
         "$15",
@@ -15083,7 +15448,7 @@
       "tickets": "https://dice.fm/event/oke2em-ehiorobo-fielded-lilith-8th-jan-gold-sounds-new-york-tickets",
       "title": "Ehiorobo // Fielded // Lilith",
       "venue": "gold-sounds",
-      "verdict": "other"
+      "verdict": "possible"
     },
     {
       "acts": [
@@ -15173,11 +15538,14 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "emo",
+            "hardcore"
+          ],
           "headliner": false,
           "name": "Bleed",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -15212,7 +15580,9 @@
         "metal",
         "sludge-metal",
         "stoner-metal",
+        "hardcore",
         "alternative",
+        "emo",
         "rock",
         "shoegaze"
       ],
@@ -15642,11 +16012,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
           "headliner": false,
           "name": "Sunday Morning",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -15682,7 +16054,8 @@
       "doors": "7:00 PM",
       "genres": [
         "thrash-metal",
-        "electronic"
+        "electronic",
+        "rock"
       ],
       "id": "show-gold-sounds-6af1f4a1dda6be000180dd90",
       "label": "METAL?",
@@ -15974,13 +16347,15 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "folk",
+            "indie-pop",
+            "indie-rock"
           ],
           "headliner": true,
           "name": "Annie Blackman",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -15994,22 +16369,22 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "alternative"
+            "indie-rock"
           ],
           "headliner": false,
           "name": "Hey Fever",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-01-13",
       "doors": "6:00 PM",
       "genres": [
-        "alternative",
         "folk",
-        "rock"
+        "indie-pop",
+        "indie-rock"
       ],
       "id": "show-mercury-lounge-k7vGF_9Edat4u",
       "label": "OTHER",
@@ -16182,17 +16557,20 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
           "headliner": true,
           "name": "Georgia Heers",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-01-14",
       "doors": "6:00 PM",
       "genres": [
+        "electronic",
         "jazz"
       ],
       "id": "show-le-poisson-rouge-72196",
@@ -16246,11 +16624,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "soul"
+          ],
           "headliner": true,
           "name": "Melanie Charles",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -16274,11 +16654,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "jazz"
+          ],
           "headliner": true,
           "name": "Chad Taylor",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -16286,7 +16668,8 @@
       "doors": "5:30 PM",
       "genres": [
         "experimental",
-        "jazz"
+        "jazz",
+        "soul"
       ],
       "id": "show-le-poisson-rouge-72468",
       "label": "OTHER",
@@ -16531,13 +16914,13 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "alternative"
+            "hardcore"
           ],
           "headliner": true,
           "name": "Sink or Swim",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -16554,17 +16937,17 @@
       "date": "2027-01-15",
       "doors": "9:00 PM",
       "genres": [
-        "alternative",
+        "hardcore",
         "rock"
       ],
       "id": "show-mercury-lounge-k7vGF_pwHS2G2",
-      "label": "OTHER",
+      "label": "HEAVY",
       "night": "Friday, January 15",
       "particulars": [],
       "tickets": "https://www.ticketmaster.com/sink-or-swim-new-york-new-york-01-15-2027/event/0000656CBCCCF30F",
       "title": "Sink or Swim",
       "venue": "mercury-lounge",
-      "verdict": "other"
+      "verdict": "heavy"
     },
     {
       "acts": [
@@ -16809,11 +17192,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "progressive-rock"
+          ],
           "headliner": false,
           "name": "Field of Vision",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -16835,7 +17220,8 @@
         "metal",
         "metalcore",
         "thrash-metal",
-        "hardcore"
+        "hardcore",
+        "progressive-rock"
       ],
       "id": "show-gold-sounds-6ae90515d94d1900013c9547",
       "label": "METAL",
@@ -16951,23 +17337,25 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "stoner-rock",
+            "psychedelic-rock"
           ],
           "headliner": true,
           "name": "The Machine",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-01-16",
       "doors": "8:00 PM",
       "genres": [
-        "rock"
+        "stoner-rock",
+        "psychedelic-rock"
       ],
       "id": "show-sony-hall-k7vGF_CTMHxcU",
-      "label": "OTHER",
+      "label": "HEAVY",
       "night": "Saturday, January 16",
       "particulars": [
         "All ages"
@@ -16975,7 +17363,7 @@
       "tickets": "https://www.ticketmaster.com/the-machine-performs-pink-floyd-new-york-new-york-01-16-2027/event/000064EFF7F22B76",
       "title": "The Machine performs Pink Floyd",
       "venue": "sony-hall",
-      "verdict": "other"
+      "verdict": "heavy"
     },
     {
       "acts": [
@@ -17096,19 +17484,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "gospel"
+          ],
           "headliner": true,
           "name": "Harlem Gospel Choir",
-          "note": "Not classified yet",
+          "note": "Filed under this genre by the ticket seller",
           "time": null
         }
       ],
       "date": "2027-01-18",
       "doors": "1:30 PM",
-      "genres": [],
+      "genres": [
+        "gospel"
+      ],
       "id": "show-sony-hall-k7vGF_fDV861X",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Monday, January 18",
       "particulars": [
         "All ages"
@@ -17116,7 +17508,7 @@
       "tickets": "https://www.ticketmaster.com/harlem-gospel-choir-martin-luther-king-new-york-new-york-01-18-2027/event/0000654EF44072BE",
       "title": "Harlem Gospel Choir - Martin Luther King Jr. Day Matinee",
       "venue": "sony-hall",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -17131,19 +17523,24 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "folk",
+            "rock",
+            "emo",
+            "alternative"
           ],
           "headliner": false,
           "name": "John Gallagher Jr.",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-01-18",
       "doors": "6:00 PM",
       "genres": [
+        "alternative",
+        "emo",
         "folk",
         "rock"
       ],
@@ -17217,11 +17614,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "jazz"
+          ],
           "headliner": true,
           "name": "Eri Yamamoto",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -17559,11 +17958,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
           "headliner": false,
           "name": "North by North",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -17580,7 +17981,8 @@
       "date": "2027-01-20",
       "doors": "7:00 PM",
       "genres": [
-        "punk"
+        "punk",
+        "rock"
       ],
       "id": "show-the-broadway-6b00d9ef450ed508292eede9",
       "label": "HEAVY",
@@ -17651,13 +18053,13 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "psychedelic-rock"
           ],
           "headliner": false,
           "name": "Dallas Wax",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -17666,7 +18068,7 @@
       "genres": [
         "alternative",
         "folk",
-        "rock"
+        "psychedelic-rock"
       ],
       "id": "show-sony-hall-k7vGF_pSvG-Ks",
       "label": "OTHER",
@@ -17825,11 +18227,14 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "hardcore",
+            "metalcore"
+          ],
           "headliner": false,
           "name": "Sunami",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -17868,6 +18273,7 @@
       "doors": "6:00 PM",
       "genres": [
         "metal",
+        "metalcore",
         "hardcore"
       ],
       "id": "show-saint-vitus-6b1083ddea144900019204e9",
@@ -17993,18 +18399,18 @@
         {
           "filing": "strong",
           "genres": [
-            "metal"
+            "heavy-metal"
           ],
           "headliner": true,
           "name": "Eyes of the Nile",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
       "date": "2027-01-22",
       "doors": "7:00 PM",
       "genres": [
-        "metal"
+        "heavy-metal"
       ],
       "id": "show-gramercy-theatre-k7vGF_Clo7PNI",
       "label": "METAL",
@@ -18020,13 +18426,13 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "alternative"
+            "post-rock"
           ],
           "headliner": true,
           "name": "Puzzle",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -18043,8 +18449,8 @@
       "date": "2027-01-22",
       "doors": "7:00 PM",
       "genres": [
-        "alternative",
-        "pop"
+        "pop",
+        "post-rock"
       ],
       "id": "show-warsaw-k7vGF_4dCTrQ3",
       "label": "OTHER",
@@ -18060,48 +18466,56 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "world"
+          ],
           "headliner": true,
           "name": "Dynamicduo",
-          "note": "Not classified yet",
+          "note": "Filed under this genre by the ticket seller",
           "time": null
         }
       ],
       "date": "2027-01-22",
       "doors": "7:30 PM",
-      "genres": [],
+      "genres": [
+        "world"
+      ],
       "id": "show-palladium-times-square-k7vGF_phBq_RM",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Friday, January 22",
       "particulars": [],
       "tickets": "https://www.ticketmaster.com/dynamicduo-2027-us-tour-duo-decades-new-york-city-new-york-01-22-2027/event/00006566FA759BF7",
       "title": "Dynamicduo 2027 US TOUR - DUO DECADES",
       "venue": "palladium-times-square",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "world"
+          ],
           "headliner": true,
           "name": "Dynamicduo",
-          "note": "Not classified yet",
+          "note": "Filed under this genre by the ticket seller",
           "time": null
         }
       ],
       "date": "2027-01-22",
       "doors": "7:30 PM",
-      "genres": [],
+      "genres": [
+        "world"
+      ],
       "id": "show-palladium-times-square-rZ7HnEZ1Af8fZ7",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Friday, January 22",
       "particulars": [],
       "tickets": "https://www.ticketweb.com/event/dynamicduo-2027-us-tour-duo-palladium-times-square-tickets/14414004",
       "title": "Dynamicduo: 2027 US TOUR <DUO DECADES>",
       "venue": "palladium-times-square",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -18135,19 +18549,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "latin"
+          ],
           "headliner": true,
           "name": "3BallMTY",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-01-22",
       "doors": "9:00 PM",
-      "genres": [],
+      "genres": [
+        "latin"
+      ],
       "id": "show-brooklyn-steel-1605544",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Friday, January 22",
       "particulars": [
         "18+"
@@ -18155,7 +18573,7 @@
       "tickets": "https://www.axs.com/events/1605544/3ballmty-tickets",
       "title": "3BallMTY",
       "venue": "brooklyn-steel",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -18216,11 +18634,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
           "headliner": false,
           "name": "Sheez It",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -18327,11 +18747,14 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "shoegaze",
+            "indie-rock"
+          ],
           "headliner": false,
           "name": "Bluegill",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -18354,7 +18777,8 @@
       "date": "2027-01-23",
       "doors": "7:00 PM",
       "genres": [
-        "indie-rock"
+        "indie-rock",
+        "shoegaze"
       ],
       "id": "show-gold-sounds-6b0fbdb66f4bc00001d13260",
       "label": "OTHER",
@@ -18388,19 +18812,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "screamo"
+          ],
           "headliner": true,
           "name": "There, There",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-01-23",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "screamo"
+      ],
       "id": "show-racket-1664452",
-      "label": "UNKNOWN",
+      "label": "HEAVY",
       "night": "Saturday, January 23",
       "particulars": [
         "18+"
@@ -18408,7 +18836,7 @@
       "tickets": "https://www.axs.com/events/1664452/there-there-tickets",
       "title": "There, There",
       "venue": "racket",
-      "verdict": "unknown"
+      "verdict": "heavy"
     },
     {
       "acts": [
@@ -18456,25 +18884,29 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "world"
+          ],
           "headliner": true,
           "name": "Alacranes Musical",
-          "note": "Not classified yet",
+          "note": "Filed under this genre by the ticket seller",
           "time": null
         }
       ],
       "date": "2027-01-23",
       "doors": "8:00 PM",
-      "genres": [],
+      "genres": [
+        "world"
+      ],
       "id": "show-palladium-times-square-k7vGF_pY8eoPd",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Saturday, January 23",
       "particulars": [],
       "tickets": "https://www.ticketmaster.com/alacranes-musical-no-me-digas-wey-new-york-city-new-york-01-23-2027/event/0000656C10091943",
       "title": "ALACRANES MUSICAL - NO ME DIGAS WEY",
       "venue": "palladium-times-square",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -18680,19 +19112,25 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "dance",
+            "electronic"
+          ],
           "headliner": false,
           "name": "Eli Escobar",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-01-23",
       "doors": "10:30 PM",
-      "genres": [],
+      "genres": [
+        "dance",
+        "electronic"
+      ],
       "id": "show-elsewhere-6ac3ce873e99b10001dda2df",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Saturday, January 23",
       "particulars": [
         "$46.92",
@@ -18702,7 +19140,7 @@
       "tickets": "https://dice.fm/event/k67bqp-eli-escobar-open-to-close-23rd-jan-elsewhere-brooklyn-new-york-tickets",
       "title": "Eli Escobar (Open To Close)",
       "venue": "elsewhere",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -19047,13 +19485,13 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
             "rock"
           ],
           "headliner": true,
           "name": "Kinda Kinks",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -19156,19 +19594,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "folk"
+          ],
           "headliner": false,
           "name": "Heathers",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-01-27",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "folk"
+      ],
       "id": "show-union-pool-6acfcafa4a462600013b5c03",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Wednesday, January 27",
       "particulars": [
         "$24.34",
@@ -19178,7 +19620,7 @@
       "tickets": "https://dice.fm/event/l8polb-heathers-27th-jan-union-pool-new-york-tickets",
       "title": "HEATHERS",
       "venue": "union-pool",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -19263,11 +19705,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
           "headliner": false,
           "name": "Stella",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -19277,7 +19721,8 @@
         "punk",
         "screamo",
         "alternative",
-        "emo"
+        "emo",
+        "pop"
       ],
       "id": "show-saint-vitus-6af230fe7b906b0001c8c64e",
       "label": "HEAVY",
@@ -19416,19 +19861,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
           "headliner": true,
           "name": "WONHO",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-01-29",
       "doors": "6:30 PM",
-      "genres": [],
+      "genres": [
+        "pop"
+      ],
       "id": "show-webster-hall-1694880",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Friday, January 29",
       "particulars": [
         "16+"
@@ -19436,24 +19885,30 @@
       "tickets": "https://www.axs.com/events/1694880/wonho-2027-world-tour-noche-tickets",
       "title": "WONHO 2027 WORLD TOUR : NOCHE",
       "venue": "webster-hall",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "psychedelic-rock",
+            "hard-rock"
+          ],
           "headliner": false,
           "name": "Joseph",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-01-29",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "hard-rock",
+        "psychedelic-rock"
+      ],
       "id": "show-union-pool-6aecf5a659b33300011101cd",
-      "label": "UNKNOWN",
+      "label": "HEAVY",
       "night": "Friday, January 29",
       "particulars": [
         "$64.59",
@@ -19463,7 +19918,7 @@
       "tickets": "https://dice.fm/event/99eoy6-joseph-29th-jan-union-pool-new-york-tickets",
       "title": "JOSEPH",
       "venue": "union-pool",
-      "verdict": "unknown"
+      "verdict": "heavy"
     },
     {
       "acts": [
@@ -19509,19 +19964,23 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
           "headliner": false,
           "name": "Sero",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-01-29",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "electronic"
+      ],
       "id": "show-trans-pecos-200617",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Friday, January 29",
       "particulars": [
         "All ages",
@@ -19530,7 +19989,7 @@
       "tickets": "https://tickets.venuepilot.com/e/lightris-2027-01-29-trans-pecos-ridgewood-queens-e1d1d3",
       "title": "Lightris",
       "venue": "trans-pecos",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [],
@@ -19890,19 +20349,27 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "noise",
+            "folk",
+            "shoegaze",
+            "emo"
+          ],
           "headliner": false,
           "name": "Arklight",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "soul",
+            "rnb"
+          ],
           "headliner": false,
           "name": "Silvera",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -19910,9 +20377,15 @@
       "doors": "TBA",
       "genres": [
         "metal",
+        "noise",
         "punk",
+        "emo",
+        "folk",
         "pop",
-        "rock"
+        "rnb",
+        "rock",
+        "shoegaze",
+        "soul"
       ],
       "id": "show-the-gutter-43554576",
       "label": "METAL",
@@ -20086,19 +20559,25 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "psychedelic-rock",
+            "hard-rock"
+          ],
           "headliner": false,
           "name": "Joseph",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-01-30",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "hard-rock",
+        "psychedelic-rock"
+      ],
       "id": "show-union-pool-6aecf6337e987b0001d44894",
-      "label": "UNKNOWN",
+      "label": "HEAVY",
       "night": "Saturday, January 30",
       "particulars": [
         "$64.59",
@@ -20108,24 +20587,28 @@
       "tickets": "https://dice.fm/event/3kqmvg-joseph-30th-jan-union-pool-new-york-tickets",
       "title": "JOSEPH",
       "venue": "union-pool",
-      "verdict": "unknown"
+      "verdict": "heavy"
     },
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "rnb"
+          ],
           "headliner": true,
           "name": "Luh Kel",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-01-30",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "rnb"
+      ],
       "id": "show-racket-1695079",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Saturday, January 30",
       "particulars": [
         "All ages"
@@ -20133,7 +20616,7 @@
       "tickets": "https://www.axs.com/events/1695079/luh-kel-tickets",
       "title": "Luh Kel",
       "venue": "racket",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -20513,19 +20996,25 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "psychedelic-rock",
+            "hard-rock"
+          ],
           "headliner": false,
           "name": "Joseph",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-01-31",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "hard-rock",
+        "psychedelic-rock"
+      ],
       "id": "show-union-pool-6aff5623781e62000194d8b3",
-      "label": "UNKNOWN",
+      "label": "HEAVY",
       "night": "Sunday, January 31",
       "particulars": [
         "$58.71",
@@ -20534,7 +21023,7 @@
       "tickets": "https://dice.fm/event/lqa9mw-joseph-3rd-night-added-31st-jan-union-pool-new-york-tickets",
       "title": "JOSEPH *3rd Night Added!*",
       "venue": "union-pool",
-      "verdict": "unknown"
+      "verdict": "heavy"
     },
     {
       "acts": [],
@@ -20801,13 +21290,13 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
             "rock"
           ],
           "headliner": true,
           "name": "Half Step",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -21012,11 +21501,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "indie-pop"
+          ],
           "headliner": false,
           "name": "Snuggle",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -21024,6 +21515,7 @@
       "doors": "7:00 PM",
       "genres": [
         "alternative",
+        "indie-pop",
         "indie-rock",
         "post-punk",
         "shoegaze"
@@ -21294,33 +21786,40 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "indie-rock"
+          ],
           "headliner": true,
           "name": "Krill",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "deathcore"
+          ],
           "headliner": false,
           "name": "Clifford",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-02-05",
       "doors": "7:30 PM",
-      "genres": [],
+      "genres": [
+        "deathcore",
+        "indie-rock"
+      ],
       "id": "show-tv-eye-43429260",
-      "label": "UNKNOWN",
+      "label": "METAL?",
       "night": "Friday, February 5",
       "particulars": [],
       "tickets": "https://www.songkick.com/concerts/43429260-krill-at-tv-eye",
       "title": "Krill",
       "venue": "tv-eye",
-      "verdict": "unknown"
+      "verdict": "possible"
     },
     {
       "acts": [
@@ -21343,35 +21842,45 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "hard-rock",
+            "house",
+            "metal"
+          ],
           "headliner": false,
           "name": "Pleasure Dome",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "hardcore"
+          ],
           "headliner": false,
           "name": "New Vision",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-02-05",
       "doors": "8:00 PM",
       "genres": [
-        "grunge"
+        "metal",
+        "hard-rock",
+        "hardcore",
+        "grunge",
+        "house"
       ],
       "id": "show-the-broadway-6b0f3ae04526292f75616e75",
-      "label": "OTHER",
+      "label": "METAL?",
       "night": "Friday, February 5",
       "particulars": [],
       "tickets": "https://www.thebroadway.nyc/showcalendar/dosser-love-cry-pleasure-dome-new-vision",
       "title": "Dosser, Love Cry, Pleasure Dome, New Vision",
       "venue": "the-broadway",
-      "verdict": "other"
+      "verdict": "possible"
     },
     {
       "acts": [
@@ -21602,11 +22111,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
           "headliner": false,
           "name": "Jenny Alien",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -21623,7 +22134,8 @@
       "date": "2027-02-06",
       "doors": "6:00 PM",
       "genres": [
-        "punk"
+        "punk",
+        "pop"
       ],
       "id": "show-the-gutter-43518353",
       "label": "HEAVY",
@@ -21783,19 +22295,25 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "folk",
+            "indie-rock"
+          ],
           "headliner": true,
           "name": "Pearl and the Beard",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-02-06",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "folk",
+        "indie-rock"
+      ],
       "id": "show-le-poisson-rouge-71989",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Saturday, February 6",
       "particulars": [
         "$45-$145",
@@ -21804,7 +22322,7 @@
       "tickets": "https://lpr.com/lpr_events/pearl27nyc/",
       "title": "Pearl and the Beard",
       "venue": "le-poisson-rouge",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -22500,13 +23018,14 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
+            "hard-rock",
             "rock"
           ],
           "headliner": true,
           "name": "Diamante",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -23338,23 +23857,25 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "alternative",
+            "hardcore"
           ],
           "headliner": false,
           "name": "Nerv",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "alternative"
+            "screamo",
+            "post-hardcore"
           ],
           "headliner": false,
           "name": "True North",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -23362,8 +23883,10 @@
       "doors": "6:30 PM",
       "genres": [
         "metal",
-        "alternative",
-        "rock"
+        "hardcore",
+        "post-hardcore",
+        "screamo",
+        "alternative"
       ],
       "id": "show-gramercy-theatre-k7vGF_p5fc5Wm",
       "label": "METAL",
@@ -23555,25 +24078,31 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "alternative",
+            "indie-rock"
+          ],
           "headliner": true,
           "name": "Pública",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-02-13",
       "doors": "7:30 PM",
-      "genres": [],
+      "genres": [
+        "alternative",
+        "indie-rock"
+      ],
       "id": "show-tv-eye-43555471",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Saturday, February 13",
       "particulars": [],
       "tickets": "https://www.songkick.com/concerts/43555471-publica-at-tv-eye",
       "title": "Pública",
       "venue": "tv-eye",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -23605,19 +24134,21 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
+            "pop",
             "rock"
           ],
           "headliner": true,
           "name": "Nat & Alex Wolff",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-02-13",
       "doors": "8:00 PM",
       "genres": [
+        "pop",
         "rock"
       ],
       "id": "show-bowery-ballroom-k7vGF_9Jl_pmY",
@@ -23652,11 +24183,15 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "black-metal",
+            "industrial-metal",
+            "avant-garde-metal"
+          ],
           "headliner": false,
           "name": "The Wicked",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -23671,11 +24206,14 @@
       "date": "2027-02-13",
       "doors": "9:00 PM",
       "genres": [
+        "avant-garde-metal",
+        "black-metal",
+        "industrial-metal",
         "electronic",
         "pop"
       ],
       "id": "show-brooklyn-steel-1656520",
-      "label": "OTHER",
+      "label": "METAL?",
       "night": "Saturday, February 13",
       "particulars": [
         "18+"
@@ -23683,7 +24221,7 @@
       "tickets": "https://www.axs.com/events/1656520/effin-tickets",
       "title": "Effin",
       "venue": "brooklyn-steel",
-      "verdict": "other"
+      "verdict": "possible"
     },
     {
       "acts": [
@@ -24092,19 +24630,25 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "singer-songwriter",
+            "ambient"
+          ],
           "headliner": true,
           "name": "David Moore",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-02-17",
       "doors": "6:00 PM",
-      "genres": [],
+      "genres": [
+        "ambient",
+        "singer-songwriter"
+      ],
       "id": "show-le-poisson-rouge-72442",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Wednesday, February 17",
       "particulars": [
         "$25",
@@ -24113,7 +24657,7 @@
       "tickets": "https://lpr.com/lpr_events/bnr27nyc/",
       "title": "Bing & Ruth",
       "venue": "le-poisson-rouge",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -24613,25 +25157,29 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "world"
+          ],
           "headliner": true,
           "name": "Grupo Cañaveral",
-          "note": "Not classified yet",
+          "note": "Filed under this genre by the ticket seller",
           "time": null
         }
       ],
       "date": "2027-02-19",
       "doors": "8:00 PM",
-      "genres": [],
+      "genres": [
+        "world"
+      ],
       "id": "show-palladium-times-square-k7vGF_9K_SU_C",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Friday, February 19",
       "particulars": [],
       "tickets": "https://www.ticketmaster.com/grupo-canaveral-fiesta-2027-new-york-city-new-york-02-19-2027/event/00006574D9CF664E",
       "title": "GRUPO CANAVERAL: FIESTA 2027",
       "venue": "palladium-times-square",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [],
@@ -25088,19 +25636,23 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
           "headliner": false,
           "name": "Kompany",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "electronic"
+          ],
           "headliner": false,
           "name": "Machaki",
-          "note": "Not classified yet",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -25230,19 +25782,23 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
           "headliner": false,
           "name": "Kompany",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "electronic"
+          ],
           "headliner": false,
           "name": "Machaki",
-          "note": "Not classified yet",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -25289,20 +25845,21 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "alternative"
+            "new-wave"
           ],
           "headliner": false,
           "name": "Identity Crisis",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-02-22",
       "doors": "7:00 PM",
       "genres": [
-        "alternative"
+        "alternative",
+        "new-wave"
       ],
       "id": "show-bowery-ballroom-k7vGF_pUMkqOp",
       "label": "OTHER",
@@ -25509,13 +26066,14 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "indie-rock",
+            "electronic"
           ],
           "headliner": false,
           "name": "Habe",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -25523,7 +26081,8 @@
       "doors": "9:00 PM",
       "genres": [
         "country",
-        "rock"
+        "electronic",
+        "indie-rock"
       ],
       "id": "show-mercury-lounge-k7vGF_fBPBy8H",
       "label": "OTHER",
@@ -25537,20 +26096,20 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "alternative"
+            "indie-pop"
           ],
           "headliner": true,
           "name": "Claire Brooks",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-02-24",
       "doors": "6:00 PM",
       "genres": [
-        "alternative"
+        "indie-pop"
       ],
       "id": "show-mercury-lounge-k7vGF_9kLjU80",
       "label": "OTHER",
@@ -25564,19 +26123,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "gospel"
+          ],
           "headliner": true,
           "name": "Jackie Hill Perry",
-          "note": "Not classified yet",
+          "note": "Filed under this genre by the ticket seller",
           "time": null
         }
       ],
       "date": "2027-02-24",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "gospel"
+      ],
       "id": "show-irving-plaza-k7vGF_pxExPtR",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Wednesday, February 24",
       "particulars": [
         "16+"
@@ -25584,7 +26147,7 @@
       "tickets": "https://www.ticketmaster.com/blameless-the-tour-with-jackie-hill-new-york-new-york-02-24-2027/event/00006568A78A5A6F",
       "title": "Blameless: The Tour with Jackie Hill Perry",
       "venue": "irving-plaza",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -25646,13 +26209,14 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "indie-rock",
+            "indie-pop"
           ],
           "headliner": true,
           "name": "Thao",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -25669,8 +26233,9 @@
       "date": "2027-02-24",
       "doors": "7:00 PM",
       "genres": [
-        "pop",
-        "rock"
+        "indie-pop",
+        "indie-rock",
+        "pop"
       ],
       "id": "show-bowery-ballroom-k7vGF_KeYlWH9",
       "label": "OTHER",
@@ -25902,17 +26467,23 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "hip-hop",
+            "electronic",
+            "emo"
+          ],
           "headliner": false,
           "name": "Public Works",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-02-26",
       "doors": "7:00 PM",
       "genres": [
+        "electronic",
+        "emo",
         "hip-hop",
         "pop-punk"
       ],
@@ -26065,11 +26636,11 @@
         {
           "filing": "strong",
           "genres": [
-            "metal"
+            "metalcore"
           ],
           "headliner": false,
           "name": "Aviana",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
@@ -26247,11 +26818,14 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "indie-pop",
+            "indie-rock"
+          ],
           "headliner": true,
           "name": "Vacations",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -26339,13 +26913,13 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "reggae"
           ],
           "headliner": true,
           "name": "Surfer Girl",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -26373,8 +26947,7 @@
       "doors": "8:00 PM",
       "genres": [
         "alternative",
-        "reggae",
-        "rock"
+        "reggae"
       ],
       "id": "show-brooklyn-bowl-k7vGF_KLO_48u",
       "label": "OTHER",
@@ -26491,13 +27064,14 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "reggae",
+            "ska"
           ],
           "headliner": true,
           "name": "Pepper",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -26515,7 +27089,7 @@
       "doors": "7:00 PM",
       "genres": [
         "reggae",
-        "rock"
+        "ska"
       ],
       "id": "show-irving-plaza-k7vGF_4V9x6jB",
       "label": "OTHER",
@@ -26618,19 +27192,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "folk"
+          ],
           "headliner": true,
           "name": "The Arcadian Wild",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-03-02",
       "doors": "6:30 PM",
-      "genres": [],
+      "genres": [
+        "folk"
+      ],
       "id": "show-le-poisson-rouge-72146",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Tuesday, March 2",
       "particulars": [
         "$25",
@@ -26639,7 +27217,7 @@
       "tickets": "https://lpr.com/lpr_events/taw27nyc/",
       "title": "The Arcadian Wild",
       "venue": "le-poisson-rouge",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -26807,13 +27385,13 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "folk"
           ],
           "headliner": false,
           "name": "Drew & Ellie Holcomb",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -27136,19 +27714,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "world"
+          ],
           "headliner": true,
           "name": "Pedro Capo",
-          "note": "Not classified yet",
+          "note": "Filed under this genre by the ticket seller",
           "time": null
         }
       ],
       "date": "2027-03-05",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "world"
+      ],
       "id": "show-gramercy-theatre-k7vGF_fDL5ezO",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Friday, March 5",
       "particulars": [
         "16+"
@@ -27156,7 +27738,7 @@
       "tickets": "https://www.ticketmaster.com/pedro-capo-new-york-new-york-03-05-2027/event/0000654EDF2C2E20",
       "title": "Pedro Capo",
       "venue": "gramercy-theatre",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -27322,11 +27904,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "jazz"
+          ],
           "headliner": false,
           "name": "aron!",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -27364,13 +27948,13 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "nu-metal"
           ],
           "headliner": false,
           "name": "Ladrones",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -27389,6 +27973,7 @@
       "genres": [
         "djent",
         "metal",
+        "nu-metal",
         "progressive-metal",
         "hard-rock",
         "math-rock",
@@ -27649,11 +28234,12 @@
         {
           "filing": "strong",
           "genres": [
-            "metal"
+            "metalcore",
+            "post-hardcore"
           ],
           "headliner": false,
           "name": "Archers",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
@@ -27745,13 +28331,13 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "post-punk"
           ],
           "headliner": false,
           "name": "Spiritual Cramp",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -27773,7 +28359,6 @@
         "alternative",
         "americana",
         "post-punk",
-        "rock",
         "singer-songwriter"
       ],
       "id": "show-brooklyn-paramount-k7vGF_KiCtNjM",
@@ -27826,13 +28411,13 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "indie-pop"
           ],
           "headliner": false,
           "name": "Luna Li",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -28161,19 +28746,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "emo"
+          ],
           "headliner": true,
           "name": "Knapsack",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-03-11",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "emo"
+      ],
       "id": "show-le-poisson-rouge-72322",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Thursday, March 11",
       "particulars": [
         "$27",
@@ -28182,7 +28771,7 @@
       "tickets": "https://lpr.com/lpr_events/knapsack27nyc/",
       "title": "Knapsack",
       "venue": "le-poisson-rouge",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -28259,17 +28848,20 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "comedy"
+          ],
           "headliner": false,
           "name": "Alaska",
-          "note": "Not classified yet",
+          "note": "Filed under this genre by the ticket seller",
           "time": null
         }
       ],
       "date": "2027-03-11",
       "doors": "8:00 PM",
       "genres": [
+        "comedy",
         "pop"
       ],
       "id": "show-gramercy-theatre-k7vGF_3nb8DZW",
@@ -28400,13 +28992,13 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "alternative"
+            "funk"
           ],
           "headliner": false,
           "name": "SNACKTIME",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -28414,6 +29006,7 @@
       "doors": "7:00 PM",
       "genres": [
         "alternative",
+        "funk",
         "indie-pop",
         "jazz",
         "soul"
@@ -28502,39 +29095,43 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "hardcore"
           ],
           "headliner": false,
           "name": "Spaced",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-03-12",
       "doors": "8:00 PM",
       "genres": [
-        "pop-punk",
-        "rock"
+        "hardcore",
+        "pop-punk"
       ],
       "id": "show-bowery-ballroom-k7vGF_fEAgQaF",
-      "label": "OTHER",
+      "label": "HEAVY",
       "night": "Friday, March 12",
       "particulars": [],
       "tickets": "https://www.ticketmaster.com/winona-fighter-is-brutal-extremely-underratedthe-new-york-new-york-03-12-2027/event/00006549C5D5A248",
       "title": "WINONA FIGHTER is BRUTAL & EXTREMELY UNDERRATED...the tour",
       "venue": "bowery-ballroom",
-      "verdict": "other"
+      "verdict": "heavy"
     },
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "soul",
+            "alternative",
+            "electronic"
+          ],
           "headliner": true,
           "name": "ZINGARA",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -28569,8 +29166,10 @@
       "date": "2027-03-12",
       "doors": "9:00 PM",
       "genres": [
+        "alternative",
         "dance",
-        "electronic"
+        "electronic",
+        "soul"
       ],
       "id": "show-brooklyn-steel-1655381",
       "label": "OTHER",
@@ -28588,21 +29187,23 @@
         {
           "filing": "strong",
           "genres": [
-            "metal"
+            "metalcore",
+            "hardcore"
           ],
           "headliner": true,
           "name": "THROWN",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
           "filing": "strong",
           "genres": [
-            "metal"
+            "hardcore",
+            "metalcore"
           ],
           "headliner": false,
           "name": "Guilt Trip",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
@@ -28623,7 +29224,8 @@
       "genres": [
         "mathcore",
         "metal",
-        "metalcore"
+        "metalcore",
+        "hardcore"
       ],
       "id": "show-irving-plaza-k7vGF_4dbXRgQ",
       "label": "METAL",
@@ -28683,13 +29285,13 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "alternative"
+            "funk"
           ],
           "headliner": false,
           "name": "SNACKTIME",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -28697,6 +29299,7 @@
       "doors": "7:00 PM",
       "genres": [
         "alternative",
+        "funk",
         "indie-pop",
         "jazz",
         "soul"
@@ -29009,11 +29612,14 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "pop",
+            "indie-pop"
+          ],
           "headliner": false,
           "name": "Tanner York",
-          "note": "Not classified yet",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -29021,7 +29627,9 @@
       "doors": "7:30 PM",
       "genres": [
         "alternative",
+        "indie-pop",
         "indie-rock",
+        "pop",
         "rock"
       ],
       "id": "show-tv-eye-43522373",
@@ -29346,11 +29954,13 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "indie-rock"
+          ],
           "headliner": true,
           "name": "SOAK",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -29607,13 +30217,13 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "shoegaze"
           ],
           "headliner": false,
           "name": "Seko",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -29623,7 +30233,6 @@
         "screamo",
         "alternative",
         "grunge",
-        "rock",
         "shoegaze"
       ],
       "id": "show-warsaw-k7vGF_pMMz_wX",
@@ -29687,13 +30296,13 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "noise"
           ],
           "headliner": false,
           "name": "Pharmakon",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -29714,9 +30323,9 @@
         "death-metal",
         "metal",
         "war-metal",
+        "noise",
         "ambient",
-        "dark-ambient",
-        "rock"
+        "dark-ambient"
       ],
       "id": "show-bowery-ballroom-k7vGF_KN1e7wR",
       "label": "METAL",
@@ -30262,13 +30871,14 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "indie-rock",
+            "hard-rock"
           ],
           "headliner": true,
           "name": "Spent",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -30285,34 +30895,42 @@
       "date": "2027-03-19",
       "doors": "9:00 PM",
       "genres": [
+        "hard-rock",
         "alternative",
-        "rock"
+        "indie-rock"
       ],
       "id": "show-mercury-lounge-k7vGF_9EaGBvs",
-      "label": "OTHER",
+      "label": "HEAVY",
       "night": "Friday, March 19",
       "particulars": [],
       "tickets": "https://www.ticketmaster.com/spent-the-ladybug-transistor-new-york-new-york-03-19-2027/event/00006579C933A071",
       "title": "Spent, The Ladybug Transistor",
       "venue": "mercury-lounge",
-      "verdict": "other"
+      "verdict": "heavy"
     },
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "house"
+          ],
           "headliner": true,
           "name": "Angrybaby",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "house",
+            "dance",
+            "shoegaze",
+            "alternative"
+          ],
           "headliner": false,
           "name": "IN PARALLEL",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -30337,7 +30955,11 @@
       "date": "2027-03-19",
       "doors": "10:30 PM",
       "genres": [
-        "electronic"
+        "alternative",
+        "dance",
+        "electronic",
+        "house",
+        "shoegaze"
       ],
       "id": "show-brooklyn-steel-1704414",
       "label": "OTHER",
@@ -30423,13 +31045,13 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
             "rock"
           ],
           "headliner": true,
           "name": "Gyasi",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -30643,13 +31265,13 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "hard-rock"
           ],
           "headliner": false,
           "name": "Marco Mendoza",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -30702,11 +31324,13 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "indie-pop"
+          ],
           "headliner": false,
           "name": "NoSo",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -30849,20 +31473,22 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "shoegaze",
+            "dream-pop"
           ],
           "headliner": true,
           "name": "Chapterhouse",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-03-23",
       "doors": "7:00 PM",
       "genres": [
-        "rock"
+        "dream-pop",
+        "shoegaze"
       ],
       "id": "show-warsaw-k7vGF_plRj9jd",
       "label": "OTHER",
@@ -31360,19 +31986,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "punk"
+          ],
           "headliner": true,
           "name": "Jersey",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-03-25",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "punk"
+      ],
       "id": "show-webster-hall-1666193",
-      "label": "UNKNOWN",
+      "label": "HEAVY",
       "night": "Thursday, March 25",
       "particulars": [
         "18+"
@@ -31380,24 +32010,28 @@
       "tickets": "https://www.axs.com/events/1666193/jersey-tickets",
       "title": "Jersey",
       "venue": "webster-hall",
-      "verdict": "unknown"
+      "verdict": "heavy"
     },
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "jazz"
+          ],
           "headliner": true,
           "name": "SML",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-03-25",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "jazz"
+      ],
       "id": "show-le-poisson-rouge-72367",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Thursday, March 25",
       "particulars": [
         "$25",
@@ -31406,30 +32040,36 @@
       "tickets": "https://lpr.com/lpr_events/sml27nyc/",
       "title": "SML",
       "venue": "le-poisson-rouge",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "alternative",
+            "singer-songwriter"
+          ],
           "headliner": true,
           "name": "Baby Bugs",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-03-25",
       "doors": "7:30 PM",
-      "genres": [],
+      "genres": [
+        "alternative",
+        "singer-songwriter"
+      ],
       "id": "show-tv-eye-43137765",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Thursday, March 25",
       "particulars": [],
       "tickets": "https://www.songkick.com/concerts/43137765-baby-bugs-at-tv-eye",
       "title": "Baby Bugs",
       "venue": "tv-eye",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [],
@@ -31487,19 +32127,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "jazz"
+          ],
           "headliner": true,
           "name": "SML",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-03-25",
       "doors": "10:00 PM",
-      "genres": [],
+      "genres": [
+        "jazz"
+      ],
       "id": "show-le-poisson-rouge-72456",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Thursday, March 25",
       "particulars": [
         "$25",
@@ -31508,7 +32152,7 @@
       "tickets": "https://lpr.com/lpr_events/sml0227nyc/",
       "title": "SML",
       "venue": "le-poisson-rouge",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -31942,18 +32586,20 @@
         {
           "filing": "strong",
           "genres": [
-            "rock"
+            "psychedelic-rock",
+            "electronic"
           ],
           "headliner": true,
           "name": "Cornelius",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
       "date": "2027-03-27",
       "doors": "7:00 PM",
       "genres": [
-        "rock"
+        "electronic",
+        "psychedelic-rock"
       ],
       "id": "show-irving-plaza-k7vGF_4dGjXFp",
       "label": "OTHER",
@@ -32114,13 +32760,13 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "latin"
           ],
           "headliner": true,
           "name": "Yuridia",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -32223,19 +32869,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "rnb"
+          ],
           "headliner": true,
           "name": "SZN4",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-03-28",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "rnb"
+      ],
       "id": "show-racket-1721131",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Sunday, March 28",
       "particulars": [
         "16+"
@@ -32243,7 +32893,7 @@
       "tickets": "https://www.axs.com/events/1721131/szn4-i-fear-tour-tickets",
       "title": "SZN4: I Fear Tour",
       "venue": "racket",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -34018,13 +34668,13 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "alternative"
           ],
           "headliner": false,
           "name": "Jazz Emu",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -34078,11 +34728,14 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "synthpop",
+            "rock"
+          ],
           "headliner": true,
           "name": "Alex Cameron",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -34099,7 +34752,9 @@
       "date": "2027-04-08",
       "doors": "7:00 PM",
       "genres": [
-        "alternative"
+        "alternative",
+        "rock",
+        "synthpop"
       ],
       "id": "show-le-poisson-rouge-72249",
       "label": "OTHER",
@@ -34391,20 +35046,22 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "indie-pop",
+            "indie-rock"
           ],
           "headliner": true,
           "name": "Sarah Julia",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-04-10",
       "doors": "6:00 PM",
       "genres": [
-        "rock"
+        "indie-pop",
+        "indie-rock"
       ],
       "id": "show-mercury-lounge-k7vGF_4defHli",
       "label": "OTHER",
@@ -34447,20 +35104,22 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "pop",
+            "folk"
           ],
           "headliner": true,
           "name": "Vincent Lima",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-04-10",
       "doors": "6:30 PM",
       "genres": [
-        "rock"
+        "folk",
+        "pop"
       ],
       "id": "show-gramercy-theatre-k7vGF_429rm6E",
       "label": "OTHER",
@@ -34811,20 +35470,20 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "alternative"
+            "indie-rock"
           ],
           "headliner": true,
           "name": "VEAUX",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-04-13",
       "doors": "6:00 PM",
       "genres": [
-        "alternative"
+        "indie-rock"
       ],
       "id": "show-mercury-lounge-k7vGF_pMZ5Lo_",
       "label": "OTHER",
@@ -34943,25 +35602,29 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
           "headliner": true,
           "name": "LEENALCHI",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-04-13",
       "doors": "8:00 PM",
-      "genres": [],
+      "genres": [
+        "pop"
+      ],
       "id": "show-pioneer-works-43247726",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Tuesday, April 13",
       "particulars": [],
       "tickets": "https://www.songkick.com/concerts/43247726-leenalchi-at-pioneer-works",
       "title": "LEENALCHI",
       "venue": "pioneer-works",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -34998,13 +35661,15 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "screamo",
+            "hardcore",
+            "post-hardcore"
           ],
           "headliner": false,
           "name": "Touche Amore",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -35185,25 +35850,29 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
           "headliner": true,
           "name": "We Three",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-04-15",
       "doors": "7:30 PM",
-      "genres": [],
+      "genres": [
+        "pop"
+      ],
       "id": "show-tv-eye-43464120",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Thursday, April 15",
       "particulars": [],
       "tickets": "https://www.songkick.com/concerts/43464120-we-three-at-tv-eye",
       "title": "We Three",
       "venue": "tv-eye",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -35465,11 +36134,14 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "indie-pop",
+            "indie-rock"
+          ],
           "headliner": true,
           "name": "Dummy",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -35486,7 +36158,9 @@
       "date": "2027-04-16",
       "doors": "TBA",
       "genres": [
-        "punk"
+        "punk",
+        "indie-pop",
+        "indie-rock"
       ],
       "id": "show-tv-eye-43522545",
       "label": "HEAVY",
@@ -36371,19 +37045,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
           "headliner": true,
           "name": "Dogpark",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-04-23",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "rock"
+      ],
       "id": "show-brooklyn-steel-1675750",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Friday, April 23",
       "particulars": [
         "16+"
@@ -36391,24 +37069,28 @@
       "tickets": "https://www.axs.com/events/1675750/dogpark-tickets",
       "title": "Dogpark",
       "venue": "brooklyn-steel",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
           "headliner": true,
           "name": "Dylan",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-04-23",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "electronic"
+      ],
       "id": "show-racket-1698264",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Friday, April 23",
       "particulars": [
         "16+"
@@ -36416,7 +37098,7 @@
       "tickets": "https://www.axs.com/events/1698264/dylan-tickets",
       "title": "Dylan",
       "venue": "racket",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -36566,11 +37248,15 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "punk",
+            "indie-rock",
+            "post-punk"
+          ],
           "headliner": false,
           "name": "Dead Tooth",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -36599,6 +37285,8 @@
       "genres": [
         "sludge-metal",
         "punk",
+        "indie-rock",
+        "post-punk",
         "rock"
       ],
       "id": "show-the-broadway-6b0b7249eb4b4476612a84ef",
@@ -36670,19 +37358,25 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "rock",
+            "garage-rock"
+          ],
           "headliner": true,
           "name": "Cleopatrick",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-04-24",
       "doors": "6:30 PM",
-      "genres": [],
+      "genres": [
+        "garage-rock",
+        "rock"
+      ],
       "id": "show-le-poisson-rouge-72086",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Saturday, April 24",
       "particulars": [
         "$25-$30",
@@ -36691,7 +37385,7 @@
       "tickets": "https://lpr.com/lpr_events/cp27nyc/",
       "title": "Cleopatrick",
       "venue": "le-poisson-rouge",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -36853,31 +37547,32 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "alternative"
+            "indie-rock"
           ],
           "headliner": true,
           "name": "Yellow House",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "indie-rock",
+            "electronic"
           ],
           "headliner": false,
           "name": "Habe",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-04-26",
       "doors": "6:00 PM",
       "genres": [
-        "alternative",
-        "rock"
+        "electronic",
+        "indie-rock"
       ],
       "id": "show-mercury-lounge-k7vGF_4SKD065",
       "label": "OTHER",
@@ -36930,31 +37625,32 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "alternative"
+            "indie-rock"
           ],
           "headliner": true,
           "name": "Yellow House",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "indie-rock",
+            "electronic"
           ],
           "headliner": false,
           "name": "Habe",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-04-26",
       "doors": "9:00 PM",
       "genres": [
-        "alternative",
-        "rock"
+        "electronic",
+        "indie-rock"
       ],
       "id": "show-mercury-lounge-k7vGF_9Dohl2g",
       "label": "OTHER",
@@ -37055,13 +37751,15 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
+            "rock",
+            "indie-rock",
             "alternative"
           ],
           "headliner": true,
           "name": "Hazlett",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -37079,6 +37777,7 @@
       "doors": "7:00 PM",
       "genres": [
         "alternative",
+        "indie-rock",
         "rock"
       ],
       "id": "show-irving-plaza-k7vGF_GS3K6Br",
@@ -37421,19 +38120,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "latin"
+          ],
           "headliner": true,
           "name": "Leo Middea",
-          "note": "Not classified yet",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
       "date": "2027-04-30",
       "doors": "6:30 PM",
-      "genres": [],
+      "genres": [
+        "latin"
+      ],
       "id": "show-webster-hall-1694756",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Friday, April 30",
       "particulars": [
         "16+",
@@ -37442,7 +38145,7 @@
       "tickets": "https://www.axs.com/events/1694756/leo-middea-tickets",
       "title": "Leo Middea",
       "venue": "webster-hall",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -37798,23 +38501,25 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
+            "hard-rock",
             "rock"
           ],
           "headliner": true,
           "name": "Michael Monroe",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-05-01",
       "doors": "7:00 PM",
       "genres": [
+        "hard-rock",
         "rock"
       ],
       "id": "show-gramercy-theatre-k7vGF_okWkRaa",
-      "label": "OTHER",
+      "label": "HEAVY",
       "night": "Saturday, May 1",
       "particulars": [
         "16+"
@@ -37822,25 +38527,27 @@
       "tickets": "https://www.ticketmaster.com/michael-monroe-new-york-new-york-05-01-2027/event/00006511BD1AF249",
       "title": "Michael Monroe",
       "venue": "gramercy-theatre",
-      "verdict": "other"
+      "verdict": "heavy"
     },
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "alternative"
+            "alternative",
+            "grunge"
           ],
           "headliner": true,
           "name": "Keo",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-05-02",
       "doors": "7:00 PM",
       "genres": [
-        "alternative"
+        "alternative",
+        "grunge"
       ],
       "id": "show-bowery-ballroom-k7vGF_KD8rWjX",
       "label": "OTHER",
@@ -37880,13 +38587,13 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "reggae"
           ],
           "headliner": false,
           "name": "aurorawave",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -37927,23 +38634,27 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "punk",
+            "garage-rock"
+          ],
           "headliner": true,
           "name": "Native Sun",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-05-04",
       "doors": "6:30 PM",
       "genres": [
+        "punk",
         "garage-rock",
         "pop",
         "rock"
       ],
       "id": "show-le-poisson-rouge-71175",
-      "label": "OTHER",
+      "label": "HEAVY",
       "night": "Tuesday, May 4",
       "particulars": [
         "$30",
@@ -37952,24 +38663,28 @@
       "tickets": "https://lpr.com/lpr_events/liminanas26nyc/",
       "title": "The Limiñanas",
       "venue": "le-poisson-rouge",
-      "verdict": "other"
+      "verdict": "heavy"
     },
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "world"
+          ],
           "headliner": true,
           "name": "Enjambre",
-          "note": "Not classified yet",
+          "note": "Filed under this genre by the ticket seller",
           "time": null
         }
       ],
       "date": "2027-05-04",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "world"
+      ],
       "id": "show-irving-plaza-k7vGF_4iK88Na",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Tuesday, May 4",
       "particulars": [
         "16+"
@@ -37977,7 +38692,7 @@
       "tickets": "https://www.ticketmaster.com/enjambre-2027-us-canada-tour-new-york-new-york-05-04-2027/event/0000655B134108C9",
       "title": "ENJAMBRE - 2027 US / CANADA TOUR",
       "venue": "irving-plaza",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -38197,19 +38912,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
           "headliner": true,
           "name": "MC4D",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-05-08",
       "doors": "6:30 PM",
-      "genres": [],
+      "genres": [
+        "electronic"
+      ],
       "id": "show-webster-hall-1694424",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Saturday, May 8",
       "particulars": [
         "16+"
@@ -38217,7 +38936,7 @@
       "tickets": "https://www.axs.com/events/1694424/mc4d-tickets",
       "title": "MC4D",
       "venue": "webster-hall",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -38414,29 +39133,29 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "hard-rock"
           ],
           "headliner": true,
           "name": "Slash Feat. Myles Kennedy And The Conspirators",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-05-12",
       "doors": "8:00 PM",
       "genres": [
-        "rock"
+        "hard-rock"
       ],
       "id": "show-beacon-theatre-G5diZ_KBsuJiv",
-      "label": "OTHER",
+      "label": "HEAVY",
       "night": "Wednesday, May 12",
       "particulars": [],
       "tickets": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-new-york-new-york-05-12-2027/event/3B00653EB1366B01",
       "title": "Slash feat. Myles Kennedy & The Conspirators",
       "venue": "beacon-theatre",
-      "verdict": "other"
+      "verdict": "heavy"
     },
     {
       "acts": [
@@ -38513,7 +39232,7 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "rock",
             "pop",
@@ -38522,7 +39241,7 @@
           ],
           "headliner": true,
           "name": "Alejandro Sanz",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -38585,17 +39304,20 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
           "headliner": false,
           "name": "Conceal",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-05-14",
       "doors": "7:00 PM",
       "genres": [
+        "electronic",
         "hip-hop"
       ],
       "id": "show-under-the-k-bridge-1670971",
@@ -38641,19 +39363,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
           "headliner": true,
           "name": "Koo Koo",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-05-15",
       "doors": "12:00 PM",
-      "genres": [],
+      "genres": [
+        "pop"
+      ],
       "id": "show-gramercy-theatre-k7vGF_4QsUtgi",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Saturday, May 15",
       "particulars": [
         "16+"
@@ -38661,24 +39387,28 @@
       "tickets": "https://www.ticketmaster.com/koo-koo-new-york-new-york-05-15-2027/event/00006556B1DA9D6C",
       "title": "Koo Koo",
       "venue": "gramercy-theatre",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
           "headliner": true,
           "name": "BUNT.",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-05-15",
       "doors": "5:00 PM",
-      "genres": [],
+      "genres": [
+        "electronic"
+      ],
       "id": "show-forest-hills-stadium-1672938",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Saturday, May 15",
       "particulars": [
         "18+"
@@ -38686,7 +39416,7 @@
       "tickets": "https://www.axs.com/events/1672938/bunt-tickets",
       "title": "BUNT.",
       "venue": "forest-hills-stadium",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -38900,13 +39630,14 @@
           "time": null
         },
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "alternative"
+            "dark-ambient",
+            "noise"
           ],
           "headliner": false,
           "name": "wilt",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -38914,7 +39645,9 @@
       "doors": "7:00 PM",
       "genres": [
         "hard-rock",
+        "noise",
         "alternative",
+        "dark-ambient",
         "rock"
       ],
       "id": "show-brooklyn-paramount-k7vGF_3iu7xhd",
@@ -39269,11 +40002,13 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "alternative"
+          ],
           "headliner": true,
           "name": "Hum",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -39580,29 +40315,29 @@
     {
       "acts": [
         {
-          "filing": "strong",
+          "filing": "weak",
           "genres": [
-            "rock"
+            "stoner-rock"
           ],
           "headliner": true,
           "name": "Henge",
-          "note": "Filed under this genre by the ticket seller",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-05-29",
       "doors": "8:00 PM",
       "genres": [
-        "rock"
+        "stoner-rock"
       ],
       "id": "show-brooklyn-bowl-k7vGF_GmD-TmF",
-      "label": "OTHER",
+      "label": "HEAVY",
       "night": "Saturday, May 29",
       "particulars": [],
       "tickets": "https://www.ticketmaster.com/henge-brooklyn-new-york-05-29-2027/event/000064CBBB87FB88",
       "title": "Henge",
       "venue": "brooklyn-bowl",
-      "verdict": "other"
+      "verdict": "heavy"
     },
     {
       "acts": [
@@ -39716,19 +40451,23 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "house"
+          ],
           "headliner": true,
           "name": "Two Friends",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-06-05",
       "doors": "7:00 PM",
-      "genres": [],
+      "genres": [
+        "house"
+      ],
       "id": "show-under-the-k-bridge-1694423",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Saturday, June 5",
       "particulars": [
         "21+"
@@ -39736,7 +40475,7 @@
       "tickets": "https://www.axs.com/events/1694423/two-friends-tickets",
       "title": "Two Friends",
       "venue": "under-the-k-bridge",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [],
@@ -39940,11 +40679,14 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "shoegaze",
+            "indie-pop"
+          ],
           "headliner": false,
           "name": "julie",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -39963,6 +40705,7 @@
         "stoner-rock",
         "alternative",
         "art-rock",
+        "indie-pop",
         "rock",
         "shoegaze"
       ],
@@ -40013,11 +40756,14 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "shoegaze",
+            "indie-pop"
+          ],
           "headliner": false,
           "name": "julie",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -40036,6 +40782,7 @@
         "stoner-rock",
         "alternative",
         "art-rock",
+        "indie-pop",
         "rock",
         "shoegaze"
       ],
@@ -40054,11 +40801,13 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "weak",
+          "genres": [
+            "indie-rock"
+          ],
           "headliner": true,
           "name": "Whitney",
-          "note": "Not classified yet",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
@@ -40075,7 +40824,8 @@
       "date": "2027-06-18",
       "doors": "7:00 PM",
       "genres": [
-        "alternative"
+        "alternative",
+        "indie-rock"
       ],
       "id": "show-brooklyn-steel-1694427",
       "label": "OTHER",
@@ -40627,11 +41377,14 @@
           "time": null
         },
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "rock",
+            "country"
+          ],
           "headliner": true,
           "name": "Drive-By Truckers",
-          "note": "Not classified yet",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
