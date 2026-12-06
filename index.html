@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>Calendar · NYC METAL</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      crossorigin
+      href="assets/fonts/josefin-sans-latin.woff2"
+    />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      crossorigin
+      href="assets/fonts/jost-latin.woff2"
+    />
+    <link rel="stylesheet" href="assets/app.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <div class="page">
+      <header class="masthead">
+        <h1 class="wordmark"><a href="./">NYC METAL</a></h1>
+        <p class="strap">
+          Heavy shows in the five boroughs, read off the venues' own calendars
+        </p>
+      </header>
+      <section class="controls" id="controls"></section>
+      <main class="calendar" id="calendar">
+        <p class="empty">Reading the venues' calendars.</p>
+        <noscript><p class="empty">This page needs JavaScript to list the shows.</p></noscript>
+      </main>
+      <aside class="ledger">
+        <section class="panel">
+          <h2>VENUES</h2>
+          <ul class="venues" id="venues"></ul>
+        </section>
+      </aside>
+      <footer class="footer">
+        <span>Calendars come from each venue's ticketing pages.</span>
+        <span>Genres come from Encyclopaedia Metallum, MusicBrainz, the iTunes Store and Last.fm.</span>
+      </footer>
+    </div>
+  </body>
+</html>

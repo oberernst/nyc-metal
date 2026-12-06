@@ -1,0 +1,1212 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NYC Metal//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NYC Metal
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:70@nycmetal
+DTSTAMP:20261206T210145Z
+DTSTART:20261206T230000Z
+DTEND:20261207T030000Z
+SUMMARY:Pig Destroyer 'Prowler In The Yard'\, Undeath\, Couch Slut @ Saint 
+ Vitus
+LOCATION:Saint Vitus\, 428 Troutman St\, Brooklyn\, NY 11237
+DESCRIPTION:Bill: Pig Destroyer (grindcore\, metal\, death-metal)\, Undeath
+  (death-metal)\, Couch Slut (metal)\nPrice: $55.17\nAges: 18+\nTickets: ht
+ tps://dice.fm/event/3oryyl-pig-destroyer-prowler-in-the-yard-undeath-couch
+ -slut-6th-dec-saint-vitus-new-york-city-tickets
+URL:https://dice.fm/event/3oryyl-pig-destroyer-prowler-in-the-yard-undeath-
+ couch-slut-6th-dec-saint-vitus-new-york-city-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:7985@nycmetal
+DTSTAMP:20261206T210225Z
+DTSTART:20261207T003000Z
+DTEND:20261207T043000Z
+SUMMARY:95 Bulls @ TV Eye
+LOCATION:TV Eye\, 1647 Weirfield St\, Ridgewood\, NY 11385
+DESCRIPTION:Bill: 95 Bulls (rock)\, Pal\, Brainiac (thrash-metal)\nTickets:
+  https://www.songkick.com/concerts/43490288-95-bulls-at-tv-eye
+URL:https://www.songkick.com/concerts/43490288-95-bulls-at-tv-eye
+END:VEVENT
+BEGIN:VEVENT
+UID:943@nycmetal
+DTSTAMP:20261206T210023Z
+DTSTART:20261208T223000Z
+DTEND:20261209T023000Z
+SUMMARY:Underoath - Define the Great Line 20th Anniversary Tour @ Brooklyn 
+ Paramount
+LOCATION:Brooklyn Paramount\, 385 Flatbush Ave Ext\, Brooklyn\, NY 11201
+DESCRIPTION:Bill: UNDERØATH (rock)\, August Burns Red (heavy-metal\, metal
+ \, metalcore\, mathcore)\, Atreyu (rock\, heavy-metal\, metal\, metalcore\
+ , screamo\, alternative-metal\, post-hardcore)\, As Cities Burn (progressi
+ ve-rock\, post-hardcore\, rock\, hardcore\, screamo\, indie-rock)\, Emery 
+ (post-hardcore)\nTickets: https://www.ticketmaster.com/underoath-define-th
+ e-great-line-20th-brooklyn-new-york-12-08-2026/event/000064C3E233C4B1
+URL:https://www.ticketmaster.com/underoath-define-the-great-line-20th-brook
+ lyn-new-york-12-08-2026/event/000064C3E233C4B1
+END:VEVENT
+BEGIN:VEVENT
+UID:1003@nycmetal
+DTSTAMP:20261206T210113Z
+DTSTART:20261208T230000Z
+DTEND:20261209T030000Z
+SUMMARY:Bodysnatcher: Hell Is Here\, Hell Is Home Tour @ Gramercy Theatre
+LOCATION:Gramercy Theatre\, 127 E 23rd St\, New York\, NY 10010
+DESCRIPTION:Bill: Bodysnatcher (metal)\, Gideon (metal)\, Psycho-Frame (dea
+ thcore\, death-metal\, metal)\, Volatile Ways (hardcore\, metal)\nAges: 16
+ +\nTickets: https://www.ticketmaster.com/bodysnatcher-hell-is-here-hell-is
+ -new-york-new-york-12-08-2026/event/000064FFAAD1F6FE
+URL:https://www.ticketmaster.com/bodysnatcher-hell-is-here-hell-is-new-york
+ -new-york-12-08-2026/event/000064FFAAD1F6FE
+END:VEVENT
+BEGIN:VEVENT
+UID:5824@nycmetal
+DTSTAMP:20261206T210145Z
+DTSTART:20261209T233000Z
+DTEND:20261210T033000Z
+SUMMARY:Bit Brigade “The Legend of Zelda” + “Castlevania” + “Tetr
+ is” LIVE @ Racket
+LOCATION:Racket\, 431 W 16th St\, New York\, NY 10011
+DESCRIPTION:Bill: Bit Brigade (rock)\, Slowly Crushed (metal)\nAges: 18+\nT
+ ickets: https://www.axs.com/events/1620741/bit-brigade-the-legend-of-zelda
+ -castlevania-tetris-live-tickets
+URL:https://www.axs.com/events/1620741/bit-brigade-the-legend-of-zelda-cast
+ levania-tetris-live-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:1276@nycmetal
+DTSTAMP:20261206T210142Z
+DTSTART:20261211T000000Z
+DTEND:20261211T040000Z
+SUMMARY:GWAR @ Palladium Times Square
+LOCATION:Palladium Times Square\, 1515 Broadway\, New York\, NY 10036
+DESCRIPTION:Bill: GWAR (metal\, heavy-metal\, thrash-metal\, hardcore)\, Mi
+ dnight (black-metal\, speed-metal\, heavy-metal\, punk\, thrash-metal\, me
+ tal)\, Mac Sabbath (metal)\, X-Cops (thrash-metal\, crossover-thrash)\nTic
+ kets: https://www.ticketmaster.com/gwar-new-york-city-new-york-12-10-2026/
+ event/00006491EEBB49A8
+URL:https://www.ticketmaster.com/gwar-new-york-city-new-york-12-10-2026/eve
+ nt/00006491EEBB49A8
+END:VEVENT
+BEGIN:VEVENT
+UID:75@nycmetal
+DTSTAMP:20261206T210145Z
+DTSTART:20261211T230000Z
+DTEND:20261212T030000Z
+SUMMARY:Darkest Hour\, Judiciary\, Nehemiah\, Justifications @ Saint Vitus
+LOCATION:Saint Vitus\, 428 Troutman St\, Brooklyn\, NY 11237
+DESCRIPTION:Bill: Darkest Hour (death-metal\, metalcore\, metal)\, Judiciar
+ y (crossover-thrash\, thrash-metal\, hardcore)\, NEHEMIAH (death-metal\, m
+ etalcore)\, Justifications\nPrice: $32.84\nAges: 18+\nTickets: https://dic
+ e.fm/event/k622x8-darkest-hour-judiciary-nehemiah-justifications-11th-dec-
+ saint-vitus-new-york-city-tickets
+URL:https://dice.fm/event/k622x8-darkest-hour-judiciary-nehemiah-justificat
+ ions-11th-dec-saint-vitus-new-york-city-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:8038@nycmetal
+DTSTAMP:20261206T210126Z
+DTSTART:20261211T233000Z
+DTEND:20261212T033000Z
+SUMMARY:King Buffalo @ Le Poisson Rouge
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:Bill: King Buffalo (rock\, doom-metal\, psychedelic-rock\, ston
+ er-metal\, stoner-rock)\, Handsome Jack\nPrice: $25\nAges: All ages\nTicke
+ ts: https://lpr.com/lpr_events/kb26nyc/
+URL:https://lpr.com/lpr_events/kb26nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:106@nycmetal
+DTSTAMP:20261206T210003Z
+DTSTART:20261212T000000Z
+DTEND:20261212T040000Z
+SUMMARY:Colebrooke\, KORTEX \, The Scrabs @ Alphaville
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:Bill: Colebrooke\, KORTEX (progressive-metal\, death-metal\, hi
+ p-hop)\, The Scrabs (rock)\, *with special guest Max Sweeney*\nPrice: $18.
+ 56\nAges: 21+\nTickets: https://dice.fm/event/bvl5rv-colebrooke-kortex-the
+ -scrabs-11th-dec-alphaville-new-york-tickets
+URL:https://dice.fm/event/bvl5rv-colebrooke-kortex-the-scrabs-11th-dec-alph
+ aville-new-york-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:7974@nycmetal
+DTSTAMP:20261206T210226Z
+DTSTART:20261212T040000Z
+DTEND:20261212T080000Z
+SUMMARY:Ravefurrest: sixwing / Creep-P / Fortified Structures / Demifiend /
+  Kittenhouse / alottadogs @ Trans-Pecos
+LOCATION:Trans-Pecos\, 915 Wyckoff Ave\, Ridgewood\, NY 11385
+DESCRIPTION:Bill: Ravefurrest: sixwing\, Creep-P\, Fortified Structures (el
+ ectronic)\, Demifiend (black-metal)\, Kittenhouse\, alottadogs\nAges: 21+\
+ nTickets: https://tickets.venuepilot.com/e/ravefurrest-sixwing-creep-p-for
+ tified-structures-demifiend-kittenhouse-alottadogs-2026-12-11-trans-pe-d29
+ beb
+URL:https://tickets.venuepilot.com/e/ravefurrest-sixwing-creep-p-fortified-
+ structures-demifiend-kittenhouse-alottadogs-2026-12-11-trans-pe-d29beb
+END:VEVENT
+BEGIN:VEVENT
+UID:8032@nycmetal
+DTSTAMP:20261206T210233Z
+DTSTART:20261212T220000Z
+DTEND:20261213T020000Z
+SUMMARY:Coats\, Toys & Noise! @ Bronxlandia
+LOCATION:Bronxlandia\, 910 Hunts Point Ave\, Bronx\, NY 10474
+DESCRIPTION:Bill: Deadly Shines (metal)\, Echoes & Envy\, Maximus (black-me
+ tal\, doom-metal)\, Metal Jacket (heavy-metal\, thrash-metal\, power-metal
+ )\, Burial For The Living\, Less Than None (metal)\, The Silver Medal\nTic
+ kets: https://www.eventbrite.com/e/coats-toys-noise-tickets-2001634830661
+URL:https://www.eventbrite.com/e/coats-toys-noise-tickets-2001634830661
+END:VEVENT
+BEGIN:VEVENT
+UID:76@nycmetal
+DTSTAMP:20261206T210145Z
+DTSTART:20261212T230000Z
+DTEND:20261213T030000Z
+SUMMARY:Agriculture\, Wendy Eisenberg @ Saint Vitus
+LOCATION:Saint Vitus\, 428 Troutman St\, Brooklyn\, NY 11237
+DESCRIPTION:Bill: Agriculture (black-metal\, blackgaze)\, Wendy Eisenberg (
+ folk\, experimental\, jazz)\nPrice: $47.28\nAges: 21+\nTickets: https://di
+ ce.fm/event/8e7ekr-agriculture-wendy-eisenberg-12th-dec-saint-vitus-new-yo
+ rk-city-tickets
+URL:https://dice.fm/event/8e7ekr-agriculture-wendy-eisenberg-12th-dec-saint
+ -vitus-new-york-city-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:8020@nycmetal
+DTSTAMP:20261206T210227Z
+DTSTART:20261213T000000Z
+DTEND:20261213T040000Z
+SUMMARY:Nuclear Tomb @ Lucky 13 Saloon
+LOCATION:Lucky 13 Saloon\, 644 Sackett St\, Brooklyn\, NY 11217
+DESCRIPTION:Bill: Nuclear Tomb (thrash-metal\, death-metal\, metal)\, elect
+ rocutioner (thrash-metal)\, Deceptor\, Desolus (black-metal\, thrash-metal
+ \, metal)\, Tortured Existence (thrash-metal)\nTickets: https://www.songki
+ ck.com/concerts/43490209-nuclear-tomb-at-lucky-13-saloon
+URL:https://www.songkick.com/concerts/43490209-nuclear-tomb-at-lucky-13-sal
+ oon
+END:VEVENT
+BEGIN:VEVENT
+UID:1277@nycmetal
+DTSTAMP:20261206T210142Z
+DTSTART:20261213T000000Z
+DTEND:20261213T040000Z
+SUMMARY:Story Of The Year & Silverstein: CAMP SCREAMO TOUR @ Palladium Time
+ s Square
+LOCATION:Palladium Times Square\, 1515 Broadway\, New York\, NY 10036
+DESCRIPTION:Bill: Story of the Year (rock\, alternative\, punk\, emo\, scre
+ amo\, pop-punk\, post-hardcore)\, Silverstein (rock\, alternative\, hardco
+ re\, punk\, metalcore\, hard-rock\, emo\, screamo\, pop-punk\, post-hardco
+ re)\, Stand Atlantic (pop-punk\, rock)\, Footballhead (rock)\nTickets: htt
+ ps://www.ticketmaster.com/story-of-the-year-silverstein-camp-new-york-city
+ -new-york-12-12-2026/event/000064F7AE5B3A80
+URL:https://www.ticketmaster.com/story-of-the-year-silverstein-camp-new-yor
+ k-city-new-york-12-12-2026/event/000064F7AE5B3A80
+END:VEVENT
+BEGIN:VEVENT
+UID:7992@nycmetal
+DTSTAMP:20261206T210225Z
+DTSTART:20261213T003000Z
+DTEND:20261213T043000Z
+SUMMARY:Impure @ TV Eye
+LOCATION:TV Eye\, 1647 Weirfield St\, Ridgewood\, NY 11385
+DESCRIPTION:Bill: Impure (black-metal\, death-metal)\, Spirit Possession (b
+ lack-metal\, death-metal)\, Fire Magic (black-metal\, metal)\nTickets: htt
+ ps://www.songkick.com/concerts/43280378-impure-at-tv-eye
+URL:https://www.songkick.com/concerts/43280378-impure-at-tv-eye
+END:VEVENT
+BEGIN:VEVENT
+UID:1202@nycmetal
+DTSTAMP:20261206T210135Z
+DTSTART:20261214T010000Z
+DTEND:20261214T050000Z
+SUMMARY:Caissons\, Visual Cliff\, Alester @ Mercury Lounge
+LOCATION:Mercury Lounge\, 217 E Houston St\, New York\, NY 10002
+DESCRIPTION:Bill: Caissons (rock)\, Visual Cliff (progressive-metal)\, Ales
+ ter (rock)\nTickets: https://www.ticketmaster.com/caissons-visual-cliff-al
+ ester-new-york-new-york-12-13-2026/event/0000656AC4CAE148
+URL:https://www.ticketmaster.com/caissons-visual-cliff-alester-new-york-new
+ -york-12-13-2026/event/0000656AC4CAE148
+END:VEVENT
+BEGIN:VEVENT
+UID:80@nycmetal
+DTSTAMP:20261206T210145Z
+DTSTART:20261216T230000Z
+DTEND:20261217T030000Z
+SUMMARY:Eyehategod\, Melissa\, Sunrot @ Saint Vitus
+LOCATION:Saint Vitus\, 428 Troutman St\, Brooklyn\, NY 11237
+DESCRIPTION:Bill: Eyehategod (sludge-metal\, doom-metal\, metal)\, Melissa 
+ (black-metal\, punk)\, Sunrot (sludge-metal\, drone-metal\, doom-metal\, m
+ etal)\nPrice: $47.28\nAges: 21+\nTickets: https://dice.fm/event/2wn6po-eye
+ hategod-melissa-sunrot-16th-dec-saint-vitus-new-york-city-tickets
+URL:https://dice.fm/event/2wn6po-eyehategod-melissa-sunrot-16th-dec-saint-v
+ itus-new-york-city-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:81@nycmetal
+DTSTAMP:20261206T210145Z
+DTSTART:20261217T230000Z
+DTEND:20261218T030000Z
+SUMMARY:108\, Outburst\, Soma\, Ache @ Saint Vitus
+LOCATION:Saint Vitus\, 428 Troutman St\, Brooklyn\, NY 11237
+DESCRIPTION:Bill: 108\, Outburst\, SOMA (black-metal)\, Ache\nPrice: $32.84
+ \nAges: 21+\nTickets: https://dice.fm/event/q235ma-108-outburst-soma-ache-
+ 17th-dec-saint-vitus-new-york-city-tickets
+URL:https://dice.fm/event/q235ma-108-outburst-soma-ache-17th-dec-saint-vitu
+ s-new-york-city-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:10@nycmetal
+DTSTAMP:20261206T210112Z
+DTSTART:20261218T003000Z
+DTEND:20261218T043000Z
+SUMMARY:Ryan Pennock & The Real Friends // Sleeptalker // Deathblow // Nick
+  Chiapparino @ Gold Sounds
+LOCATION:Gold Sounds\, 44 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:Bill: Ryan Pennock & The Real Friends\, Sleeptalker\, Deathblow
+  (thrash-metal)\, Nick Chiapparino (singer-songwriter)\nPrice: $15\nAges: 
+ 21+\nTickets: https://dice.fm/event/99ex99-ryan-pennock-the-real-friends-s
+ leeptalker-deathblow-nick-chiapparino-17th-dec-gold-sounds-new-york-ticket
+ s
+URL:https://dice.fm/event/99ex99-ryan-pennock-the-real-friends-sleeptalker-
+ deathblow-nick-chiapparino-17th-dec-gold-sounds-new-york-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:5831@nycmetal
+DTSTAMP:20261206T210145Z
+DTSTART:20261219T000000Z
+DTEND:20261219T040000Z
+SUMMARY:The Cropsey Records Christmas Rumble @ Racket
+LOCATION:Racket\, 431 W 16th St\, New York\, NY 10011
+DESCRIPTION:Bill: The Cropsey Records Christmas Rumble\, SBCW WRESTLING\, C
+ ontract (thrash-metal)\, SAMSARA (rock\, grunge\, alternative)\, Uncle Sku
+ nk\nAges: 18+\nTickets: https://www.axs.com/events/1644704/the-cropsey-rec
+ ords-christmas-rumble-tickets
+URL:https://www.axs.com/events/1644704/the-cropsey-records-christmas-rumble
+ -tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:83@nycmetal
+DTSTAMP:20261206T210145Z
+DTSTART:20261219T230000Z
+DTEND:20261220T030000Z
+SUMMARY:L.S. Dunes\, Blood Vulture @ Saint Vitus
+LOCATION:Saint Vitus\, 428 Troutman St\, Brooklyn\, NY 11237
+DESCRIPTION:Bill: L.S. Dunes (alternative)\, Blood Vulture (gothic-metal\, 
+ sludge-metal\, alternative\, heavy-metal\, metal\, metalcore\, death-metal
+ \, black-metal\, grunge)\nPrice: $59.89\nAges: 18+\nTickets: https://dice.
+ fm/event/92vxw6-ls-dunes-blood-vulture-19th-dec-saint-vitus-new-york-city-
+ tickets
+URL:https://dice.fm/event/92vxw6-ls-dunes-blood-vulture-19th-dec-saint-vitu
+ s-new-york-city-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:1091@nycmetal
+DTSTAMP:20261206T210118Z
+DTSTART:20261219T233000Z
+DTEND:20261220T033000Z
+SUMMARY:Amorphis & Insomnium @ Irving Plaza
+LOCATION:Irving Plaza\, 17 Irving Pl\, New York\, NY 10003
+DESCRIPTION:Bill: Amorphis (progressive-metal\, death-metal\, doom-metal\, 
+ heavy-metal\, rock\, metal\, symphonic-metal\, folk-metal\, death-doom)\, 
+ Insomnium (death-metal\, metal\, doom-metal)\, Hinayana (death-metal\, doo
+ m-metal\, metal)\nAges: 16+\nTickets: https://www.ticketmaster.com/amorphi
+ s-insomnium-new-york-new-york-12-19-2026/event/00006518ACE408B7
+URL:https://www.ticketmaster.com/amorphis-insomnium-new-york-new-york-12-19
+ -2026/event/00006518ACE408B7
+END:VEVENT
+BEGIN:VEVENT
+UID:237@nycmetal
+DTSTAMP:20261206T210222Z
+DTSTART:20261221T000000Z
+DTEND:20261221T040000Z
+SUMMARY:Thaetas w/ Sarmat\, Ventriloquist + Viserion @ The Broadway
+LOCATION:The Broadway\, 1272 Broadway\, Brooklyn\, NY 11221
+DESCRIPTION:Bill: Thaetas (death-metal)\, Sarmat\, Ventriloquist (death-met
+ al)\, Viserion (black-metal)\nTickets: https://www.thebroadway.nyc/showcal
+ endar/thaetas-w-sarmat-ventriloquist-viserion
+URL:https://www.thebroadway.nyc/showcalendar/thaetas-w-sarmat-ventriloquist
+ -viserion
+END:VEVENT
+BEGIN:VEVENT
+UID:1215@nycmetal
+DTSTAMP:20261206T210135Z
+DTSTART:20261221T010000Z
+DTEND:20261221T050000Z
+SUMMARY:Enstrife\, Starfox and the Fleet\, Witchforce\, Calliope Wren and t
+ he Mus @ Mercury Lounge
+LOCATION:Mercury Lounge\, 217 E Houston St\, New York\, NY 10002
+DESCRIPTION:Bill: Witchforce (heavy-metal\, hard-rock)\, Starfox and the Fl
+ eet (rock)\nTickets: https://www.ticketmaster.com/enstrife-starfox-and-the
+ -fleet-witchforce-new-york-new-york-12-20-2026/event/00006562EEA8EABF
+URL:https://www.ticketmaster.com/enstrife-starfox-and-the-fleet-witchforce-
+ new-york-new-york-12-20-2026/event/00006562EEA8EABF
+END:VEVENT
+BEGIN:VEVENT
+UID:909@nycmetal
+DTSTAMP:20261206T210017Z
+DTSTART:20261231T020000Z
+DTEND:20261231T060000Z
+SUMMARY:Ripe @ Brooklyn Bowl
+LOCATION:Brooklyn Bowl\, 61 Wythe Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Bill: Ripe (heavy-metal)\nTickets: https://www.ticketmaster.com
+ /ripe-brooklyn-new-york-12-30-2026/event/0000651BDF6FF4D2
+URL:https://www.ticketmaster.com/ripe-brooklyn-new-york-12-30-2026/event/00
+ 00651BDF6FF4D2
+END:VEVENT
+BEGIN:VEVENT
+UID:912@nycmetal
+DTSTAMP:20261206T210017Z
+DTSTART:20270101T030000Z
+DTEND:20270101T070000Z
+SUMMARY:Ripe @ Brooklyn Bowl
+LOCATION:Brooklyn Bowl\, 61 Wythe Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Bill: Ripe (heavy-metal)\nTickets: https://www.ticketmaster.com
+ /ripe-brooklyn-new-york-12-31-2026/event/0000651BDF8AF55D
+URL:https://www.ticketmaster.com/ripe-brooklyn-new-york-12-31-2026/event/00
+ 00651BDF8AF55D
+END:VEVENT
+BEGIN:VEVENT
+UID:836@nycmetal
+DTSTAMP:20261206T210014Z
+DTSTART:20270108T000000Z
+DTEND:20270108T040000Z
+SUMMARY:Olth @ Bowery Ballroom
+LOCATION:Bowery Ballroom\, 6 Delancey St\, New York\, NY 10002
+DESCRIPTION:Bill: OLTH (metal)\, Since My Beloved (metalcore\, metal)\, Cas
+ h Only Tony's (screamo\, emoviolence)\, Lorraine (rock)\nTickets: https://
+ www.ticketmaster.com/olth-new-york-new-york-01-07-2027/event/00006570DA0CC
+ 526
+URL:https://www.ticketmaster.com/olth-new-york-new-york-01-07-2027/event/00
+ 006570DA0CC526
+END:VEVENT
+BEGIN:VEVENT
+UID:1093@nycmetal
+DTSTAMP:20261206T210118Z
+DTSTART:20270108T000000Z
+DTEND:20270108T040000Z
+SUMMARY:TesseracT @ Irving Plaza
+LOCATION:Irving Plaza\, 17 Irving Pl\, New York\, NY 10003
+DESCRIPTION:Bill: TesseracT (rock\, progressive-rock\, progressive-metal\, 
+ metal\, hard-rock\, mathcore\, djent)\, Entheos (rock)\, Sunborn (death-me
+ tal\, groove-metal)\nAges: 16+\nTickets: https://www.ticketmaster.com/tess
+ eract-new-york-new-york-01-07-2027/event/00006545CAE084D0
+URL:https://www.ticketmaster.com/tesseract-new-york-new-york-01-07-2027/eve
+ nt/00006545CAE084D0
+END:VEVENT
+BEGIN:VEVENT
+UID:86@nycmetal
+DTSTAMP:20261206T210145Z
+DTSTART:20270109T230000Z
+DTEND:20270110T030000Z
+SUMMARY:Soul Blind\, Bleed\, The Virgos\, MX Lonely @ Saint Vitus
+LOCATION:Saint Vitus\, 428 Troutman St\, Brooklyn\, NY 11237
+DESCRIPTION:Bill: Soul Blind (alternative\, shoegaze)\, Bleed\, The Virgos 
+ (stoner-metal\, sludge-metal\, gothic-metal\, rock\, metal)\, Mx Lonely (s
+ hoegaze)\nPrice: $26.27\nAges: 18+\nTickets: https://dice.fm/event/bvlepg-
+ soul-blind-bleed-the-virgos-mx-lonely-9th-jan-saint-vitus-new-york-city-ti
+ ckets
+URL:https://dice.fm/event/bvlepg-soul-blind-bleed-the-virgos-mx-lonely-9th-
+ jan-saint-vitus-new-york-city-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:87@nycmetal
+DTSTAMP:20261206T210145Z
+DTSTART:20270110T000000Z
+DTEND:20270110T040000Z
+SUMMARY:Otay:Onii & HIRS + Fed Ash @ Saint Vitus
+LOCATION:Saint Vitus\, 428 Troutman St\, Brooklyn\, NY 11237
+DESCRIPTION:Bill: otay:onii (electronic\, alternative)\, Fed Ash (grindcore
+ \, sludge-metal\, metal)\, The HIRS Collective (punk\, hardcore\, grindcor
+ e\, powerviolence\, metal)\nPrice: $23.64\nAges: 21+\nTickets: https://dic
+ e.fm/event/lqa5ql-otayonii-hirs-fed-ash-9th-jan-saint-vitus-new-york-city-
+ tickets
+URL:https://dice.fm/event/lqa5ql-otayonii-hirs-fed-ash-9th-jan-saint-vitus-
+ new-york-city-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:15@nycmetal
+DTSTAMP:20261206T210112Z
+DTSTART:20270111T000000Z
+DTEND:20270111T040000Z
+SUMMARY:Waiver.\, Sunday Morning\, Wormbound\, Pursuit + @ Gold Sounds
+LOCATION:Gold Sounds\, 44 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:Bill: WAIVER.\, Sunday Morning\, Wormbound\, Pursuit (thrash-me
+ tal)\, Standoffish (electronic)\nPrice: $15.91\nAges: 18+\nTickets: https:
+ //dice.fm/event/3kqd5g-waiver-sunday-morning-wormbound-pursuit-10th-jan-go
+ ld-sounds-new-york-tickets
+URL:https://dice.fm/event/3kqd5g-waiver-sunday-morning-wormbound-pursuit-10
+ th-jan-gold-sounds-new-york-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:89@nycmetal
+DTSTAMP:20261206T210145Z
+DTSTART:20270115T230000Z
+DTEND:20270116T030000Z
+SUMMARY:Obituary: Xecutioner's Return @ Saint Vitus
+LOCATION:Saint Vitus\, 428 Troutman St\, Brooklyn\, NY 11237
+DESCRIPTION:Bill: Obituary (death-metal\, metal)\nPrice: $45.97\nAges: 18+\
+ nTickets: https://dice.fm/event/nyl6l8-obituary-xecutioners-return-15th-ja
+ n-saint-vitus-new-york-city-tickets
+URL:https://dice.fm/event/nyl6l8-obituary-xecutioners-return-15th-jan-saint
+ -vitus-new-york-city-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:90@nycmetal
+DTSTAMP:20261206T210145Z
+DTSTART:20270116T230000Z
+DTEND:20270117T030000Z
+SUMMARY:Obituary: Darkest Day @ Saint Vitus
+LOCATION:Saint Vitus\, 428 Troutman St\, Brooklyn\, NY 11237
+DESCRIPTION:Bill: Obituary (death-metal\, metal)\nPrice: $45.97\nAges: 18+\
+ nTickets: https://dice.fm/event/bvl7em-obituary-darkest-day-16th-jan-saint
+ -vitus-new-york-city-tickets
+URL:https://dice.fm/event/bvl7em-obituary-darkest-day-16th-jan-saint-vitus-
+ new-york-city-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:16@nycmetal
+DTSTAMP:20261206T210112Z
+DTSTART:20270117T000000Z
+DTEND:20270117T040000Z
+SUMMARY:Outta Pocket\, Special Move\, Humiliate + @ Gold Sounds
+LOCATION:Gold Sounds\, 44 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:Bill: Outta Pocket (metal\, hardcore)\, Special Move (hardcore\
+ , thrash-metal\, groove-metal\, metal)\, Humiliate (metalcore\, mathcore)\
+ , Field of Vision\, Resection (metalcore)\nPrice: $25.14\nAges: 21+\nTicke
+ ts: https://dice.fm/event/lqaqmx-outta-pocket-special-move-humiliate-16th-
+ jan-gold-sounds-new-york-tickets
+URL:https://dice.fm/event/lqaqmx-outta-pocket-special-move-humiliate-16th-j
+ an-gold-sounds-new-york-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:839@nycmetal
+DTSTAMP:20261206T210014Z
+DTSTART:20270121T000000Z
+DTEND:20270121T040000Z
+SUMMARY:CLAUDIO SANCHEZ - The Very First Shows @ Bowery Ballroom
+LOCATION:Bowery Ballroom\, 6 Delancey St\, New York\, NY 10002
+DESCRIPTION:Bill: Claudio Sanchez (metal)\nTickets: https://www.ticketmaste
+ r.com/claudio-sanchez-the-very-first-shows-new-york-new-york-01-20-2027/ev
+ ent/00006571B357883A
+URL:https://www.ticketmaster.com/claudio-sanchez-the-very-first-shows-new-y
+ ork-new-york-01-20-2027/event/00006571B357883A
+END:VEVENT
+BEGIN:VEVENT
+UID:92@nycmetal
+DTSTAMP:20261206T210145Z
+DTSTART:20270122T230000Z
+DTEND:20270123T030000Z
+SUMMARY:Sunami\, Life’s Question\, Hangman\, Gemstar @ Saint Vitus
+LOCATION:Saint Vitus\, 428 Troutman St\, Brooklyn\, NY 11237
+DESCRIPTION:Bill: Sunami\, Life’s Question (metal)\, Hangman (hardcore)\,
+  Gemstar (metal\, hardcore)\nPrice: $32.84\nAges: 18+\nTickets: https://di
+ ce.fm/event/78d8lp-sunami-lifes-question-hangman-gemstar-22nd-jan-saint-vi
+ tus-new-york-city-tickets
+URL:https://dice.fm/event/78d8lp-sunami-lifes-question-hangman-gemstar-22nd
+ -jan-saint-vitus-new-york-city-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:1023@nycmetal
+DTSTAMP:20261206T210113Z
+DTSTART:20270123T000000Z
+DTEND:20270123T040000Z
+SUMMARY:Eyes Of The Nile: The Ultimate Iron Maiden Tribute @ Gramercy Theat
+ re
+LOCATION:Gramercy Theatre\, 127 E 23rd St\, New York\, NY 10010
+DESCRIPTION:Bill: Eyes of the Nile (metal)\nAges: 16+\nTickets: https://www
+ .ticketmaster.com/eyes-of-the-nile-the-ultimate-new-york-new-york-01-22-20
+ 27/event/000064EAD11258E8
+URL:https://www.ticketmaster.com/eyes-of-the-nile-the-ultimate-new-york-new
+ -york-01-22-2027/event/000064EAD11258E8
+END:VEVENT
+BEGIN:VEVENT
+UID:5840@nycmetal
+DTSTAMP:20261206T210145Z
+DTSTART:20270130T000000Z
+DTEND:20270130T040000Z
+SUMMARY:KAMIJO @ Racket
+LOCATION:Racket\, 431 W 16th St\, New York\, NY 10011
+DESCRIPTION:Bill: KAMIJO (power-metal\, visual-kei)\nAges: 16+\nTickets: ht
+ tps://www.axs.com/events/1666220/kamijo-tickets
+URL:https://www.axs.com/events/1666220/kamijo-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:8002@nycmetal
+DTSTAMP:20261206T210225Z
+DTSTART:20270130T003000Z
+DTEND:20270130T043000Z
+SUMMARY:Thangorodrim @ TV Eye
+LOCATION:TV Eye\, 1647 Weirfield St\, Ridgewood\, NY 11385
+DESCRIPTION:Bill: Thangorodrim (ambient)\, Octonomy (dark-ambient\, electro
+ nic)\, HOARFROST (black-metal)\, Vaelastrasz (dark-ambient\, alternative)\
+ nTickets: https://www.songkick.com/concerts/43557648-thangorodrim-at-tv-ey
+ e
+URL:https://www.songkick.com/concerts/43557648-thangorodrim-at-tv-eye
+END:VEVENT
+BEGIN:VEVENT
+UID:8030@nycmetal
+DTSTAMP:20261206T210233Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:DIRTFEST III 2027 @ The Gutter
+LOCATION:The Gutter\, 200 N 14th St\, Brooklyn\, NY 11249
+DESCRIPTION:Bill: Clover's Curfew (rock)\, Vixen Maw (metal)\, Esther Kohl 
+ (pop)\, Cometa Negra (metal)\, Barbarian Law (metal)\, Shark Noises (punk)
+ \, Dirtbag IVY (rock)\, Mo Yung (punk)\, Flatliner SI\, Deadendz\, RINN\, 
+ Meserve\, Arklight\, Silvera\nTickets: https://www.songkick.com/festivals/
+ 3816969-dirtfest-iii/id/43554576-dirtfest-iii-2027
+URL:https://www.songkick.com/festivals/3816969-dirtfest-iii/id/43554576-dir
+ tfest-iii-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:94@nycmetal
+DTSTAMP:20261206T210145Z
+DTSTART:20270130T230000Z
+DTEND:20270131T030000Z
+SUMMARY:Gallowbraid\, One of Nine\, Mars Ultor @ Saint Vitus
+LOCATION:Saint Vitus\, 428 Troutman St\, Brooklyn\, NY 11237
+DESCRIPTION:Bill: Gallowbraid (black-metal)\, One of Nine (black-metal)\, M
+ ars Ultor (electronic)\nPrice: $52.53\nAges: 18+\nTickets: https://dice.fm
+ /event/dlgn2g-gallowbraid-one-of-nine-mars-ultor-30th-jan-saint-vitus-new-
+ york-city-tickets
+URL:https://dice.fm/event/dlgn2g-gallowbraid-one-of-nine-mars-ultor-30th-ja
+ n-saint-vitus-new-york-city-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:95@nycmetal
+DTSTAMP:20261206T210145Z
+DTSTART:20270204T230000Z
+DTEND:20270205T030000Z
+SUMMARY:Cave In\, Glacier @ Saint Vitus
+LOCATION:Saint Vitus\, 428 Troutman St\, Brooklyn\, NY 11237
+DESCRIPTION:Bill: Cave In (rock\, post-rock\, alternative\, metal\, metalco
+ re\, hard-rock\, post-hardcore)\, Glacier (heavy-metal\, power-metal)\nPri
+ ce: $32.84\nAges: 21+\nTickets: https://dice.fm/event/vvpvav-cave-in-glaci
+ er-4th-feb-saint-vitus-new-york-city-tickets
+URL:https://dice.fm/event/vvpvav-cave-in-glacier-4th-feb-saint-vitus-new-yo
+ rk-city-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:5796@nycmetal
+DTSTAMP:20261206T210237Z
+DTSTART:20270206T213000Z
+DTEND:20270207T013000Z
+SUMMARY:Twenty Years of Flatspot Records @ Webster Hall
+LOCATION:Webster Hall\, 125 E 11th St\, New York\, NY 10003
+DESCRIPTION:Bill: Twenty Years of Flatspot Records\, Trapped Under Ice (har
+ dcore)\, Breakdown (thrash-metal)\, End It (hardcore\, metal)\, Raw Brigad
+ e (hardcore\, punk)\, Iron Mind (thrash-metal\, crossover-thrash\, hardcor
+ e)\, Fröthing Mad (rock)\nAges: 16+\nTickets: https://www.axs.com/events/
+ 1698273/twenty-years-of-flatspot-records-tickets
+URL:https://www.axs.com/events/1698273/twenty-years-of-flatspot-records-tic
+ kets
+END:VEVENT
+BEGIN:VEVENT
+UID:1032@nycmetal
+DTSTAMP:20261206T210113Z
+DTSTART:20270207T000000Z
+DTEND:20270207T040000Z
+SUMMARY:BRASS AGAINST With Special Guest Morgan James @ Gramercy Theatre
+LOCATION:Gramercy Theatre\, 127 E 23rd St\, New York\, NY 10010
+DESCRIPTION:Bill: Brass Against (rock\, punk\, metal\, hard-rock)\nAges: 16
+ +\nTickets: https://www.ticketmaster.com/brass-against-with-special-guest-
+ morgan-new-york-new-york-02-06-2027/event/00006548EE44EBD8
+URL:https://www.ticketmaster.com/brass-against-with-special-guest-morgan-ne
+ w-york-new-york-02-06-2027/event/00006548EE44EBD8
+END:VEVENT
+BEGIN:VEVENT
+UID:1033@nycmetal
+DTSTAMP:20261206T210113Z
+DTSTART:20270207T010000Z
+DTEND:20270207T050000Z
+SUMMARY:Brass Against @ Gramercy Theatre
+LOCATION:Gramercy Theatre\, 127 E 23rd St\, New York\, NY 10010
+DESCRIPTION:Bill: Brass Against (rock\, punk\, metal\, hard-rock)\nTickets:
+  https://www.ticketweb.com/event/brass-against-gramercy-theatre-tickets/14
+ 375734
+URL:https://www.ticketweb.com/event/brass-against-gramercy-theatre-tickets/
+ 14375734
+END:VEVENT
+BEGIN:VEVENT
+UID:97@nycmetal
+DTSTAMP:20261206T210145Z
+DTSTART:20270207T230000Z
+DTEND:20270208T030000Z
+SUMMARY:Portrayal of Guilt @ Saint Vitus
+LOCATION:Saint Vitus\, 428 Troutman St\, Brooklyn\, NY 11237
+DESCRIPTION:Bill: Portrayal of Guilt (hardcore\, punk\, metal\, black-metal
+ \, screamo\, post-hardcore)\nPrice: $26.27\nAges: 18+\nTickets: https://di
+ ce.fm/event/av873x-portrayal-of-guilt-7th-feb-saint-vitus-new-york-city-ti
+ ckets
+URL:https://dice.fm/event/av873x-portrayal-of-guilt-7th-feb-saint-vitus-new
+ -york-city-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:1037@nycmetal
+DTSTAMP:20261206T210113Z
+DTSTART:20270213T233000Z
+DTEND:20270214T033000Z
+SUMMARY:Caskets @ Gramercy Theatre
+LOCATION:Gramercy Theatre\, 127 E 23rd St\, New York\, NY 10010
+DESCRIPTION:Bill: Caskets (metal)\, Nerv (rock)\, True North (alternative)\
+ nAges: 16+\nTickets: https://www.ticketmaster.com/caskets-new-york-new-yor
+ k-02-13-2027/event/00006562D4B4BF6E
+URL:https://www.ticketmaster.com/caskets-new-york-new-york-02-13-2027/event
+ /00006562D4B4BF6E
+END:VEVENT
+BEGIN:VEVENT
+UID:98@nycmetal
+DTSTAMP:20261206T210145Z
+DTSTART:20270216T230000Z
+DTEND:20270217T030000Z
+SUMMARY:Dying Fetus\, Cryptopsy\, Gorgasm @ Saint Vitus
+LOCATION:Saint Vitus\, 428 Troutman St\, Brooklyn\, NY 11237
+DESCRIPTION:Bill: Dying Fetus (death-metal\, grindcore\, metal\, deathgrind
+ )\, Cryptopsy (death-metal\, metal\, deathcore)\, Gorgasm (death-metal\, m
+ etal)\nPrice: $78.79\nAges: 21+\nTickets: https://dice.fm/event/5woamy-dyi
+ ng-fetus-cryptopsy-gorgasm-16th-feb-saint-vitus-new-york-city-tickets
+URL:https://dice.fm/event/5woamy-dying-fetus-cryptopsy-gorgasm-16th-feb-sai
+ nt-vitus-new-york-city-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:5709@nycmetal
+DTSTAMP:20261206T210145Z
+DTSTART:20270218T230000Z
+DTEND:20270219T030000Z
+SUMMARY:Knoll @ Saint Vitus
+LOCATION:Saint Vitus\, 428 Troutman St\, Brooklyn\, NY 11237
+DESCRIPTION:Bill: Knoll (death-metal\, noise)\nPrice: $26.27\nAges: 21+\nTi
+ ckets: https://dice.fm/event/2owowp-knoll-18th-feb-saint-vitus-new-york-ci
+ ty-tickets
+URL:https://dice.fm/event/2owowp-knoll-18th-feb-saint-vitus-new-york-city-t
+ ickets
+END:VEVENT
+BEGIN:VEVENT
+UID:1105@nycmetal
+DTSTAMP:20261206T210118Z
+DTSTART:20270220T230000Z
+DTEND:20270221T030000Z
+SUMMARY:Boundaries @ Irving Plaza
+LOCATION:Irving Plaza\, 17 Irving Pl\, New York\, NY 10003
+DESCRIPTION:Bill: Boundaries (metalcore\, hardcore)\, Spite (black-metal)\,
+  The Callous Daoboys (metalcore\, experimental\, post-hardcore\, mathcore\
+ , metal)\, Your Spirit Dies (metal)\nAges: 16+\nTickets: https://www.ticke
+ tmaster.com/boundaries-new-york-new-york-02-20-2027/event/0000656814396F8E
+URL:https://www.ticketmaster.com/boundaries-new-york-new-york-02-20-2027/ev
+ ent/0000656814396F8E
+END:VEVENT
+BEGIN:VEVENT
+UID:1108@nycmetal
+DTSTAMP:20261206T210118Z
+DTSTART:20270227T230000Z
+DTEND:20270228T030000Z
+SUMMARY:Northlane: THE ANEMOIA TOUR @ Irving Plaza
+LOCATION:Irving Plaza\, 17 Irving Pl\, New York\, NY 10003
+DESCRIPTION:Bill: Northlane (industrial\, industrial-metal\, progressive-me
+ tal\, metal\, metalcore\, nu-metal\, hardcore\, alternative-metal\, djent)
+ \, ALLT (progressive-metal\, metalcore\, djent)\, Aviana (metal)\, Reliqa 
+ (progressive-metal\, metalcore\, nu-metal\, alternative-metal\, metal)\nAg
+ es: 16+\nTickets: https://www.ticketmaster.com/northlane-the-anemoia-tour-
+ new-york-new-york-02-27-2027/event/00006532F511C675
+URL:https://www.ticketmaster.com/northlane-the-anemoia-tour-new-york-new-yo
+ rk-02-27-2027/event/00006532F511C675
+END:VEVENT
+BEGIN:VEVENT
+UID:961@nycmetal
+DTSTAMP:20261206T210023Z
+DTSTART:20270303T230000Z
+DTEND:20270304T030000Z
+SUMMARY:WSOU Presents Meshuggah: The Forty-Year Anomaly @ Brooklyn Paramoun
+ t
+LOCATION:Brooklyn Paramount\, 385 Flatbush Ave Ext\, Brooklyn\, NY 11201
+DESCRIPTION:Bill: Meshuggah (groove-metal\, thrash-metal\, djent\, progress
+ ive-metal\, metal\, death-metal)\, Testament (thrash-metal\, heavy-metal\,
+  metal\, death-metal\, speed-metal\, groove-metal)\, Blood Incantation (de
+ ath-metal\, ambient\, electronic\, progressive-metal\, metal\, dark-ambien
+ t)\nTickets: https://www.ticketmaster.com/wsou-presents-meshuggah-the-fort
+ yyear-anomaly-brooklyn-new-york-03-03-2027/event/00006557D476F09F
+URL:https://www.ticketmaster.com/wsou-presents-meshuggah-the-fortyyear-anom
+ aly-brooklyn-new-york-03-03-2027/event/00006557D476F09F
+END:VEVENT
+BEGIN:VEVENT
+UID:8076@nycmetal
+DTSTAMP:20261206T210126Z
+DTSTART:20270304T233000Z
+DTEND:20270305T033000Z
+SUMMARY:BEYOND CREATION @ Le Poisson Rouge
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:Bill: BEYOND CREATION (progressive-metal\, death-metal\, metal)
+ \, Decrepit Birth (death-metal\, metal)\, Vulvodynia (deathcore\, death-me
+ tal)\nPrice: $25\nAges: 16+\nTickets: https://lpr.com/lpr_events/bc27nyc/
+URL:https://lpr.com/lpr_events/bc27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:5800@nycmetal
+DTSTAMP:20261206T210237Z
+DTSTART:20270305T000000Z
+DTEND:20270305T040000Z
+SUMMARY:Twin Temple @ Webster Hall
+LOCATION:Webster Hall\, 125 E 11th St\, New York\, NY 10003
+DESCRIPTION:Bill: Twin Temple (pop\, rock\, metal)\, Nuovo Testamento (danc
+ e)\nAges: 16+\nTickets: https://www.axs.com/events/1636713/twin-temple-tic
+ kets
+URL:https://www.axs.com/events/1636713/twin-temple-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:964@nycmetal
+DTSTAMP:20261206T210023Z
+DTSTART:20270306T233000Z
+DTEND:20270307T033000Z
+SUMMARY:Polyphia: BE NOT AFRAID World Tour @ Brooklyn Paramount
+LOCATION:Brooklyn Paramount\, 385 Flatbush Ave Ext\, Brooklyn\, NY 11201
+DESCRIPTION:Bill: Polyphia (rock\, progressive-rock\, progressive-metal\, m
+ ath-rock\, hard-rock\, djent)\, Ladrones (rock)\, RJ Pasin (metal)\nTicket
+ s: https://www.ticketmaster.com/polyphia-be-not-afraid-world-tour-brooklyn
+ -new-york-03-06-2027/event/000064CCF0DFEBBF
+URL:https://www.ticketmaster.com/polyphia-be-not-afraid-world-tour-brooklyn
+ -new-york-03-06-2027/event/000064CCF0DFEBBF
+END:VEVENT
+BEGIN:VEVENT
+UID:1112@nycmetal
+DTSTAMP:20261206T210118Z
+DTSTART:20270307T223000Z
+DTEND:20270308T023000Z
+SUMMARY:The Funeral Portrait - A Hex On The Nation @ Irving Plaza
+LOCATION:Irving Plaza\, 17 Irving Pl\, New York\, NY 10003
+DESCRIPTION:Bill: The Funeral Portrait (rock\, alternative\, emo)\, Archers
+  (metal)\, Creeper (groove-metal\, thrash-metal\, punk\, goth-rock)\, If N
+ ot For Me (metalcore\, post-hardcore\, metal)\, FKA Rayne (pop)\nAges: 16+
+ \nTickets: https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-new-
+ york-new-york-03-07-2027/event/00006566232B30B2
+URL:https://www.ticketmaster.com/the-funeral-portrait-a-hex-on-new-york-new
+ -york-03-07-2027/event/00006566232B30B2
+END:VEVENT
+BEGIN:VEVENT
+UID:1116@nycmetal
+DTSTAMP:20261206T210118Z
+DTSTART:20270313T230000Z
+DTEND:20270314T030000Z
+SUMMARY:THROWN: UNWANTED NORTH AMERICA TOUR 2027 @ Irving Plaza
+LOCATION:Irving Plaza\, 17 Irving Pl\, New York\, NY 10003
+DESCRIPTION:Bill: THROWN (metal)\, Guilt Trip (metal)\, fromjoy (metal\, me
+ talcore\, mathcore)\nAges: 16+\nTickets: https://www.ticketmaster.com/thro
+ wn-unwanted-north-america-tour-2027-new-york-new-york-03-13-2027/event/000
+ 06550D8FAFD5A
+URL:https://www.ticketmaster.com/thrown-unwanted-north-america-tour-2027-ne
+ w-york-new-york-03-13-2027/event/00006550D8FAFD5A
+END:VEVENT
+BEGIN:VEVENT
+UID:1049@nycmetal
+DTSTAMP:20261206T210113Z
+DTSTART:20270317T230000Z
+DTEND:20270318T030000Z
+SUMMARY:Amira Elfeky: It Was Only A Dream Tour @ Gramercy Theatre
+LOCATION:Gramercy Theatre\, 127 E 23rd St\, New York\, NY 10010
+DESCRIPTION:Bill: Amira Elfeky (rock\, nu-metal\, emo\, post-hardcore\, got
+ h-rock)\nAges: 16+\nTickets: https://www.ticketmaster.com/amira-elfeky-it-
+ was-only-a-new-york-new-york-03-17-2027/event/0000656CF107A1E1
+URL:https://www.ticketmaster.com/amira-elfeky-it-was-only-a-new-york-new-yo
+ rk-03-17-2027/event/0000656CF107A1E1
+END:VEVENT
+BEGIN:VEVENT
+UID:872@nycmetal
+DTSTAMP:20261206T210014Z
+DTSTART:20270318T230000Z
+DTEND:20270319T030000Z
+SUMMARY:Beherit @ Bowery Ballroom
+LOCATION:Bowery Ballroom\, 6 Delancey St\, New York\, NY 10002
+DESCRIPTION:Bill: Beherit (black-metal\, dark-ambient\, ambient\, metal\, d
+ eath-metal\, war-metal)\, Pharmakon (rock)\, Spite (black-metal)\nTickets:
+  https://www.ticketmaster.com/beherit-new-york-new-york-03-18-2027/event/0
+ 0006538CA084CAF
+URL:https://www.ticketmaster.com/beherit-new-york-new-york-03-18-2027/event
+ /00006538CA084CAF
+END:VEVENT
+BEGIN:VEVENT
+UID:5920@nycmetal
+DTSTAMP:20261206T210221Z
+DTSTART:20270320T220000Z
+DTEND:20270321T020000Z
+SUMMARY:Dayseeker @ Terminal 5
+LOCATION:Terminal 5\, 610 W 56th St\, New York\, NY 10019
+DESCRIPTION:Bill: Dayseeker (metal\, metalcore\, post-hardcore\, rock)\, Fi
+ t for a King (hardcore\, metalcore\, post-hardcore)\, Rain City Drive (pos
+ t-hardcore\, rock)\, Colorblind (groove-metal)\nAges: 16+\nTickets: https:
+ //www.axs.com/events/1721128/dayseeker-tickets
+URL:https://www.axs.com/events/1721128/dayseeker-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:1332@nycmetal
+DTSTAMP:20261206T210217Z
+DTSTART:20270322T000000Z
+DTEND:20270322T040000Z
+SUMMARY:Vandenberg - My Whitesnake Years - with Marco Mendoza and Vinnie Mo
+ ore @ Sony Hall
+LOCATION:Sony Hall\, 235 W 46th St\, New York\, NY 10036
+DESCRIPTION:Bill: Vandenberg (heavy-metal\, hard-rock)\, Marco Mendoza (roc
+ k)\, Vinnie Moore (heavy-metal\, hard-rock\, rock\, metal)\nAges: All ages
+ \nTickets: https://www.ticketmaster.com/vandenberg-my-whitesnake-years-wit
+ h-marco-new-york-new-york-03-21-2027/event/00006511ECCDB714
+URL:https://www.ticketmaster.com/vandenberg-my-whitesnake-years-with-marco-
+ new-york-new-york-03-21-2027/event/00006511ECCDB714
+END:VEVENT
+BEGIN:VEVENT
+UID:1264@nycmetal
+DTSTAMP:20261206T210135Z
+DTSTART:20270323T220000Z
+DTEND:20270324T020000Z
+SUMMARY:Elias @ Mercury Lounge
+LOCATION:Mercury Lounge\, 217 E Houston St\, New York\, NY 10002
+DESCRIPTION:Bill: Elias (progressive-metal)\nTickets: https://www.ticketmas
+ ter.com/elias-new-york-new-york-03-23-2027/event/00006579C53898F5
+URL:https://www.ticketmaster.com/elias-new-york-new-york-03-23-2027/event/0
+ 0006579C53898F5
+END:VEVENT
+BEGIN:VEVENT
+UID:1123@nycmetal
+DTSTAMP:20261206T210118Z
+DTSTART:20270325T230000Z
+DTEND:20270326T030000Z
+SUMMARY:Beast In Black: North American Tour 2027 @ Irving Plaza
+LOCATION:Irving Plaza\, 17 Irving Pl\, New York\, NY 10003
+DESCRIPTION:Bill: Beast In Black (heavy-metal\, power-metal\, hard-rock\, m
+ etal)\, Gloryhammer (power-metal\, metal\, symphonic-metal)\nAges: 16+\nTi
+ ckets: https://www.ticketmaster.com/beast-in-black-north-american-tour-new
+ -york-new-york-03-25-2027/event/0000655A9C6B4FFD
+URL:https://www.ticketmaster.com/beast-in-black-north-american-tour-new-yor
+ k-new-york-03-25-2027/event/0000655A9C6B4FFD
+END:VEVENT
+BEGIN:VEVENT
+UID:1124@nycmetal
+DTSTAMP:20261206T210118Z
+DTSTART:20270326T223000Z
+DTEND:20270327T023000Z
+SUMMARY:Haken - In A Fever Dream Tour @ Irving Plaza
+LOCATION:Irving Plaza\, 17 Irving Pl\, New York\, NY 10003
+DESCRIPTION:Bill: Haken (progressive-metal\, rock\, progressive-rock\, meta
+ l\, avant-garde-metal)\, Thank You Scientist (rock\, progressive-rock\, ex
+ perimental\, funk)\, Einar Solberg (pop\, progressive-rock\, progressive-m
+ etal)\nAges: 16+\nTickets: https://www.ticketmaster.com/haken-in-a-fever-d
+ ream-tour-new-york-new-york-03-26-2027/event/0000654CE8DBB3B7
+URL:https://www.ticketmaster.com/haken-in-a-fever-dream-tour-new-york-new-y
+ ork-03-26-2027/event/0000654CE8DBB3B7
+END:VEVENT
+BEGIN:VEVENT
+UID:1362@nycmetal
+DTSTAMP:20261206T210236Z
+DTSTART:20270329T220000Z
+DTEND:20270330T020000Z
+SUMMARY:WSOU Presents: Power Trip @ Warsaw
+LOCATION:Warsaw\, 261 Driggs Ave\, Brooklyn\, NY 11222
+DESCRIPTION:Bill: Power Trip (thrash-metal\, crossover-thrash)\, Nails (gri
+ ndcore\, powerviolence\, hardcore)\, 200 Stab Wounds (death-metal\, metal)
+ \, Crossspitter (death-metal\, metal)\nAges: All ages\nTickets: https://ww
+ w.ticketmaster.com/wsou-presents-power-trip-brooklyn-new-york-03-29-2027/e
+ vent/0000656DEAD6730C
+URL:https://www.ticketmaster.com/wsou-presents-power-trip-brooklyn-new-york
+ -03-29-2027/event/0000656DEAD6730C
+END:VEVENT
+BEGIN:VEVENT
+UID:1060@nycmetal
+DTSTAMP:20261206T210113Z
+DTSTART:20270403T220000Z
+DTEND:20270404T020000Z
+SUMMARY:Nile & Coroner @ Gramercy Theatre
+LOCATION:Gramercy Theatre\, 127 E 23rd St\, New York\, NY 10010
+DESCRIPTION:Bill: Nile (death-metal\, metal\, groove-metal)\, Coroner (thra
+ sh-metal\, progressive-metal\, metal\, alternative-metal\, avant-garde-met
+ al\, groove-metal)\, Syn Absence (heavy-metal\, metal)\, Slackjaw (groove-
+ metal)\nAges: 16+\nTickets: https://www.ticketmaster.com/nile-coroner-new-
+ york-new-york-04-03-2027/event/0000652AF30F4BB8
+URL:https://www.ticketmaster.com/nile-coroner-new-york-new-york-04-03-2027/
+ event/0000652AF30F4BB8
+END:VEVENT
+BEGIN:VEVENT
+UID:937@nycmetal
+DTSTAMP:20261206T210017Z
+DTSTART:20270404T000000Z
+DTEND:20270404T040000Z
+SUMMARY:Lotus @ Brooklyn Bowl
+LOCATION:Brooklyn Bowl\, 61 Wythe Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Bill: Lotus (heavy-metal\, power-metal\, house\, electronic\, f
+ unk\, rock)\nTickets: https://www.ticketmaster.com/lotus-brooklyn-new-york
+ -04-03-2027/event/0000656CD0974596
+URL:https://www.ticketmaster.com/lotus-brooklyn-new-york-04-03-2027/event/0
+ 000656CD0974596
+END:VEVENT
+BEGIN:VEVENT
+UID:5897@nycmetal
+DTSTAMP:20261206T210026Z
+DTSTART:20270404T220000Z
+DTEND:20270405T020000Z
+SUMMARY:Clutch @ Brooklyn Steel
+LOCATION:Brooklyn Steel\, 319 Frost St\, Brooklyn\, NY 11222
+DESCRIPTION:Bill: Clutch (rock\, stoner-rock\, hard-rock)\, Corrosion of Co
+ nformity (hardcore\, crossover-thrash\, sludge-metal\, heavy-metal\, punk\
+ , thrash-metal\, metal\, stoner-rock\, hard-rock\, stoner-metal\, alternat
+ ive-metal)\, Agnostic Front (punk\, thrash-metal\, metal\, hardcore\, cros
+ sover-thrash)\, Chuck Ragan (folk\, punk\, singer-songwriter\, indie-rock)
+ \nAges: 16+\nTickets: https://www.axs.com/events/1693152/clutch-tickets
+URL:https://www.axs.com/events/1693152/clutch-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:5922@nycmetal
+DTSTAMP:20261206T210221Z
+DTSTART:20270404T220000Z
+DTEND:20270405T020000Z
+SUMMARY:The Plot In You @ Terminal 5
+LOCATION:Terminal 5\, 610 W 56th St\, New York\, NY 10019
+DESCRIPTION:Bill: The Plot In You (alternative\, hardcore\, metalcore\, pos
+ t-hardcore\, hard-rock)\, The Devil Wears Prada (rock\, hardcore\, metal\,
+  metalcore\, hard-rock\, screamo\, post-hardcore\, deathcore)\, 156/Silenc
+ e (metalcore\, post-hardcore\, mathcore\, metal)\nAges: 16+\nTickets: http
+ s://www.axs.com/events/1671938/the-plot-in-you-tickets
+URL:https://www.axs.com/events/1671938/the-plot-in-you-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:5809@nycmetal
+DTSTAMP:20261206T210237Z
+DTSTART:20270407T223000Z
+DTEND:20270408T023000Z
+SUMMARY:Elder @ Webster Hall
+LOCATION:Webster Hall\, 125 E 11th St\, New York\, NY 10003
+DESCRIPTION:Bill: Elder (stoner-metal\, doom-metal\, progressive-rock\, roc
+ k\, progressive-metal\, metal\, stoner-rock\, psychedelic-rock\, sludge-me
+ tal)\, Blackwater Holylight (doom-metal\, psychedelic-rock\, rock\, stoner
+ -rock\, hard-rock\, indie-rock)\nAges: 16+\nTickets: https://www.axs.com/e
+ vents/1444136/elder-tickets
+URL:https://www.axs.com/events/1444136/elder-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:1065@nycmetal
+DTSTAMP:20261206T210113Z
+DTSTART:20270411T220000Z
+DTEND:20270412T020000Z
+SUMMARY:Týr & Dynazty @ Gramercy Theatre
+LOCATION:Gramercy Theatre\, 127 E 23rd St\, New York\, NY 10010
+DESCRIPTION:Bill: Týr (progressive-metal\, folk-metal\, metal\, power-meta
+ l\, viking-metal)\, Dynazty (heavy-metal\, power-metal\, hard-rock)\nAges:
+  16+\nTickets: https://www.ticketmaster.com/tyr-dynazty-new-york-new-york-
+ 04-11-2027/event/00006570E4BADFD0
+URL:https://www.ticketmaster.com/tyr-dynazty-new-york-new-york-04-11-2027/e
+ vent/00006570E4BADFD0
+END:VEVENT
+BEGIN:VEVENT
+UID:985@nycmetal
+DTSTAMP:20261206T210023Z
+DTSTART:20270414T220000Z
+DTEND:20270415T020000Z
+SUMMARY:ALEXISONFIRE & POISON THE WELL @ Brooklyn Paramount
+LOCATION:Brooklyn Paramount\, 385 Flatbush Ave Ext\, Brooklyn\, NY 11201
+DESCRIPTION:Bill: Alexisonfire (rock\, alternative\, punk\, emo\, screamo\,
+  alternative-metal\, post-hardcore\, noise-rock\, hard-rock)\, Poison the 
+ Well (hardcore\, metalcore\, screamo\, post-hardcore\, rock)\, Touche Amor
+ e (rock)\nTickets: https://www.ticketmaster.com/alexisonfire-poison-the-we
+ ll-brooklyn-new-york-04-14-2027/event/0000655E0F837313
+URL:https://www.ticketmaster.com/alexisonfire-poison-the-well-brooklyn-new-
+ york-04-14-2027/event/0000655E0F837313
+END:VEVENT
+BEGIN:VEVENT
+UID:883@nycmetal
+DTSTAMP:20261206T210014Z
+DTSTART:20270423T230000Z
+DTEND:20270424T030000Z
+SUMMARY:My New Band Believe @ Bowery Ballroom
+LOCATION:Bowery Ballroom\, 6 Delancey St\, New York\, NY 10002
+DESCRIPTION:Bill: My New Band Believe (alternative)\, Threshold (progressiv
+ e-metal)\nTickets: https://www.ticketmaster.com/my-new-band-believe-new-yo
+ rk-new-york-04-23-2027/event/00006565F0693B2A
+URL:https://www.ticketmaster.com/my-new-band-believe-new-york-new-york-04-2
+ 3-2027/event/00006565F0693B2A
+END:VEVENT
+BEGIN:VEVENT
+UID:241@nycmetal
+DTSTAMP:20261206T210222Z
+DTSTART:20270424T000000Z
+DTEND:20270424T040000Z
+SUMMARY:Gripper w/ Dead Tooth\, Chained Bliss + Michael Younker @ The Broad
+ way
+LOCATION:The Broadway\, 1272 Broadway\, Brooklyn\, NY 11221
+DESCRIPTION:Bill: Gripper (sludge-metal)\, Dead Tooth\, Chained Bliss (punk
+ )\, Michael Younker (rock)\nTickets: https://www.thebroadway.nyc/showcalen
+ dar/gripper-w-dead-tooth-chained-bliss-michael-younker
+URL:https://www.thebroadway.nyc/showcalendar/gripper-w-dead-tooth-chained-b
+ liss-michael-younker
+END:VEVENT
+BEGIN:VEVENT
+UID:1070@nycmetal
+DTSTAMP:20261206T210113Z
+DTSTART:20270427T230000Z
+DTEND:20270428T030000Z
+SUMMARY:Broken by the Scream @ Gramercy Theatre
+LOCATION:Gramercy Theatre\, 127 E 23rd St\, New York\, NY 10010
+DESCRIPTION:Bill: Broken by the Scream (death-metal\, metalcore\, pop\, met
+ al\, deathcore)\nAges: 16+\nTickets: https://www.ticketmaster.com/broken-b
+ y-the-scream-new-york-new-york-04-27-2027/event/0000655B936B4168
+URL:https://www.ticketmaster.com/broken-by-the-scream-new-york-new-york-04-
+ 27-2027/event/0000655B936B4168
+END:VEVENT
+BEGIN:VEVENT
+UID:1144@nycmetal
+DTSTAMP:20261206T210118Z
+DTSTART:20270503T223000Z
+DTEND:20270504T023000Z
+SUMMARY:SiM - HOOMAN AFTER ALL WORLD TOUR @ Irving Plaza
+LOCATION:Irving Plaza\, 17 Irving Pl\, New York\, NY 10003
+DESCRIPTION:Bill: SiM (rock\, heavy-metal\, punk\, metal\, metalcore\, regg
+ ae\, alternative-metal)\, Zero 9:36 (rock)\, aurorawave (rock)\nTickets: h
+ ttps://www.ticketmaster.com/sim-hooman-after-all-world-tour-new-york-new-y
+ ork-05-03-2027/event/000064B2C65DDD1C
+URL:https://www.ticketmaster.com/sim-hooman-after-all-world-tour-new-york-n
+ ew-york-05-03-2027/event/000064B2C65DDD1C
+END:VEVENT
+BEGIN:VEVENT
+UID:995@nycmetal
+DTSTAMP:20261206T210023Z
+DTSTART:20270510T230000Z
+DTEND:20270511T030000Z
+SUMMARY:Till Lindemann - World Tour 2027 @ Brooklyn Paramount
+LOCATION:Brooklyn Paramount\, 385 Flatbush Ave Ext\, Brooklyn\, NY 11201
+DESCRIPTION:Bill: Till Lindemann (industrial-metal\, metal)\nTickets: https
+ ://www.ticketmaster.com/till-lindemann-world-tour-2027-brooklyn-new-york-0
+ 5-10-2027/event/00006566B9ABCFF9
+URL:https://www.ticketmaster.com/till-lindemann-world-tour-2027-brooklyn-ne
+ w-york-05-10-2027/event/00006566B9ABCFF9
+END:VEVENT
+BEGIN:VEVENT
+UID:7984@nycmetal
+DTSTAMP:20261206T210226Z
+DTSTART:20270520T230000Z
+DTEND:20270521T030000Z
+SUMMARY:Knives @ Trans-Pecos
+LOCATION:Trans-Pecos\, 915 Wyckoff Ave\, Ridgewood\, NY 11385
+DESCRIPTION:Bill: Knives (grindcore)\nAges: All ages\nTickets: https://tick
+ ets.venuepilot.com/e/7pm-knives-bmb-2027-05-20-trans-pecos-ridgewood-queen
+ s-8cd018
+URL:https://tickets.venuepilot.com/e/7pm-knives-bmb-2027-05-20-trans-pecos-
+ ridgewood-queens-8cd018
+END:VEVENT
+BEGIN:VEVENT
+UID:750@nycmetal
+DTSTAMP:20261206T210003Z
+DTSTART:20270521T230000Z
+DTEND:20270522T030000Z
+SUMMARY:Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key @ 
+ Barclays Center
+LOCATION:Barclays Center\, 620 Atlantic Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Bill: Papa Roach (rock\, alternative\, heavy-metal\, metal\, ha
+ rd-rock\, nu-metal\, alternative-metal)\, Ice Nine Kills (heavy-metal\, me
+ talcore\, symphonic-metal\, alternative-metal\, post-hardcore\, metal)\, N
+ inth Key (rock\, alternative\, metal\, nu-metal)\nTickets: https://www.tic
+ ketmaster.com/papa-roach-rise-of-the-roach-brooklyn-new-york-05-21-2027/ev
+ ent/3000654A19CEEA19
+URL:https://www.ticketmaster.com/papa-roach-rise-of-the-roach-brooklyn-new-
+ york-05-21-2027/event/3000654A19CEEA19
+END:VEVENT
+BEGIN:VEVENT
+UID:5926@nycmetal
+DTSTAMP:20261206T210221Z
+DTSTART:20270522T230000Z
+DTEND:20270523T030000Z
+SUMMARY:Hum @ Terminal 5
+LOCATION:Terminal 5\, 610 W 56th St\, New York\, NY 10019
+DESCRIPTION:Bill: Hum\, Pelican (post-metal\, rock\, post-rock\, sludge-met
+ al)\, The Life and Times (alternative\, post-hardcore)\nAges: 16+\nTickets
+ : https://www.axs.com/events/1670034/hum-tickets
+URL:https://www.axs.com/events/1670034/hum-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:1176@nycmetal
+DTSTAMP:20261206T210132Z
+DTSTART:20270615T230000Z
+DTEND:20270616T030000Z
+SUMMARY:Megadeth: Vaccination Of The Nations Tour @ Madison Square Garden
+LOCATION:Madison Square Garden\, 4 Pennsylvania Plaza\, New York\, NY 10001
+DESCRIPTION:Bill: Megadeth (thrash-metal\, heavy-metal\, rock\, metal\, har
+ d-rock\, alternative-metal\, speed-metal)\, Anthrax (thrash-metal\, groove
+ -metal\, rock\, heavy-metal\, metal\, grunge\, hard-rock\, nu-metal\, alte
+ rnative-metal\, speed-metal\, crossover-thrash)\, Kerry King (thrash-metal
+ \, heavy-metal\, metal)\nTickets: https://www.ticketmaster.com/megadeth-va
+ ccination-of-the-nations-tour-new-york-new-york-06-15-2027/event/3B006567B
+ F23373F
+URL:https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-n
+ ew-york-new-york-06-15-2027/event/3B006567BF23373F
+END:VEVENT
+BEGIN:VEVENT
+UID:5857@nycmetal
+DTSTAMP:20261206T210111Z
+DTSTART:20270617T203000Z
+DTEND:20270618T003000Z
+SUMMARY:Deftones @ Forest Hills Stadium
+LOCATION:Forest Hills Stadium\, 1 Tennis Pl\, Forest Hills\, NY 11375
+DESCRIPTION:Bill: Deftones (rock\, alternative\, heavy-metal\, shoegaze\, m
+ etal\, stoner-rock\, nu-metal\, art-rock\, stoner-metal\, alternative-meta
+ l\, post-metal\, hard-rock)\, Knocked Loose (hardcore\, metalcore)\, julie
+ \nAges: All ages\nTickets: https://www.axs.com/events/1673205/deftones-tic
+ kets
+URL:https://www.axs.com/events/1673205/deftones-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:5858@nycmetal
+DTSTAMP:20261206T210111Z
+DTSTART:20270618T203000Z
+DTEND:20270619T003000Z
+SUMMARY:Deftones @ Forest Hills Stadium
+LOCATION:Forest Hills Stadium\, 1 Tennis Pl\, Forest Hills\, NY 11375
+DESCRIPTION:Bill: Deftones (rock\, alternative\, heavy-metal\, shoegaze\, m
+ etal\, stoner-rock\, nu-metal\, art-rock\, stoner-metal\, alternative-meta
+ l\, post-metal\, hard-rock)\, Knocked Loose (hardcore\, metalcore)\, julie
+ \nAges: All ages\nTickets: https://www.axs.com/events/1705189/deftones-tic
+ kets
+URL:https://www.axs.com/events/1705189/deftones-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:1179@nycmetal
+DTSTAMP:20261206T210132Z
+DTSTART:20270623T230000Z
+DTEND:20270624T030000Z
+SUMMARY:Def Leppard and Goo Goo Dolls @ Madison Square Garden
+LOCATION:Madison Square Garden\, 4 Pennsylvania Plaza\, New York\, NY 10001
+DESCRIPTION:Bill: Def Leppard (heavy-metal\, hard-rock\, rock\, alternative
+ \, metal\, glam-metal)\, Goo Goo Dolls (rock\, alternative\, punk\, synthp
+ op\, hardcore\, pop-punk)\, The Struts (rock)\nTickets: https://www.ticket
+ master.com/def-leppard-and-goo-goo-dolls-new-york-new-york-06-23-2027/even
+ t/3B006544E20651DF
+URL:https://www.ticketmaster.com/def-leppard-and-goo-goo-dolls-new-york-new
+ -york-06-23-2027/event/3B006544E20651DF
+END:VEVENT
+BEGIN:VEVENT
+UID:8101@nycmetal
+DTSTAMP:20261206T210234Z
+DTSTART:20270718T220000Z
+DTEND:20270719T020000Z
+SUMMARY:Slipknot: (sic)est Stadium Tour @ Citi Field
+LOCATION:Citi Field\, 41 Seaver Way\, Queens\, NY 11368
+DESCRIPTION:Bill: Slipknot (rock\, alternative\, heavy-metal\, metal\, meta
+ lcore\, nu-metal\, alternative-metal\, groove-metal)\, Bring Me The Horizo
+ n (rock\, electronic\, pop\, alternative\, heavy-metal\, house\, metal\, m
+ etalcore\, death-metal\, hard-rock\, nu-metal\, emo\, screamo\, psychedeli
+ c-rock\, alternative-metal\, post-hardcore\, deathcore\, indie-rock)\, Aci
+ d Bath (sludge-metal\, doom-metal)\nTickets: https://www.ticketmaster.com/
+ slipknot-sicest-stadium-tour-queens-new-york-07-18-2027/event/1D006533A842
+ 29EC
+URL:https://www.ticketmaster.com/slipknot-sicest-stadium-tour-queens-new-yo
+ rk-07-18-2027/event/1D006533A84229EC
+END:VEVENT
+BEGIN:VEVENT
+UID:8099@nycmetal
+DTSTAMP:20261206T210126Z
+DTSTART:20271002T221500Z
+DTEND:20271003T021500Z
+SUMMARY:maudlin of the Well @ Le Poisson Rouge
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:Bill: maudlin of the Well (progressive-metal\, progressive-rock
+ \, metal\, art-rock\, avant-garde-metal\, post-metal)\nPrice: $10-$25\nAge
+ s: 18+\nTickets: https://lpr.com/lpr_events/maudlin27nyc/
+URL:https://lpr.com/lpr_events/maudlin27nyc/
+END:VEVENT
+END:VCALENDAR
