@@ -56,8 +56,8 @@ DTEND:20261207T043000Z
 SUMMARY:95 Bulls @ TV Eye
 LOCATION:TV Eye\, 1647 Weirfield St\, Ridgewood\, NY 11385
 DESCRIPTION:Bill: 95 Bulls (rock)\, Pal (sludge-metal\, mathcore)\, Brainia
- c (thrash-metal)\nTickets: https://www.songkick.com/concerts/43490288-95-b
- ulls-at-tv-eye
+ c (thrash-metal\, noise-rock\, experimental)\nTickets: https://www.songkic
+ k.com/concerts/43490288-95-bulls-at-tv-eye
 URL:https://www.songkick.com/concerts/43490288-95-bulls-at-tv-eye
 END:VEVENT
 BEGIN:VEVENT
@@ -69,12 +69,12 @@ SUMMARY:Underoath - Define the Great Line 20th Anniversary Tour @ Brooklyn
  Paramount
 LOCATION:Brooklyn Paramount\, 385 Flatbush Ave Ext\, Brooklyn\, NY 11201
 DESCRIPTION:Bill: UNDERØATH (post-hardcore\, metalcore)\, August Burns Red
-  (heavy-metal\, metal\, metalcore\, mathcore)\, Atreyu (rock\, heavy-metal
- \, metal\, metalcore\, screamo\, alternative-metal\, post-hardcore)\, As C
- ities Burn (progressive-rock\, post-hardcore\, rock\, hardcore\, screamo\,
-  indie-rock)\, Emery (post-hardcore)\nTickets: https://www.ticketmaster.co
- m/underoath-define-the-great-line-20th-brooklyn-new-york-12-08-2026/event/
- 000064C3E233C4B1
+  (heavy-metal\, metal\, metalcore\, gospel\, mathcore)\, Atreyu (rock\, he
+ avy-metal\, metal\, metalcore\, screamo\, alternative-metal\, post-hardcor
+ e)\, As Cities Burn (progressive-rock\, post-hardcore\, rock\, hardcore\, 
+ screamo\, indie-rock)\, Emery (post-hardcore)\nTickets: https://www.ticket
+ master.com/underoath-define-the-great-line-20th-brooklyn-new-york-12-08-20
+ 26/event/000064C3E233C4B1
 URL:https://www.ticketmaster.com/underoath-define-the-great-line-20th-brook
  lyn-new-york-12-08-2026/event/000064C3E233C4B1
 END:VEVENT
@@ -93,6 +93,17 @@ URL:https://www.ticketmaster.com/bodysnatcher-hell-is-here-hell-is-new-york
  -new-york-12-08-2026/event/000064FFAAD1F6FE
 END:VEVENT
 BEGIN:VEVENT
+UID:7987@nycmetal
+DTSTAMP:20261206T210225Z
+DTSTART:20261209T020000Z
+DTEND:20261209T060000Z
+SUMMARY:Anna Copa Cabanna @ TV Eye
+LOCATION:TV Eye\, 1647 Weirfield St\, Ridgewood\, NY 11385
+DESCRIPTION:Bill: Anna Copa Cabanna (alternative\, death-metal)\nTickets: h
+ ttps://www.songkick.com/concerts/43536879-anna-copa-cabanna-at-tv-eye
+URL:https://www.songkick.com/concerts/43536879-anna-copa-cabanna-at-tv-eye
+END:VEVENT
+BEGIN:VEVENT
 UID:5824@nycmetal
 DTSTAMP:20261206T210145Z
 DTSTART:20261209T233000Z
@@ -100,9 +111,9 @@ DTEND:20261210T033000Z
 SUMMARY:Bit Brigade “The Legend of Zelda” + “Castlevania” + “Tetr
  is” LIVE @ Racket
 LOCATION:Racket\, 431 W 16th St\, New York\, NY 10011
-DESCRIPTION:Bill: Bit Brigade (rock)\, Slowly Crushed (metal)\nAges: 18+\nT
- ickets: https://www.axs.com/events/1620741/bit-brigade-the-legend-of-zelda
- -castlevania-tetris-live-tickets
+DESCRIPTION:Bill: Bit Brigade (rock\, post-rock)\, Slowly Crushed (metal)\n
+ Ages: 18+\nTickets: https://www.axs.com/events/1620741/bit-brigade-the-leg
+ end-of-zelda-castlevania-tetris-live-tickets
 URL:https://www.axs.com/events/1620741/bit-brigade-the-legend-of-zelda-cast
  levania-tetris-live-tickets
 END:VEVENT
@@ -313,6 +324,17 @@ URL:https://www.ticketmaster.com/caissons-visual-cliff-alester-new-york-new
  -york-12-13-2026/event/0000656AC4CAE148
 END:VEVENT
 BEGIN:VEVENT
+UID:7993@nycmetal
+DTSTAMP:20261206T210225Z
+DTSTART:20261216T020000Z
+DTEND:20261216T060000Z
+SUMMARY:Anna Copa Cabanna @ TV Eye
+LOCATION:TV Eye\, 1647 Weirfield St\, Ridgewood\, NY 11385
+DESCRIPTION:Bill: Anna Copa Cabanna (alternative\, death-metal)\nTickets: h
+ ttps://www.songkick.com/concerts/43536880-anna-copa-cabanna-at-tv-eye
+URL:https://www.songkick.com/concerts/43536880-anna-copa-cabanna-at-tv-eye
+END:VEVENT
+BEGIN:VEVENT
 UID:80@nycmetal
 DTSTAMP:20261206T210145Z
 DTSTART:20261216T230000Z
@@ -391,9 +413,9 @@ SUMMARY:L.S. Dunes\, Blood Vulture @ Saint Vitus
 LOCATION:Saint Vitus\, 428 Troutman St\, Brooklyn\, NY 11237
 DESCRIPTION:Bill: L.S. Dunes (alternative)\, Blood Vulture (gothic-metal\, 
  sludge-metal\, alternative\, heavy-metal\, metal\, metalcore\, death-metal
- \, black-metal\, grunge)\nPrice: $59.89\nAges: 18+\nTickets: https://dice.
- fm/event/92vxw6-ls-dunes-blood-vulture-19th-dec-saint-vitus-new-york-city-
- tickets
+ \, black-metal\, grunge\, comedy)\nPrice: $59.89\nAges: 18+\nTickets: http
+ s://dice.fm/event/92vxw6-ls-dunes-blood-vulture-19th-dec-saint-vitus-new-y
+ ork-city-tickets
 URL:https://dice.fm/event/92vxw6-ls-dunes-blood-vulture-19th-dec-saint-vitu
  s-new-york-city-tickets
 END:VEVENT
@@ -441,6 +463,28 @@ URL:https://www.ticketmaster.com/enstrife-starfox-and-the-fleet-witchforce-
  new-york-new-york-12-20-2026/event/00006562EEA8EABF
 END:VEVENT
 BEGIN:VEVENT
+UID:7995@nycmetal
+DTSTAMP:20261206T210225Z
+DTSTART:20261223T020000Z
+DTEND:20261223T060000Z
+SUMMARY:Anna Copa Cabanna @ TV Eye
+LOCATION:TV Eye\, 1647 Weirfield St\, Ridgewood\, NY 11385
+DESCRIPTION:Bill: Anna Copa Cabanna (alternative\, death-metal)\nTickets: h
+ ttps://www.songkick.com/concerts/43536881-anna-copa-cabanna-at-tv-eye
+URL:https://www.songkick.com/concerts/43536881-anna-copa-cabanna-at-tv-eye
+END:VEVENT
+BEGIN:VEVENT
+UID:7996@nycmetal
+DTSTAMP:20261206T210225Z
+DTSTART:20261230T020000Z
+DTEND:20261230T060000Z
+SUMMARY:Anna Copa Cabanna @ TV Eye
+LOCATION:TV Eye\, 1647 Weirfield St\, Ridgewood\, NY 11385
+DESCRIPTION:Bill: Anna Copa Cabanna (alternative\, death-metal)\nTickets: h
+ ttps://www.songkick.com/concerts/43536882-anna-copa-cabanna-at-tv-eye
+URL:https://www.songkick.com/concerts/43536882-anna-copa-cabanna-at-tv-eye
+END:VEVENT
+BEGIN:VEVENT
 UID:909@nycmetal
 DTSTAMP:20261206T210017Z
 DTSTART:20261231T020000Z
@@ -451,6 +495,19 @@ DESCRIPTION:Bill: Ripe (heavy-metal)\nTickets: https://www.ticketmaster.com
  /ripe-brooklyn-new-york-12-30-2026/event/0000651BDF6FF4D2
 URL:https://www.ticketmaster.com/ripe-brooklyn-new-york-12-30-2026/event/00
  00651BDF6FF4D2
+END:VEVENT
+BEGIN:VEVENT
+UID:7998@nycmetal
+DTSTAMP:20261206T210225Z
+DTSTART:20270101T010000Z
+DTEND:20270101T050000Z
+SUMMARY:Genre is death @ TV Eye
+LOCATION:TV Eye\, 1647 Weirfield St\, Ridgewood\, NY 11385
+DESCRIPTION:Bill: Genre is death (punk)\, Abby Jeanne (alternative\, pop)\,
+  Anna Copa Cabanna (alternative\, death-metal)\, Wolfmanhattan Project (al
+ ternative)\, Bloodshot Bill (rock)\, Mala Vista (punk)\, Stones (rock)\nTi
+ ckets: https://www.songkick.com/concerts/43540854-genre-is-death-at-tv-eye
+URL:https://www.songkick.com/concerts/43540854-genre-is-death-at-tv-eye
 END:VEVENT
 BEGIN:VEVENT
 UID:912@nycmetal
@@ -732,10 +789,10 @@ DTEND:20270207T013000Z
 SUMMARY:Twenty Years of Flatspot Records @ Webster Hall
 LOCATION:Webster Hall\, 125 E 11th St\, New York\, NY 10003
 DESCRIPTION:Bill: Twenty Years of Flatspot Records\, Trapped Under Ice (har
- dcore)\, Breakdown (thrash-metal)\, End It (hardcore\, metal)\, Raw Brigad
- e (hardcore\, punk)\, Iron Mind (thrash-metal\, crossover-thrash\, hardcor
- e)\, Fröthing Mad (rock)\nAges: 16+\nTickets: https://www.axs.com/events/
- 1698273/twenty-years-of-flatspot-records-tickets
+ dcore)\, Breakdown (thrash-metal\, hardcore)\, End It (hardcore\, metal)\,
+  Raw Brigade (hardcore\, punk)\, Iron Mind (thrash-metal\, crossover-thras
+ h\, hardcore)\, Fröthing Mad (rock)\nAges: 16+\nTickets: https://www.axs.
+ com/events/1698273/twenty-years-of-flatspot-records-tickets
 URL:https://www.axs.com/events/1698273/twenty-years-of-flatspot-records-tic
  kets
 END:VEVENT
@@ -953,8 +1010,9 @@ DTEND:20270318T030000Z
 SUMMARY:Amira Elfeky: It Was Only A Dream Tour @ Gramercy Theatre
 LOCATION:Gramercy Theatre\, 127 E 23rd St\, New York\, NY 10010
 DESCRIPTION:Bill: Amira Elfeky (rock\, nu-metal\, emo\, post-hardcore\, got
- h-rock)\nAges: 16+\nTickets: https://www.ticketmaster.com/amira-elfeky-it-
- was-only-a-new-york-new-york-03-17-2027/event/0000656CF107A1E1
+ h-rock\, alternative-metal)\nAges: 16+\nTickets: https://www.ticketmaster.
+ com/amira-elfeky-it-was-only-a-new-york-new-york-03-17-2027/event/0000656C
+ F107A1E1
 URL:https://www.ticketmaster.com/amira-elfeky-it-was-only-a-new-york-new-yo
  rk-03-17-2027/event/0000656CF107A1E1
 END:VEVENT
@@ -1148,12 +1206,11 @@ DTSTART:20270414T220000Z
 DTEND:20270415T020000Z
 SUMMARY:ALEXISONFIRE & POISON THE WELL @ Brooklyn Paramount
 LOCATION:Brooklyn Paramount\, 385 Flatbush Ave Ext\, Brooklyn\, NY 11201
-DESCRIPTION:Bill: Alexisonfire (rock\, alternative\, punk\, emo\, screamo\,
-  alternative-metal\, post-hardcore\, noise-rock\, hard-rock)\, Poison the 
- Well (hardcore\, metalcore\, screamo\, post-hardcore\, rock)\, Touche Amor
- e (screamo\, hardcore\, post-hardcore)\nTickets: https://www.ticketmaster.
- com/alexisonfire-poison-the-well-brooklyn-new-york-04-14-2027/event/000065
- 5E0F837313
+DESCRIPTION:Bill: Alexisonfire (hard-rock\, post-hardcore)\, Poison the Wel
+ l (hardcore\, metalcore\, screamo\, post-hardcore\, rock)\, Touche Amore (
+ screamo\, hardcore\, post-hardcore)\nTickets: https://www.ticketmaster.com
+ /alexisonfire-poison-the-well-brooklyn-new-york-04-14-2027/event/0000655E0
+ F837313
 URL:https://www.ticketmaster.com/alexisonfire-poison-the-well-brooklyn-new-
  york-04-14-2027/event/0000655E0F837313
 END:VEVENT

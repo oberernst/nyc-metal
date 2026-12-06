@@ -1150,7 +1150,9 @@
         {
           "filing": "weak",
           "genres": [
-            "thrash-metal"
+            "thrash-metal",
+            "noise-rock",
+            "experimental"
           ],
           "headliner": false,
           "name": "Brainiac",
@@ -1164,6 +1166,8 @@
         "mathcore",
         "sludge-metal",
         "thrash-metal",
+        "noise-rock",
+        "experimental",
         "rock"
       ],
       "id": "show-tv-eye-43490288",
@@ -1711,23 +1715,24 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "jazz"
           ],
           "headliner": false,
           "name": "ANDREW DANFORTH",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
-            "alternative"
+            "alternative",
+            "jazz"
           ],
           "headliner": false,
           "name": "Ayumi Ishito",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
@@ -1963,6 +1968,7 @@
             "heavy-metal",
             "metal",
             "metalcore",
+            "gospel",
             "mathcore"
           ],
           "headliner": false,
@@ -1987,7 +1993,7 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "progressive-rock",
             "post-hardcore",
@@ -1998,7 +2004,7 @@
           ],
           "headliner": false,
           "name": "As Cities Burn",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
@@ -2023,6 +2029,7 @@
         "hardcore",
         "post-hardcore",
         "screamo",
+        "gospel",
         "indie-rock",
         "progressive-rock",
         "rock"
@@ -2593,7 +2600,8 @@
         {
           "filing": "weak",
           "genres": [
-            "alternative"
+            "alternative",
+            "death-metal"
           ],
           "headliner": true,
           "name": "Anna Copa Cabanna",
@@ -2604,16 +2612,17 @@
       "date": "2026-12-08",
       "doors": "9:00 PM",
       "genres": [
+        "death-metal",
         "alternative"
       ],
       "id": "show-tv-eye-43536879",
-      "label": "OTHER",
+      "label": "METAL?",
       "night": "Tuesday, December 8",
       "particulars": [],
       "tickets": "https://www.songkick.com/concerts/43536879-anna-copa-cabanna-at-tv-eye",
       "title": "Anna Copa Cabanna",
       "venue": "tv-eye",
-      "verdict": "other"
+      "verdict": "possible"
     },
     {
       "acts": [
@@ -2720,13 +2729,14 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
-            "rock"
+            "rock",
+            "post-rock"
           ],
           "headliner": true,
           "name": "Bit Brigade",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
@@ -2744,6 +2754,7 @@
       "doors": "6:30 PM",
       "genres": [
         "metal",
+        "post-rock",
         "rock"
       ],
       "id": "show-racket-1620741",
@@ -3573,19 +3584,21 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
-            "jazz"
+            "jazz",
+            "experimental"
           ],
           "headliner": false,
           "name": "Blacks' Myths",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
       "date": "2026-12-10",
       "doors": "7:00 PM",
       "genres": [
+        "experimental",
         "indie-rock",
         "jazz",
         "pop"
@@ -3778,13 +3791,13 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "rock"
           ],
           "headliner": false,
           "name": "Animal, Surrender!",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -6486,6 +6499,7 @@
           "filing": "strong",
           "genres": [
             "house",
+            "electronic",
             "dance"
           ],
           "headliner": true,
@@ -6498,6 +6512,7 @@
       "doors": "10:00 PM",
       "genres": [
         "dance",
+        "electronic",
         "house"
       ],
       "id": "show-racket-1716952",
@@ -6927,6 +6942,7 @@
             "country",
             "soul",
             "americana",
+            "gospel",
             "rnb"
           ],
           "headliner": true,
@@ -6942,6 +6958,7 @@
         "blues",
         "country",
         "funk",
+        "gospel",
         "rnb",
         "rock",
         "soul"
@@ -7624,13 +7641,15 @@
           "time": "9:15 PM"
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
-            "punk"
+            "punk",
+            "screamo",
+            "hardcore"
           ],
           "headliner": false,
           "name": "Burial Dance",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": "8:30 PM"
         },
         {
@@ -7651,6 +7670,7 @@
       "genres": [
         "hardcore",
         "punk",
+        "screamo",
         "emo",
         "post-rock"
       ],
@@ -8187,7 +8207,8 @@
         {
           "filing": "weak",
           "genres": [
-            "alternative"
+            "alternative",
+            "death-metal"
           ],
           "headliner": true,
           "name": "Anna Copa Cabanna",
@@ -8198,16 +8219,17 @@
       "date": "2026-12-15",
       "doors": "9:00 PM",
       "genres": [
+        "death-metal",
         "alternative"
       ],
       "id": "show-tv-eye-43536880",
-      "label": "OTHER",
+      "label": "METAL?",
       "night": "Tuesday, December 15",
       "particulars": [],
       "tickets": "https://www.songkick.com/concerts/43536880-anna-copa-cabanna-at-tv-eye",
       "title": "Anna Copa Cabanna",
       "venue": "tv-eye",
-      "verdict": "other"
+      "verdict": "possible"
     },
     {
       "acts": [
@@ -9022,7 +9044,7 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "pop-punk",
             "rock",
@@ -9030,7 +9052,7 @@
           ],
           "headliner": false,
           "name": "2/14",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
@@ -10505,7 +10527,8 @@
             "metalcore",
             "death-metal",
             "black-metal",
-            "grunge"
+            "grunge",
+            "comedy"
           ],
           "headliner": false,
           "name": "Blood Vulture",
@@ -10524,6 +10547,7 @@
         "metalcore",
         "sludge-metal",
         "alternative",
+        "comedy",
         "grunge"
       ],
       "id": "show-saint-vitus-6aceafe3df23390001ab925c",
@@ -10727,13 +10751,14 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
-            "rock"
+            "rock",
+            "indie-rock"
           ],
           "headliner": false,
           "name": "Answering Machine",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
@@ -10772,6 +10797,7 @@
       "genres": [
         "punk",
         "hip-hop",
+        "indie-rock",
         "rock"
       ],
       "id": "show-the-broadway-6adfc6cb136c1e53f6f56a76",
@@ -12243,7 +12269,8 @@
         {
           "filing": "weak",
           "genres": [
-            "alternative"
+            "alternative",
+            "death-metal"
           ],
           "headliner": true,
           "name": "Anna Copa Cabanna",
@@ -12254,16 +12281,17 @@
       "date": "2026-12-22",
       "doors": "9:00 PM",
       "genres": [
+        "death-metal",
         "alternative"
       ],
       "id": "show-tv-eye-43536881",
-      "label": "OTHER",
+      "label": "METAL?",
       "night": "Tuesday, December 22",
       "particulars": [],
       "tickets": "https://www.songkick.com/concerts/43536881-anna-copa-cabanna-at-tv-eye",
       "title": "Anna Copa Cabanna",
       "venue": "tv-eye",
-      "verdict": "other"
+      "verdict": "possible"
     },
     {
       "acts": [
@@ -13055,7 +13083,8 @@
         {
           "filing": "weak",
           "genres": [
-            "alternative"
+            "alternative",
+            "death-metal"
           ],
           "headliner": true,
           "name": "Anna Copa Cabanna",
@@ -13066,16 +13095,17 @@
       "date": "2026-12-29",
       "doors": "9:00 PM",
       "genres": [
+        "death-metal",
         "alternative"
       ],
       "id": "show-tv-eye-43536882",
-      "label": "OTHER",
+      "label": "METAL?",
       "night": "Tuesday, December 29",
       "particulars": [],
       "tickets": "https://www.songkick.com/concerts/43536882-anna-copa-cabanna-at-tv-eye",
       "title": "Anna Copa Cabanna",
       "venue": "tv-eye",
-      "verdict": "other"
+      "verdict": "possible"
     },
     {
       "acts": [
@@ -13100,7 +13130,7 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "pop-punk",
             "rock",
@@ -13108,7 +13138,7 @@
           ],
           "headliner": false,
           "name": "2/14",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -13669,19 +13699,21 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
-            "alternative"
+            "alternative",
+            "pop"
           ],
           "headliner": false,
           "name": "Abby Jeanne",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
           "filing": "weak",
           "genres": [
-            "alternative"
+            "alternative",
+            "death-metal"
           ],
           "headliner": false,
           "name": "Anna Copa Cabanna",
@@ -13699,13 +13731,13 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "rock"
           ],
           "headliner": false,
           "name": "Bloodshot Bill",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
@@ -13732,18 +13764,20 @@
       "date": "2026-12-31",
       "doors": "8:00 PM",
       "genres": [
+        "death-metal",
         "punk",
         "alternative",
+        "pop",
         "rock"
       ],
       "id": "show-tv-eye-43540854",
-      "label": "HEAVY",
+      "label": "METAL?",
       "night": "Thursday, December 31",
       "particulars": [],
       "tickets": "https://www.songkick.com/concerts/43540854-genre-is-death-at-tv-eye",
       "title": "Genre is death",
       "venue": "tv-eye",
-      "verdict": "heavy"
+      "verdict": "possible"
     },
     {
       "acts": [
@@ -15705,6 +15739,7 @@
             "progressive-rock",
             "math-rock",
             "post-hardcore",
+            "rock",
             "indie-rock"
           ],
           "headliner": false,
@@ -15724,7 +15759,8 @@
         "indie-rock",
         "math-rock",
         "pop",
-        "progressive-rock"
+        "progressive-rock",
+        "rock"
       ],
       "id": "show-brooklyn-steel-1676077",
       "label": "HEAVY",
@@ -16098,7 +16134,7 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "rock",
             "folk",
@@ -16110,7 +16146,7 @@
           ],
           "headliner": true,
           "name": "Bright Eyes",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -16167,7 +16203,7 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "rock",
             "folk",
@@ -16179,7 +16215,7 @@
           ],
           "headliner": true,
           "name": "Bright Eyes",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -16418,13 +16454,14 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
-            "folk"
+            "folk",
+            "ambient"
           ],
           "headliner": false,
           "name": "Adeline Hotel",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -16432,6 +16469,7 @@
       "doors": "7:00 PM",
       "genres": [
         "alternative",
+        "ambient",
         "folk"
       ],
       "id": "show-union-pool-6b11c5e1c28cfd00011125d4",
@@ -16478,7 +16516,7 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "rock",
             "folk",
@@ -16490,7 +16528,7 @@
           ],
           "headliner": true,
           "name": "Bright Eyes",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -18201,7 +18239,8 @@
           "filing": "strong",
           "genres": [
             "alternative",
-            "indie-rock"
+            "indie-rock",
+            "grunge"
           ],
           "headliner": true,
           "name": "Bleech 9:3",
@@ -18213,6 +18252,7 @@
       "doors": "9:00 PM",
       "genres": [
         "alternative",
+        "grunge",
         "indie-rock"
       ],
       "id": "show-mercury-lounge-k7vGF_KDGDu6z",
@@ -21643,13 +21683,13 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "folk"
           ],
           "headliner": false,
           "name": "Amelia Day",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -21895,13 +21935,13 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "blues"
           ],
           "headliner": false,
           "name": "All Night Boogie Band",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -22024,7 +22064,8 @@
         {
           "filing": "weak",
           "genres": [
-            "thrash-metal"
+            "thrash-metal",
+            "hardcore"
           ],
           "headliner": false,
           "name": "Breakdown",
@@ -23123,20 +23164,24 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
-            "alternative"
+            "alternative",
+            "indie-rock",
+            "post-punk"
           ],
           "headliner": true,
           "name": "Adult DVD",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
       "date": "2027-02-10",
       "doors": "7:30 PM",
       "genres": [
-        "alternative"
+        "alternative",
+        "indie-rock",
+        "post-punk"
       ],
       "id": "show-tv-eye-43520839",
       "label": "OTHER",
@@ -23361,15 +23406,16 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "electronic",
             "pop",
-            "dance"
+            "dance",
+            "house"
           ],
           "headliner": true,
           "name": "Alan Walker",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
@@ -23656,13 +23702,14 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
-            "alternative"
+            "alternative",
+            "indie-rock"
           ],
           "headliner": false,
           "name": "Arts Fishing Club",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -23734,15 +23781,16 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "electronic",
             "pop",
-            "dance"
+            "dance",
+            "house"
           ],
           "headliner": true,
           "name": "Alan Walker",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
@@ -25599,20 +25647,22 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
-            "alternative"
+            "alternative",
+            "indie-rock"
           ],
           "headliner": true,
           "name": "Bonny Doon",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
       "date": "2027-02-20",
       "doors": "7:30 PM",
       "genres": [
-        "alternative"
+        "alternative",
+        "indie-rock"
       ],
       "id": "show-tv-eye-43515547",
       "label": "OTHER",
@@ -25626,13 +25676,13 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "electronic"
           ],
           "headliner": true,
           "name": "ALLEYCVT",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
@@ -25772,13 +25822,13 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "electronic"
           ],
           "headliner": true,
           "name": "ALLEYCVT",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
@@ -27515,20 +27565,24 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
-            "electronic"
+            "electronic",
+            "pop",
+            "synthpop"
           ],
           "headliner": true,
           "name": "Bright Light Bright Light",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
       "date": "2027-03-04",
       "doors": "8:00 PM",
       "genres": [
-        "electronic"
+        "electronic",
+        "pop",
+        "synthpop"
       ],
       "id": "show-sony-hall-k7vGF_plktrNX",
       "label": "OTHER",
@@ -29888,23 +29942,25 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "rock",
             "nu-metal",
             "emo",
             "post-hardcore",
-            "goth-rock"
+            "goth-rock",
+            "alternative-metal"
           ],
           "headliner": true,
           "name": "Amira Elfeky",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
       "date": "2027-03-17",
       "doors": "7:00 PM",
       "genres": [
+        "alternative-metal",
         "nu-metal",
         "post-hardcore",
         "emo",
@@ -29912,7 +29968,7 @@
         "rock"
       ],
       "id": "show-gramercy-theatre-k7vGF_pSsvB6-",
-      "label": "METAL?",
+      "label": "METAL",
       "night": "Wednesday, March 17",
       "particulars": [
         "16+"
@@ -29920,7 +29976,7 @@
       "tickets": "https://www.ticketmaster.com/amira-elfeky-it-was-only-a-new-york-new-york-03-17-2027/event/0000656CF107A1E1",
       "title": "Amira Elfeky: It Was Only A Dream Tour",
       "venue": "gramercy-theatre",
-      "verdict": "possible"
+      "verdict": "metal"
     },
     {
       "acts": [
@@ -31316,7 +31372,8 @@
             "grunge",
             "indie-rock",
             "indie-pop",
-            "dream-pop"
+            "dream-pop",
+            "pop"
           ],
           "headliner": true,
           "name": "Blondshell",
@@ -31341,7 +31398,8 @@
         "dream-pop",
         "grunge",
         "indie-pop",
-        "indie-rock"
+        "indie-rock",
+        "pop"
       ],
       "id": "show-brooklyn-steel-1448392",
       "label": "OTHER",
@@ -33465,7 +33523,7 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "synthpop",
             "pop",
@@ -33475,7 +33533,7 @@
           ],
           "headliner": true,
           "name": "Beirut",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -33758,7 +33816,7 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "synthpop",
             "pop",
@@ -33768,7 +33826,7 @@
           ],
           "headliner": true,
           "name": "Beirut",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -33832,7 +33890,8 @@
         {
           "filing": "weak",
           "genres": [
-            "emo"
+            "emo",
+            "post-hardcore"
           ],
           "headliner": false,
           "name": "Buried in Spring",
@@ -35629,21 +35688,14 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
-            "rock",
-            "alternative",
-            "punk",
-            "emo",
-            "screamo",
-            "alternative-metal",
-            "post-hardcore",
-            "noise-rock",
-            "hard-rock"
+            "hard-rock",
+            "post-hardcore"
           ],
           "headliner": true,
           "name": "Alexisonfire",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
@@ -35676,26 +35728,21 @@
       "date": "2027-04-14",
       "doors": "6:00 PM",
       "genres": [
-        "alternative-metal",
         "metalcore",
         "hard-rock",
         "hardcore",
-        "noise-rock",
         "post-hardcore",
-        "punk",
         "screamo",
-        "alternative",
-        "emo",
         "rock"
       ],
       "id": "show-brooklyn-paramount-k7vGF_4z2OMGK",
-      "label": "METAL",
+      "label": "METAL?",
       "night": "Wednesday, April 14",
       "particulars": [],
       "tickets": "https://www.ticketmaster.com/alexisonfire-poison-the-well-brooklyn-new-york-04-14-2027/event/0000655E0F837313",
       "title": "ALEXISONFIRE & POISON THE WELL",
       "venue": "brooklyn-paramount",
-      "verdict": "metal"
+      "verdict": "possible"
     },
     {
       "acts": [
@@ -35908,7 +35955,8 @@
           "genres": [
             "electronic",
             "synthpop",
-            "pop"
+            "pop",
+            "new-wave"
           ],
           "headliner": true,
           "name": "Book of Love",
@@ -35920,6 +35968,7 @@
       "doors": "6:30 PM",
       "genres": [
         "electronic",
+        "new-wave",
         "pop",
         "synthpop"
       ],
@@ -36984,7 +37033,7 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "folk",
             "indie-rock",
@@ -36992,7 +37041,7 @@
           ],
           "headliner": false,
           "name": "Amigo the Devil",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -37684,13 +37733,14 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
-            "folk"
+            "folk",
+            "singer-songwriter"
           ],
           "headliner": false,
           "name": "Beans On Toast",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -37698,7 +37748,8 @@
       "doors": "6:30 PM",
       "genres": [
         "folk",
-        "rock"
+        "rock",
+        "singer-songwriter"
       ],
       "id": "show-warsaw-k7v16k4YJ44oZe57",
       "label": "OTHER",
@@ -37919,13 +37970,14 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
-            "folk"
+            "folk",
+            "singer-songwriter"
           ],
           "headliner": false,
           "name": "Beans On Toast",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -37933,7 +37985,8 @@
       "doors": "6:30 PM",
       "genres": [
         "folk",
-        "rock"
+        "rock",
+        "singer-songwriter"
       ],
       "id": "show-warsaw-k7vGF_9eq24jt",
       "label": "OTHER",
@@ -39202,13 +39255,14 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
-            "alternative"
+            "alternative",
+            "electronic"
           ],
           "headliner": false,
           "name": "Antony Szmierek",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -39216,6 +39270,7 @@
       "doors": "7:00 PM",
       "genres": [
         "alternative",
+        "electronic",
         "post-punk"
       ],
       "id": "show-webster-hall-1695075",
@@ -39294,13 +39349,15 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
+            "pop",
+            "electronic",
             "hip-hop"
           ],
           "headliner": true,
           "name": "2hollis",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
@@ -39318,7 +39375,8 @@
       "doors": "7:00 PM",
       "genres": [
         "electronic",
-        "hip-hop"
+        "hip-hop",
+        "pop"
       ],
       "id": "show-under-the-k-bridge-1670971",
       "label": "OTHER",
@@ -39334,13 +39392,13 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "pop"
           ],
           "headliner": true,
           "name": "76th Street",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -39717,13 +39775,14 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
-            "folk"
+            "folk",
+            "singer-songwriter"
           ],
           "headliner": false,
           "name": "Beans On Toast",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -39731,7 +39790,8 @@
       "doors": "6:30 PM",
       "genres": [
         "folk",
-        "rock"
+        "rock",
+        "singer-songwriter"
       ],
       "id": "show-irving-plaza-k7vGF_4rEIt6f",
       "label": "OTHER",
@@ -39797,13 +39857,14 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
-            "folk"
+            "folk",
+            "singer-songwriter"
           ],
           "headliner": false,
           "name": "Beans On Toast",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -39811,7 +39872,8 @@
       "doors": "6:30 PM",
       "genres": [
         "folk",
-        "rock"
+        "rock",
+        "singer-songwriter"
       ],
       "id": "show-irving-plaza-k7vGF_4rcJyg3",
       "label": "OTHER",
@@ -40498,7 +40560,9 @@
           "genres": [
             "rock",
             "folk",
-            "singer-songwriter"
+            "singer-songwriter",
+            "blues",
+            "pop"
           ],
           "headliner": true,
           "name": "Bonnie Raitt",
@@ -40509,7 +40573,9 @@
       "date": "2027-06-08",
       "doors": "7:30 PM",
       "genres": [
+        "blues",
         "folk",
+        "pop",
         "rock",
         "singer-songwriter"
       ],
@@ -40529,7 +40595,9 @@
           "genres": [
             "rock",
             "folk",
-            "singer-songwriter"
+            "singer-songwriter",
+            "blues",
+            "pop"
           ],
           "headliner": true,
           "name": "Bonnie Raitt",
@@ -40540,7 +40608,9 @@
       "date": "2027-06-09",
       "doors": "7:30 PM",
       "genres": [
+        "blues",
         "folk",
+        "pop",
         "rock",
         "singer-songwriter"
       ],
@@ -40846,6 +40916,7 @@
             "alternative",
             "singer-songwriter",
             "indie-rock",
+            "folk",
             "psychedelic-rock",
             "americana"
           ],
@@ -40860,6 +40931,7 @@
       "genres": [
         "alternative",
         "americana",
+        "folk",
         "indie-rock",
         "psychedelic-rock",
         "singer-songwriter"
@@ -41291,7 +41363,7 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "rock",
             "electronic",
@@ -41314,7 +41386,7 @@
           ],
           "headliner": false,
           "name": "Bring Me The Horizon",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
