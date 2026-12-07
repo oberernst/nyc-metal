@@ -87,6 +87,7 @@ const render = (data) => {
   const last = shift(view.date, view.days - 1);
   const venues = Object.fromEntries(data.venues.map((venue) => [venue.slug, venue]));
   const families = Object.fromEntries(data.genres.map(({ slug, family }) => [slug, family]));
+  const unfolded = document.getElementById("genres-fold")?.getAttribute("aria-expanded") === "true";
 
   const inScope = data.shows.filter(
     (show) =>
@@ -161,8 +162,27 @@ const render = (data) => {
     ),
     counts.length > 0 &&
       h(
+        "div",
+        { class: "genre-bar" },
+        h(
+          "button",
+          { type: "button", id: "genres-fold", class: "chip fold", "aria-controls": "genres", "aria-expanded": String(unfolded) },
+          "GENRES",
+          h("span", { class: "count" }, String(counts.length)),
+          h("span", { class: "caret", "aria-hidden": "true" }),
+        ),
+        view.genre &&
+          link(
+            { genre: null },
+            { class: "chip chosen", "aria-label": `Stop narrowing to ${view.genre}` },
+            genre(view.genre),
+            h("span", { class: "drop", "aria-hidden": "true" }, "×"),
+          ),
+      ),
+    counts.length > 0 &&
+      h(
         "nav",
-        { class: "genres", "aria-label": "Genre" },
+        { id: "genres", class: "genres", "aria-label": "Genre" },
         counts.map(([slug, count]) =>
           chip(view.genre === slug, toggled("genre", slug), genre(slug), " ", h("span", { class: "count" }, String(count))),
         ),
@@ -204,9 +224,13 @@ const render = (data) => {
 
 const start = (data) => {
   document.addEventListener("click", (event) => {
+    const fold = event.target.closest("#genres-fold");
+    if (fold) fold.setAttribute("aria-expanded", String(fold.getAttribute("aria-expanded") !== "true"));
+
     const link = event.target.closest("a[data-view]");
     if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey) return;
     event.preventDefault();
+    if (link.closest("#genres")) document.getElementById("genres-fold").setAttribute("aria-expanded", "false");
     history.pushState(null, "", link.href);
     render(data);
   });

@@ -211,6 +211,23 @@ a { color: inherit; }
   padding: 0 8px;
 }
 
+.genre-bar { display: none; }
+
+.caret {
+  width: 6px;
+  height: 6px;
+  margin-left: 4px;
+  border-left: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+  transform: translateY(-2px) rotate(-45deg);
+}
+
+.fold[aria-expanded="true"] .caret { transform: translateY(2px) rotate(135deg); }
+
+.chosen { gap: 10px; border-color: var(--brass-soft); letter-spacing: 0.04em; text-transform: none; }
+.chosen .genre { color: var(--ivory); }
+.chosen .drop { color: var(--brass); font-size: 15px; }
+
 .genres .chip {
   min-width: 0;
   min-height: 0;
@@ -530,10 +547,44 @@ a { color: inherit; }
 
   .controls {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "scopes" "ranges" "genres";
+    grid-template-areas: "scopes" "ranges" "fold" "genres";
   }
+
+  .genre-bar { grid-area: fold; display: flex; flex-wrap: wrap; gap: 6px; }
+  .genre-bar:not(:has(.fold[aria-expanded="true"])) + .genres { display: none; }
+  .genres .chip { padding: 7px 0; }
 
   .show { grid-template-columns: 62px minmax(0, 1fr); gap: 0 14px; }
   .when { font-size: 12px; letter-spacing: 0.06em; }
   .what { padding-left: 14px; }
+}
+
+@media (max-width: 600px) {
+  .page { gap: 20px; }
+
+  /* The flash row keeps its gap when it holds nothing. */
+  .masthead { margin-bottom: -20px; }
+  .flash-group:has(.flash) { margin-top: 20px; }
+
+  .wordmark { padding: 30px 0 32px; }
+  .strap { margin-top: 18px; }
+
+  .controls { gap: 12px; }
+  .scopes .chip { flex: 1 1 auto; padding: 0 8px 0 10px; letter-spacing: 0.12em; }
+  .ranges { gap: 4px; }
+  .ranges .chip { min-width: 30px; }
+  .ranges .chip:not(.step) { padding: 0 5px 0 7px; }
+
+  .unit {
+    flex: 1;
+    padding: 0;
+    font-size: clamp(10px, 2.78vw, 11px);
+    letter-spacing: 0.06em;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  .genres { padding-top: 10px; }
+
+  .night { margin-top: 28px; }
 }
