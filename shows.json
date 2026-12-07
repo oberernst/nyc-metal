@@ -19553,6 +19553,36 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "alternative"
+          ],
+          "headliner": true,
+          "name": "Skeeter de Milo",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-08",
+      "doors": "TBA",
+      "ends": "2027-01-09T00:00:00-05:00",
+      "genres": [
+        "alternative"
+      ],
+      "id": "show-the-gutter-43559875",
+      "label": "OTHER",
+      "night": "Friday, January 8",
+      "particulars": [],
+      "starts": null,
+      "tickets": "https://www.songkick.com/concerts/43559875-skeeter-de-milo-at-gutter-williamsburg",
+      "title": "Skeeter de Milo",
+      "uid": "12753@nycmetal",
+      "venue": "the-gutter",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "pop",
@@ -20015,6 +20045,40 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
+          "headliner": false,
+          "name": "Nicky O",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-09",
+      "doors": "10:00 PM",
+      "ends": "2027-01-10T02:00:00-05:00",
+      "genres": [
+        "pop"
+      ],
+      "id": "show-cassette-6aeb8557206bf300010f8135",
+      "label": "OTHER",
+      "night": "Saturday, January 9",
+      "particulars": [
+        "Free",
+        "21+",
+        "presented by Cassette"
+      ],
+      "starts": "2027-01-09T22:00:00-05:00",
+      "tickets": "https://dice.fm/event/8v3pmw-ridgewood-rendezvous-drag-show-9th-jan-cassette-new-york-city-tickets",
+      "title": "RIDGEWOOD RENDEZVOUS DRAG SHOW",
+      "uid": "12176@nycmetal",
+      "venue": "cassette",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
           "filing": "unfiled",
           "genres": [],
           "headliner": false,
@@ -20391,6 +20455,36 @@
       "title": "Free Fallin' - The Tom Petty Concert Experience",
       "uid": "1302@nycmetal",
       "venue": "sony-hall",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "KARAOKE NIGHT",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-10",
+      "doors": "10:00 PM",
+      "ends": "2027-01-11T02:00:00-05:00",
+      "genres": [],
+      "id": "show-cassette-6aeb85e38dda160001604540",
+      "label": "UNKNOWN",
+      "night": "Sunday, January 10",
+      "particulars": [
+        "Free",
+        "21+",
+        "presented by Cassette"
+      ],
+      "starts": "2027-01-10T22:00:00-05:00",
+      "tickets": "https://dice.fm/event/vvpw8d-karaoke-night-10th-jan-cassette-new-york-city-tickets",
+      "title": "KARAOKE NIGHT",
+      "uid": "12177@nycmetal",
+      "venue": "cassette",
       "verdict": "unknown"
     },
     {
@@ -22121,6 +22215,48 @@
       "uid": "1305@nycmetal",
       "venue": "sony-hall",
       "verdict": "heavy"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "alternative"
+          ],
+          "headliner": true,
+          "name": "Strange Currencies",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "alternative"
+          ],
+          "headliner": false,
+          "name": "Ashtray Floors",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-01-16",
+      "doors": "9:00 PM",
+      "ends": "2027-01-17T01:00:00-05:00",
+      "genres": [
+        "alternative"
+      ],
+      "id": "show-mercury-lounge-k7v16kpevdagZeGe",
+      "label": "OTHER",
+      "night": "Saturday, January 16",
+      "particulars": [
+        "OFF SALE"
+      ],
+      "starts": "2027-01-16T21:00:00-05:00",
+      "tickets": "https://www.ticketmaster.com/strange-currencies-a-tribute-to-rem-new-york-new-york-01-16-2027/event/00006582043275B1",
+      "title": "Strange Currencies - A Tribute to R.E.M.",
+      "uid": "12427@nycmetal",
+      "venue": "mercury-lounge",
+      "verdict": "other"
     },
     {
       "acts": [
@@ -23991,13 +24127,26 @@
           "name": "James Felice",
           "note": "Name-only match: a band of this name plays these genres",
           "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "blues",
+            "singer-songwriter"
+          ],
+          "headliner": false,
+          "name": "MiWi La Lupa",
+          "note": "Matched to a band from the New York area",
+          "time": null
         }
       ],
       "date": "2027-01-23",
       "doors": "6:30 PM",
       "ends": "2027-01-23T22:30:00-05:00",
       "genres": [
-        "alternative"
+        "alternative",
+        "blues",
+        "singer-songwriter"
       ],
       "id": "show-le-poisson-rouge-72260",
       "label": "OTHER",
@@ -24928,6 +25077,38 @@
       "uid": "5839@nycmetal",
       "venue": "racket",
       "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "pop"
+          ],
+          "headliner": true,
+          "name": "Prestyn Smith",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-01-26",
+      "doors": "6:00 PM",
+      "ends": "2027-01-26T22:00:00-05:00",
+      "genres": [
+        "pop"
+      ],
+      "id": "show-mercury-lounge-k7vGF_b3xIy_i",
+      "label": "OTHER",
+      "night": "Tuesday, January 26",
+      "particulars": [
+        "OFF SALE"
+      ],
+      "starts": "2027-01-26T18:00:00-05:00",
+      "tickets": "https://www.ticketmaster.com/prestyn-smith-ps-i-still-love-new-york-new-york-01-26-2027/event/00006584A2A3966C",
+      "title": "Prestyn Smith - p.s. i still love you tour 2027",
+      "uid": "12435@nycmetal",
+      "venue": "mercury-lounge",
+      "verdict": "other"
     },
     {
       "acts": [
@@ -51665,7 +51846,7 @@
       "ahead": "30 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
-      "read": "read Dec 7, 4:00 AM",
+      "read": "read Dec 7, 10:00 AM",
       "slug": "alphaville",
       "url": "https://www.alphavillebk.com/"
     },
@@ -51681,7 +51862,7 @@
       "ahead": "86 shows ahead",
       "name": "Barclays Center",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 7, 4:00 AM",
+      "read": "read Dec 7, 10:00 AM",
       "slug": "barclays-center",
       "url": "https://www.barclayscenter.com/"
     },
@@ -51689,7 +51870,7 @@
       "ahead": "65 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 7, 4:00 AM",
+      "read": "read Dec 7, 10:00 AM",
       "slug": "beacon-theatre",
       "url": "https://www.msg.com/beacon-theatre"
     },
@@ -51705,7 +51886,7 @@
       "ahead": "71 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 7, 4:00 AM",
+      "read": "read Dec 7, 10:00 AM",
       "slug": "bowery-ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/"
     },
@@ -51713,7 +51894,7 @@
       "ahead": "1 show ahead",
       "name": "Bronxlandia",
       "neighborhood": "Hunts Point",
-      "read": "read Dec 7, 4:03 AM",
+      "read": "read Dec 7, 10:02 AM",
       "slug": "bronxlandia",
       "url": "https://bronxlandia.nyc/"
     },
@@ -51721,7 +51902,7 @@
       "ahead": "49 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 7, 4:00 AM",
+      "read": "read Dec 7, 10:00 AM",
       "slug": "brooklyn-bowl",
       "url": "https://www.brooklynbowl.com/brooklyn"
     },
@@ -51729,7 +51910,7 @@
       "ahead": "56 shows ahead",
       "name": "Brooklyn Paramount",
       "neighborhood": "Downtown Brooklyn",
-      "read": "read Dec 7, 4:00 AM",
+      "read": "read Dec 7, 10:00 AM",
       "slug": "brooklyn-paramount",
       "url": "https://www.brooklynparamount.com/"
     },
@@ -51737,15 +51918,15 @@
       "ahead": "45 shows ahead",
       "name": "Brooklyn Steel",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 7, 4:00 AM",
+      "read": "read Dec 7, 10:00 AM",
       "slug": "brooklyn-steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
     {
-      "ahead": "28 shows ahead",
+      "ahead": "30 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 7, 4:00 AM",
+      "read": "read Dec 7, 10:00 AM",
       "slug": "cassette",
       "url": "https://dice.fm/venue/cassette-922xo"
     },
@@ -51753,7 +51934,7 @@
       "ahead": "3 shows ahead",
       "name": "Citi Field",
       "neighborhood": "Flushing",
-      "read": "read Dec 7, 4:03 AM",
+      "read": "read Dec 7, 10:02 AM",
       "slug": "citi-field",
       "url": "https://www.mlb.com/mets/ballpark"
     },
@@ -51769,7 +51950,7 @@
       "ahead": "15 shows ahead",
       "name": "Elsewhere",
       "neighborhood": "Bushwick",
-      "read": "read Dec 7, 4:01 AM",
+      "read": "read Dec 7, 10:00 AM",
       "slug": "elsewhere",
       "url": "https://www.elsewhere.club/"
     },
@@ -51777,7 +51958,7 @@
       "ahead": "8 shows ahead",
       "name": "Forest Hills Stadium",
       "neighborhood": "Forest Hills",
-      "read": "read Dec 7, 4:01 AM",
+      "read": "read Dec 7, 10:01 AM",
       "slug": "forest-hills-stadium",
       "url": "https://www.foresthillsstadium.com/"
     },
@@ -51785,7 +51966,7 @@
       "ahead": "16 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
-      "read": "read Dec 7, 4:01 AM",
+      "read": "read Dec 7, 10:01 AM",
       "slug": "gold-sounds",
       "url": "https://www.goldsounds.bar/"
     },
@@ -51793,7 +51974,7 @@
       "ahead": "79 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
-      "read": "read Dec 7, 4:01 AM",
+      "read": "read Dec 7, 10:01 AM",
       "slug": "gramercy-theatre",
       "url": "https://www.thegramercytheatre.com/"
     },
@@ -51801,7 +51982,7 @@
       "ahead": "2 shows ahead",
       "name": "Hammerstein Ballroom",
       "neighborhood": "Midtown",
-      "read": "read Dec 7, 4:01 AM",
+      "read": "read Dec 7, 10:01 AM",
       "slug": "hammerstein-ballroom",
       "url": "https://www.themanhattancenter.com/"
     },
@@ -51809,7 +51990,7 @@
       "ahead": "66 shows ahead",
       "name": "Irving Plaza",
       "neighborhood": "Union Square",
-      "read": "read Dec 7, 4:01 AM",
+      "read": "read Dec 7, 10:01 AM",
       "slug": "irving-plaza",
       "url": "https://www.irvingplaza.com/"
     },
@@ -51817,7 +51998,7 @@
       "ahead": "1 show ahead",
       "name": "Kings Theatre",
       "neighborhood": "Flatbush",
-      "read": "read Dec 7, 4:02 AM",
+      "read": "read Dec 7, 10:01 AM",
       "slug": "kings-theatre",
       "url": "https://www.kingstheatre.com/"
     },
@@ -51825,7 +52006,7 @@
       "ahead": "4 shows ahead",
       "name": "Knockdown Center",
       "neighborhood": "Maspeth",
-      "read": "read Dec 7, 4:02 AM",
+      "read": "read Dec 7, 10:01 AM",
       "slug": "knockdown-center",
       "url": "https://knockdown.center/"
     },
@@ -51833,7 +52014,7 @@
       "ahead": "66 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 7, 4:02 AM",
+      "read": "read Dec 7, 10:01 AM",
       "slug": "le-poisson-rouge",
       "url": "https://lpr.com/"
     },
@@ -51841,7 +52022,7 @@
       "ahead": "2 shows ahead",
       "name": "Lucky 13 Saloon",
       "neighborhood": "Gowanus",
-      "read": "read Dec 7, 4:03 AM",
+      "read": "read Dec 7, 10:02 AM",
       "slug": "lucky-13-saloon",
       "url": "https://www.lucky13saloon.com/"
     },
@@ -51849,7 +52030,7 @@
       "ahead": "33 shows ahead",
       "name": "Madison Square Garden",
       "neighborhood": "Midtown",
-      "read": "read Dec 7, 4:02 AM",
+      "read": "read Dec 7, 10:01 AM",
       "slug": "madison-square-garden",
       "url": "https://www.msg.com/madison-square-garden"
     },
@@ -51857,15 +52038,15 @@
       "ahead": "2 shows ahead",
       "name": "Market Hotel",
       "neighborhood": "Bushwick",
-      "read": "read Dec 7, 4:02 AM",
+      "read": "read Dec 7, 10:01 AM",
       "slug": "market-hotel",
       "url": "https://www.markethotel.org/"
     },
     {
-      "ahead": "87 shows ahead",
+      "ahead": "89 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 7, 4:02 AM",
+      "read": "read Dec 7, 10:01 AM",
       "slug": "mercury-lounge",
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
@@ -51881,7 +52062,7 @@
       "ahead": "10 shows ahead",
       "name": "Palladium Times Square",
       "neighborhood": "Times Square",
-      "read": "read Dec 7, 4:02 AM",
+      "read": "read Dec 7, 10:01 AM",
       "slug": "palladium-times-square",
       "url": "https://www.palladiumtimessquare.com/"
     },
@@ -51889,7 +52070,7 @@
       "ahead": "7 shows ahead",
       "name": "Pioneer Works",
       "neighborhood": "Red Hook",
-      "read": "read Dec 7, 4:03 AM",
+      "read": "read Dec 7, 10:02 AM",
       "slug": "pioneer-works",
       "url": "https://pioneerworks.org/"
     },
@@ -51897,7 +52078,7 @@
       "ahead": "33 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
-      "read": "read Dec 7, 4:02 AM",
+      "read": "read Dec 7, 10:01 AM",
       "slug": "racket",
       "url": "https://www.racketnyc.com/"
     },
@@ -51905,7 +52086,7 @@
       "ahead": "30 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
-      "read": "read Dec 7, 4:02 AM",
+      "read": "read Dec 7, 10:01 AM",
       "slug": "saint-vitus",
       "url": "https://www.saintvitusbar.com/"
     },
@@ -51913,7 +52094,7 @@
       "ahead": "53 shows ahead",
       "name": "Sony Hall",
       "neighborhood": "Times Square",
-      "read": "read Dec 7, 4:02 AM",
+      "read": "read Dec 7, 10:02 AM",
       "slug": "sony-hall",
       "url": "https://www.sonyhall.com/"
     },
@@ -51921,7 +52102,7 @@
       "ahead": "34 shows ahead",
       "name": "TV Eye",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 7, 4:03 AM",
+      "read": "read Dec 7, 10:02 AM",
       "slug": "tv-eye",
       "url": "https://tveyenyc.com/"
     },
@@ -51929,7 +52110,7 @@
       "ahead": "18 shows ahead",
       "name": "Terminal 5",
       "neighborhood": "Hell's Kitchen",
-      "read": "read Dec 7, 4:02 AM",
+      "read": "read Dec 7, 10:02 AM",
       "slug": "terminal-5",
       "url": "https://www.bowerypresents.com/terminal-5"
     },
@@ -51945,7 +52126,7 @@
       "ahead": "14 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
-      "read": "read Dec 7, 4:02 AM",
+      "read": "read Dec 7, 10:02 AM",
       "slug": "the-broadway",
       "url": "https://www.thebroadway.nyc/"
     },
@@ -51953,15 +52134,15 @@
       "ahead": "1 show ahead",
       "name": "The Brooklyn Monarch",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 7, 4:00 AM",
+      "read": "read Dec 7, 10:00 AM",
       "slug": "brooklyn-monarch",
       "url": "https://www.thebrooklynmonarch.com/"
     },
     {
-      "ahead": "2 shows ahead",
+      "ahead": "3 shows ahead",
       "name": "The Gutter",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 7, 4:03 AM",
+      "read": "read Dec 7, 10:02 AM",
       "slug": "the-gutter",
       "url": "https://gutterbarbowl.com/williamsburg"
     },
@@ -51977,7 +52158,7 @@
       "ahead": "2 shows ahead",
       "name": "The Meadows",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 7, 4:03 AM",
+      "read": "read Dec 7, 10:02 AM",
       "slug": "the-meadows",
       "url": "https://www.thebrooklynmonarch.com/venues"
     },
@@ -51985,7 +52166,7 @@
       "ahead": "14 shows ahead",
       "name": "Trans-Pecos",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 7, 4:03 AM",
+      "read": "read Dec 7, 10:02 AM",
       "slug": "trans-pecos",
       "url": "https://www.thetranspecos.com/"
     },
@@ -51993,7 +52174,7 @@
       "ahead": "2 shows ahead",
       "name": "Under the K Bridge Park",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 7, 4:03 AM",
+      "read": "read Dec 7, 10:02 AM",
       "slug": "under-the-k-bridge",
       "url": "https://underthekbridge.org/"
     },
@@ -52001,7 +52182,7 @@
       "ahead": "31 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 7, 4:03 AM",
+      "read": "read Dec 7, 10:02 AM",
       "slug": "union-pool",
       "url": "https://www.union-pool.com/"
     },
@@ -52009,7 +52190,7 @@
       "ahead": "36 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 7, 4:03 AM",
+      "read": "read Dec 7, 10:02 AM",
       "slug": "warsaw",
       "url": "https://www.warsawconcerts.com/"
     },
@@ -52017,7 +52198,7 @@
       "ahead": "44 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
-      "read": "read Dec 7, 4:03 AM",
+      "read": "read Dec 7, 10:02 AM",
       "slug": "webster-hall",
       "url": "https://www.websterhall.com/"
     }
