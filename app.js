@@ -1,12 +1,17 @@
 const RANGES = [7, 14, 30, 60];
+const SPANS = [1, 2, 3, ...RANGES];
 const DAYS = 30;
+const STRIP = 14;
 const SCOPE = "metal";
 const SCOPES = [
   ["metal", "METAL"],
   ["heavy", "+ HARDCORE & PUNK"],
   ["all", "EVERYTHING"],
 ];
+const FILE = "nyc-metal";
 const ZONE = "America/New_York";
+const BRAND = document.title.split(" · ").at(-1);
+const DAY = 86400000;
 
 const present = (child) => child !== null && child !== undefined && child !== false;
 
@@ -38,10 +43,34 @@ const shift = (iso, days) => {
   return date.toISOString().slice(0, 10);
 };
 
+const apart = (later, earlier) => Math.round((Date.parse(later) - Date.parse(earlier)) / DAY);
+
 const real = (iso) => /^\d{4}-\d{2}-\d{2}$/.test(iso) && !Number.isNaN(Date.parse(iso)) && shift(iso, 0) === iso;
 
-const short = (iso) =>
-  new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
+const worded = (iso, options) => new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", { ...options, timeZone: "UTC" });
+const weekday = (iso) => worded(iso, { weekday: "short" });
+const dayOfMonth = (iso) => worded(iso, { day: "numeric" });
+const day = (iso) => worded(iso, { weekday: "short", month: "short", day: "numeric" });
+const nightOf = (iso) => worded(iso, { weekday: "long", month: "long", day: "numeric" });
+const span = (first, last) => (first === last ? day(first) : `${day(first)} – ${day(last)}`);
+const tally = (count) => (count === 1 ? "1 show" : `${count} shows`);
+
+// Monday is 1 and Sunday 7; a weekend under way runs from today.
+const presets = (now) => {
+  const weekdayNumber = new Date(`${now}T00:00:00Z`).getUTCDay() || 7;
+  const friday = shift(now, Math.max(5 - weekdayNumber, 0));
+  return [
+    { label: "TONIGHT", date: now, days: 1 },
+    { label: "TOMORROW", date: shift(now, 1), days: 1 },
+    { label: "THIS WEEKEND", date: friday, days: 7 - Math.max(weekdayNumber, 5) + 1 },
+  ];
+};
+
+const strip = (date, now) => {
+  const weeks = Math.max(Math.floor(apart(date, now) / 7), 0);
+  const first = shift(now, weeks * 7);
+  return Array.from({ length: STRIP }, (_night, index) => shift(first, index));
+};
 
 // The address carries the whole view; anything unreadable in it falls back to the default.
 const read = (data, now) => {
@@ -49,14 +78,15 @@ const read = (data, now) => {
   const date = params.get("date");
   const days = Number(params.get("days"));
   const scope = params.get("scope");
-  const genre = params.get("genre");
+  const asked = (params.get("genre") || "").split(/\s+/);
+  const genres = data.genres.map(({ slug }) => slug).filter((slug) => asked.includes(slug));
 
   return {
     date: real(date) ? date : now,
-    days: RANGES.includes(days) ? days : DAYS,
+    days: SPANS.includes(days) ? days : DAYS,
     scope: Object.hasOwn(data.scopes, scope) ? scope : SCOPE,
     venue: params.get("venue") || null,
-    genre: data.genres.some(({ slug }) => slug === genre) ? genre : null,
+    genres: genres.sort(),
   };
 };
 
@@ -66,48 +96,115 @@ const address = (view, now) => {
   if (view.days !== DAYS) params.set("days", view.days);
   if (view.scope !== SCOPE) params.set("scope", view.scope);
   if (view.venue) params.set("venue", view.venue);
-  if (view.genre) params.set("genre", view.genre);
+  if (view.genres.length > 0) params.set("genre", view.genres.join(" "));
   const query = params.toString();
   return query ? `?${query}` : location.pathname;
 };
 
-const nights = (shows) => {
-  const grouped = [];
+const run = (show) => JSON.stringify([show.venue, show.title, show.acts.map((act) => act.name)]);
+
+// Night by night and, within a night, venue by venue. A bill that plays a venue on several
+// of the nights listed is a run: its first night says which nights it returns, the later
+// ones point back to the first.
+const agenda = (shows) => {
+  const runs = new Map();
+  for (const show of shows) runs.set(run(show), [...(runs.get(run(show)) || []), show]);
+
+  const nights = [];
   for (const show of shows) {
-    const night = grouped.at(-1);
-    if (night && night[0].date === show.date) night.push(show);
-    else grouped.push([show]);
+    const [opening, ...later] = runs.get(run(show));
+    const returns = later.filter(
+      (other, index) => other.date !== show.date && later.findIndex((night) => night.date === other.date) === index,
+    );
+    const row = opening === show ? { show, opening: null, returns } : { show, opening, returns: [] };
+
+    let night = nights.at(-1);
+    if (!night || night.date !== show.date) {
+      night = { date: show.date, name: show.night, houses: [] };
+      nights.push(night);
+    }
+
+    let house = night.houses.find(({ venue }) => venue === show.venue);
+    if (!house) {
+      house = { venue: show.venue, rows: [] };
+      night.houses.push(house);
+    }
+
+    house.rows.push(row);
   }
-  return grouped;
+  return nights;
 };
+
+let listed = { uids: new Set(), name: `${FILE}.ics` };
 
 const render = (data) => {
   const now = today();
+  const moment = Date.now();
   const view = read(data, now);
   const last = shift(view.date, view.days - 1);
   const venues = Object.fromEntries(data.venues.map((venue) => [venue.slug, venue]));
   const families = Object.fromEntries(data.genres.map(({ slug, family }) => [slug, family]));
-  const unfolded = document.getElementById("genres-fold")?.getAttribute("aria-expanded") === "true";
-
-  const inScope = data.shows.filter(
-    (show) =>
-      show.date >= view.date &&
-      show.date <= last &&
-      data.scopes[view.scope].includes(show.verdict) &&
-      (!view.venue || show.venue === view.venue),
+  const unfolded = Object.fromEntries(
+    ["genres", "venues"].map((name) => [
+      name,
+      document.getElementById(`${name}-fold`)?.getAttribute("aria-expanded") === "true",
+    ]),
   );
-  const shown = view.genre ? inScope.filter((show) => show.genres.includes(view.genre)) : inScope;
+
+  const carries = (show) => view.genres.length === 0 || view.genres.some((slug) => show.genres.includes(slug));
+  // A browser can hold a copy of the document older than this script, in which a show has
+  // no end: such a show stays listed.
+  const stillOn = data.shows.filter(
+    (show) =>
+      data.scopes[view.scope].includes(show.verdict) &&
+      (!view.venue || show.venue === view.venue) &&
+      !(Date.parse(show.ends) < moment),
+  );
+  const inView = stillOn.filter((show) => show.date >= view.date && show.date <= last);
+  const shown = inView.filter(carries);
+  const perNight = Map.groupBy(stillOn.filter(carries), (show) => show.date);
   const counts = data.genres
-    .map(({ slug }) => [slug, inScope.filter((show) => show.genres.includes(slug)).length])
+    .map(({ slug }) => [slug, inView.filter((show) => show.genres.includes(slug)).length])
     .filter(([_slug, count]) => count > 0);
 
-  const link = (changes, attrs, ...children) =>
-    h("a", { ...attrs, href: address({ ...view, ...changes }, now), "data-view": "" }, ...children);
-  const chip = (active, changes, ...children) =>
-    link(changes, { class: active ? "chip chip-active" : "chip" }, ...children);
-  const toggled = (field, value) => ({ [field]: view[field] === value ? null : value });
+  const applied = [
+    ...view.genres.map((slug) => ({
+      name: slug,
+      genre: slug,
+      drop: { genres: view.genres.filter((other) => other !== slug) },
+    })),
+    ...(view.venue ? [{ name: venues[view.venue]?.name || view.venue, genre: null, drop: { venue: null } }] : []),
+  ];
+  const words = span(view.date, last);
+
+  listed = {
+    uids: new Set(shown.map((show) => show.uid)),
+    name: [FILE, view.venue, ...view.genres, view.date, view.days === 1 ? "1-night" : `${view.days}-nights`].filter(present).join("-") + ".ics",
+  };
+
+  document.title = [words, ...applied.filter(({ genre }) => !genre).map(({ name }) => name), view.genres.join(", "), BRAND]
+    .filter((part) => part !== "")
+    .join(" · ");
+
+  const link = (key, changes, attrs, ...children) =>
+    h("a", { ...attrs, href: address({ ...view, ...changes }, now), "data-view": key }, ...children);
+  const chip = (key, active, changes, ...children) =>
+    link(key, changes, { class: active ? "chip chip-active" : "chip", "aria-current": active && "true" }, ...children);
+  const toggledGenres = (slug) =>
+    view.genres.includes(slug) ? view.genres.filter((other) => other !== slug) : [...view.genres, slug].sort();
   const genre = (slug) => h("span", { class: `genre genre-${families[slug]}` }, slug);
   const arrow = () => h("span", { "aria-hidden": "true" });
+  const step = view.days === 1 ? 1 : 7;
+  const back = shift(view.date, -step);
+
+  const fold = (name, label, count) =>
+    h(
+      "button",
+      { type: "button", id: `${name}-fold`, class: "chip fold", "aria-controls": name, "aria-expanded": String(unfolded[name]) },
+      label,
+      h("span", { class: "count" }, String(count)),
+      h("span", { class: "caret", "aria-hidden": "true" }),
+    );
 
   const act = (billed) =>
     h(
@@ -118,30 +215,69 @@ const render = (data) => {
       billed.time && h("span", { class: "set-time" }, billed.time),
     );
 
-  const article = (show) =>
+  const doors = (show) =>
     h(
-      "article",
-      { id: show.id, class: `show show-${show.verdict}` },
-      h("div", { class: "when" }, show.doors),
+      "div",
+      { class: "when" },
+      show.starts ? h("time", { datetime: show.starts }, show.doors) : h("span", {}, show.doors),
+      h("span", { class: `verdict verdict-${show.verdict}` }, show.label),
+    );
+
+  const tickets = (show) => show.tickets && h("a", { class: "tickets", href: show.tickets }, "TICKETS");
+
+  const billing = (show) => [
+    show.acts.length === 0 && h("h4", { class: "title" }, show.title),
+    h("ul", { class: "bill" }, show.acts.map(act)),
+  ];
+
+  const article = ({ show, opening, returns }) =>
+    opening
+      ? h(
+          "article",
+          { id: show.id, class: `show show-again show-${show.verdict}` },
+          doors(show),
+          h(
+            "div",
+            { class: "what" },
+            h("h4", { class: "title" }, show.title),
+            h(
+              "p",
+              { class: "particulars" },
+              h("span", {}, "as on ", h("a", { href: `#${opening.id}` }, opening.night)),
+              tickets(show),
+            ),
+          ),
+        )
+      : h(
+          "article",
+          { id: show.id, class: `show show-${show.verdict}` },
+          doors(show),
+          h(
+            "div",
+            { class: "what" },
+            billing(show),
+            h(
+              "p",
+              { class: "particulars" },
+              show.particulars.map((particular) => h("span", {}, particular)),
+              returns.length > 0 &&
+                h("span", {}, `and ${returns.length} more night${returns.length === 1 ? "" : "s"}, to ${returns.at(-1).night}`),
+              tickets(show),
+            ),
+          ),
+        );
+
+  const house = ({ venue, rows }) =>
+    h(
+      "section",
+      { class: "house" },
       h(
-        "div",
-        { class: "what" },
-        h(
-          "p",
-          { class: "where" },
-          h("span", { class: `verdict verdict-${show.verdict}` }, show.label),
-          h("a", { class: "venue", href: venues[show.venue].url }, venues[show.venue].name),
-          h("span", { class: "hood" }, venues[show.venue].neighborhood),
-        ),
-        show.acts.length === 0 && h("h3", { class: "title" }, show.title),
-        h("ul", { class: "bill" }, show.acts.map(act)),
-        h(
-          "p",
-          { class: "particulars" },
-          show.particulars.map((particular) => h("span", {}, particular)),
-          show.tickets && h("a", { class: "tickets", href: show.tickets }, "TICKETS"),
-        ),
+        "h3",
+        { class: "where" },
+        h("a", { class: "venue", href: venues[venue].url }, venues[venue].name),
+        h("span", { class: "hood" }, venues[venue].neighborhood),
       ),
+      rows.map(article),
     );
 
   fill(
@@ -149,36 +285,68 @@ const render = (data) => {
     h(
       "nav",
       { class: "scopes", "aria-label": "How wide a net" },
-      SCOPES.map(([scope, label]) => chip(view.scope === scope, { scope, genre: null }, label)),
+      SCOPES.map(([scope, label]) => chip(`scope:${scope}`, view.scope === scope, { scope, genres: [] }, label)),
     ),
     h(
       "nav",
-      { class: "ranges", "aria-label": "How many nights" },
-      link({ date: shift(view.date, -view.days) }, { class: "chip step", "aria-label": "Earlier nights" }, arrow()),
-      RANGES.map((days) => chip(view.days === days, { days }, String(days))),
-      h("span", { class: "unit" }, `NIGHTS FROM ${short(view.date)}`),
-      link({ date: shift(view.date, view.days) }, { class: "chip step step-on", "aria-label": "Later nights" }, arrow()),
-      view.date !== now && link({ date: now }, { class: "chip" }, "TODAY"),
-    ),
-    counts.length > 0 &&
+      { class: "ranges", "aria-label": "Which nights" },
       h(
         "div",
-        { class: "genre-bar" },
-        h(
-          "button",
-          { type: "button", id: "genres-fold", class: "chip fold", "aria-controls": "genres", "aria-expanded": String(unfolded) },
-          "GENRES",
-          h("span", { class: "count" }, String(counts.length)),
-          h("span", { class: "caret", "aria-hidden": "true" }),
+        { class: "presets" },
+        presets(now).map(({ label, date, days }) =>
+          chip(`preset:${label}`, view.date === date && view.days === days, { date, days }, label),
         ),
-        view.genre &&
-          link(
-            { genre: null },
-            { class: "chip chosen", "aria-label": `Stop narrowing to ${view.genre}` },
-            genre(view.genre),
-            h("span", { class: "drop", "aria-hidden": "true" }, "×"),
-          ),
       ),
+      RANGES.map((days) => chip(`days:${days}`, view.days === days, { days }, String(days))),
+      h("span", { class: "unit" }, "NIGHTS"),
+    ),
+    h(
+      "nav",
+      { class: "strip", "aria-label": "Jump to a night" },
+      view.date > now
+        ? link(
+            "earlier",
+            { date: back > now ? back : now },
+            { class: "chip step", "aria-label": step === 1 ? "Previous night" : "Earlier nights" },
+            arrow(),
+          )
+        : h("span", { class: "step step-off" }),
+      h(
+        "ol",
+        { class: "strip-nights" },
+        strip(view.date, now).map((date) => {
+          const count = (perNight.get(date) || []).length;
+          return h(
+            "li",
+            {},
+            link(
+              `night:${date}`,
+              { date, days: 1 },
+              {
+                class: "strip-night",
+                "aria-current": date >= view.date && date <= last && "date",
+                "aria-label": `${nightOf(date)}: ${tally(count)}`,
+              },
+              h("span", { class: "strip-day" }, weekday(date)),
+              h("span", { class: "strip-date" }, dayOfMonth(date)),
+              h("span", { class: count === 0 ? "count count-none" : "count" }, String(count)),
+            ),
+          );
+        }),
+      ),
+      link(
+        "later",
+        { date: shift(view.date, step) },
+        { class: "chip step step-on", "aria-label": step === 1 ? "Next night" : "Later nights" },
+        arrow(),
+      ),
+    ),
+    h(
+      "div",
+      { class: "folds" },
+      counts.length > 0 && fold("genres", "GENRES", counts.length),
+      fold("venues", "VENUES", data.venues.length),
+    ),
     counts.length > 0 &&
       h(
         "nav",
@@ -195,65 +363,147 @@ const render = (data) => {
                 "div",
                 { class: "family-genres" },
                 members.map(([slug, count]) =>
-                  chip(view.genre === slug, toggled("genre", slug), genre(slug), " ", h("span", { class: "count" }, String(count))),
+                  chip(
+                    `genre:${slug}`,
+                    view.genres.includes(slug),
+                    { genres: toggledGenres(slug) },
+                    genre(slug),
+                    " ",
+                    h("span", { class: "count" }, String(count)),
+                  ),
                 ),
               ),
             ),
           ),
+        h("a", { class: "done", href: "#calendar" }, `See ${tally(shown.length)}`),
       ),
   );
 
   fill(
-    document.getElementById("calendar"),
-    h(
-      "p",
-      { class: "tally" },
-      h("span", { class: "total" }, h("strong", {}, String(shown.length)), shown.length === 1 ? " show" : " shows"),
-      h("a", { class: "download", href: `feeds/${view.scope}.ics` }, "ADD TO CALENDAR (.ics)"),
+    document.getElementById("total"),
+    h("strong", {}, String(shown.length)),
+    shown.length === 1 ? " show " : " shows ",
+    h("span", { class: "window" }, words),
+  );
+
+  fill(
+    document.getElementById("applied"),
+    applied.map(({ name, genre: slug, drop }) =>
+      h(
+        "li",
+        {},
+        link(
+          `drop:${name}`,
+          drop,
+          { class: "chip chosen", "aria-label": `Stop narrowing to ${name}` },
+          slug ? genre(slug) : h("span", {}, name),
+          h("span", { class: "drop", "aria-hidden": "true" }, "×"),
+        ),
+      ),
     ),
+    applied.length > 1 && h("li", {}, link("clear", { genres: [], venue: null }, { class: "chip" }, "CLEAR ALL")),
+  );
+
+  const feed = `feeds/${view.scope}.ics`;
+  const folder = location.pathname.replace(/[^/]*$/, "");
+
+  fill(
+    document.getElementById("feeds"),
+    h("a", { class: "download", href: "feeds/all.ics", download: listed.name }, "ADD TO CALENDAR (.ics)"),
+    h("a", { class: "subscribe", href: `webcal://${location.host}${folder}${feed}` }, "SUBSCRIBE"),
+  );
+
+  fill(
+    document.getElementById("nights"),
     shown.length === 0 &&
       h(
         "p",
         { class: "empty" },
         "Nothing heavy on the books for these nights. ",
-        view.scope !== "all" && link({ scope: "all", genre: null }, {}, "See everything the venues have listed."),
+        applied.length > 0 && link("clear-empty", { genres: [], venue: null }, {}, "Drop what it is narrowed to."),
+        " ",
+        view.scope !== "all" && link("widen", { scope: "all", genres: [] }, {}, "See everything the venues have listed."),
       ),
-    nights(shown).map((night) =>
-      h("section", { class: "night" }, h("h2", { class: "night-date" }, night[0].night), night.map(article)),
+    agenda(shown).map((night) =>
+      h(
+        "section",
+        { id: `night-${night.date}`, class: "night" },
+        h("h2", { class: "night-date" }, h("time", { datetime: night.date }, night.name)),
+        night.houses.map(house),
+      ),
     ),
   );
 
   fill(
-    document.getElementById("venues"),
+    document.getElementById("venue-list"),
     data.venues.map((venue) =>
       h(
         "li",
         { id: `venue-${venue.slug}` },
-        link(toggled("venue", venue.slug), { "aria-current": view.venue === venue.slug && "true" }, venue.name),
+        link(
+          `venue:${venue.slug}`,
+          { venue: view.venue === venue.slug ? null : venue.slug },
+          { "aria-current": view.venue === venue.slug && "true" },
+          venue.name,
+        ),
         h("span", { class: "meta" }, `${venue.ahead} · ${venue.read}`),
       ),
     ),
   );
 };
 
+const shut = (name) => document.getElementById(`${name}-fold`)?.setAttribute("aria-expanded", "false");
+
+// The widest feed holds every show the page can list, so the shows on screen are picked
+// out of it by UID rather than written a second time here.
+const pick = (ics, uids) => {
+  const [head, ...rest] = ics.split("BEGIN:VEVENT\r\n");
+  const events = rest
+    .map((block) => block.split("END:VEVENT\r\n")[0])
+    .filter((event) => uids.has((/^UID:(.+)$/m.exec(event) || [])[1]));
+  const body = events.map((event) => `BEGIN:VEVENT\r\n${event}END:VEVENT\r\n`).join("");
+  return `${head.replace("END:VCALENDAR\r\n", "")}${body}END:VCALENDAR\r\n`;
+};
+
+const download = (link) =>
+  fetch(link.href)
+    .then((response) => (response.ok ? response.text() : Promise.reject(response.status)))
+    .then((ics) => {
+      const file = URL.createObjectURL(new Blob([pick(ics, listed.uids)], { type: "text/calendar" }));
+      h("a", { href: file, download: listed.name }).click();
+      URL.revokeObjectURL(file);
+    })
+    .catch(() => location.assign(link.href));
+
 const start = (data) => {
   document.addEventListener("click", (event) => {
-    const fold = event.target.closest("#genres-fold");
+    const plain = event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey;
+
+    const fold = event.target.closest(".fold");
     if (fold) fold.setAttribute("aria-expanded", String(fold.getAttribute("aria-expanded") !== "true"));
 
+    if (event.target.closest(".done")) shut("genres");
+
+    const feed = event.target.closest("a.download");
+    if (feed && plain) {
+      event.preventDefault();
+      download(feed);
+    }
+
     const link = event.target.closest("a[data-view]");
-    if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey) return;
+    if (!link || !plain) return;
     event.preventDefault();
-    if (link.closest("#genres")) document.getElementById("genres-fold").setAttribute("aria-expanded", "false");
+    if (link.closest("#venue-list")) shut("venues");
     history.pushState(null, "", link.href);
     render(data);
+    document.querySelector(`a[data-view="${CSS.escape(link.dataset.view)}"]`)?.focus({ preventScroll: true });
   });
   window.addEventListener("popstate", () => render(data));
   render(data);
 };
 
 const fail = () =>
-  fill(document.getElementById("calendar"), h("p", { class: "empty" }, "The calendar could not be read. Try again in a minute."));
+  fill(document.getElementById("nights"), h("p", { class: "empty" }, "The calendar could not be read. Try again in a minute."));
 
 fetch("shows.json")
   .then((response) => (response.ok ? response.json() : Promise.reject(response.status)))

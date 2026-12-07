@@ -25,6 +25,7 @@
   </head>
   <body>
     <div class="page">
+      <a class="skip" href="#calendar">Skip to the shows</a>
       <header class="masthead">
         <h1 class="wordmark"><a href="./">NYC METAL</a></h1>
         <p class="strap">
@@ -32,16 +33,21 @@
         </p>
       </header>
       <section class="controls" id="controls"></section>
-      <main class="calendar" id="calendar">
-        <p class="empty">Reading the venues' calendars.</p>
-        <noscript><p class="empty">This page needs JavaScript to list the shows.</p></noscript>
+      <section id="venues" class="panel venues-panel">
+        <h2>VENUES</h2>
+        <nav aria-label="Venue"><ul class="venues" id="venue-list"></ul></nav>
+      </section>
+      <main class="calendar" id="calendar" tabindex="-1">
+        <div class="tally">
+          <p class="total" id="total" role="status"></p>
+          <ul class="applied" id="applied" aria-label="Narrowed to"></ul>
+          <p class="feeds" id="feeds"></p>
+        </div>
+        <div id="nights">
+          <p class="empty">Reading the venues' calendars.</p>
+          <noscript><p class="empty">This page needs JavaScript to list the shows.</p></noscript>
+        </div>
       </main>
-      <aside class="ledger">
-        <section class="panel">
-          <h2>VENUES</h2>
-          <ul class="venues" id="venues"></ul>
-        </section>
-      </aside>
       <footer class="footer">
         <span>Calendars come from each venue's ticketing pages.</span>
         <span>Genres come from Encyclopaedia Metallum, MusicBrainz, the iTunes Store and Last.fm.</span>
