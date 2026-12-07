@@ -403,1023 +403,6 @@
   },
   "shows": [
     {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": true,
-          "name": "Jam Young",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "El Gant",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "dance",
-            "electronic"
-          ],
-          "headliner": false,
-          "name": "Jackson Whalan",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "DJ Toshi",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-06",
-      "doors": "5:00 PM",
-      "ends": "2026-12-06T21:00:00-05:00",
-      "genres": [
-        "dance",
-        "electronic",
-        "hip-hop"
-      ],
-      "id": "show-mercury-lounge-k7vGF_f54CbNB",
-      "label": "OTHER",
-      "night": "Sunday, December 6",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-06T17:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/jam-young-el-gant-maticulous-new-york-new-york-12-06-2026/event/00006542D53988FA",
-      "title": "Jam Young, El Gant & Maticulous ",
-      "uid": "1187@nycmetal",
-      "venue": "mercury-lounge",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Windsor Market",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "All Hat Electric",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Revolving Ghost",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-06",
-      "doors": "5:00 PM",
-      "ends": "2026-12-06T21:00:00-05:00",
-      "genres": [],
-      "id": "show-gold-sounds-6afa060843605700019c329b",
-      "label": "UNKNOWN",
-      "night": "Sunday, December 6",
-      "particulars": [
-        "$15",
-        "21+",
-        "presented by Gold Sounds"
-      ],
-      "starts": "2026-12-06T17:00:00-05:00",
-      "tickets": "https://dice.fm/event/693x9q-windsor-market-all-hat-electric-revolving-ghost-6th-dec-gold-sounds-new-york-tickets",
-      "title": "Windsor Market // All Hat Electric // Revolving Ghost",
-      "uid": "2@nycmetal",
-      "venue": "gold-sounds",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "grindcore",
-            "metal",
-            "death-metal"
-          ],
-          "headliner": false,
-          "name": "Pig Destroyer",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "death-metal"
-          ],
-          "headliner": false,
-          "name": "Undeath",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "metal",
-            "noise-rock",
-            "sludge-metal"
-          ],
-          "headliner": false,
-          "name": "Couch Slut",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-06",
-      "doors": "6:00 PM",
-      "ends": "2026-12-06T22:00:00-05:00",
-      "genres": [
-        "death-metal",
-        "grindcore",
-        "metal",
-        "sludge-metal",
-        "noise-rock"
-      ],
-      "id": "show-saint-vitus-6a721c098134e60001b008f7",
-      "label": "METAL",
-      "night": "Sunday, December 6",
-      "particulars": [
-        "$55.17",
-        "18+",
-        "SOLD OUT",
-        "presented by Saint Vitus"
-      ],
-      "starts": "2026-12-06T18:00:00-05:00",
-      "tickets": "https://dice.fm/event/3oryyl-pig-destroyer-prowler-in-the-yard-undeath-couch-slut-6th-dec-saint-vitus-new-york-city-tickets",
-      "title": "Pig Destroyer 'Prowler In The Yard', Undeath, Couch Slut",
-      "uid": "70@nycmetal",
-      "venue": "saint-vitus",
-      "verdict": "metal"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative"
-          ],
-          "headliner": true,
-          "name": "Dexter and the Moonrocks",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "indie-rock"
-          ],
-          "headliner": false,
-          "name": "Cigarettes @ Sunset",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "High June",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-06",
-      "doors": "6:30 PM",
-      "ends": "2026-12-06T22:30:00-05:00",
-      "genres": [
-        "alternative",
-        "indie-rock"
-      ],
-      "id": "show-webster-hall-1488537",
-      "label": "OTHER",
-      "night": "Sunday, December 6",
-      "particulars": [
-        "16+"
-      ],
-      "starts": "2026-12-06T18:30:00-05:00",
-      "tickets": "https://www.axs.com/events/1488537/dexter-and-the-moonrocks-tickets",
-      "title": "Dexter and the Moonrocks",
-      "uid": "5777@nycmetal",
-      "venue": "webster-hall",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "grindcore",
-            "sludge-metal"
-          ],
-          "headliner": true,
-          "name": "Friendship",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "indie-rock"
-          ],
-          "headliner": true,
-          "name": "Charlotte Cornfield",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-06",
-      "doors": "6:30 PM",
-      "ends": "2026-12-06T22:30:00-05:00",
-      "genres": [
-        "grindcore",
-        "sludge-metal",
-        "indie-rock"
-      ],
-      "id": "show-le-poisson-rouge-71690",
-      "label": "METAL?",
-      "night": "Sunday, December 6",
-      "particulars": [
-        "$25",
-        "All ages"
-      ],
-      "starts": "2026-12-06T18:30:00-05:00",
-      "tickets": "https://lpr.com/lpr_events/fcc26nyc/",
-      "title": "Friendship & Charlotte Cornfield",
-      "uid": "8033@nycmetal",
-      "venue": "le-poisson-rouge",
-      "verdict": "possible"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "electronic"
-          ],
-          "headliner": false,
-          "name": "Qi Ming",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Dionne van den Berg",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Glacial Humming",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "electronic"
-          ],
-          "headliner": false,
-          "name": "Olivia Mancuso",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-06",
-      "doors": "6:30 PM",
-      "ends": "2026-12-06T22:30:00-05:00",
-      "genres": [
-        "electronic"
-      ],
-      "id": "show-cassette-6ac4071f24c2d20001f6c5b4",
-      "label": "OTHER",
-      "night": "Sunday, December 6",
-      "particulars": [
-        "$18.04",
-        "21+",
-        "OFF SALE",
-        "presented by Cassette"
-      ],
-      "starts": "2026-12-06T18:30:00-05:00",
-      "tickets": "https://dice.fm/event/532v7y-qi-ming-dionne-van-den-berg-glacial-humming-olivia-mancuso-6th-dec-cassette-new-york-city-tickets",
-      "title": "QI MING, DIONNE VAN DEN BERG, GLACIAL HUMMING, OLIVIA MANCUSO",
-      "uid": "132@nycmetal",
-      "venue": "cassette",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": true,
-          "name": "2DEAD BOYZ",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "The Underachievers",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "Lord Sko",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-06",
-      "doors": "7:00 PM",
-      "ends": "2026-12-06T23:00:00-05:00",
-      "genres": [
-        "hip-hop"
-      ],
-      "id": "show-gramercy-theatre-k7vGF_3TmtlYe",
-      "label": "OTHER",
-      "night": "Sunday, December 6",
-      "particulars": [
-        "16+",
-        "OFF SALE"
-      ],
-      "starts": "2026-12-06T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/2dead-boyz-x-the-underachievers-new-york-new-york-12-06-2026/event/0000652FEEA6BC02",
-      "title": "2Dead Boyz x The Underachievers",
-      "uid": "1001@nycmetal",
-      "venue": "gramercy-theatre",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "BET!",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Milkmans Molotov",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Julia Knifefist",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "GASSED",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-06",
-      "doors": "7:00 PM",
-      "ends": "2026-12-06T23:00:00-05:00",
-      "genres": [],
-      "id": "show-the-broadway-6b075b8e15471c52184aefb2",
-      "label": "UNKNOWN",
-      "night": "Sunday, December 6",
-      "particulars": [],
-      "starts": "2026-12-06T19:00:00-05:00",
-      "tickets": "https://www.thebroadway.nyc/showcalendar/bet-w-milkmans-molotov-julia-knifefist-gassed",
-      "title": "BET! w/ Milkmans Molotov, Julia Knifefist + GASSED",
-      "uid": "227@nycmetal",
-      "venue": "the-broadway",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rock",
-            "stoner-rock",
-            "soul",
-            "psychedelic-rock",
-            "art-rock",
-            "garage-rock"
-          ],
-          "headliner": false,
-          "name": "EVOLFO",
-          "note": "Matched to a band from the New York area",
-          "time": "9:00 PM"
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Secret Family",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Abby Jeanne and the Shadowband",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": "8:00 PM"
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "drone",
-            "ambient"
-          ],
-          "headliner": false,
-          "name": "Low Noon",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "DJs Thomas G Weed & ZZOLA",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "✭followed by cosmic jam with special guests✭",
-          "note": "Not classified yet",
-          "time": "10:00 PM"
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Low Noon Ambient Set",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "\\-",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "\\-",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-06",
-      "doors": "7:00 PM",
-      "ends": "2026-12-06T23:00:00-05:00",
-      "genres": [
-        "stoner-rock",
-        "ambient",
-        "art-rock",
-        "drone",
-        "garage-rock",
-        "psychedelic-rock",
-        "rock",
-        "soul"
-      ],
-      "id": "show-alphaville-6ad6367b8c489300010ea6ba",
-      "label": "HEAVY",
-      "night": "Sunday, December 6",
-      "particulars": [
-        "$13.06",
-        "21+",
-        "presented by ALPHAVILLE"
-      ],
-      "starts": "2026-12-06T19:00:00-05:00",
-      "tickets": "https://dice.fm/event/mxw39l-evolfo-secret-family-abby-jeanne-the-shadowband-low-noon-djs-thomas-g-weed-zzola-6th-dec-alphaville-new-york-tickets",
-      "title": "Evolfo, Secret Family, Abby Jeanne & the Shadowband, Low Noon, DJs Thomas G Weed & ZZOLA",
-      "uid": "100@nycmetal",
-      "venue": "alphaville",
-      "verdict": "heavy"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "Jeryko",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Laivy",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Post Show DJ set: Roy Baron",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-06",
-      "doors": "7:00 PM",
-      "ends": "2026-12-06T23:00:00-05:00",
-      "genres": [],
-      "id": "show-racket-1680067",
-      "label": "UNKNOWN",
-      "night": "Sunday, December 6",
-      "particulars": [
-        "16+"
-      ],
-      "starts": "2026-12-06T19:00:00-05:00",
-      "tickets": "https://www.axs.com/events/1680067/jeryko-tickets",
-      "title": "Jeryko",
-      "uid": "5822@nycmetal",
-      "venue": "racket",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": true,
-          "name": "Mr Cutts",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-06",
-      "doors": "7:00 PM",
-      "ends": "2026-12-06T23:00:00-05:00",
-      "genres": [
-        "hip-hop"
-      ],
-      "id": "show-warsaw-k7vGF_356bqSu",
-      "label": "OTHER",
-      "night": "Sunday, December 6",
-      "particulars": [
-        "All ages",
-        "OFF SALE"
-      ],
-      "starts": "2026-12-06T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/mr-cutts-brooklyn-new-york-12-06-2026/event/00006522C761DCCD",
-      "title": "Mr Cutts",
-      "uid": "1342@nycmetal",
-      "venue": "warsaw",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Real Young",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Lazy Horse",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-06",
-      "doors": "7:00 PM",
-      "ends": "2026-12-06T23:00:00-05:00",
-      "genres": [
-        "rock"
-      ],
-      "id": "show-union-pool-6ab18f57692a6a0001f70f22",
-      "label": "OTHER",
-      "night": "Sunday, December 6",
-      "particulars": [
-        "$26.86",
-        "OFF SALE",
-        "presented by Union Pool"
-      ],
-      "starts": "2026-12-06T19:00:00-05:00",
-      "tickets": "https://dice.fm/event/2wa55p-real-young-lazy-horse-6th-dec-union-pool-new-york-tickets",
-      "title": "Real Young + Lazy Horse",
-      "uid": "244@nycmetal",
-      "venue": "union-pool",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "metalcore",
-            "post-hardcore"
-          ],
-          "headliner": false,
-          "name": "Zoume",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "L-Punk",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "alternative"
-          ],
-          "headliner": false,
-          "name": "Caitlin Starr",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Cyderian Son",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "Subi Against the World",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-06",
-      "doors": "7:00 PM",
-      "ends": "2026-12-06T23:00:00-05:00",
-      "genres": [
-        "metalcore",
-        "post-hardcore",
-        "punk",
-        "alternative",
-        "hip-hop",
-        "rock"
-      ],
-      "id": "show-trans-pecos-196032",
-      "label": "METAL?",
-      "night": "Sunday, December 6",
-      "particulars": [
-        "All ages"
-      ],
-      "starts": "2026-12-06T19:00:00-05:00",
-      "tickets": "https://tickets.venuepilot.com/e/zoume-l-punk-caitlin-starr-cyderian-son-subi-against-the-world-2026-12-06-trans-pecos-ridgewood-queen-502f37",
-      "title": "Zoume / L-Punk / Caitlin Starr / Cyderian Son / Subi Against the World",
-      "uid": "7971@nycmetal",
-      "venue": "trans-pecos",
-      "verdict": "possible"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "rock"
-          ],
-          "headliner": true,
-          "name": "95 Bulls",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "sludge-metal",
-            "mathcore"
-          ],
-          "headliner": false,
-          "name": "Pal",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "thrash-metal",
-            "noise-rock",
-            "experimental"
-          ],
-          "headliner": false,
-          "name": "Brainiac",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-06",
-      "doors": "7:30 PM",
-      "ends": "2026-12-06T23:30:00-05:00",
-      "genres": [
-        "mathcore",
-        "sludge-metal",
-        "thrash-metal",
-        "noise-rock",
-        "experimental",
-        "rock"
-      ],
-      "id": "show-tv-eye-43490288",
-      "label": "METAL",
-      "night": "Sunday, December 6",
-      "particulars": [],
-      "starts": "2026-12-06T19:30:00-05:00",
-      "tickets": "https://www.songkick.com/concerts/43490288-95-bulls-at-tv-eye",
-      "title": "95 Bulls",
-      "uid": "7985@nycmetal",
-      "venue": "tv-eye",
-      "verdict": "metal"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rock",
-            "indie-rock",
-            "indie-pop",
-            "dream-pop"
-          ],
-          "headliner": true,
-          "name": "Yo La Tengo",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-06",
-      "doors": "7:30 PM",
-      "ends": "2026-12-06T23:30:00-05:00",
-      "genres": [
-        "dream-pop",
-        "indie-pop",
-        "indie-rock",
-        "rock"
-      ],
-      "id": "show-bowery-ballroom-k7vGF_2kYLA4e",
-      "label": "OTHER",
-      "night": "Sunday, December 6",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-06T19:30:00-05:00",
-      "tickets": "https://www.ticketmaster.com/the-8-nights-of-hanukkah-with-new-york-new-york-12-06-2026/event/000064F1B07C5542",
-      "title": "The 8 Nights of Hanukkah with Yo La Tengo",
-      "uid": "818@nycmetal",
-      "venue": "bowery-ballroom",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "blues"
-          ],
-          "headliner": true,
-          "name": "Sue Foley",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "blues"
-          ],
-          "headliner": false,
-          "name": "GA-20",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-06",
-      "doors": "8:00 PM",
-      "ends": "2026-12-07T00:00:00-05:00",
-      "genres": [
-        "blues"
-      ],
-      "id": "show-brooklyn-bowl-k7vGF_3CwCdru",
-      "label": "OTHER",
-      "night": "Sunday, December 6",
-      "particulars": [],
-      "starts": "2026-12-06T20:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/sue-foley-ga20-brooklyn-new-york-12-06-2026/event/00006523B238378D",
-      "title": "Sue Foley & GA-20",
-      "uid": "892@nycmetal",
-      "venue": "brooklyn-bowl",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "shoegaze",
-            "folk",
-            "indie-rock",
-            "singer-songwriter",
-            "rock"
-          ],
-          "headliner": true,
-          "name": "Sun Kil Moon",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-06",
-      "doors": "8:00 PM",
-      "ends": "2026-12-07T00:00:00-05:00",
-      "genres": [
-        "folk",
-        "indie-rock",
-        "rock",
-        "shoegaze",
-        "singer-songwriter"
-      ],
-      "id": "show-sony-hall-k7vGF_f9uObPb",
-      "label": "OTHER",
-      "night": "Sunday, December 6",
-      "particulars": [
-        "All ages",
-        "OFF SALE"
-      ],
-      "starts": "2026-12-06T20:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/sun-kil-moon-new-york-new-york-12-06-2026/event/00006545CD818958",
-      "title": "Sun Kil Moon",
-      "uid": "1287@nycmetal",
-      "venue": "sony-hall",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "The Well: Besche",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Lucas Lusher",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Johnny Zarfati",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "hardcore"
-          ],
-          "headliner": false,
-          "name": "Slowpoke",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-06",
-      "doors": "8:00 PM",
-      "ends": "2026-12-07T00:00:00-05:00",
-      "genres": [
-        "hardcore",
-        "rock"
-      ],
-      "id": "show-mercury-lounge-k7vGF_4lDuuPw",
-      "label": "HEAVY",
-      "night": "Sunday, December 6",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-06T20:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/the-well-besche-lucas-lusher-johnny-new-york-new-york-12-06-2026/event/0000655AFB34D972",
-      "title": "The Well: Besche, Lucas Lusher, Johnny Zarfati, Slowpoke",
-      "uid": "1188@nycmetal",
-      "venue": "mercury-lounge",
-      "verdict": "heavy"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "KARAOKE NIGHT",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-06",
-      "doors": "10:00 PM",
-      "ends": "2026-12-07T02:00:00-05:00",
-      "genres": [],
-      "id": "show-cassette-6aeb85e33ed1900001a81653",
-      "label": "UNKNOWN",
-      "night": "Sunday, December 6",
-      "particulars": [
-        "Free",
-        "21+",
-        "presented by Cassette"
-      ],
-      "starts": "2026-12-06T22:00:00-05:00",
-      "tickets": "https://dice.fm/event/x9vmwk-karaoke-night-6th-dec-cassette-new-york-city-tickets",
-      "title": "KARAOKE NIGHT",
-      "uid": "133@nycmetal",
-      "venue": "cassette",
-      "verdict": "unknown"
-    },
-    {
       "acts": [],
       "date": "2026-12-07",
       "doors": "5:00 PM",
@@ -46207,7 +45190,7 @@
   ],
   "venues": [
     {
-      "ahead": "31 shows ahead",
+      "ahead": "30 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
       "read": "read Dec 6, 10:00 PM",
@@ -46231,7 +45214,7 @@
       "url": "https://www.msg.com/beacon-theatre"
     },
     {
-      "ahead": "72 shows ahead",
+      "ahead": "71 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
       "read": "read Dec 6, 10:00 PM",
@@ -46247,7 +45230,7 @@
       "url": "https://bronxlandia.nyc/"
     },
     {
-      "ahead": "50 shows ahead",
+      "ahead": "49 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
       "read": "read Dec 6, 10:00 PM",
@@ -46271,7 +45254,7 @@
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
     {
-      "ahead": "30 shows ahead",
+      "ahead": "28 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
       "read": "read Dec 6, 10:00 PM",
@@ -46303,7 +45286,7 @@
       "url": "https://www.foresthillsstadium.com/"
     },
     {
-      "ahead": "17 shows ahead",
+      "ahead": "16 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
       "read": "read Dec 6, 10:01 PM",
@@ -46311,7 +45294,7 @@
       "url": "https://www.goldsounds.bar/"
     },
     {
-      "ahead": "80 shows ahead",
+      "ahead": "79 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
       "read": "read Dec 6, 10:01 PM",
@@ -46351,7 +45334,7 @@
       "url": "https://knockdown.center/"
     },
     {
-      "ahead": "67 shows ahead",
+      "ahead": "66 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
       "read": "read Dec 6, 10:01 PM",
@@ -46383,7 +45366,7 @@
       "url": "https://www.markethotel.org/"
     },
     {
-      "ahead": "89 shows ahead",
+      "ahead": "87 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
       "read": "read Dec 6, 10:01 PM",
@@ -46407,7 +45390,7 @@
       "url": "https://pioneerworks.org/"
     },
     {
-      "ahead": "34 shows ahead",
+      "ahead": "33 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
       "read": "read Dec 6, 10:02 PM",
@@ -46415,7 +45398,7 @@
       "url": "https://www.racketnyc.com/"
     },
     {
-      "ahead": "30 shows ahead",
+      "ahead": "29 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
       "read": "read Dec 6, 10:02 PM",
@@ -46423,7 +45406,7 @@
       "url": "https://www.saintvitusbar.com/"
     },
     {
-      "ahead": "54 shows ahead",
+      "ahead": "53 shows ahead",
       "name": "Sony Hall",
       "neighborhood": "Times Square",
       "read": "read Dec 6, 10:02 PM",
@@ -46431,7 +45414,7 @@
       "url": "https://www.sonyhall.com/"
     },
     {
-      "ahead": "35 shows ahead",
+      "ahead": "34 shows ahead",
       "name": "TV Eye",
       "neighborhood": "Ridgewood",
       "read": "read Dec 6, 10:02 PM",
@@ -46447,7 +45430,7 @@
       "url": "https://www.bowerypresents.com/terminal-5"
     },
     {
-      "ahead": "15 shows ahead",
+      "ahead": "14 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
       "read": "read Dec 6, 10:02 PM",
@@ -46479,7 +45462,7 @@
       "url": "https://www.thebrooklynmonarch.com/venues"
     },
     {
-      "ahead": "15 shows ahead",
+      "ahead": "14 shows ahead",
       "name": "Trans-Pecos",
       "neighborhood": "Ridgewood",
       "read": "read Dec 6, 10:02 PM",
@@ -46495,7 +45478,7 @@
       "url": "https://underthekbridge.org/"
     },
     {
-      "ahead": "31 shows ahead",
+      "ahead": "30 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
       "read": "read Dec 6, 10:02 PM",
@@ -46503,7 +45486,7 @@
       "url": "https://www.union-pool.com/"
     },
     {
-      "ahead": "37 shows ahead",
+      "ahead": "36 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
       "read": "read Dec 6, 10:02 PM",
@@ -46511,7 +45494,7 @@
       "url": "https://www.warsawconcerts.com/"
     },
     {
-      "ahead": "45 shows ahead",
+      "ahead": "44 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
       "read": "read Dec 6, 10:02 PM",
