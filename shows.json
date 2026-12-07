@@ -1,4 +1,18 @@
 {
+  "families": [
+    {
+      "family": "metal",
+      "name": "Metal"
+    },
+    {
+      "family": "heavy",
+      "name": "Hardcore & punk"
+    },
+    {
+      "family": "other",
+      "name": "Everything else"
+    }
+  ],
   "genres": [
     {
       "family": "metal",

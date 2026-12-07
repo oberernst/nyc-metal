@@ -183,9 +183,23 @@ const render = (data) => {
       h(
         "nav",
         { id: "genres", class: "genres", "aria-label": "Genre" },
-        counts.map(([slug, count]) =>
-          chip(view.genre === slug, toggled("genre", slug), genre(slug), " ", h("span", { class: "count" }, String(count))),
-        ),
+        data.families
+          .map(({ family, name }) => [name, counts.filter(([slug]) => families[slug] === family)])
+          .filter(([_name, members]) => members.length > 0)
+          .map(([name, members]) =>
+            h(
+              "div",
+              { class: "family" },
+              h("span", { class: "family-name" }, name),
+              h(
+                "div",
+                { class: "family-genres" },
+                members.map(([slug, count]) =>
+                  chip(view.genre === slug, toggled("genre", slug), genre(slug), " ", h("span", { class: "count" }, String(count))),
+                ),
+              ),
+            ),
+          ),
       ),
   );
 
