@@ -15717,6 +15717,36 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Karaoke Mondays",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-28",
+      "doors": "8:30 PM",
+      "ends": "2026-12-29T00:30:00-05:00",
+      "genres": [],
+      "id": "show-alphaville-6b0deab97bf22d000154d925",
+      "label": "UNKNOWN",
+      "night": "Monday, December 28",
+      "particulars": [
+        "Free",
+        "21+",
+        "presented by ALPHAVILLE"
+      ],
+      "starts": "2026-12-28T20:30:00-05:00",
+      "tickets": "https://dice.fm/event/x9evb3-karaoke-mondays-28th-dec-alphaville-new-york-tickets",
+      "title": "Karaoke Mondays",
+      "uid": "16928@nycmetal",
+      "venue": "alphaville",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
           "filing": "weak",
           "genres": [
             "blues"
@@ -21706,7 +21736,7 @@
           "filing": "unfiled",
           "genres": [],
           "headliner": false,
-          "name": "4 Year Anniversary - BIAS",
+          "name": "4 Year Anniversary BIAS: CAM GIRL",
           "note": "Not classified yet",
           "time": null
         },
@@ -21714,7 +21744,62 @@
           "filing": "unfiled",
           "genres": [],
           "headliner": false,
-          "name": "oomfcon",
+          "name": "KA WAI",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "dance",
+            "electronic"
+          ],
+          "headliner": false,
+          "name": "NARI",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "OOMFCON",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
+          "headliner": false,
+          "name": "DJ CAMGIRL",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Gagbert",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
+          "headliner": false,
+          "name": "Malcolm XL",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Robyn DaBank",
           "note": "Not classified yet",
           "time": null
         }
@@ -21722,9 +21807,13 @@
       "date": "2027-01-15",
       "doors": "10:30 PM",
       "ends": "2027-01-16T02:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "dance",
+        "electronic",
+        "pop"
+      ],
       "id": "show-elsewhere-6af2354fdbec6c00010ca652",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Friday, January 15",
       "particulars": [
         "$40.20",
@@ -21732,11 +21821,11 @@
         "presented by Elsewhere"
       ],
       "starts": "2027-01-15T22:30:00-05:00",
-      "tickets": "https://dice.fm/event/yy2rax-4-year-anniversary-bias-oomfcon-15th-jan-elsewhere-brooklyn-new-york-tickets",
-      "title": "4 Year Anniversary - BIAS, oomfcon",
+      "tickets": "https://dice.fm/event/yy2rax-4-year-anniversary-bias-cam-girl-ka-wai-nari-oomfcon-15th-jan-elsewhere-brooklyn-new-york-tickets",
+      "title": "4 Year Anniversary BIAS: CAM GIRL, KA WAI, NARI, OOMFCON",
       "uid": "171@nycmetal",
       "venue": "elsewhere",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -23168,6 +23257,16 @@
           "name": "Stella Lefty",
           "note": "Filed under this genre by the ticket seller",
           "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "pop"
+          ],
+          "headliner": false,
+          "name": "Macy Todd",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
         }
       ],
       "date": "2027-01-19",
@@ -23319,6 +23418,16 @@
           ],
           "headliner": true,
           "name": "Stella Lefty",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "pop"
+          ],
+          "headliner": false,
+          "name": "Macy Todd",
           "note": "Filed under this genre by the ticket seller",
           "time": null
         }
@@ -25308,9 +25417,7 @@
       "id": "show-mercury-lounge-k7vGF_b3xIy_i",
       "label": "OTHER",
       "night": "Tuesday, January 26",
-      "particulars": [
-        "OFF SALE"
-      ],
+      "particulars": [],
       "starts": "2027-01-26T18:00:00-05:00",
       "tickets": "https://www.ticketmaster.com/prestyn-smith-ps-i-love-you-new-york-new-york-01-26-2027/event/00006584A2A3966C",
       "title": "Prestyn Smith - p.s. i love you tour 2027",
@@ -26796,6 +26903,60 @@
       "uid": "265@nycmetal",
       "venue": "union-pool",
       "verdict": "heavy"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "alternative",
+            "rock"
+          ],
+          "headliner": true,
+          "name": "Loose Buttons",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Break Right",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "alternative",
+            "indie-rock"
+          ],
+          "headliner": false,
+          "name": "Bowling Shoes",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-01-30",
+      "doors": "7:00 PM",
+      "ends": "2027-01-30T23:00:00-05:00",
+      "genres": [
+        "alternative",
+        "indie-rock",
+        "rock"
+      ],
+      "id": "show-trans-pecos-208206",
+      "label": "OTHER",
+      "night": "Saturday, January 30",
+      "particulars": [
+        "presented by BMB Live x Trans-Pecos"
+      ],
+      "starts": "2027-01-30T19:00:00-05:00",
+      "tickets": "https://tickets.venuepilot.com/e/7pm-loose-buttons-2027-01-30-trans-pecos-ridgewood-queens-e24119",
+      "title": "Loose Buttons, Break Right, Bowling Shoes",
+      "uid": "17516@nycmetal",
+      "venue": "trans-pecos",
+      "verdict": "other"
     },
     {
       "acts": [
@@ -33312,36 +33473,6 @@
         {
           "filing": "strong",
           "genres": [
-            "blues"
-          ],
-          "headliner": true,
-          "name": "Daniel Donato",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2027-02-20",
-      "doors": "8:00 PM",
-      "ends": "2027-02-21T00:00:00-05:00",
-      "genres": [
-        "blues"
-      ],
-      "id": "show-beacon-theatre-G5diZ_fTsiUnw",
-      "label": "OTHER",
-      "night": "Saturday, February 20",
-      "particulars": [],
-      "starts": "2027-02-20T20:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/daniel-donatos-cosmic-country-new-york-new-york-02-20-2027/event/3B00654FF1B36AB2",
-      "title": "Daniel Donato's Cosmic Country",
-      "uid": "777@nycmetal",
-      "venue": "beacon-theatre",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
             "country"
           ],
           "headliner": false,
@@ -33364,6 +33495,36 @@
       "tickets": "https://www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-theatre-tickets/14391194",
       "title": "Daniel Donato's Cosmic Country",
       "uid": "778@nycmetal",
+      "venue": "beacon-theatre",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "blues"
+          ],
+          "headliner": true,
+          "name": "Daniel Donato",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-02-20",
+      "doors": "8:00 PM",
+      "ends": "2027-02-21T00:00:00-05:00",
+      "genres": [
+        "blues"
+      ],
+      "id": "show-beacon-theatre-G5diZ_fTsiUnw",
+      "label": "OTHER",
+      "night": "Saturday, February 20",
+      "particulars": [],
+      "starts": "2027-02-20T20:00:00-05:00",
+      "tickets": "https://www.ticketmaster.com/daniel-donatos-cosmic-country-new-york-new-york-02-20-2027/event/3B00654FF1B36AB2",
+      "title": "Daniel Donato's Cosmic Country",
+      "uid": "777@nycmetal",
       "venue": "beacon-theatre",
       "verdict": "other"
     },
@@ -35905,6 +36066,38 @@
         {
           "filing": "strong",
           "genres": [
+            "hip-hop"
+          ],
+          "headliner": true,
+          "name": "Käärijä",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-03-06",
+      "doors": "6:00 PM",
+      "ends": "2027-03-06T22:00:00-05:00",
+      "genres": [
+        "hip-hop"
+      ],
+      "id": "show-irving-plaza-k7vGF_fShInFE",
+      "label": "OTHER",
+      "night": "Saturday, March 6",
+      "particulars": [
+        "16+"
+      ],
+      "starts": "2027-03-06T18:00:00-05:00",
+      "tickets": "https://www.ticketmaster.com/kaarija-eurodisko-world-tour-new-york-new-york-03-06-2027/event/0000654CDBA2A227",
+      "title": "Käärijä - Eurodisko World Tour",
+      "uid": "1111@nycmetal",
+      "venue": "irving-plaza",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
             "pop"
           ],
           "headliner": true,
@@ -36090,38 +36283,6 @@
       "uid": "964@nycmetal",
       "venue": "brooklyn-paramount",
       "verdict": "metal"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": true,
-          "name": "Käärijä",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2027-03-06",
-      "doors": "7:00 PM",
-      "ends": "2027-03-06T23:00:00-05:00",
-      "genres": [
-        "hip-hop"
-      ],
-      "id": "show-irving-plaza-k7vGF_fShInFE",
-      "label": "OTHER",
-      "night": "Saturday, March 6",
-      "particulars": [
-        "16+"
-      ],
-      "starts": "2027-03-06T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/kaarija-eurodisko-world-tour-new-york-new-york-03-06-2027/event/0000654CDBA2A227",
-      "title": "Käärijä - Eurodisko World Tour",
-      "uid": "1111@nycmetal",
-      "venue": "irving-plaza",
-      "verdict": "other"
     },
     {
       "acts": [
@@ -38938,39 +39099,6 @@
       "title": "Matt Nathanson - To The Point Solo Tour 2027",
       "uid": "1050@nycmetal",
       "venue": "gramercy-theatre",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": true,
-          "name": "Offset",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2027-03-18",
-      "doors": "7:00 PM",
-      "ends": "2027-03-18T23:00:00-04:00",
-      "genres": [
-        "hip-hop"
-      ],
-      "id": "show-irving-plaza-k7vGF_b3rPzSe",
-      "label": "OTHER",
-      "night": "Thursday, March 18",
-      "particulars": [
-        "16+",
-        "OFF SALE"
-      ],
-      "starts": "2027-03-18T19:00:00-04:00",
-      "tickets": "https://www.ticketmaster.com/offset-the-gmfu-tour-new-york-new-york-03-18-2027/event/000065849E978CC2",
-      "title": "Offset - The Gmfu Tour",
-      "uid": "13452@nycmetal",
-      "venue": "irving-plaza",
       "verdict": "other"
     },
     {
@@ -42011,6 +42139,39 @@
         {
           "filing": "strong",
           "genres": [
+            "rnb"
+          ],
+          "headliner": true,
+          "name": "Molly Santana",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-03-30",
+      "doors": "7:00 PM",
+      "ends": "2027-03-30T23:00:00-04:00",
+      "genres": [
+        "rnb"
+      ],
+      "id": "show-irving-plaza-k7vGF_b3mCloC",
+      "label": "OTHER",
+      "night": "Tuesday, March 30",
+      "particulars": [
+        "16+",
+        "OFF SALE"
+      ],
+      "starts": "2027-03-30T19:00:00-04:00",
+      "tickets": "https://www.ticketmaster.com/molly-santana-new-york-new-york-03-30-2027/event/00006584AE3AB44E",
+      "title": "Molly Santana",
+      "uid": "17105@nycmetal",
+      "venue": "irving-plaza",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
             "hip-hop"
           ],
           "headliner": true,
@@ -43927,6 +44088,35 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "The Wildwoods",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-04-07",
+      "doors": "7:00 PM",
+      "ends": "2027-04-07T23:00:00-04:00",
+      "genres": [],
+      "id": "show-racket-1734567",
+      "label": "UNKNOWN",
+      "night": "Wednesday, April 7",
+      "particulars": [
+        "18+",
+        "COMING SOON"
+      ],
+      "starts": "2027-04-07T19:00:00-04:00",
+      "tickets": "https://www.axs.com/events/1734567/the-wildwoods-tickets",
+      "title": "The Wildwoods",
+      "uid": "17315@nycmetal",
+      "venue": "racket",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "pop"
@@ -45742,6 +45932,54 @@
       "uid": "5902@nycmetal",
       "venue": "brooklyn-steel",
       "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "rock",
+            "electronic",
+            "pop",
+            "alternative",
+            "singer-songwriter",
+            "indie-rock",
+            "folk",
+            "noise-rock",
+            "hip-hop"
+          ],
+          "headliner": true,
+          "name": "Beck",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-04-16",
+      "doors": "7:30 PM",
+      "ends": "2027-04-16T23:30:00-04:00",
+      "genres": [
+        "noise-rock",
+        "alternative",
+        "electronic",
+        "folk",
+        "hip-hop",
+        "indie-rock",
+        "pop",
+        "rock",
+        "singer-songwriter"
+      ],
+      "id": "show-kings-theatre-1AYZkpAGkeMBSir",
+      "label": "HEAVY",
+      "night": "Friday, April 16",
+      "particulars": [
+        "OFF SALE"
+      ],
+      "starts": "2027-04-16T19:30:00-04:00",
+      "tickets": "https://us.atgtickets.com/events/beck/kings-theatre-brooklyn/calendar/",
+      "title": "Beck: Ride Lonesome Tour with special guest Wayne Faler",
+      "uid": "17132@nycmetal",
+      "venue": "kings-theatre",
+      "verdict": "heavy"
     },
     {
       "acts": [
@@ -52622,10 +52860,10 @@
   ],
   "venues": [
     {
-      "ahead": "29 shows ahead",
+      "ahead": "30 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
-      "read": "read Dec 8, 4:00 AM",
+      "read": "read Dec 8, 10:00 AM",
       "slug": "alphaville",
       "url": "https://www.alphavillebk.com/"
     },
@@ -52641,7 +52879,7 @@
       "ahead": "88 shows ahead",
       "name": "Barclays Center",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 8, 4:00 AM",
+      "read": "read Dec 8, 10:00 AM",
       "slug": "barclays-center",
       "url": "https://www.barclayscenter.com/"
     },
@@ -52649,7 +52887,7 @@
       "ahead": "65 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 8, 4:00 AM",
+      "read": "read Dec 8, 10:00 AM",
       "slug": "beacon-theatre",
       "url": "https://www.msg.com/beacon-theatre"
     },
@@ -52665,7 +52903,7 @@
       "ahead": "71 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 8, 4:00 AM",
+      "read": "read Dec 8, 10:00 AM",
       "slug": "bowery-ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/"
     },
@@ -52673,7 +52911,7 @@
       "ahead": "1 show ahead",
       "name": "Bronxlandia",
       "neighborhood": "Hunts Point",
-      "read": "read Dec 8, 4:03 AM",
+      "read": "read Dec 8, 10:02 AM",
       "slug": "bronxlandia",
       "url": "https://bronxlandia.nyc/"
     },
@@ -52681,7 +52919,7 @@
       "ahead": "47 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 8, 4:00 AM",
+      "read": "read Dec 8, 10:00 AM",
       "slug": "brooklyn-bowl",
       "url": "https://www.brooklynbowl.com/brooklyn"
     },
@@ -52689,7 +52927,7 @@
       "ahead": "58 shows ahead",
       "name": "Brooklyn Paramount",
       "neighborhood": "Downtown Brooklyn",
-      "read": "read Dec 8, 4:00 AM",
+      "read": "read Dec 8, 10:00 AM",
       "slug": "brooklyn-paramount",
       "url": "https://www.brooklynparamount.com/"
     },
@@ -52697,7 +52935,7 @@
       "ahead": "46 shows ahead",
       "name": "Brooklyn Steel",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 8, 4:00 AM",
+      "read": "read Dec 8, 10:00 AM",
       "slug": "brooklyn-steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
@@ -52705,7 +52943,7 @@
       "ahead": "31 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 8, 4:00 AM",
+      "read": "read Dec 8, 10:00 AM",
       "slug": "cassette",
       "url": "https://dice.fm/venue/cassette-922xo"
     },
@@ -52713,7 +52951,7 @@
       "ahead": "3 shows ahead",
       "name": "Citi Field",
       "neighborhood": "Flushing",
-      "read": "read Dec 8, 4:03 AM",
+      "read": "read Dec 8, 10:02 AM",
       "slug": "citi-field",
       "url": "https://www.mlb.com/mets/ballpark"
     },
@@ -52729,7 +52967,7 @@
       "ahead": "16 shows ahead",
       "name": "Elsewhere",
       "neighborhood": "Bushwick",
-      "read": "read Dec 8, 4:01 AM",
+      "read": "read Dec 8, 10:00 AM",
       "slug": "elsewhere",
       "url": "https://www.elsewhere.club/"
     },
@@ -52737,7 +52975,7 @@
       "ahead": "8 shows ahead",
       "name": "Forest Hills Stadium",
       "neighborhood": "Forest Hills",
-      "read": "read Dec 8, 4:01 AM",
+      "read": "read Dec 8, 10:00 AM",
       "slug": "forest-hills-stadium",
       "url": "https://www.foresthillsstadium.com/"
     },
@@ -52745,7 +52983,7 @@
       "ahead": "18 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
-      "read": "read Dec 8, 4:01 AM",
+      "read": "read Dec 8, 10:00 AM",
       "slug": "gold-sounds",
       "url": "https://www.goldsounds.bar/"
     },
@@ -52753,7 +52991,7 @@
       "ahead": "79 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
-      "read": "read Dec 8, 4:01 AM",
+      "read": "read Dec 8, 10:01 AM",
       "slug": "gramercy-theatre",
       "url": "https://www.thegramercytheatre.com/"
     },
@@ -52761,7 +52999,7 @@
       "ahead": "2 shows ahead",
       "name": "Hammerstein Ballroom",
       "neighborhood": "Midtown",
-      "read": "read Dec 8, 4:01 AM",
+      "read": "read Dec 8, 10:01 AM",
       "slug": "hammerstein-ballroom",
       "url": "https://www.themanhattancenter.com/"
     },
@@ -52769,15 +53007,15 @@
       "ahead": "67 shows ahead",
       "name": "Irving Plaza",
       "neighborhood": "Union Square",
-      "read": "read Dec 8, 4:02 AM",
+      "read": "read Dec 8, 10:01 AM",
       "slug": "irving-plaza",
       "url": "https://www.irvingplaza.com/"
     },
     {
-      "ahead": "1 show ahead",
+      "ahead": "2 shows ahead",
       "name": "Kings Theatre",
       "neighborhood": "Flatbush",
-      "read": "read Dec 8, 4:02 AM",
+      "read": "read Dec 8, 10:01 AM",
       "slug": "kings-theatre",
       "url": "https://www.kingstheatre.com/"
     },
@@ -52785,7 +53023,7 @@
       "ahead": "4 shows ahead",
       "name": "Knockdown Center",
       "neighborhood": "Maspeth",
-      "read": "read Dec 8, 4:02 AM",
+      "read": "read Dec 8, 10:01 AM",
       "slug": "knockdown-center",
       "url": "https://knockdown.center/"
     },
@@ -52793,7 +53031,7 @@
       "ahead": "66 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 8, 4:02 AM",
+      "read": "read Dec 8, 10:01 AM",
       "slug": "le-poisson-rouge",
       "url": "https://lpr.com/"
     },
@@ -52801,7 +53039,7 @@
       "ahead": "2 shows ahead",
       "name": "Lucky 13 Saloon",
       "neighborhood": "Gowanus",
-      "read": "read Dec 8, 4:03 AM",
+      "read": "read Dec 8, 10:02 AM",
       "slug": "lucky-13-saloon",
       "url": "https://www.lucky13saloon.com/"
     },
@@ -52809,7 +53047,7 @@
       "ahead": "33 shows ahead",
       "name": "Madison Square Garden",
       "neighborhood": "Midtown",
-      "read": "read Dec 8, 4:02 AM",
+      "read": "read Dec 8, 10:01 AM",
       "slug": "madison-square-garden",
       "url": "https://www.msg.com/madison-square-garden"
     },
@@ -52817,7 +53055,7 @@
       "ahead": "2 shows ahead",
       "name": "Market Hotel",
       "neighborhood": "Bushwick",
-      "read": "read Dec 8, 4:02 AM",
+      "read": "read Dec 8, 10:01 AM",
       "slug": "market-hotel",
       "url": "https://www.markethotel.org/"
     },
@@ -52825,7 +53063,7 @@
       "ahead": "88 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 8, 4:02 AM",
+      "read": "read Dec 8, 10:01 AM",
       "slug": "mercury-lounge",
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
@@ -52841,7 +53079,7 @@
       "ahead": "10 shows ahead",
       "name": "Palladium Times Square",
       "neighborhood": "Times Square",
-      "read": "read Dec 8, 4:02 AM",
+      "read": "read Dec 8, 10:01 AM",
       "slug": "palladium-times-square",
       "url": "https://www.palladiumtimessquare.com/"
     },
@@ -52849,15 +53087,15 @@
       "ahead": "7 shows ahead",
       "name": "Pioneer Works",
       "neighborhood": "Red Hook",
-      "read": "read Dec 8, 4:03 AM",
+      "read": "read Dec 8, 10:02 AM",
       "slug": "pioneer-works",
       "url": "https://pioneerworks.org/"
     },
     {
-      "ahead": "33 shows ahead",
+      "ahead": "34 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
-      "read": "read Dec 8, 4:03 AM",
+      "read": "read Dec 8, 10:01 AM",
       "slug": "racket",
       "url": "https://www.racketnyc.com/"
     },
@@ -52865,7 +53103,7 @@
       "ahead": "30 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
-      "read": "read Dec 8, 4:03 AM",
+      "read": "read Dec 8, 10:01 AM",
       "slug": "saint-vitus",
       "url": "https://www.saintvitusbar.com/"
     },
@@ -52873,7 +53111,7 @@
       "ahead": "53 shows ahead",
       "name": "Sony Hall",
       "neighborhood": "Times Square",
-      "read": "read Dec 8, 4:03 AM",
+      "read": "read Dec 8, 10:02 AM",
       "slug": "sony-hall",
       "url": "https://www.sonyhall.com/"
     },
@@ -52881,7 +53119,7 @@
       "ahead": "38 shows ahead",
       "name": "TV Eye",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 8, 4:03 AM",
+      "read": "read Dec 8, 10:02 AM",
       "slug": "tv-eye",
       "url": "https://tveyenyc.com/"
     },
@@ -52889,7 +53127,7 @@
       "ahead": "18 shows ahead",
       "name": "Terminal 5",
       "neighborhood": "Hell's Kitchen",
-      "read": "read Dec 8, 4:03 AM",
+      "read": "read Dec 8, 10:02 AM",
       "slug": "terminal-5",
       "url": "https://www.bowerypresents.com/terminal-5"
     },
@@ -52905,7 +53143,7 @@
       "ahead": "14 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
-      "read": "read Dec 8, 4:03 AM",
+      "read": "read Dec 8, 10:02 AM",
       "slug": "the-broadway",
       "url": "https://www.thebroadway.nyc/"
     },
@@ -52913,7 +53151,7 @@
       "ahead": "2 shows ahead",
       "name": "The Brooklyn Monarch",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 8, 4:00 AM",
+      "read": "read Dec 8, 10:00 AM",
       "slug": "brooklyn-monarch",
       "url": "https://www.thebrooklynmonarch.com/"
     },
@@ -52921,7 +53159,7 @@
       "ahead": "3 shows ahead",
       "name": "The Gutter",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 8, 4:03 AM",
+      "read": "read Dec 8, 10:02 AM",
       "slug": "the-gutter",
       "url": "https://gutterbarbowl.com/williamsburg"
     },
@@ -52937,15 +53175,15 @@
       "ahead": "2 shows ahead",
       "name": "The Meadows",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 8, 4:03 AM",
+      "read": "read Dec 8, 10:02 AM",
       "slug": "the-meadows",
       "url": "https://www.thebrooklynmonarch.com/venues"
     },
     {
-      "ahead": "14 shows ahead",
+      "ahead": "15 shows ahead",
       "name": "Trans-Pecos",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 8, 4:03 AM",
+      "read": "read Dec 8, 10:02 AM",
       "slug": "trans-pecos",
       "url": "https://www.thetranspecos.com/"
     },
@@ -52953,7 +53191,7 @@
       "ahead": "3 shows ahead",
       "name": "Under the K Bridge Park",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 8, 4:03 AM",
+      "read": "read Dec 8, 10:02 AM",
       "slug": "under-the-k-bridge",
       "url": "https://underthekbridge.org/"
     },
@@ -52961,7 +53199,7 @@
       "ahead": "31 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 8, 4:03 AM",
+      "read": "read Dec 8, 10:02 AM",
       "slug": "union-pool",
       "url": "https://www.union-pool.com/"
     },
@@ -52969,7 +53207,7 @@
       "ahead": "36 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 8, 4:03 AM",
+      "read": "read Dec 8, 10:02 AM",
       "slug": "warsaw",
       "url": "https://www.warsawconcerts.com/"
     },
@@ -52977,7 +53215,7 @@
       "ahead": "45 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
-      "read": "read Dec 8, 4:03 AM",
+      "read": "read Dec 8, 10:02 AM",
       "slug": "webster-hall",
       "url": "https://www.websterhall.com/"
     }
