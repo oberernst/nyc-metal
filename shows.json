@@ -33473,36 +33473,6 @@
         {
           "filing": "strong",
           "genres": [
-            "country"
-          ],
-          "headliner": false,
-          "name": "Daniel Donato's Cosmic Country",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2027-02-20",
-      "doors": "8:00 PM",
-      "ends": "2027-02-21T00:00:00-05:00",
-      "genres": [
-        "country"
-      ],
-      "id": "show-beacon-theatre-rZ7HnEZ1AfCokf",
-      "label": "OTHER",
-      "night": "Saturday, February 20",
-      "particulars": [],
-      "starts": "2027-02-20T20:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-theatre-tickets/14391194",
-      "title": "Daniel Donato's Cosmic Country",
-      "uid": "778@nycmetal",
-      "venue": "beacon-theatre",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
             "blues"
           ],
           "headliner": true,
@@ -33525,6 +33495,36 @@
       "tickets": "https://www.ticketmaster.com/daniel-donatos-cosmic-country-new-york-new-york-02-20-2027/event/3B00654FF1B36AB2",
       "title": "Daniel Donato's Cosmic Country",
       "uid": "777@nycmetal",
+      "venue": "beacon-theatre",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "country"
+          ],
+          "headliner": false,
+          "name": "Daniel Donato's Cosmic Country",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-02-20",
+      "doors": "8:00 PM",
+      "ends": "2027-02-21T00:00:00-05:00",
+      "genres": [
+        "country"
+      ],
+      "id": "show-beacon-theatre-rZ7HnEZ1AfCokf",
+      "label": "OTHER",
+      "night": "Saturday, February 20",
+      "particulars": [],
+      "starts": "2027-02-20T20:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-theatre-tickets/14391194",
+      "title": "Daniel Donato's Cosmic Country",
+      "uid": "778@nycmetal",
       "venue": "beacon-theatre",
       "verdict": "other"
     },
