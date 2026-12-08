@@ -403,779 +403,6 @@
   },
   "shows": [
     {
-      "acts": [],
-      "date": "2026-12-07",
-      "doors": "5:00 PM",
-      "ends": "2026-12-07T21:00:00-05:00",
-      "genres": [],
-      "id": "show-cassette-6aeb849e86dc2200017286c8",
-      "label": "UNKNOWN",
-      "night": "Monday, December 7",
-      "particulars": [
-        "Free",
-        "21+",
-        "OFF SALE",
-        "presented by Cassette"
-      ],
-      "starts": "2026-12-07T17:00:00-05:00",
-      "tickets": "https://dice.fm/event/x9vmqk-boubouki-greek-pop-up-7th-dec-cassette-new-york-city-tickets",
-      "title": "BOUBOUKI GREEK POP-UP",
-      "uid": "134@nycmetal",
-      "venue": "cassette",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "jazz"
-          ],
-          "headliner": true,
-          "name": "David Benoit",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-07",
-      "doors": "5:00 PM",
-      "ends": "2026-12-07T21:00:00-05:00",
-      "genres": [
-        "jazz"
-      ],
-      "id": "show-iridium-14380984",
-      "label": "OTHER",
-      "night": "Monday, December 7",
-      "particulars": [
-        "All ages"
-      ],
-      "starts": "2026-12-07T17:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/david-benoit-christmas-iridium-tickets/14380984",
-      "title": "DAVID BENOIT CHRISTMAS - A Tribute to Charlie Brown",
-      "uid": "11125@nycmetal",
-      "venue": "iridium",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "indie-pop"
-          ],
-          "headliner": true,
-          "name": "Chriswithawhy",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "pop"
-          ],
-          "headliner": false,
-          "name": "Kristen Ingrid",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-07",
-      "doors": "6:00 PM",
-      "ends": "2026-12-07T22:00:00-05:00",
-      "genres": [
-        "indie-pop",
-        "pop"
-      ],
-      "id": "show-mercury-lounge-k7vGF_p5wGmWY",
-      "label": "OTHER",
-      "night": "Monday, December 7",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-07T18:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/chriswithawhy-new-york-new-york-12-07-2026/event/00006562F232EF70",
-      "title": "Chriswithawhy",
-      "uid": "1189@nycmetal",
-      "venue": "mercury-lounge",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "darkwave",
-            "alternative",
-            "synthpop"
-          ],
-          "headliner": false,
-          "name": "Mareux",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative",
-            "post-punk"
-          ],
-          "headliner": false,
-          "name": "Future Nobodies",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-07",
-      "doors": "6:00 PM",
-      "ends": "2026-12-07T22:00:00-05:00",
-      "genres": [
-        "alternative",
-        "darkwave",
-        "post-punk",
-        "synthpop"
-      ],
-      "id": "show-saint-vitus-6a74e0092d62d70001d6a2f5",
-      "label": "OTHER",
-      "night": "Monday, December 7",
-      "particulars": [
-        "$39.41",
-        "21+",
-        "SOLD OUT",
-        "presented by Saint Vitus"
-      ],
-      "starts": "2026-12-07T18:00:00-05:00",
-      "tickets": "https://dice.fm/event/avxepx-mareux-future-nobodies-7th-dec-saint-vitus-new-york-city-tickets",
-      "title": "Mareux, Future Nobodies",
-      "uid": "71@nycmetal",
-      "venue": "saint-vitus",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": true,
-          "name": "Young M.A",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-07",
-      "doors": "6:30 PM",
-      "ends": "2026-12-07T22:30:00-05:00",
-      "genres": [
-        "hip-hop"
-      ],
-      "id": "show-le-poisson-rouge-72285",
-      "label": "OTHER",
-      "night": "Monday, December 7",
-      "particulars": [
-        "$25",
-        "16+"
-      ],
-      "starts": "2026-12-07T18:30:00-05:00",
-      "tickets": "https://lpr.com/lpr_events/yma26nyc/",
-      "title": "Young M.A",
-      "uid": "8034@nycmetal",
-      "venue": "le-poisson-rouge",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "Barstow Drive",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "pop"
-          ],
-          "headliner": false,
-          "name": "Cal Stamp",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "alternative"
-          ],
-          "headliner": false,
-          "name": "Bright Copper Company",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-07",
-      "doors": "7:00 PM",
-      "ends": "2026-12-07T23:00:00-05:00",
-      "genres": [
-        "alternative",
-        "pop"
-      ],
-      "id": "show-bowery-electric-14395504",
-      "label": "OTHER",
-      "night": "Monday, December 7",
-      "particulars": [
-        "21+"
-      ],
-      "starts": "2026-12-07T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/barstow-drive-cal-stamp-bowery-palace-tickets/14395504",
-      "title": "Barstow Drive | Cal Stamp | Bright Copper Company",
-      "uid": "10862@nycmetal",
-      "venue": "bowery-electric",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "pop"
-          ],
-          "headliner": true,
-          "name": "Bella Kay",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "country"
-          ],
-          "headliner": false,
-          "name": "Taylor Meier",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative"
-          ],
-          "headliner": false,
-          "name": "Matt Quinn",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "pop"
-          ],
-          "headliner": false,
-          "name": "Bridget Kearney",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-07",
-      "doors": "7:00 PM",
-      "ends": "2026-12-07T23:00:00-05:00",
-      "genres": [
-        "alternative",
-        "country",
-        "pop"
-      ],
-      "id": "show-brooklyn-bowl-k7v1kvP_OZFZ7582u",
-      "label": "OTHER",
-      "night": "Monday, December 7",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-07T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/bella-kay-matt-quinn-mt-joy-brooklyn-new-york-12-07-2026/event/000065660008AFEC",
-      "title": "Bella Kay, Matt Quinn (Mt. Joy) & Taylor Meier (Caamp)",
-      "uid": "894@nycmetal",
-      "venue": "brooklyn-bowl",
-      "verdict": "other"
-    },
-    {
-      "acts": [],
-      "date": "2026-12-07",
-      "doors": "7:00 PM",
-      "ends": "2026-12-07T23:00:00-05:00",
-      "genres": [],
-      "id": "show-brooklyn-bowl-k7v17_pbZG7nhFI",
-      "label": "UNKNOWN",
-      "night": "Monday, December 7",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-07T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/express-entry-bella-kay-matt-quinn-brooklyn-new-york-12-07-2026/event/0000656600A9B228",
-      "title": "Express Entry - Bella Kay, Matt Quinn (Mt. Joy) - Not a Concert Ticket",
-      "uid": "893@nycmetal",
-      "venue": "brooklyn-bowl",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": true,
-          "name": "Hunxho",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-07",
-      "doors": "7:00 PM",
-      "ends": "2026-12-07T23:00:00-05:00",
-      "genres": [
-        "hip-hop"
-      ],
-      "id": "show-webster-hall-1624127",
-      "label": "OTHER",
-      "night": "Monday, December 7",
-      "particulars": [
-        "16+"
-      ],
-      "starts": "2026-12-07T19:00:00-05:00",
-      "tickets": "https://www.axs.com/events/1624127/hunxho-tickets",
-      "title": "Hunxho",
-      "uid": "5778@nycmetal",
-      "venue": "webster-hall",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rnb"
-          ],
-          "headliner": true,
-          "name": "Laya",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-07",
-      "doors": "7:00 PM",
-      "ends": "2026-12-07T23:00:00-05:00",
-      "genres": [
-        "rnb"
-      ],
-      "id": "show-gramercy-theatre-k7vGF_pCPkM28",
-      "label": "OTHER",
-      "night": "Monday, December 7",
-      "particulars": [
-        "16+",
-        "OFF SALE"
-      ],
-      "starts": "2026-12-07T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/laya-new-york-new-york-12-07-2026/event/00006563A51B73D0",
-      "title": "Laya",
-      "uid": "1002@nycmetal",
-      "venue": "gramercy-theatre",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "jazz"
-          ],
-          "headliner": true,
-          "name": "David Benoit",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-07",
-      "doors": "7:30 PM",
-      "ends": "2026-12-07T23:30:00-05:00",
-      "genres": [
-        "jazz"
-      ],
-      "id": "show-iridium-14380974",
-      "label": "OTHER",
-      "night": "Monday, December 7",
-      "particulars": [
-        "All ages"
-      ],
-      "starts": "2026-12-07T19:30:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/david-benoit-christmas-iridium-tickets/14380974",
-      "title": "DAVID BENOIT CHRISTMAS - A Tribute to Charlie Brown",
-      "uid": "11126@nycmetal",
-      "venue": "iridium",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Figure Eighty",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "indie-rock"
-          ],
-          "headliner": false,
-          "name": "halfway up a jagged hill",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "electronic"
-          ],
-          "headliner": false,
-          "name": "Proofreader",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Water For Thieves",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-07",
-      "doors": "7:30 PM",
-      "ends": "2026-12-07T23:30:00-05:00",
-      "genres": [
-        "electronic",
-        "indie-rock"
-      ],
-      "id": "show-gold-sounds-6afde61635d49e0001bc5d77",
-      "label": "OTHER",
-      "night": "Monday, December 7",
-      "particulars": [
-        "$15",
-        "21+",
-        "OFF SALE",
-        "presented by Gold Sounds"
-      ],
-      "starts": "2026-12-07T19:30:00-05:00",
-      "tickets": "https://dice.fm/event/r3292q-figure-eighty-halfway-up-a-jagged-hill-proofreader-water-for-thieves-7th-dec-gold-sounds-new-york-tickets",
-      "title": "Figure Eighty // halfway up a jagged hill // Proofreader // Water For Thieves",
-      "uid": "3@nycmetal",
-      "venue": "gold-sounds",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "synthpop"
-          ],
-          "headliner": false,
-          "name": "Plastic",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "ANDREW DANFORTH",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative",
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Ayumi Ishito",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Warren \"Trae\" Crudup",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-07",
-      "doors": "7:30 PM",
-      "ends": "2026-12-07T23:30:00-05:00",
-      "genres": [
-        "alternative",
-        "jazz",
-        "synthpop"
-      ],
-      "id": "show-cassette-6ae39b91f7133b000180aa7b",
-      "label": "OTHER",
-      "night": "Monday, December 7",
-      "particulars": [
-        "$18.04",
-        "21+",
-        "presented by Cassette"
-      ],
-      "starts": "2026-12-07T19:30:00-05:00",
-      "tickets": "https://dice.fm/event/vvp33d-plastic-andrew-danforth-warrn-trae-crudup-ayumi-ishito-7th-dec-cassette-new-york-city-tickets",
-      "title": "PLASTIC, ANDREW DANFORTH, WARRN \"TRAE\" CRUDUP & AYUMI ISHITO",
-      "uid": "135@nycmetal",
-      "venue": "cassette",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rock",
-            "indie-rock",
-            "indie-pop",
-            "dream-pop"
-          ],
-          "headliner": true,
-          "name": "Yo La Tengo",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-07",
-      "doors": "7:30 PM",
-      "ends": "2026-12-07T23:30:00-05:00",
-      "genres": [
-        "dream-pop",
-        "indie-pop",
-        "indie-rock",
-        "rock"
-      ],
-      "id": "show-bowery-ballroom-k7vGF_267kHHW",
-      "label": "OTHER",
-      "night": "Monday, December 7",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-07T19:30:00-05:00",
-      "tickets": "https://www.ticketmaster.com/the-8-nights-of-hanukkah-with-new-york-new-york-12-07-2026/event/000064F1C41BCF3D",
-      "title": "The 8 Nights of Hanukkah with Yo La Tengo",
-      "uid": "819@nycmetal",
-      "venue": "bowery-ballroom",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Ancil Airy",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Sasha Says",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "River Maxfield",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Sasha Sasha",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-07",
-      "doors": "8:00 PM",
-      "ends": "2026-12-08T00:00:00-05:00",
-      "genres": [],
-      "id": "show-the-broadway-6af3bfcfa91d0c2748bf7f12",
-      "label": "UNKNOWN",
-      "night": "Monday, December 7",
-      "particulars": [],
-      "starts": "2026-12-07T20:00:00-05:00",
-      "tickets": "https://www.thebroadway.nyc/showcalendar/ancil-airy-sasha-says-river-maxfield-sasha-sasha",
-      "title": "Ancil Airy, Sasha Says, River Maxfield + Sasha Sasha",
-      "uid": "228@nycmetal",
-      "venue": "the-broadway",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "Cabaret Burlesque",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-07",
-      "doors": "8:00 PM",
-      "ends": "2026-12-08T00:00:00-05:00",
-      "genres": [],
-      "id": "show-berlin-15052603",
-      "label": "UNKNOWN",
-      "night": "Monday, December 7",
-      "particulars": [
-        "21+"
-      ],
-      "starts": "2026-12-07T20:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/the-cabaret-burlesque-presents-code-berlin-tickets/15052603",
-      "title": "The Cabaret Burlesque presents: Code Red",
-      "uid": "10678@nycmetal",
-      "venue": "berlin",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Karaoke Mondays",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-07",
-      "doors": "8:30 PM",
-      "ends": "2026-12-08T00:30:00-05:00",
-      "genres": [],
-      "id": "show-alphaville-6b0deab93078560001c03af4",
-      "label": "UNKNOWN",
-      "night": "Monday, December 7",
-      "particulars": [
-        "Free",
-        "21+",
-        "OFF SALE",
-        "presented by ALPHAVILLE"
-      ],
-      "starts": "2026-12-07T20:30:00-05:00",
-      "tickets": "https://dice.fm/event/2owlm6-karaoke-mondays-7th-dec-alphaville-new-york-tickets",
-      "title": "Karaoke Mondays",
-      "uid": "102@nycmetal",
-      "venue": "alphaville",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "blues"
-          ],
-          "headliner": false,
-          "name": "Rev. Vince Anderson",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-07",
-      "doors": "8:30 PM",
-      "ends": "2026-12-08T00:30:00-05:00",
-      "genres": [
-        "blues"
-      ],
-      "id": "show-union-pool-6a7244578134e600012d5905",
-      "label": "OTHER",
-      "night": "Monday, December 7",
-      "particulars": [
-        "Free",
-        "OFF SALE",
-        "presented by "
-      ],
-      "starts": "2026-12-07T20:30:00-05:00",
-      "tickets": "https://dice.fm/event/oe8wmy-rev-vince-anderson-the-love-choir-7th-dec-union-pool-new-york-tickets",
-      "title": "Rev. Vince Anderson & The Love Choir!",
-      "uid": "245@nycmetal",
-      "venue": "union-pool",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "techno"
-          ],
-          "headliner": true,
-          "name": "misc.",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative"
-          ],
-          "headliner": false,
-          "name": "Red Girl's Blue",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "alternative"
-          ],
-          "headliner": false,
-          "name": "Circle of Sevens",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-07",
-      "doors": "9:00 PM",
-      "ends": "2026-12-08T01:00:00-05:00",
-      "genres": [
-        "alternative",
-        "techno"
-      ],
-      "id": "show-mercury-lounge-k7vGF_p5sKmyN",
-      "label": "OTHER",
-      "night": "Monday, December 7",
-      "particulars": [],
-      "starts": "2026-12-07T21:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/misc-red-girls-blue-circle-of-new-york-new-york-12-07-2026/event/00006562F14EEE63",
-      "title": "misc., Red Girl's Blue, Circle of Sevens",
-      "uid": "1190@nycmetal",
-      "venue": "mercury-lounge",
-      "verdict": "other"
-    },
-    {
       "acts": [
         {
           "filing": "weak",
@@ -52873,7 +52100,7 @@
   ],
   "venues": [
     {
-      "ahead": "30 shows ahead",
+      "ahead": "29 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
       "read": "read Dec 7, 10:00 PM",
@@ -52905,7 +52132,7 @@
       "url": "https://www.msg.com/beacon-theatre"
     },
     {
-      "ahead": "33 shows ahead",
+      "ahead": "32 shows ahead",
       "name": "Berlin",
       "neighborhood": "East Village",
       "read": "read Dec 7, 4:00 AM",
@@ -52913,7 +52140,7 @@
       "url": "https://berlin.nyc/"
     },
     {
-      "ahead": "72 shows ahead",
+      "ahead": "71 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
       "read": "read Dec 7, 10:00 PM",
@@ -52929,7 +52156,7 @@
       "url": "https://bronxlandia.nyc/"
     },
     {
-      "ahead": "49 shows ahead",
+      "ahead": "47 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
       "read": "read Dec 7, 10:00 PM",
@@ -52953,7 +52180,7 @@
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
     {
-      "ahead": "33 shows ahead",
+      "ahead": "31 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
       "read": "read Dec 7, 10:00 PM",
@@ -52993,7 +52220,7 @@
       "url": "https://www.foresthillsstadium.com/"
     },
     {
-      "ahead": "18 shows ahead",
+      "ahead": "17 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
       "read": "read Dec 7, 10:01 PM",
@@ -53001,7 +52228,7 @@
       "url": "https://www.goldsounds.bar/"
     },
     {
-      "ahead": "80 shows ahead",
+      "ahead": "79 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
       "read": "read Dec 7, 10:01 PM",
@@ -53041,7 +52268,7 @@
       "url": "https://knockdown.center/"
     },
     {
-      "ahead": "67 shows ahead",
+      "ahead": "66 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
       "read": "read Dec 7, 10:01 PM",
@@ -53073,7 +52300,7 @@
       "url": "https://www.markethotel.org/"
     },
     {
-      "ahead": "90 shows ahead",
+      "ahead": "88 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
       "read": "read Dec 7, 10:01 PM",
@@ -53113,7 +52340,7 @@
       "url": "https://www.racketnyc.com/"
     },
     {
-      "ahead": "30 shows ahead",
+      "ahead": "29 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
       "read": "read Dec 7, 10:01 PM",
@@ -53145,7 +52372,7 @@
       "url": "https://www.bowerypresents.com/terminal-5"
     },
     {
-      "ahead": "42 shows ahead",
+      "ahead": "41 shows ahead",
       "name": "The Bowery Electric",
       "neighborhood": "East Village",
       "read": "read Dec 7, 4:00 AM",
@@ -53153,7 +52380,7 @@
       "url": "https://www.theboweryelectric.com/"
     },
     {
-      "ahead": "15 shows ahead",
+      "ahead": "14 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
       "read": "read Dec 7, 10:02 PM",
@@ -53177,7 +52404,7 @@
       "url": "https://gutterbarbowl.com/williamsburg"
     },
     {
-      "ahead": "27 shows ahead",
+      "ahead": "25 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
       "read": "read Dec 7, 4:01 AM",
@@ -53209,7 +52436,7 @@
       "url": "https://underthekbridge.org/"
     },
     {
-      "ahead": "32 shows ahead",
+      "ahead": "31 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
       "read": "read Dec 7, 10:02 PM",
@@ -53225,7 +52452,7 @@
       "url": "https://www.warsawconcerts.com/"
     },
     {
-      "ahead": "46 shows ahead",
+      "ahead": "45 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
       "read": "read Dec 7, 10:02 PM",
