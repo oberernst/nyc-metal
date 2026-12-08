@@ -414,6 +414,7 @@
       "particulars": [
         "Free",
         "21+",
+        "OFF SALE",
         "presented by Cassette"
       ],
       "starts": "2026-12-07T17:00:00-05:00",
@@ -488,7 +489,9 @@
       "id": "show-mercury-lounge-k7vGF_p5wGmWY",
       "label": "OTHER",
       "night": "Monday, December 7",
-      "particulars": [],
+      "particulars": [
+        "OFF SALE"
+      ],
       "starts": "2026-12-07T18:00:00-05:00",
       "tickets": "https://www.ticketmaster.com/chriswithawhy-new-york-new-york-12-07-2026/event/00006562F232EF70",
       "title": "Chriswithawhy",
@@ -546,27 +549,6 @@
       "uid": "71@nycmetal",
       "venue": "saint-vitus",
       "verdict": "other"
-    },
-    {
-      "acts": [],
-      "date": "2026-12-07",
-      "doors": "6:30 PM",
-      "ends": "2026-12-07T22:30:00-05:00",
-      "genres": [],
-      "id": "show-alphaville-6b0deb14b74bde000104f78f",
-      "label": "UNKNOWN",
-      "night": "Monday, December 7",
-      "particulars": [
-        "Free",
-        "21+",
-        "presented by ALPHAVILLE"
-      ],
-      "starts": "2026-12-07T18:30:00-05:00",
-      "tickets": "https://dice.fm/event/aavbo2-yard-sale-comedy-open-mic-7th-dec-alphaville-new-york-tickets",
-      "title": "Yard Sale Comedy Open Mic",
-      "uid": "101@nycmetal",
-      "venue": "alphaville",
-      "verdict": "unknown"
     },
     {
       "acts": [
@@ -706,7 +688,9 @@
       "id": "show-brooklyn-bowl-k7v1kvP_OZFZ7582u",
       "label": "OTHER",
       "night": "Monday, December 7",
-      "particulars": [],
+      "particulars": [
+        "OFF SALE"
+      ],
       "starts": "2026-12-07T19:00:00-05:00",
       "tickets": "https://www.ticketmaster.com/bella-kay-matt-quinn-mt-joy-brooklyn-new-york-12-07-2026/event/000065660008AFEC",
       "title": "Bella Kay, Matt Quinn (Mt. Joy) & Taylor Meier (Caamp)",
@@ -723,7 +707,9 @@
       "id": "show-brooklyn-bowl-k7v17_pbZG7nhFI",
       "label": "UNKNOWN",
       "night": "Monday, December 7",
-      "particulars": [],
+      "particulars": [
+        "OFF SALE"
+      ],
       "starts": "2026-12-07T19:00:00-05:00",
       "tickets": "https://www.ticketmaster.com/express-entry-bella-kay-matt-quinn-brooklyn-new-york-12-07-2026/event/0000656600A9B228",
       "title": "Express Entry - Bella Kay, Matt Quinn (Mt. Joy) - Not a Concert Ticket",
@@ -786,7 +772,8 @@
       "label": "OTHER",
       "night": "Monday, December 7",
       "particulars": [
-        "16+"
+        "16+",
+        "OFF SALE"
       ],
       "starts": "2026-12-07T19:00:00-05:00",
       "tickets": "https://www.ticketmaster.com/laya-new-york-new-york-12-07-2026/event/00006563A51B73D0",
@@ -879,6 +866,7 @@
       "particulars": [
         "$15",
         "21+",
+        "OFF SALE",
         "presented by Gold Sounds"
       ],
       "starts": "2026-12-07T19:30:00-05:00",
@@ -983,7 +971,9 @@
       "id": "show-bowery-ballroom-k7vGF_267kHHW",
       "label": "OTHER",
       "night": "Monday, December 7",
-      "particulars": [],
+      "particulars": [
+        "OFF SALE"
+      ],
       "starts": "2026-12-07T19:30:00-05:00",
       "tickets": "https://www.ticketmaster.com/the-8-nights-of-hanukkah-with-new-york-new-york-12-07-2026/event/000064F1C41BCF3D",
       "title": "The 8 Nights of Hanukkah with Yo La Tengo",
@@ -1090,6 +1080,7 @@
       "particulars": [
         "Free",
         "21+",
+        "OFF SALE",
         "presented by ALPHAVILLE"
       ],
       "starts": "2026-12-07T20:30:00-05:00",
@@ -1123,6 +1114,7 @@
       "night": "Monday, December 7",
       "particulars": [
         "Free",
+        "OFF SALE",
         "presented by "
       ],
       "starts": "2026-12-07T20:30:00-05:00",
@@ -12407,6 +12399,56 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "alternative"
+          ],
+          "headliner": false,
+          "name": "Fare Evasion",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Poorly Cast",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Chewy Blues",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-18",
+      "doors": "7:30 PM",
+      "ends": "2026-12-18T23:30:00-05:00",
+      "genres": [
+        "alternative"
+      ],
+      "id": "show-gold-sounds-6b1736d259ed1300014b3d0f",
+      "label": "OTHER",
+      "night": "Friday, December 18",
+      "particulars": [
+        "$15",
+        "21+",
+        "presented by Gold Sounds"
+      ],
+      "starts": "2026-12-18T19:30:00-05:00",
+      "tickets": "https://dice.fm/event/okebd5-fare-evasion-poorly-cast-chewy-blues-18th-dec-gold-sounds-new-york-tickets",
+      "title": "Fare Evasion // Poorly Cast // Chewy Blues",
+      "uid": "14665@nycmetal",
+      "venue": "gold-sounds",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
           "filing": "unfiled",
           "genres": [],
           "headliner": false,
@@ -12939,6 +12981,36 @@
       "uid": "163@nycmetal",
       "venue": "elsewhere",
       "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "The British Invasion: A Britpop Dance Party",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-18",
+      "doors": "10:30 PM",
+      "ends": "2026-12-19T02:30:00-05:00",
+      "genres": [],
+      "id": "show-alphaville-6b17320f891cfb0001f9b035",
+      "label": "UNKNOWN",
+      "night": "Friday, December 18",
+      "particulars": [
+        "Free",
+        "21+",
+        "presented by ALPHAVILLE"
+      ],
+      "starts": "2026-12-18T22:30:00-05:00",
+      "tickets": "https://dice.fm/event/992m79-the-british-invasion-a-britpop-dance-party-18th-dec-alphaville-new-york-tickets",
+      "title": "The British Invasion: A Britpop Dance Party",
+      "uid": "14437@nycmetal",
+      "venue": "alphaville",
+      "verdict": "unknown"
     },
     {
       "acts": [
@@ -15187,6 +15259,70 @@
       "uid": "125@nycmetal",
       "venue": "alphaville",
       "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "singer-songwriter",
+            "indie-rock",
+            "alternative",
+            "emo"
+          ],
+          "headliner": false,
+          "name": "Apollo Flowerchild",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "DEVYN-MARSHALL BROWN",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Cat Jordan",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Eneji Alungbe",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-22",
+      "doors": "7:00 PM",
+      "ends": "2026-12-22T23:00:00-05:00",
+      "genres": [
+        "alternative",
+        "emo",
+        "indie-rock",
+        "singer-songwriter"
+      ],
+      "id": "show-cassette-6b170ebc2015e70001751df6",
+      "label": "OTHER",
+      "night": "Tuesday, December 22",
+      "particulars": [
+        "$18.04",
+        "21+",
+        "presented by Cassette"
+      ],
+      "starts": "2026-12-22T19:00:00-05:00",
+      "tickets": "https://dice.fm/event/r3yvbq-apollo-flowerchild-devyn-marshall-brown-cat-jordan-eneji-alungbe-22nd-dec-cassette-new-york-city-tickets",
+      "title": "APOLLO FLOWERCHILD, DEVYN-MARSHALL BROWN, CAT JORDAN, ENEJI ALUNGBE",
+      "uid": "14492@nycmetal",
+      "venue": "cassette",
+      "verdict": "other"
     },
     {
       "acts": [
@@ -21592,6 +21728,79 @@
       "uid": "10886@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "indie-rock"
+          ],
+          "headliner": false,
+          "name": "Marshy",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "punk",
+            "indie-rock",
+            "post-punk"
+          ],
+          "headliner": false,
+          "name": "Red Tank!",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "rock",
+            "indie-rock"
+          ],
+          "headliner": false,
+          "name": "Pat Faking",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "post-punk",
+            "indie-rock",
+            "alternative"
+          ],
+          "headliner": false,
+          "name": "church crush",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-01-15",
+      "doors": "7:00 PM",
+      "ends": "2027-01-15T23:00:00-05:00",
+      "genres": [
+        "punk",
+        "alternative",
+        "indie-rock",
+        "post-punk",
+        "rock"
+      ],
+      "id": "show-gold-sounds-6b17089859ed130001e0a630",
+      "label": "HEAVY",
+      "night": "Friday, January 15",
+      "particulars": [
+        "$15",
+        "21+",
+        "presented by Gold Sounds"
+      ],
+      "starts": "2027-01-15T19:00:00-05:00",
+      "tickets": "https://dice.fm/event/78dyl7-marshy-red-tank-pat-faking-church-crush-15th-jan-gold-sounds-new-york-tickets",
+      "title": "Marshy // Red Tank! // Pat Faking // Church Crush",
+      "uid": "14671@nycmetal",
+      "venue": "gold-sounds",
+      "verdict": "heavy"
     },
     {
       "acts": [
@@ -31715,6 +31924,47 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "dance"
+          ],
+          "headliner": false,
+          "name": "Reggaeton Rave",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Brooklyn, NY [21+]",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-02-13",
+      "doors": "11:00 PM",
+      "ends": "2027-02-14T03:00:00-05:00",
+      "genres": [
+        "dance"
+      ],
+      "id": "show-brooklyn-monarch-6b171cc82015e700019c9f8d",
+      "label": "OTHER",
+      "night": "Saturday, February 13",
+      "particulars": [
+        "21+",
+        "presented by reggaetonLABS"
+      ],
+      "starts": "2027-02-13T23:00:00-05:00",
+      "tickets": "https://dice.fm/event/r3yvwq-reggaeton-rave-brooklyn-ny-21-13th-feb-the-brooklyn-monarch-new-york-tickets",
+      "title": "Reggaeton Rave | Brooklyn, NY [21+]",
+      "uid": "14313@nycmetal",
+      "venue": "brooklyn-monarch",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
           "filing": "unfiled",
           "genres": [],
           "headliner": true,
@@ -33447,36 +33697,6 @@
         {
           "filing": "strong",
           "genres": [
-            "country"
-          ],
-          "headliner": false,
-          "name": "Daniel Donato's Cosmic Country",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2027-02-20",
-      "doors": "8:00 PM",
-      "ends": "2027-02-21T00:00:00-05:00",
-      "genres": [
-        "country"
-      ],
-      "id": "show-beacon-theatre-rZ7HnEZ1AfCokf",
-      "label": "OTHER",
-      "night": "Saturday, February 20",
-      "particulars": [],
-      "starts": "2027-02-20T20:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-theatre-tickets/14391194",
-      "title": "Daniel Donato's Cosmic Country",
-      "uid": "778@nycmetal",
-      "venue": "beacon-theatre",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
             "blues"
           ],
           "headliner": true,
@@ -33499,6 +33719,36 @@
       "tickets": "https://www.ticketmaster.com/daniel-donatos-cosmic-country-new-york-new-york-02-20-2027/event/3B00654FF1B36AB2",
       "title": "Daniel Donato's Cosmic Country",
       "uid": "777@nycmetal",
+      "venue": "beacon-theatre",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "country"
+          ],
+          "headliner": false,
+          "name": "Daniel Donato's Cosmic Country",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-02-20",
+      "doors": "8:00 PM",
+      "ends": "2027-02-21T00:00:00-05:00",
+      "genres": [
+        "country"
+      ],
+      "id": "show-beacon-theatre-rZ7HnEZ1AfCokf",
+      "label": "OTHER",
+      "night": "Saturday, February 20",
+      "particulars": [],
+      "starts": "2027-02-20T20:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-theatre-tickets/14391194",
+      "title": "Daniel Donato's Cosmic Country",
+      "uid": "778@nycmetal",
       "venue": "beacon-theatre",
       "verdict": "other"
     },
@@ -50554,8 +50804,8 @@
         }
       ],
       "date": "2027-05-22",
-      "doors": "7:00 PM",
-      "ends": "2027-05-22T23:00:00-04:00",
+      "doors": "6:00 PM",
+      "ends": "2027-05-22T22:00:00-04:00",
       "genres": [
         "post-metal",
         "sludge-metal",
@@ -50570,7 +50820,7 @@
       "particulars": [
         "16+"
       ],
-      "starts": "2027-05-22T19:00:00-04:00",
+      "starts": "2027-05-22T18:00:00-04:00",
       "tickets": "https://www.axs.com/events/1670034/hum-tickets",
       "title": "Hum",
       "uid": "5926@nycmetal",
@@ -52626,7 +52876,7 @@
       "ahead": "30 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
-      "read": "read Dec 7, 4:00 PM",
+      "read": "read Dec 7, 10:00 PM",
       "slug": "alphaville",
       "url": "https://www.alphavillebk.com/"
     },
@@ -52642,7 +52892,7 @@
       "ahead": "88 shows ahead",
       "name": "Barclays Center",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 7, 4:00 PM",
+      "read": "read Dec 7, 10:00 PM",
       "slug": "barclays-center",
       "url": "https://www.barclayscenter.com/"
     },
@@ -52650,7 +52900,7 @@
       "ahead": "65 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 7, 4:00 PM",
+      "read": "read Dec 7, 10:00 PM",
       "slug": "beacon-theatre",
       "url": "https://www.msg.com/beacon-theatre"
     },
@@ -52666,7 +52916,7 @@
       "ahead": "72 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 7, 4:00 PM",
+      "read": "read Dec 7, 10:00 PM",
       "slug": "bowery-ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/"
     },
@@ -52674,7 +52924,7 @@
       "ahead": "1 show ahead",
       "name": "Bronxlandia",
       "neighborhood": "Hunts Point",
-      "read": "read Dec 7, 4:02 PM",
+      "read": "read Dec 7, 10:02 PM",
       "slug": "bronxlandia",
       "url": "https://bronxlandia.nyc/"
     },
@@ -52682,7 +52932,7 @@
       "ahead": "49 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 7, 4:00 PM",
+      "read": "read Dec 7, 10:00 PM",
       "slug": "brooklyn-bowl",
       "url": "https://www.brooklynbowl.com/brooklyn"
     },
@@ -52690,7 +52940,7 @@
       "ahead": "58 shows ahead",
       "name": "Brooklyn Paramount",
       "neighborhood": "Downtown Brooklyn",
-      "read": "read Dec 7, 4:00 PM",
+      "read": "read Dec 7, 10:00 PM",
       "slug": "brooklyn-paramount",
       "url": "https://www.brooklynparamount.com/"
     },
@@ -52698,15 +52948,15 @@
       "ahead": "46 shows ahead",
       "name": "Brooklyn Steel",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 7, 4:00 PM",
+      "read": "read Dec 7, 10:00 PM",
       "slug": "brooklyn-steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
     {
-      "ahead": "32 shows ahead",
+      "ahead": "33 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 7, 4:00 PM",
+      "read": "read Dec 7, 10:00 PM",
       "slug": "cassette",
       "url": "https://dice.fm/venue/cassette-922xo"
     },
@@ -52714,7 +52964,7 @@
       "ahead": "3 shows ahead",
       "name": "Citi Field",
       "neighborhood": "Flushing",
-      "read": "read Dec 7, 4:02 PM",
+      "read": "read Dec 7, 10:02 PM",
       "slug": "citi-field",
       "url": "https://www.mlb.com/mets/ballpark"
     },
@@ -52730,7 +52980,7 @@
       "ahead": "16 shows ahead",
       "name": "Elsewhere",
       "neighborhood": "Bushwick",
-      "read": "read Dec 7, 4:00 PM",
+      "read": "read Dec 7, 10:00 PM",
       "slug": "elsewhere",
       "url": "https://www.elsewhere.club/"
     },
@@ -52738,15 +52988,15 @@
       "ahead": "8 shows ahead",
       "name": "Forest Hills Stadium",
       "neighborhood": "Forest Hills",
-      "read": "read Dec 7, 4:00 PM",
+      "read": "read Dec 7, 10:01 PM",
       "slug": "forest-hills-stadium",
       "url": "https://www.foresthillsstadium.com/"
     },
     {
-      "ahead": "16 shows ahead",
+      "ahead": "18 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
-      "read": "read Dec 7, 4:00 PM",
+      "read": "read Dec 7, 10:01 PM",
       "slug": "gold-sounds",
       "url": "https://www.goldsounds.bar/"
     },
@@ -52754,7 +53004,7 @@
       "ahead": "80 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
-      "read": "read Dec 7, 4:01 PM",
+      "read": "read Dec 7, 10:01 PM",
       "slug": "gramercy-theatre",
       "url": "https://www.thegramercytheatre.com/"
     },
@@ -52762,7 +53012,7 @@
       "ahead": "2 shows ahead",
       "name": "Hammerstein Ballroom",
       "neighborhood": "Midtown",
-      "read": "read Dec 7, 4:01 PM",
+      "read": "read Dec 7, 10:01 PM",
       "slug": "hammerstein-ballroom",
       "url": "https://www.themanhattancenter.com/"
     },
@@ -52770,7 +53020,7 @@
       "ahead": "67 shows ahead",
       "name": "Irving Plaza",
       "neighborhood": "Union Square",
-      "read": "read Dec 7, 4:01 PM",
+      "read": "read Dec 7, 10:01 PM",
       "slug": "irving-plaza",
       "url": "https://www.irvingplaza.com/"
     },
@@ -52778,7 +53028,7 @@
       "ahead": "1 show ahead",
       "name": "Kings Theatre",
       "neighborhood": "Flatbush",
-      "read": "read Dec 7, 4:01 PM",
+      "read": "read Dec 7, 10:01 PM",
       "slug": "kings-theatre",
       "url": "https://www.kingstheatre.com/"
     },
@@ -52786,7 +53036,7 @@
       "ahead": "4 shows ahead",
       "name": "Knockdown Center",
       "neighborhood": "Maspeth",
-      "read": "read Dec 7, 4:01 PM",
+      "read": "read Dec 7, 10:01 PM",
       "slug": "knockdown-center",
       "url": "https://knockdown.center/"
     },
@@ -52794,7 +53044,7 @@
       "ahead": "67 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 7, 4:01 PM",
+      "read": "read Dec 7, 10:01 PM",
       "slug": "le-poisson-rouge",
       "url": "https://lpr.com/"
     },
@@ -52802,7 +53052,7 @@
       "ahead": "2 shows ahead",
       "name": "Lucky 13 Saloon",
       "neighborhood": "Gowanus",
-      "read": "read Dec 7, 4:02 PM",
+      "read": "read Dec 7, 10:02 PM",
       "slug": "lucky-13-saloon",
       "url": "https://www.lucky13saloon.com/"
     },
@@ -52810,7 +53060,7 @@
       "ahead": "33 shows ahead",
       "name": "Madison Square Garden",
       "neighborhood": "Midtown",
-      "read": "read Dec 7, 4:01 PM",
+      "read": "read Dec 7, 10:01 PM",
       "slug": "madison-square-garden",
       "url": "https://www.msg.com/madison-square-garden"
     },
@@ -52818,7 +53068,7 @@
       "ahead": "2 shows ahead",
       "name": "Market Hotel",
       "neighborhood": "Bushwick",
-      "read": "read Dec 7, 4:01 PM",
+      "read": "read Dec 7, 10:01 PM",
       "slug": "market-hotel",
       "url": "https://www.markethotel.org/"
     },
@@ -52826,7 +53076,7 @@
       "ahead": "90 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 7, 4:01 PM",
+      "read": "read Dec 7, 10:01 PM",
       "slug": "mercury-lounge",
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
@@ -52842,7 +53092,7 @@
       "ahead": "10 shows ahead",
       "name": "Palladium Times Square",
       "neighborhood": "Times Square",
-      "read": "read Dec 7, 4:01 PM",
+      "read": "read Dec 7, 10:01 PM",
       "slug": "palladium-times-square",
       "url": "https://www.palladiumtimessquare.com/"
     },
@@ -52850,7 +53100,7 @@
       "ahead": "7 shows ahead",
       "name": "Pioneer Works",
       "neighborhood": "Red Hook",
-      "read": "read Dec 7, 4:02 PM",
+      "read": "read Dec 7, 10:02 PM",
       "slug": "pioneer-works",
       "url": "https://pioneerworks.org/"
     },
@@ -52858,7 +53108,7 @@
       "ahead": "33 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
-      "read": "read Dec 7, 4:01 PM",
+      "read": "read Dec 7, 10:01 PM",
       "slug": "racket",
       "url": "https://www.racketnyc.com/"
     },
@@ -52866,7 +53116,7 @@
       "ahead": "30 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
-      "read": "read Dec 7, 4:01 PM",
+      "read": "read Dec 7, 10:01 PM",
       "slug": "saint-vitus",
       "url": "https://www.saintvitusbar.com/"
     },
@@ -52874,7 +53124,7 @@
       "ahead": "53 shows ahead",
       "name": "Sony Hall",
       "neighborhood": "Times Square",
-      "read": "read Dec 7, 4:02 PM",
+      "read": "read Dec 7, 10:02 PM",
       "slug": "sony-hall",
       "url": "https://www.sonyhall.com/"
     },
@@ -52882,7 +53132,7 @@
       "ahead": "35 shows ahead",
       "name": "TV Eye",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 7, 4:02 PM",
+      "read": "read Dec 7, 10:02 PM",
       "slug": "tv-eye",
       "url": "https://tveyenyc.com/"
     },
@@ -52890,7 +53140,7 @@
       "ahead": "18 shows ahead",
       "name": "Terminal 5",
       "neighborhood": "Hell's Kitchen",
-      "read": "read Dec 7, 4:02 PM",
+      "read": "read Dec 7, 10:02 PM",
       "slug": "terminal-5",
       "url": "https://www.bowerypresents.com/terminal-5"
     },
@@ -52906,15 +53156,15 @@
       "ahead": "15 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
-      "read": "read Dec 7, 4:02 PM",
+      "read": "read Dec 7, 10:02 PM",
       "slug": "the-broadway",
       "url": "https://www.thebroadway.nyc/"
     },
     {
-      "ahead": "1 show ahead",
+      "ahead": "2 shows ahead",
       "name": "The Brooklyn Monarch",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 7, 4:00 PM",
+      "read": "read Dec 7, 10:00 PM",
       "slug": "brooklyn-monarch",
       "url": "https://www.thebrooklynmonarch.com/"
     },
@@ -52922,7 +53172,7 @@
       "ahead": "3 shows ahead",
       "name": "The Gutter",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 7, 4:02 PM",
+      "read": "read Dec 7, 10:02 PM",
       "slug": "the-gutter",
       "url": "https://gutterbarbowl.com/williamsburg"
     },
@@ -52938,7 +53188,7 @@
       "ahead": "2 shows ahead",
       "name": "The Meadows",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 7, 4:02 PM",
+      "read": "read Dec 7, 10:02 PM",
       "slug": "the-meadows",
       "url": "https://www.thebrooklynmonarch.com/venues"
     },
@@ -52946,7 +53196,7 @@
       "ahead": "14 shows ahead",
       "name": "Trans-Pecos",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 7, 4:02 PM",
+      "read": "read Dec 7, 10:02 PM",
       "slug": "trans-pecos",
       "url": "https://www.thetranspecos.com/"
     },
@@ -52954,7 +53204,7 @@
       "ahead": "3 shows ahead",
       "name": "Under the K Bridge Park",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 7, 4:02 PM",
+      "read": "read Dec 7, 10:02 PM",
       "slug": "under-the-k-bridge",
       "url": "https://underthekbridge.org/"
     },
@@ -52962,7 +53212,7 @@
       "ahead": "32 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 7, 4:02 PM",
+      "read": "read Dec 7, 10:02 PM",
       "slug": "union-pool",
       "url": "https://www.union-pool.com/"
     },
@@ -52970,7 +53220,7 @@
       "ahead": "36 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 7, 4:02 PM",
+      "read": "read Dec 7, 10:02 PM",
       "slug": "warsaw",
       "url": "https://www.warsawconcerts.com/"
     },
@@ -52978,7 +53228,7 @@
       "ahead": "46 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
-      "read": "read Dec 7, 4:02 PM",
+      "read": "read Dec 7, 10:02 PM",
       "slug": "webster-hall",
       "url": "https://www.websterhall.com/"
     }
