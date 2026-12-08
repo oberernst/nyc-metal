@@ -10389,19 +10389,6 @@ DESCRIPTION:Bill: ALLEYCVT (electronic)\, Kompany (electronic)\, Machaki (e
 URL:https://www.axs.com/events/1655375/alleycvt-tickets
 END:VEVENT
 BEGIN:VEVENT
-UID:777@nycmetal
-DTSTAMP:20261208T030010Z
-DTSTART:20270221T010000Z
-DTEND:20270221T050000Z
-SUMMARY:Daniel Donato's Cosmic Country @ Beacon Theatre
-LOCATION:Beacon Theatre\, 2124 Broadway\, New York\, NY 10023
-DESCRIPTION:Bill: Daniel Donato (blues)\nTickets: https://www.ticketmaster.
- com/daniel-donatos-cosmic-country-new-york-new-york-02-20-2027/event/3B006
- 54FF1B36AB2
-URL:https://www.ticketmaster.com/daniel-donatos-cosmic-country-new-york-new
- -york-02-20-2027/event/3B00654FF1B36AB2
-END:VEVENT
-BEGIN:VEVENT
 UID:778@nycmetal
 DTSTAMP:20261208T030010Z
 DTSTART:20270221T010000Z
@@ -10413,6 +10400,19 @@ DESCRIPTION:Bill: Daniel Donato's Cosmic Country (country)\nTickets: https:
  kets/14391194
 URL:https://www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-th
  eatre-tickets/14391194
+END:VEVENT
+BEGIN:VEVENT
+UID:777@nycmetal
+DTSTAMP:20261208T030010Z
+DTSTART:20270221T010000Z
+DTEND:20270221T050000Z
+SUMMARY:Daniel Donato's Cosmic Country @ Beacon Theatre
+LOCATION:Beacon Theatre\, 2124 Broadway\, New York\, NY 10023
+DESCRIPTION:Bill: Daniel Donato (blues)\nTickets: https://www.ticketmaster.
+ com/daniel-donatos-cosmic-country-new-york-new-york-02-20-2027/event/3B006
+ 54FF1B36AB2
+URL:https://www.ticketmaster.com/daniel-donatos-cosmic-country-new-york-new
+ -york-02-20-2027/event/3B00654FF1B36AB2
 END:VEVENT
 BEGIN:VEVENT
 UID:1167@nycmetal
