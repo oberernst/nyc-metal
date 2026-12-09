@@ -2142,7 +2142,7 @@
       "label": "OTHER",
       "night": "Thursday, December 10",
       "particulars": [
-        "All ages"
+        "CANCELLED"
       ],
       "starts": "2026-12-10T19:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/tom-hambridge-5-time-grammy-iridium-tickets/14393104",
@@ -2403,7 +2403,7 @@
           "filing": "unfiled",
           "genres": [],
           "headliner": false,
-          "name": "Grey Li",
+          "name": ".cutspace",
           "note": "Not classified yet",
           "time": null
         },
@@ -2429,8 +2429,8 @@
       "night": "Thursday, December 10",
       "particulars": [],
       "starts": "2026-12-10T21:30:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/chloe-scarlett-quib-grey-li-night-club-101-tickets/14416634",
-      "title": "Chloe Scarlett, $quib, Grey Li , June & Her Band",
+      "tickets": "https://www.ticketweb.com/event/chloe-scarlett-quib-cutspace-june-night-club-101-tickets/14416634",
+      "title": "Chloe Scarlett, $quib, .cutspace, June & Her Band",
       "uid": "11356@nycmetal",
       "venue": "night-club-101",
       "verdict": "other"
@@ -6437,6 +6437,32 @@
         {
           "filing": "unfiled",
           "genres": [],
+          "headliner": true,
+          "name": "Miss Video 4 U",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-13",
+      "doors": "6:30 PM",
+      "ends": "2026-12-13T22:30:00-05:00",
+      "genres": [],
+      "id": "show-night-club-101-15098803",
+      "label": "UNKNOWN",
+      "night": "Sunday, December 13",
+      "particulars": [],
+      "starts": "2026-12-13T18:30:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/miss-video-4-u-night-club-101-tickets/15098803",
+      "title": "Miss Video 4 U",
+      "uid": "21095@nycmetal",
+      "venue": "night-club-101",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
           "headliner": false,
           "name": "Bort and Steve",
           "note": "Not classified yet",
@@ -8021,6 +8047,32 @@
       "uid": "827@nycmetal",
       "venue": "bowery-ballroom",
       "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "NO HARD FEELINGS Cover Reveal",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-15",
+      "doors": "7:00 PM",
+      "ends": "2026-12-15T23:00:00-05:00",
+      "genres": [],
+      "id": "show-night-club-101-15098813",
+      "label": "UNKNOWN",
+      "night": "Tuesday, December 15",
+      "particulars": [],
+      "starts": "2026-12-15T19:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/no-hard-feelings-cover-reveal-night-club-101-tickets/15098813",
+      "title": "NO HARD FEELINGS Cover Reveal",
+      "uid": "21100@nycmetal",
+      "venue": "night-club-101",
+      "verdict": "unknown"
     },
     {
       "acts": [
@@ -12616,6 +12668,44 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Asa Turok Comedy + Holiday Party",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
+          "headliner": false,
+          "name": "Holiday Party",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2026-12-19",
+      "doors": "9:30 PM",
+      "ends": "2026-12-20T01:30:00-05:00",
+      "genres": [
+        "electronic"
+      ],
+      "id": "show-night-club-101-15101573",
+      "label": "OTHER",
+      "night": "Saturday, December 19",
+      "particulars": [],
+      "starts": "2026-12-19T21:30:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/asa-turok-comedy-holiday-night-club-101-tickets/15101573",
+      "title": "Asa Turok Comedy + Holiday Party",
+      "uid": "21111@nycmetal",
+      "venue": "night-club-101",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
           "filing": "weak",
           "genres": [
             "indie-rock",
@@ -12772,6 +12862,38 @@
       "title": "Coat Check",
       "uid": "122@nycmetal",
       "venue": "alphaville",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "rock"
+          ],
+          "headliner": true,
+          "name": "Niner Ivy",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2026-12-19",
+      "doors": "10:30 PM",
+      "ends": "2026-12-20T02:30:00-05:00",
+      "genres": [
+        "rock"
+      ],
+      "id": "show-bowery-electric-15101863",
+      "label": "OTHER",
+      "night": "Saturday, December 19",
+      "particulars": [
+        "21+"
+      ],
+      "starts": "2026-12-19T22:30:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/niner-ivy-single-release-party-bowery-palace-tickets/15101863",
+      "title": "Niner Ivy Single Release Party",
+      "uid": "20562@nycmetal",
+      "venue": "bowery-electric",
       "verdict": "other"
     },
     {
@@ -15008,6 +15130,27 @@
       "verdict": "heavy"
     },
     {
+      "acts": [],
+      "date": "2026-12-29",
+      "doors": "6:30 PM",
+      "ends": "2026-12-29T22:30:00-05:00",
+      "genres": [],
+      "id": "show-alphaville-6b0debab48bf300001a84a67",
+      "label": "UNKNOWN",
+      "night": "Tuesday, December 29",
+      "particulars": [
+        "Free",
+        "21+",
+        "presented by ALPHAVILLE"
+      ],
+      "starts": "2026-12-29T18:30:00-05:00",
+      "tickets": "https://dice.fm/event/992eyn-free-pure-chaos-open-mic-comedy-29th-dec-alphaville-new-york-tickets",
+      "title": "Free Pure Chaos Open Mic Comedy",
+      "uid": "20279@nycmetal",
+      "venue": "alphaville",
+      "verdict": "unknown"
+    },
+    {
       "acts": [
         {
           "filing": "weak",
@@ -15163,6 +15306,27 @@
       "uid": "10879@nycmetal",
       "venue": "bowery-electric",
       "verdict": "possible"
+    },
+    {
+      "acts": [],
+      "date": "2026-12-29",
+      "doors": "8:30 PM",
+      "ends": "2026-12-30T00:30:00-05:00",
+      "genres": [],
+      "id": "show-alphaville-6b0cf60c85e57b00014e9d3a",
+      "label": "UNKNOWN",
+      "night": "Tuesday, December 29",
+      "particulars": [
+        "Free",
+        "21+",
+        "presented by ALPHAVILLE"
+      ],
+      "starts": "2026-12-29T20:30:00-05:00",
+      "tickets": "https://dice.fm/event/qnx3gp-wild-card-comedy-free-every-tuesday-29th-dec-alphaville-new-york-tickets",
+      "title": "Wild Card Comedy Free Every Tuesday",
+      "uid": "20280@nycmetal",
+      "venue": "alphaville",
+      "verdict": "unknown"
     },
     {
       "acts": [
@@ -16344,38 +16508,6 @@
     {
       "acts": [
         {
-          "filing": "strong",
-          "genres": [
-            "dance"
-          ],
-          "headliner": true,
-          "name": "DJ",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "10:00 PM",
-      "ends": "2027-01-01T02:00:00-05:00",
-      "genres": [
-        "dance"
-      ],
-      "id": "show-bowery-electric-15095043",
-      "label": "OTHER",
-      "night": "Thursday, December 31",
-      "particulars": [
-        "21+"
-      ],
-      "starts": "2026-12-31T22:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-bowery-palace-tickets/15095043",
-      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-      "uid": "15665@nycmetal",
-      "venue": "bowery-electric",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
           "filing": "weak",
           "genres": [
             "pop"
@@ -16403,6 +16535,38 @@
       "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
       "uid": "15479@nycmetal",
       "venue": "berlin",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "dance"
+          ],
+          "headliner": true,
+          "name": "DJ",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2026-12-31",
+      "doors": "10:00 PM",
+      "ends": "2027-01-01T02:00:00-05:00",
+      "genres": [
+        "dance"
+      ],
+      "id": "show-bowery-electric-15095043",
+      "label": "OTHER",
+      "night": "Thursday, December 31",
+      "particulars": [
+        "21+"
+      ],
+      "starts": "2026-12-31T22:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-bowery-palace-tickets/15095043",
+      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+      "uid": "15665@nycmetal",
+      "venue": "bowery-electric",
       "verdict": "other"
     },
     {
@@ -17536,6 +17700,55 @@
       "uid": "681@nycmetal",
       "venue": "barclays-center",
       "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "post-rock"
+          ],
+          "headliner": true,
+          "name": "StellaDrive",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "electronic",
+            "new-wave",
+            "experimental",
+            "post-punk"
+          ],
+          "headliner": false,
+          "name": "Missfish",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-01-03",
+      "doors": "6:00 PM",
+      "ends": "2027-01-03T22:00:00-05:00",
+      "genres": [
+        "electronic",
+        "experimental",
+        "new-wave",
+        "post-punk",
+        "post-rock"
+      ],
+      "id": "show-berlin-15101313",
+      "label": "OTHER",
+      "night": "Sunday, January 3",
+      "particulars": [
+        "21+"
+      ],
+      "starts": "2027-01-03T18:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/stelladrive-missfish-berlin-tickets/15101313",
+      "title": "StellaDrive | Missfish",
+      "uid": "20298@nycmetal",
+      "venue": "berlin",
+      "verdict": "other"
     },
     {
       "acts": [
@@ -19089,6 +19302,71 @@
       "verdict": "metal"
     },
     {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Catherine Elicson",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "alternative",
+            "garage-rock",
+            "shoegaze",
+            "indie-rock"
+          ],
+          "headliner": false,
+          "name": "Perfect 100",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "alternative"
+          ],
+          "headliner": false,
+          "name": "FASHN",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "noise-rock"
+          ],
+          "headliner": false,
+          "name": "Bench",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-09",
+      "doors": "6:30 PM",
+      "ends": "2027-01-09T22:30:00-05:00",
+      "genres": [
+        "noise-rock",
+        "alternative",
+        "garage-rock",
+        "indie-rock",
+        "shoegaze"
+      ],
+      "id": "show-night-club-101-15097443",
+      "label": "HEAVY",
+      "night": "Saturday, January 9",
+      "particulars": [],
+      "starts": "2027-01-09T18:30:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/catherine-elicson-perfect-100-fashn-night-club-101-tickets/15097443",
+      "title": "Catherine Elicson, Perfect 100, FASHN, Bench",
+      "uid": "21120@nycmetal",
+      "venue": "night-club-101",
+      "verdict": "heavy"
+    },
+    {
       "acts": [],
       "date": "2027-01-09",
       "doors": "7:00 PM",
@@ -19454,6 +19732,60 @@
       "title": "RIDGEWOOD RENDEZVOUS DRAG SHOW",
       "uid": "12176@nycmetal",
       "venue": "cassette",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Ash Dufour",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Cataract B2B Chaddha",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Kraftyboy",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "house"
+          ],
+          "headliner": false,
+          "name": "Maurice",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-09",
+      "doors": "10:00 PM",
+      "ends": "2027-01-10T02:00:00-05:00",
+      "genres": [
+        "house"
+      ],
+      "id": "show-night-club-101-15098773",
+      "label": "OTHER",
+      "night": "Saturday, January 9",
+      "particulars": [],
+      "starts": "2027-01-09T22:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/risk-advisory-night-club-101-tickets/15098773",
+      "title": "Risk Advisory",
+      "uid": "21121@nycmetal",
+      "venue": "night-club-101",
       "verdict": "other"
     },
     {
@@ -19892,6 +20224,26 @@
       "verdict": "possible"
     },
     {
+      "acts": [],
+      "date": "2027-01-10",
+      "doors": "7:30 PM",
+      "ends": "2027-01-10T23:30:00-05:00",
+      "genres": [],
+      "id": "show-cassette-6b1844c4175d040001403878",
+      "label": "UNKNOWN",
+      "night": "Sunday, January 10",
+      "particulars": [
+        "21+",
+        "presented by Cassette"
+      ],
+      "starts": "2027-01-10T19:30:00-05:00",
+      "tickets": "https://dice.fm/event/nyvm78-pincushion-puppet-club-presents-puppet-movie-nite-10th-jan-cassette-new-york-city-tickets",
+      "title": "PINCUSHION PUPPET CLUB PRESENTS: PUPPET MOVIE NITE",
+      "uid": "20624@nycmetal",
+      "venue": "cassette",
+      "verdict": "unknown"
+    },
+    {
       "acts": [
         {
           "filing": "unfiled",
@@ -19917,36 +20269,6 @@
       "title": "Free Fallin' - The Tom Petty Concert Experience",
       "uid": "1302@nycmetal",
       "venue": "sony-hall",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "KARAOKE NIGHT",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2027-01-10",
-      "doors": "10:00 PM",
-      "ends": "2027-01-11T02:00:00-05:00",
-      "genres": [],
-      "id": "show-cassette-6aeb85e38dda160001604540",
-      "label": "UNKNOWN",
-      "night": "Sunday, January 10",
-      "particulars": [
-        "Free",
-        "21+",
-        "presented by Cassette"
-      ],
-      "starts": "2027-01-10T22:00:00-05:00",
-      "tickets": "https://dice.fm/event/vvpw8d-karaoke-night-10th-jan-cassette-new-york-city-tickets",
-      "title": "KARAOKE NIGHT",
-      "uid": "12177@nycmetal",
-      "venue": "cassette",
       "verdict": "unknown"
     },
     {
@@ -31334,7 +31656,9 @@
       "id": "show-iridium-15064243",
       "label": "OTHER",
       "night": "Saturday, February 13",
-      "particulars": [],
+      "particulars": [
+        "All ages"
+      ],
       "starts": "2027-02-13T19:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/jeff-lorber-iridium-tickets/15064243",
       "title": "Jeff Lorber",
@@ -32570,53 +32894,28 @@
     {
       "acts": [
         {
-          "filing": "weak",
-          "genres": [
-            "rock",
-            "synthpop",
-            "pop",
-            "alternative",
-            "punk",
-            "post-punk",
-            "new-wave",
-            "indie-rock",
-            "goth-rock"
-          ],
+          "filing": "unfiled",
+          "genres": [],
           "headliner": true,
-          "name": "The Cure",
-          "note": "Name-only match: a band of this name plays these genres",
+          "name": "Lovesong: The Cure Tribute",
+          "note": "Not classified yet",
           "time": null
         },
         {
-          "filing": "strong",
-          "genres": [
-            "pop",
-            "electronic",
-            "new-wave"
-          ],
+          "filing": "unfiled",
+          "genres": [],
           "headliner": false,
-          "name": "Depeche Mode",
-          "note": "Matched to a band from the New York area",
+          "name": "First Wave - Depeche Mode Tribute",
+          "note": "Not classified yet",
           "time": null
         }
       ],
       "date": "2027-02-19",
       "doors": "7:00 PM",
       "ends": "2027-02-19T23:00:00-05:00",
-      "genres": [
-        "punk",
-        "alternative",
-        "electronic",
-        "goth-rock",
-        "indie-rock",
-        "new-wave",
-        "pop",
-        "post-punk",
-        "rock",
-        "synthpop"
-      ],
+      "genres": [],
       "id": "show-drom-15062663",
-      "label": "HEAVY",
+      "label": "UNKNOWN",
       "night": "Friday, February 19",
       "particulars": [
         "21+"
@@ -32626,7 +32925,7 @@
       "title": "Lovesong: The Cure Tribute + First Wave - Depeche Mode Tribute + More",
       "uid": "10904@nycmetal",
       "venue": "drom",
-      "verdict": "heavy"
+      "verdict": "unknown"
     },
     {
       "acts": [],
@@ -36518,6 +36817,48 @@
       "verdict": "other"
     },
     {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "rock",
+            "blues",
+            "hard-rock"
+          ],
+          "headliner": true,
+          "name": "Tom Hambridge",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "5-time Grammy Award Winning Songwriter & Vocalist",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-03-06",
+      "doors": "7:30 PM",
+      "ends": "2027-03-06T23:30:00-05:00",
+      "genres": [
+        "hard-rock",
+        "blues",
+        "rock"
+      ],
+      "id": "show-iridium-15101033",
+      "label": "HEAVY",
+      "night": "Saturday, March 6",
+      "particulars": [],
+      "starts": "2027-03-06T19:30:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/tom-hambridge-5-time-grammy-iridium-tickets/15101033",
+      "title": "Tom Hambridge, 5-time Grammy Award Winning Songwriter & Vocalist",
+      "uid": "20846@nycmetal",
+      "venue": "iridium",
+      "verdict": "heavy"
+    },
+    {
       "acts": [],
       "date": "2027-03-06",
       "doors": "8:00 PM",
@@ -37810,6 +38151,52 @@
       "uid": "1116@nycmetal",
       "venue": "irving-plaza",
       "verdict": "metal"
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "psychedelic-rock",
+            "indie-pop"
+          ],
+          "headliner": true,
+          "name": "Chris Cohen",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "alternative",
+            "indie-pop",
+            "singer-songwriter"
+          ],
+          "headliner": false,
+          "name": "Stephen Steinbrink",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-03-13",
+      "doors": "6:30 PM",
+      "ends": "2027-03-13T22:30:00-05:00",
+      "genres": [
+        "alternative",
+        "indie-pop",
+        "psychedelic-rock",
+        "singer-songwriter"
+      ],
+      "id": "show-night-club-101-15082393",
+      "label": "OTHER",
+      "night": "Saturday, March 13",
+      "particulars": [],
+      "starts": "2027-03-13T18:30:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/chris-cohen-stephen-steinbrink-night-club-101-tickets/15082393",
+      "title": "Chris Cohen, Stephen Steinbrink",
+      "uid": "21133@nycmetal",
+      "venue": "night-club-101",
+      "verdict": "other"
     },
     {
       "acts": [
@@ -46182,6 +46569,40 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "folk",
+            "indie-rock"
+          ],
+          "headliner": true,
+          "name": "The Man The Myth The Meatslab",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-04-16",
+      "doors": "6:30 PM",
+      "ends": "2027-04-16T22:30:00-04:00",
+      "genres": [
+        "folk",
+        "indie-rock"
+      ],
+      "id": "show-night-club-101-14451344",
+      "label": "OTHER",
+      "night": "Friday, April 16",
+      "particulars": [
+        "OFF SALE"
+      ],
+      "starts": "2027-04-16T18:30:00-04:00",
+      "tickets": "https://www.ticketweb.com/event/the-man-the-myth-the-night-club-101-tickets/14451344",
+      "title": "The Man The Myth The Meatslab",
+      "uid": "21137@nycmetal",
+      "venue": "night-club-101",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "pop"
@@ -53799,10 +54220,10 @@
   ],
   "venues": [
     {
-      "ahead": "28 shows ahead",
+      "ahead": "30 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
-      "read": "read Dec 8, 10:00 PM",
+      "read": "read Dec 9, 4:00 AM",
       "slug": "alphaville",
       "url": "https://www.alphavillebk.com/"
     },
@@ -53810,7 +54231,7 @@
       "ahead": "1 show ahead",
       "name": "Bar Freda",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 8, 4:00 AM",
+      "read": "read Dec 9, 4:00 AM",
       "slug": "bar-freda",
       "url": "https://www.barfreda.com/"
     },
@@ -53818,7 +54239,7 @@
       "ahead": "88 shows ahead",
       "name": "Barclays Center",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 8, 10:00 PM",
+      "read": "read Dec 9, 4:00 AM",
       "slug": "barclays-center",
       "url": "https://www.barclayscenter.com/"
     },
@@ -53826,15 +54247,15 @@
       "ahead": "68 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 8, 10:00 PM",
+      "read": "read Dec 9, 4:00 AM",
       "slug": "beacon-theatre",
       "url": "https://www.msg.com/beacon-theatre"
     },
     {
-      "ahead": "31 shows ahead",
+      "ahead": "32 shows ahead",
       "name": "Berlin",
       "neighborhood": "East Village",
-      "read": "read Dec 8, 4:00 AM",
+      "read": "read Dec 9, 4:00 AM",
       "slug": "berlin",
       "url": "https://berlin.nyc/"
     },
@@ -53842,7 +54263,7 @@
       "ahead": "72 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 8, 10:00 PM",
+      "read": "read Dec 9, 4:00 AM",
       "slug": "bowery-ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/"
     },
@@ -53850,7 +54271,7 @@
       "ahead": "1 show ahead",
       "name": "Bronxlandia",
       "neighborhood": "Hunts Point",
-      "read": "read Dec 8, 10:02 PM",
+      "read": "read Dec 9, 4:03 AM",
       "slug": "bronxlandia",
       "url": "https://bronxlandia.nyc/"
     },
@@ -53858,7 +54279,7 @@
       "ahead": "56 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 8, 10:00 PM",
+      "read": "read Dec 9, 4:00 AM",
       "slug": "brooklyn-bowl",
       "url": "https://www.brooklynbowl.com/brooklyn"
     },
@@ -53866,7 +54287,7 @@
       "ahead": "59 shows ahead",
       "name": "Brooklyn Paramount",
       "neighborhood": "Downtown Brooklyn",
-      "read": "read Dec 8, 10:00 PM",
+      "read": "read Dec 9, 4:00 AM",
       "slug": "brooklyn-paramount",
       "url": "https://www.brooklynparamount.com/"
     },
@@ -53874,7 +54295,7 @@
       "ahead": "47 shows ahead",
       "name": "Brooklyn Steel",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 8, 10:00 PM",
+      "read": "read Dec 9, 4:00 AM",
       "slug": "brooklyn-steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
@@ -53882,7 +54303,7 @@
       "ahead": "30 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 8, 10:00 PM",
+      "read": "read Dec 9, 4:00 AM",
       "slug": "cassette",
       "url": "https://dice.fm/venue/cassette-922xo"
     },
@@ -53890,7 +54311,7 @@
       "ahead": "3 shows ahead",
       "name": "Citi Field",
       "neighborhood": "Flushing",
-      "read": "read Dec 8, 10:02 PM",
+      "read": "read Dec 9, 4:03 AM",
       "slug": "citi-field",
       "url": "https://www.mlb.com/mets/ballpark"
     },
@@ -53898,7 +54319,7 @@
       "ahead": "2 shows ahead",
       "name": "Drom",
       "neighborhood": "East Village",
-      "read": "read Dec 8, 4:01 AM",
+      "read": "read Dec 9, 4:01 AM",
       "slug": "drom",
       "url": "https://dromnyc.com/"
     },
@@ -53906,7 +54327,7 @@
       "ahead": "19 shows ahead",
       "name": "Elsewhere",
       "neighborhood": "Bushwick",
-      "read": "read Dec 8, 10:00 PM",
+      "read": "read Dec 9, 4:01 AM",
       "slug": "elsewhere",
       "url": "https://www.elsewhere.club/"
     },
@@ -53914,7 +54335,7 @@
       "ahead": "8 shows ahead",
       "name": "Forest Hills Stadium",
       "neighborhood": "Forest Hills",
-      "read": "read Dec 8, 10:01 PM",
+      "read": "read Dec 9, 4:01 AM",
       "slug": "forest-hills-stadium",
       "url": "https://www.foresthillsstadium.com/"
     },
@@ -53922,7 +54343,7 @@
       "ahead": "18 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
-      "read": "read Dec 8, 10:01 PM",
+      "read": "read Dec 9, 4:01 AM",
       "slug": "gold-sounds",
       "url": "https://www.goldsounds.bar/"
     },
@@ -53930,7 +54351,7 @@
       "ahead": "78 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
-      "read": "read Dec 8, 10:01 PM",
+      "read": "read Dec 9, 4:01 AM",
       "slug": "gramercy-theatre",
       "url": "https://www.thegramercytheatre.com/"
     },
@@ -53938,7 +54359,7 @@
       "ahead": "2 shows ahead",
       "name": "Hammerstein Ballroom",
       "neighborhood": "Midtown",
-      "read": "read Dec 8, 10:01 PM",
+      "read": "read Dec 9, 4:01 AM",
       "slug": "hammerstein-ballroom",
       "url": "https://www.themanhattancenter.com/"
     },
@@ -53946,7 +54367,7 @@
       "ahead": "68 shows ahead",
       "name": "Irving Plaza",
       "neighborhood": "Union Square",
-      "read": "read Dec 8, 10:01 PM",
+      "read": "read Dec 9, 4:01 AM",
       "slug": "irving-plaza",
       "url": "https://www.irvingplaza.com/"
     },
@@ -53954,7 +54375,7 @@
       "ahead": "2 shows ahead",
       "name": "Kings Theatre",
       "neighborhood": "Flatbush",
-      "read": "read Dec 8, 10:01 PM",
+      "read": "read Dec 9, 4:02 AM",
       "slug": "kings-theatre",
       "url": "https://www.kingstheatre.com/"
     },
@@ -53962,7 +54383,7 @@
       "ahead": "4 shows ahead",
       "name": "Knockdown Center",
       "neighborhood": "Maspeth",
-      "read": "read Dec 8, 10:01 PM",
+      "read": "read Dec 9, 4:02 AM",
       "slug": "knockdown-center",
       "url": "https://knockdown.center/"
     },
@@ -53970,7 +54391,7 @@
       "ahead": "67 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 8, 10:01 PM",
+      "read": "read Dec 9, 4:02 AM",
       "slug": "le-poisson-rouge",
       "url": "https://lpr.com/"
     },
@@ -53978,7 +54399,7 @@
       "ahead": "2 shows ahead",
       "name": "Lucky 13 Saloon",
       "neighborhood": "Gowanus",
-      "read": "read Dec 8, 10:02 PM",
+      "read": "read Dec 9, 4:03 AM",
       "slug": "lucky-13-saloon",
       "url": "https://www.lucky13saloon.com/"
     },
@@ -53986,7 +54407,7 @@
       "ahead": "33 shows ahead",
       "name": "Madison Square Garden",
       "neighborhood": "Midtown",
-      "read": "read Dec 8, 10:01 PM",
+      "read": "read Dec 9, 4:02 AM",
       "slug": "madison-square-garden",
       "url": "https://www.msg.com/madison-square-garden"
     },
@@ -53994,7 +54415,7 @@
       "ahead": "3 shows ahead",
       "name": "Market Hotel",
       "neighborhood": "Bushwick",
-      "read": "read Dec 8, 10:01 PM",
+      "read": "read Dec 9, 4:02 AM",
       "slug": "market-hotel",
       "url": "https://www.markethotel.org/"
     },
@@ -54002,15 +54423,15 @@
       "ahead": "88 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 8, 10:01 PM",
+      "read": "read Dec 9, 4:02 AM",
       "slug": "mercury-lounge",
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
     {
-      "ahead": "48 shows ahead",
+      "ahead": "55 shows ahead",
       "name": "Night Club 101",
       "neighborhood": "East Village",
-      "read": "read Dec 8, 4:02 AM",
+      "read": "read Dec 9, 4:02 AM",
       "slug": "night-club-101",
       "url": "https://www.nightclub101.com/"
     },
@@ -54018,7 +54439,7 @@
       "ahead": "10 shows ahead",
       "name": "Palladium Times Square",
       "neighborhood": "Times Square",
-      "read": "read Dec 8, 10:01 PM",
+      "read": "read Dec 9, 4:02 AM",
       "slug": "palladium-times-square",
       "url": "https://www.palladiumtimessquare.com/"
     },
@@ -54026,7 +54447,7 @@
       "ahead": "7 shows ahead",
       "name": "Pioneer Works",
       "neighborhood": "Red Hook",
-      "read": "read Dec 8, 10:02 PM",
+      "read": "read Dec 9, 4:03 AM",
       "slug": "pioneer-works",
       "url": "https://pioneerworks.org/"
     },
@@ -54034,7 +54455,7 @@
       "ahead": "33 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
-      "read": "read Dec 8, 10:01 PM",
+      "read": "read Dec 9, 4:02 AM",
       "slug": "racket",
       "url": "https://www.racketnyc.com/"
     },
@@ -54042,7 +54463,7 @@
       "ahead": "1 show ahead",
       "name": "Rubulad",
       "neighborhood": "Bushwick",
-      "read": "read Dec 8, 10:02 PM",
+      "read": "read Dec 9, 4:03 AM",
       "slug": "rubulad",
       "url": "https://www.songkick.com/venues/119067-rubulad"
     },
@@ -54050,7 +54471,7 @@
       "ahead": "31 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
-      "read": "read Dec 8, 10:01 PM",
+      "read": "read Dec 9, 4:02 AM",
       "slug": "saint-vitus",
       "url": "https://www.saintvitusbar.com/"
     },
@@ -54058,7 +54479,7 @@
       "ahead": "55 shows ahead",
       "name": "Sony Hall",
       "neighborhood": "Times Square",
-      "read": "read Dec 8, 10:02 PM",
+      "read": "read Dec 9, 4:03 AM",
       "slug": "sony-hall",
       "url": "https://www.sonyhall.com/"
     },
@@ -54066,7 +54487,7 @@
       "ahead": "36 shows ahead",
       "name": "TV Eye",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 8, 10:02 PM",
+      "read": "read Dec 9, 4:03 AM",
       "slug": "tv-eye",
       "url": "https://tveyenyc.com/"
     },
@@ -54074,15 +54495,15 @@
       "ahead": "19 shows ahead",
       "name": "Terminal 5",
       "neighborhood": "Hell's Kitchen",
-      "read": "read Dec 8, 10:02 PM",
+      "read": "read Dec 9, 4:03 AM",
       "slug": "terminal-5",
       "url": "https://www.bowerypresents.com/terminal-5"
     },
     {
-      "ahead": "43 shows ahead",
+      "ahead": "44 shows ahead",
       "name": "The Bowery Electric",
       "neighborhood": "East Village",
-      "read": "read Dec 8, 4:00 AM",
+      "read": "read Dec 9, 4:00 AM",
       "slug": "bowery-electric",
       "url": "https://www.theboweryelectric.com/"
     },
@@ -54090,7 +54511,7 @@
       "ahead": "13 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
-      "read": "read Dec 8, 10:02 PM",
+      "read": "read Dec 9, 4:03 AM",
       "slug": "the-broadway",
       "url": "https://www.thebroadway.nyc/"
     },
@@ -54098,7 +54519,7 @@
       "ahead": "2 shows ahead",
       "name": "The Brooklyn Monarch",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 8, 10:00 PM",
+      "read": "read Dec 9, 4:00 AM",
       "slug": "brooklyn-monarch",
       "url": "https://www.thebrooklynmonarch.com/"
     },
@@ -54106,15 +54527,15 @@
       "ahead": "3 shows ahead",
       "name": "The Gutter",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 8, 10:02 PM",
+      "read": "read Dec 9, 4:03 AM",
       "slug": "the-gutter",
       "url": "https://gutterbarbowl.com/williamsburg"
     },
     {
-      "ahead": "25 shows ahead",
+      "ahead": "26 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 8, 4:01 AM",
+      "read": "read Dec 9, 4:01 AM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -54122,7 +54543,7 @@
       "ahead": "2 shows ahead",
       "name": "The Meadows",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 8, 10:02 PM",
+      "read": "read Dec 9, 4:03 AM",
       "slug": "the-meadows",
       "url": "https://www.thebrooklynmonarch.com/venues"
     },
@@ -54130,7 +54551,7 @@
       "ahead": "17 shows ahead",
       "name": "Trans-Pecos",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 8, 10:02 PM",
+      "read": "read Dec 9, 4:03 AM",
       "slug": "trans-pecos",
       "url": "https://www.thetranspecos.com/"
     },
@@ -54138,7 +54559,7 @@
       "ahead": "3 shows ahead",
       "name": "Under the K Bridge Park",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 8, 10:02 PM",
+      "read": "read Dec 9, 4:03 AM",
       "slug": "under-the-k-bridge",
       "url": "https://underthekbridge.org/"
     },
@@ -54146,7 +54567,7 @@
       "ahead": "32 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 8, 10:02 PM",
+      "read": "read Dec 9, 4:03 AM",
       "slug": "union-pool",
       "url": "https://www.union-pool.com/"
     },
@@ -54154,7 +54575,7 @@
       "ahead": "40 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 8, 10:02 PM",
+      "read": "read Dec 9, 4:03 AM",
       "slug": "warsaw",
       "url": "https://www.warsawconcerts.com/"
     },
@@ -54162,7 +54583,7 @@
       "ahead": "47 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
-      "read": "read Dec 8, 10:02 PM",
+      "read": "read Dec 9, 4:03 AM",
       "slug": "webster-hall",
       "url": "https://www.websterhall.com/"
     }
