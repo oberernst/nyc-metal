@@ -4974,19 +4974,6 @@ URL:https://www.ticketmaster.com/express-entry-ripe-not-a-concert-brooklyn-
  new-york-12-31-2026/event/0000651BE135FAF2
 END:VEVENT
 BEGIN:VEVENT
-UID:15479@nycmetal
-DTSTAMP:20261208T090012Z
-DTSTART:20270101T030000Z
-DTEND:20270101T070000Z
-SUMMARY:NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast 
- @ Berlin
-LOCATION:Berlin\, 25 Avenue A\, New York\, NY 10009
-DESCRIPTION:Bill: SONofMIDI (pop)\nAges: 21+\nTickets: https://www.ticketwe
- b.com/event/new-years-eve-party-2027-berlin-tickets/15095343
-URL:https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets
- /15095343
-END:VEVENT
-BEGIN:VEVENT
 UID:15665@nycmetal
 DTSTAMP:20261208T090043Z
 DTSTART:20270101T030000Z
@@ -4998,6 +4985,19 @@ DESCRIPTION:Bill: DJ (dance)\nAges: 21+\nTickets: https://www.ticketweb.com
  /event/new-years-eve-party-2027-bowery-palace-tickets/15095043
 URL:https://www.ticketweb.com/event/new-years-eve-party-2027-bowery-palace-
  tickets/15095043
+END:VEVENT
+BEGIN:VEVENT
+UID:15479@nycmetal
+DTSTAMP:20261208T090012Z
+DTSTART:20270101T030000Z
+DTEND:20270101T070000Z
+SUMMARY:NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast 
+ @ Berlin
+LOCATION:Berlin\, 25 Avenue A\, New York\, NY 10009
+DESCRIPTION:Bill: SONofMIDI (pop)\nAges: 21+\nTickets: https://www.ticketwe
+ b.com/event/new-years-eve-party-2027-berlin-tickets/15095343
+URL:https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets
+ /15095343
 END:VEVENT
 BEGIN:VEVENT
 UID:952@nycmetal
