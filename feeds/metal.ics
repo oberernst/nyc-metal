@@ -8,50 +8,6 @@ X-WR-CALNAME:NYC Metal
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 BEGIN:VEVENT
-UID:943@nycmetal
-DTSTAMP:20261209T030024Z
-DTSTART:20261208T223000Z
-DTEND:20261209T023000Z
-SUMMARY:Underoath - Define the Great Line 20th Anniversary Tour @ Brooklyn 
- Paramount
-LOCATION:Brooklyn Paramount\, 385 Flatbush Ave Ext\, Brooklyn\, NY 11201
-DESCRIPTION:Bill: UNDERØATH (post-hardcore\, metalcore)\, August Burns Red
-  (heavy-metal\, metal\, metalcore\, gospel\, mathcore)\, Atreyu (rock\, he
- avy-metal\, metal\, metalcore\, screamo\, alternative-metal\, post-hardcor
- e)\, As Cities Burn (progressive-rock\, post-hardcore\, rock\, hardcore\, 
- screamo\, indie-rock)\, Emery (post-hardcore\, screamo)\nTickets: https://
- www.ticketmaster.com/underoath-define-the-great-line-20th-brooklyn-new-yor
- k-12-08-2026/event/000064C3E233C4B1
-URL:https://www.ticketmaster.com/underoath-define-the-great-line-20th-brook
- lyn-new-york-12-08-2026/event/000064C3E233C4B1
-END:VEVENT
-BEGIN:VEVENT
-UID:1003@nycmetal
-DTSTAMP:20261209T030112Z
-DTSTART:20261208T230000Z
-DTEND:20261209T030000Z
-SUMMARY:Bodysnatcher: Hell Is Here\, Hell Is Home Tour @ Gramercy Theatre
-LOCATION:Gramercy Theatre\, 127 E 23rd St\, New York\, NY 10010
-DESCRIPTION:Bill: Bodysnatcher (deathcore)\, Gideon (hardcore\, metalcore)\
- , Psycho-Frame (deathcore\, death-metal\, metal)\, Volatile Ways (metal\, 
- hardcore\, deathcore)\nAges: 16+\nTickets: https://www.ticketmaster.com/bo
- dysnatcher-hell-is-here-hell-is-new-york-new-york-12-08-2026/event/000064F
- FAAD1F6FE
-URL:https://www.ticketmaster.com/bodysnatcher-hell-is-here-hell-is-new-york
- -new-york-12-08-2026/event/000064FFAAD1F6FE
-END:VEVENT
-BEGIN:VEVENT
-UID:7987@nycmetal
-DTSTAMP:20261209T030224Z
-DTSTART:20261209T020000Z
-DTEND:20261209T060000Z
-SUMMARY:Anna Copa Cabanna @ TV Eye
-LOCATION:TV Eye\, 1647 Weirfield St\, Ridgewood\, NY 11385
-DESCRIPTION:Bill: Anna Copa Cabanna (alternative\, death-metal)\nTickets: h
- ttps://www.songkick.com/concerts/43536879-anna-copa-cabanna-at-tv-eye
-URL:https://www.songkick.com/concerts/43536879-anna-copa-cabanna-at-tv-eye
-END:VEVENT
-BEGIN:VEVENT
 UID:5824@nycmetal
 DTSTAMP:20261209T030144Z
 DTSTART:20261209T233000Z

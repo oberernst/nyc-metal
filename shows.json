@@ -405,945 +405,6 @@
     {
       "acts": [
         {
-          "filing": "weak",
-          "genres": [
-            "post-hardcore",
-            "metalcore"
-          ],
-          "headliner": true,
-          "name": "UNDERØATH",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "heavy-metal",
-            "metal",
-            "metalcore",
-            "gospel",
-            "mathcore"
-          ],
-          "headliner": false,
-          "name": "August Burns Red",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "rock",
-            "heavy-metal",
-            "metal",
-            "metalcore",
-            "screamo",
-            "alternative-metal",
-            "post-hardcore"
-          ],
-          "headliner": false,
-          "name": "Atreyu",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "progressive-rock",
-            "post-hardcore",
-            "rock",
-            "hardcore",
-            "screamo",
-            "indie-rock"
-          ],
-          "headliner": false,
-          "name": "As Cities Burn",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "post-hardcore",
-            "screamo"
-          ],
-          "headliner": false,
-          "name": "Emery",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-08",
-      "doors": "5:30 PM",
-      "ends": "2026-12-08T21:30:00-05:00",
-      "genres": [
-        "alternative-metal",
-        "heavy-metal",
-        "mathcore",
-        "metal",
-        "metalcore",
-        "hardcore",
-        "post-hardcore",
-        "screamo",
-        "gospel",
-        "indie-rock",
-        "progressive-rock",
-        "rock"
-      ],
-      "id": "show-brooklyn-paramount-k7vGF_G2xGH3s",
-      "label": "METAL",
-      "night": "Tuesday, December 8",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-08T17:30:00-05:00",
-      "tickets": "https://www.ticketmaster.com/underoath-define-the-great-line-20th-brooklyn-new-york-12-08-2026/event/000064C3E233C4B1",
-      "title": "Underoath - Define the Great Line 20th Anniversary Tour",
-      "uid": "943@nycmetal",
-      "venue": "brooklyn-paramount",
-      "verdict": "metal"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "deathcore"
-          ],
-          "headliner": true,
-          "name": "Bodysnatcher",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "hardcore",
-            "metalcore"
-          ],
-          "headliner": false,
-          "name": "Gideon",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "deathcore",
-            "death-metal",
-            "metal"
-          ],
-          "headliner": false,
-          "name": "Psycho-Frame",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "metal",
-            "hardcore",
-            "deathcore"
-          ],
-          "headliner": false,
-          "name": "Volatile Ways",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-08",
-      "doors": "6:00 PM",
-      "ends": "2026-12-08T22:00:00-05:00",
-      "genres": [
-        "death-metal",
-        "deathcore",
-        "metal",
-        "metalcore",
-        "hardcore"
-      ],
-      "id": "show-gramercy-theatre-k7vGF_2XnVLhX",
-      "label": "METAL",
-      "night": "Tuesday, December 8",
-      "particulars": [
-        "16+",
-        "OFF SALE"
-      ],
-      "starts": "2026-12-08T18:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/bodysnatcher-hell-is-here-hell-is-new-york-new-york-12-08-2026/event/000064FFAAD1F6FE",
-      "title": "Bodysnatcher: Hell Is Here, Hell Is Home Tour",
-      "uid": "1003@nycmetal",
-      "venue": "gramercy-theatre",
-      "verdict": "metal"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "pop"
-          ],
-          "headliner": true,
-          "name": "Carney",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "indie-pop"
-          ],
-          "headliner": false,
-          "name": "Oropendola",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Awksymoron",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-08",
-      "doors": "6:00 PM",
-      "ends": "2026-12-08T22:00:00-05:00",
-      "genres": [
-        "indie-pop",
-        "pop",
-        "rock"
-      ],
-      "id": "show-berlin-14452154",
-      "label": "OTHER",
-      "night": "Tuesday, December 8",
-      "particulars": [
-        "21+"
-      ],
-      "starts": "2026-12-08T18:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/carney-oropendola-awksymoron-berlin-tickets/14452154",
-      "title": "Carney | Oropendola | Awksymoron",
-      "uid": "10679@nycmetal",
-      "venue": "berlin",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "Jackie Evans",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-08",
-      "doors": "6:00 PM",
-      "ends": "2026-12-08T22:00:00-05:00",
-      "genres": [],
-      "id": "show-le-poisson-rouge-71662",
-      "label": "UNKNOWN",
-      "night": "Tuesday, December 8",
-      "particulars": [
-        "$25-$35",
-        "21+",
-        "presented by HearFirst and CEG"
-      ],
-      "starts": "2026-12-08T18:00:00-05:00",
-      "tickets": "https://lpr.com/lpr_events/jackie0126nyc/",
-      "title": "Jackie Evans",
-      "uid": "8035@nycmetal",
-      "venue": "le-poisson-rouge",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "darkwave",
-            "alternative",
-            "synthpop"
-          ],
-          "headliner": false,
-          "name": "Mareux",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative",
-            "post-punk"
-          ],
-          "headliner": false,
-          "name": "Future Nobodies",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-08",
-      "doors": "6:00 PM",
-      "ends": "2026-12-08T22:00:00-05:00",
-      "genres": [
-        "alternative",
-        "darkwave",
-        "post-punk",
-        "synthpop"
-      ],
-      "id": "show-saint-vitus-6ac90c3121d6680001deca92",
-      "label": "OTHER",
-      "night": "Tuesday, December 8",
-      "particulars": [
-        "$47.28",
-        "21+",
-        "SOLD OUT",
-        "presented by Saint Vitus"
-      ],
-      "starts": "2026-12-08T18:00:00-05:00",
-      "tickets": "https://dice.fm/event/532yk8-mareux-future-nobodies-8th-dec-saint-vitus-new-york-city-tickets",
-      "title": "Mareux, Future Nobodies",
-      "uid": "72@nycmetal",
-      "venue": "saint-vitus",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": true,
-          "name": "ezcodylee",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "ninexteen",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-08",
-      "doors": "6:00 PM",
-      "ends": "2026-12-08T22:00:00-05:00",
-      "genres": [
-        "hip-hop"
-      ],
-      "id": "show-mercury-lounge-k7vGF_K1nOehJ",
-      "label": "OTHER",
-      "night": "Tuesday, December 8",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-08T18:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/ezcodylee-new-york-new-york-12-08-2026/event/00006532AA8026E6",
-      "title": "ezcodylee",
-      "uid": "1191@nycmetal",
-      "venue": "mercury-lounge",
-      "verdict": "other"
-    },
-    {
-      "acts": [],
-      "date": "2026-12-08",
-      "doors": "6:30 PM",
-      "ends": "2026-12-08T22:30:00-05:00",
-      "genres": [],
-      "id": "show-alphaville-6b0debab7bf22d0001ba3833",
-      "label": "UNKNOWN",
-      "night": "Tuesday, December 8",
-      "particulars": [
-        "Free",
-        "21+",
-        "OFF SALE",
-        "presented by ALPHAVILLE"
-      ],
-      "starts": "2026-12-08T18:30:00-05:00",
-      "tickets": "https://dice.fm/event/m2xbk9-free-pure-chaos-open-mic-comedy-8th-dec-alphaville-new-york-tickets",
-      "title": "Free Pure Chaos Open Mic Comedy",
-      "uid": "103@nycmetal",
-      "venue": "alphaville",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "The Moonlight Ball",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-08",
-      "doors": "6:30 PM",
-      "ends": "2026-12-08T22:30:00-05:00",
-      "genres": [],
-      "id": "show-bowery-electric-14439254",
-      "label": "UNKNOWN",
-      "night": "Tuesday, December 8",
-      "particulars": [],
-      "starts": "2026-12-08T18:30:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/the-moonlight-ball-bowery-palace-tickets/14439254",
-      "title": "The Moonlight Ball",
-      "uid": "10863@nycmetal",
-      "venue": "bowery-electric",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "ambient",
-            "folk"
-          ],
-          "headliner": false,
-          "name": "BCMC",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "post-rock"
-          ],
-          "headliner": false,
-          "name": "Gift Horse",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-08",
-      "doors": "7:00 PM",
-      "ends": "2026-12-08T23:00:00-05:00",
-      "genres": [
-        "ambient",
-        "folk",
-        "post-rock"
-      ],
-      "id": "show-union-pool-6ac6c3e8f8dd130001cd09c5",
-      "label": "OTHER",
-      "night": "Tuesday, December 8",
-      "particulars": [
-        "$24.42",
-        "presented by Union Pool"
-      ],
-      "starts": "2026-12-08T19:00:00-05:00",
-      "tickets": "https://dice.fm/event/g5v2m2-bcmc-gift-horse-record-release-8th-dec-union-pool-new-york-tickets",
-      "title": "BCMC • GIFT HORSE *Record Release*",
-      "uid": "246@nycmetal",
-      "venue": "union-pool",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "soul",
-            "rnb"
-          ],
-          "headliner": true,
-          "name": "Jalen Ngonda",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "soul"
-          ],
-          "headliner": false,
-          "name": "Brooke Combe",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-08",
-      "doors": "7:00 PM",
-      "ends": "2026-12-08T23:00:00-05:00",
-      "genres": [
-        "rnb",
-        "soul"
-      ],
-      "id": "show-webster-hall-1678851",
-      "label": "OTHER",
-      "night": "Tuesday, December 8",
-      "particulars": [
-        "16+"
-      ],
-      "starts": "2026-12-08T19:00:00-05:00",
-      "tickets": "https://www.axs.com/events/1678851/jalen-ngonda-tickets",
-      "title": "Jalen Ngonda",
-      "uid": "5779@nycmetal",
-      "venue": "webster-hall",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Laughing Cocks",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative",
-            "indie-rock"
-          ],
-          "headliner": false,
-          "name": "Soup Activists",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "pop"
-          ],
-          "headliner": false,
-          "name": "Class",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "The ezs",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Providers",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-08",
-      "doors": "7:00 PM",
-      "ends": "2026-12-08T23:00:00-05:00",
-      "genres": [
-        "alternative",
-        "indie-rock",
-        "pop",
-        "rock"
-      ],
-      "id": "show-the-broadway-6b12ee22fc0ea62341be3dbe",
-      "label": "OTHER",
-      "night": "Tuesday, December 8",
-      "particulars": [],
-      "starts": "2026-12-08T19:00:00-05:00",
-      "tickets": "https://www.thebroadway.nyc/showcalendar/laughing-cocks-w-soup-activists-class-the-ezs-providers",
-      "title": "Laughing Cocks w/ Soup Activists, Class, The ezs, Providers",
-      "uid": "229@nycmetal",
-      "venue": "the-broadway",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "pop"
-          ],
-          "headliner": true,
-          "name": "MEEK",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Tony & The Kiki",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-08",
-      "doors": "7:00 PM",
-      "ends": "2026-12-08T23:00:00-05:00",
-      "genres": [
-        "pop",
-        "rock"
-      ],
-      "id": "show-irving-plaza-k7vGF_5I2hXry",
-      "label": "OTHER",
-      "night": "Tuesday, December 8",
-      "particulars": [
-        "16+",
-        "OFF SALE"
-      ],
-      "starts": "2026-12-08T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/meek-worldful-of-weirdos-tour-new-york-new-york-12-08-2026/event/000064BA0F6FE7B9",
-      "title": "MEEK: WORLDFUL OF WEIRDOS TOUR",
-      "uid": "1085@nycmetal",
-      "venue": "irving-plaza",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "folk"
-          ],
-          "headliner": true,
-          "name": "Margaret Glaspy",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "rnb",
-            "soul"
-          ],
-          "headliner": false,
-          "name": "Sami Stevens",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-08",
-      "doors": "7:00 PM",
-      "ends": "2026-12-08T23:00:00-05:00",
-      "genres": [
-        "folk",
-        "rnb",
-        "soul"
-      ],
-      "id": "show-racket-1472202",
-      "label": "OTHER",
-      "night": "Tuesday, December 8",
-      "particulars": [
-        "18+"
-      ],
-      "starts": "2026-12-08T19:00:00-05:00",
-      "tickets": "https://www.axs.com/events/1472202/margaret-glaspy-tickets",
-      "title": "Margaret Glaspy",
-      "uid": "5823@nycmetal",
-      "venue": "racket",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "ambient"
-          ],
-          "headliner": false,
-          "name": "Moon Mullins",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Luke Bergman",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "jazz",
-            "experimental"
-          ],
-          "headliner": false,
-          "name": "Charlotte Greve",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-08",
-      "doors": "7:30 PM",
-      "ends": "2026-12-08T23:30:00-05:00",
-      "genres": [
-        "ambient",
-        "experimental",
-        "jazz"
-      ],
-      "id": "show-cassette-6afcb2a1d936250001ff8c04",
-      "label": "OTHER",
-      "night": "Tuesday, December 8",
-      "particulars": [
-        "$18.04",
-        "21+",
-        "presented by Cassette"
-      ],
-      "starts": "2026-12-08T19:30:00-05:00",
-      "tickets": "https://dice.fm/event/783pdp-moon-mullins-luke-bergman-charlotte-greve-8th-dec-cassette-new-york-city-tickets",
-      "title": "MOON MULLINS, LUKE BERGMAN, CHARLOTTE GREVE",
-      "uid": "136@nycmetal",
-      "venue": "cassette",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "post-hardcore"
-          ],
-          "headliner": true,
-          "name": "Porcelain",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-08",
-      "doors": "7:30 PM",
-      "ends": "2026-12-08T23:30:00-05:00",
-      "genres": [
-        "post-hardcore"
-      ],
-      "id": "show-tv-eye-43438365",
-      "label": "HEAVY",
-      "night": "Tuesday, December 8",
-      "particulars": [],
-      "starts": "2026-12-08T19:30:00-05:00",
-      "tickets": "https://www.songkick.com/concerts/43438365-porcelain-tx-at-tv-eye",
-      "title": "Porcelain (TX)",
-      "uid": "7986@nycmetal",
-      "venue": "tv-eye",
-      "verdict": "heavy"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rock",
-            "indie-rock",
-            "indie-pop",
-            "dream-pop"
-          ],
-          "headliner": true,
-          "name": "Yo La Tengo",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-08",
-      "doors": "7:30 PM",
-      "ends": "2026-12-08T23:30:00-05:00",
-      "genres": [
-        "dream-pop",
-        "indie-pop",
-        "indie-rock",
-        "rock"
-      ],
-      "id": "show-bowery-ballroom-k7vGF_267rcdp",
-      "label": "OTHER",
-      "night": "Tuesday, December 8",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-08T19:30:00-05:00",
-      "tickets": "https://www.ticketmaster.com/the-8-nights-of-hanukkah-with-new-york-new-york-12-08-2026/event/000064F1C47AD0D6",
-      "title": "The 8 Nights of Hanukkah with Yo La Tengo",
-      "uid": "820@nycmetal",
-      "venue": "bowery-ballroom",
-      "verdict": "other"
-    },
-    {
-      "acts": [],
-      "date": "2026-12-08",
-      "doors": "8:30 PM",
-      "ends": "2026-12-09T00:30:00-05:00",
-      "genres": [],
-      "id": "show-alphaville-6b0cf60cab27080001001360",
-      "label": "UNKNOWN",
-      "night": "Tuesday, December 8",
-      "particulars": [
-        "Free",
-        "21+",
-        "OFF SALE",
-        "presented by ALPHAVILLE"
-      ],
-      "starts": "2026-12-08T20:30:00-05:00",
-      "tickets": "https://dice.fm/event/pgoxk8-wild-card-comedy-free-every-tuesday-8th-dec-alphaville-new-york-tickets",
-      "title": "Wild Card Comedy Free Every Tuesday",
-      "uid": "104@nycmetal",
-      "venue": "alphaville",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "alternative",
-            "death-metal"
-          ],
-          "headliner": true,
-          "name": "Anna Copa Cabanna",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-08",
-      "doors": "9:00 PM",
-      "ends": "2026-12-09T01:00:00-05:00",
-      "genres": [
-        "death-metal",
-        "alternative"
-      ],
-      "id": "show-tv-eye-43536879",
-      "label": "METAL?",
-      "night": "Tuesday, December 8",
-      "particulars": [],
-      "starts": "2026-12-08T21:00:00-05:00",
-      "tickets": "https://www.songkick.com/concerts/43536879-anna-copa-cabanna-at-tv-eye",
-      "title": "Anna Copa Cabanna",
-      "uid": "7987@nycmetal",
-      "venue": "tv-eye",
-      "verdict": "possible"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "Ashley Argyle",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-08",
-      "doors": "9:00 PM",
-      "ends": "2026-12-09T01:00:00-05:00",
-      "genres": [],
-      "id": "show-berlin-14448754",
-      "label": "UNKNOWN",
-      "night": "Tuesday, December 8",
-      "particulars": [
-        "21+"
-      ],
-      "starts": "2026-12-08T21:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/ashley-argyle-friends-berlin-tickets/14448754",
-      "title": "Ashley Argyle & Friends",
-      "uid": "10680@nycmetal",
-      "venue": "berlin",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "pop"
-          ],
-          "headliner": true,
-          "name": "Jess Yaffa",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "pop"
-          ],
-          "headliner": false,
-          "name": "Izzy MacArthur",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-08",
-      "doors": "9:00 PM",
-      "ends": "2026-12-09T01:00:00-05:00",
-      "genres": [
-        "pop"
-      ],
-      "id": "show-mercury-lounge-k7vGF_4rB_5Po",
-      "label": "OTHER",
-      "night": "Tuesday, December 8",
-      "particulars": [],
-      "starts": "2026-12-08T21:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/jess-yaffa-new-york-new-york-12-08-2026/event/00006557BA64B951",
-      "title": "Jess Yaffa",
-      "uid": "1192@nycmetal",
-      "venue": "mercury-lounge",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "electronic"
-          ],
-          "headliner": true,
-          "name": "Theadoore",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Sledding",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Kevin Wulf",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-08",
-      "doors": "9:30 PM",
-      "ends": "2026-12-09T01:30:00-05:00",
-      "genres": [
-        "electronic"
-      ],
-      "id": "show-night-club-101-15055853",
-      "label": "OTHER",
-      "night": "Tuesday, December 8",
-      "particulars": [],
-      "starts": "2026-12-08T21:30:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/-theadoore-sledding-kevin-wulf-night-club-101-tickets/15055853",
-      "title": "Theadoore, Sledding, Kevin Wulf",
-      "uid": "11350@nycmetal",
-      "venue": "night-club-101",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
           "filing": "strong",
           "genres": [
             "pop"
@@ -17283,38 +16344,6 @@
     {
       "acts": [
         {
-          "filing": "weak",
-          "genres": [
-            "pop"
-          ],
-          "headliner": true,
-          "name": "SONofMIDI",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "10:00 PM",
-      "ends": "2027-01-01T02:00:00-05:00",
-      "genres": [
-        "pop"
-      ],
-      "id": "show-berlin-15095343",
-      "label": "OTHER",
-      "night": "Thursday, December 31",
-      "particulars": [
-        "21+"
-      ],
-      "starts": "2026-12-31T22:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets/15095343",
-      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-      "uid": "15479@nycmetal",
-      "venue": "berlin",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
           "filing": "strong",
           "genres": [
             "dance"
@@ -17342,6 +16371,38 @@
       "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
       "uid": "15665@nycmetal",
       "venue": "bowery-electric",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
+          "headliner": true,
+          "name": "SONofMIDI",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2026-12-31",
+      "doors": "10:00 PM",
+      "ends": "2027-01-01T02:00:00-05:00",
+      "genres": [
+        "pop"
+      ],
+      "id": "show-berlin-15095343",
+      "label": "OTHER",
+      "night": "Thursday, December 31",
+      "particulars": [
+        "21+"
+      ],
+      "starts": "2026-12-31T22:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets/15095343",
+      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+      "uid": "15479@nycmetal",
+      "venue": "berlin",
       "verdict": "other"
     },
     {
@@ -54738,7 +53799,7 @@
   ],
   "venues": [
     {
-      "ahead": "30 shows ahead",
+      "ahead": "28 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
       "read": "read Dec 8, 10:00 PM",
@@ -54770,7 +53831,7 @@
       "url": "https://www.msg.com/beacon-theatre"
     },
     {
-      "ahead": "33 shows ahead",
+      "ahead": "31 shows ahead",
       "name": "Berlin",
       "neighborhood": "East Village",
       "read": "read Dec 8, 4:00 AM",
@@ -54778,7 +53839,7 @@
       "url": "https://berlin.nyc/"
     },
     {
-      "ahead": "73 shows ahead",
+      "ahead": "72 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
       "read": "read Dec 8, 10:00 PM",
@@ -54802,7 +53863,7 @@
       "url": "https://www.brooklynbowl.com/brooklyn"
     },
     {
-      "ahead": "60 shows ahead",
+      "ahead": "59 shows ahead",
       "name": "Brooklyn Paramount",
       "neighborhood": "Downtown Brooklyn",
       "read": "read Dec 8, 10:00 PM",
@@ -54818,7 +53879,7 @@
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
     {
-      "ahead": "31 shows ahead",
+      "ahead": "30 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
       "read": "read Dec 8, 10:00 PM",
@@ -54866,7 +53927,7 @@
       "url": "https://www.goldsounds.bar/"
     },
     {
-      "ahead": "79 shows ahead",
+      "ahead": "78 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
       "read": "read Dec 8, 10:01 PM",
@@ -54882,7 +53943,7 @@
       "url": "https://www.themanhattancenter.com/"
     },
     {
-      "ahead": "69 shows ahead",
+      "ahead": "68 shows ahead",
       "name": "Irving Plaza",
       "neighborhood": "Union Square",
       "read": "read Dec 8, 10:01 PM",
@@ -54906,7 +53967,7 @@
       "url": "https://knockdown.center/"
     },
     {
-      "ahead": "68 shows ahead",
+      "ahead": "67 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
       "read": "read Dec 8, 10:01 PM",
@@ -54938,7 +53999,7 @@
       "url": "https://www.markethotel.org/"
     },
     {
-      "ahead": "90 shows ahead",
+      "ahead": "88 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
       "read": "read Dec 8, 10:01 PM",
@@ -54946,7 +54007,7 @@
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
     {
-      "ahead": "49 shows ahead",
+      "ahead": "48 shows ahead",
       "name": "Night Club 101",
       "neighborhood": "East Village",
       "read": "read Dec 8, 4:02 AM",
@@ -54970,7 +54031,7 @@
       "url": "https://pioneerworks.org/"
     },
     {
-      "ahead": "34 shows ahead",
+      "ahead": "33 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
       "read": "read Dec 8, 10:01 PM",
@@ -54986,7 +54047,7 @@
       "url": "https://www.songkick.com/venues/119067-rubulad"
     },
     {
-      "ahead": "32 shows ahead",
+      "ahead": "31 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
       "read": "read Dec 8, 10:01 PM",
@@ -55002,7 +54063,7 @@
       "url": "https://www.sonyhall.com/"
     },
     {
-      "ahead": "38 shows ahead",
+      "ahead": "36 shows ahead",
       "name": "TV Eye",
       "neighborhood": "Ridgewood",
       "read": "read Dec 8, 10:02 PM",
@@ -55018,7 +54079,7 @@
       "url": "https://www.bowerypresents.com/terminal-5"
     },
     {
-      "ahead": "44 shows ahead",
+      "ahead": "43 shows ahead",
       "name": "The Bowery Electric",
       "neighborhood": "East Village",
       "read": "read Dec 8, 4:00 AM",
@@ -55026,7 +54087,7 @@
       "url": "https://www.theboweryelectric.com/"
     },
     {
-      "ahead": "14 shows ahead",
+      "ahead": "13 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
       "read": "read Dec 8, 10:02 PM",
@@ -55082,7 +54143,7 @@
       "url": "https://underthekbridge.org/"
     },
     {
-      "ahead": "33 shows ahead",
+      "ahead": "32 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
       "read": "read Dec 8, 10:02 PM",
@@ -55098,7 +54159,7 @@
       "url": "https://www.warsawconcerts.com/"
     },
     {
-      "ahead": "48 shows ahead",
+      "ahead": "47 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
       "read": "read Dec 8, 10:02 PM",
