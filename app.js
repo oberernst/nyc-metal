@@ -469,7 +469,7 @@ const pick = (ics, uids) => {
 };
 
 const download = (link) =>
-  fetch(link.href)
+  fetch(link.href, { cache: "no-cache" })
     .then((response) => (response.ok ? response.text() : Promise.reject(response.status)))
     .then((ics) => {
       const file = URL.createObjectURL(new Blob([pick(ics, listed.uids)], { type: "text/calendar" }));
@@ -508,6 +508,8 @@ const start = (data) => {
 const fail = () =>
   fill(document.getElementById("nights"), h("p", { class: "empty" }, "The calendar could not be read. Try again in a minute."));
 
-fetch("shows.json")
+// The host lets a browser keep a file for ten minutes without asking, so a
+// reload after a publish would print the calendar from before it.
+fetch("shows.json", { cache: "no-cache" })
   .then((response) => (response.ok ? response.json() : Promise.reject(response.status)))
   .then(start, fail);
