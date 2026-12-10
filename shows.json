@@ -409,893 +409,6 @@
     {
       "acts": [
         {
-          "filing": "strong",
-          "genres": [
-            "pop"
-          ],
-          "headliner": true,
-          "name": "Devon Gabriella",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "indie-pop"
-          ],
-          "headliner": false,
-          "name": "Kristiane",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-09",
-      "doors": "6:00 PM",
-      "ends": "2026-12-09T22:00:00-05:00",
-      "genres": [
-        "indie-pop",
-        "pop"
-      ],
-      "id": "show-mercury-lounge-k7vGF_K51c5-y",
-      "label": "OTHER",
-      "night": "Wednesday, December 9",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-09T18:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/devon-gabriella-new-york-new-york-12-09-2026/event/00006532CAB4B879",
-      "title": "Devon Gabriella",
-      "uid": "1193@nycmetal",
-      "venue": "mercury-lounge",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "Jackie Evans",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-09",
-      "doors": "6:00 PM",
-      "ends": "2026-12-09T22:00:00-05:00",
-      "genres": [],
-      "id": "show-le-poisson-rouge-71665",
-      "label": "UNKNOWN",
-      "night": "Wednesday, December 9",
-      "particulars": [
-        "$25-$35",
-        "21+",
-        "presented by HearFirst and CEG"
-      ],
-      "starts": "2026-12-09T18:00:00-05:00",
-      "tickets": "https://lpr.com/lpr_events/jackie0226nyc/",
-      "title": "Jackie Evans",
-      "uid": "8036@nycmetal",
-      "venue": "le-poisson-rouge",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "first president of japan, less plugged",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "ambient"
-          ],
-          "headliner": false,
-          "name": "MamajoeVramajoe",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Jackson Sturkey",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-09",
-      "doors": "6:00 PM",
-      "ends": "2026-12-09T22:00:00-05:00",
-      "genres": [
-        "ambient"
-      ],
-      "id": "show-berlin-14448144",
-      "label": "OTHER",
-      "night": "Wednesday, December 9",
-      "particulars": [
-        "21+"
-      ],
-      "starts": "2026-12-09T18:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/first-president-of-japan-less-berlin-tickets/14448144",
-      "title": "first president of japan, less plugged | Mamajoe Vramajoe | Jackson Sturkey",
-      "uid": "10681@nycmetal",
-      "venue": "berlin",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rock",
-            "post-rock"
-          ],
-          "headliner": true,
-          "name": "Bit Brigade",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "metal",
-            "doom-metal",
-            "experimental",
-            "post-rock"
-          ],
-          "headliner": false,
-          "name": "Slowly Crushed",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-09",
-      "doors": "6:30 PM",
-      "ends": "2026-12-09T22:30:00-05:00",
-      "genres": [
-        "doom-metal",
-        "metal",
-        "experimental",
-        "post-rock",
-        "rock"
-      ],
-      "id": "show-racket-1620741",
-      "label": "METAL",
-      "night": "Wednesday, December 9",
-      "particulars": [
-        "18+"
-      ],
-      "starts": "2026-12-09T18:30:00-05:00",
-      "tickets": "https://www.axs.com/events/1620741/bit-brigade-the-legend-of-zelda-castlevania-tetris-live-tickets",
-      "title": "Bit Brigade “The Legend of Zelda” + “Castlevania” + “Tetris” LIVE",
-      "uid": "5824@nycmetal",
-      "venue": "racket",
-      "verdict": "metal"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "pop"
-          ],
-          "headliner": true,
-          "name": "Iluka",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "PEGGY",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-09",
-      "doors": "6:30 PM",
-      "ends": "2026-12-09T22:30:00-05:00",
-      "genres": [
-        "pop"
-      ],
-      "id": "show-night-club-101-14322644",
-      "label": "OTHER",
-      "night": "Wednesday, December 9",
-      "particulars": [],
-      "starts": "2026-12-09T18:30:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/iluka-night-club-101-tickets/14322644",
-      "title": "ILUKA",
-      "uid": "11352@nycmetal",
-      "venue": "night-club-101",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "99 minutes or less",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-09",
-      "doors": "7:00 PM",
-      "ends": "2026-12-09T23:00:00-05:00",
-      "genres": [],
-      "id": "show-night-club-101-14420844",
-      "label": "UNKNOWN",
-      "night": "Wednesday, December 9",
-      "particulars": [],
-      "starts": "2026-12-09T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/99-minutes-night-club-101-tickets/14420844",
-      "title": "99 Minutes",
-      "uid": "11351@nycmetal",
-      "venue": "night-club-101",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "soul",
-            "singer-songwriter"
-          ],
-          "headliner": true,
-          "name": "Eloise",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "folk"
-          ],
-          "headliner": false,
-          "name": "Amelie Lucille",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-09",
-      "doors": "7:00 PM",
-      "ends": "2026-12-09T23:00:00-05:00",
-      "genres": [
-        "folk",
-        "singer-songwriter",
-        "soul"
-      ],
-      "id": "show-warsaw-k7vGF_C0kAYHa",
-      "label": "OTHER",
-      "night": "Wednesday, December 9",
-      "particulars": [
-        "All ages",
-        "OFF SALE"
-      ],
-      "starts": "2026-12-09T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/eloise-the-drama-queen-tour-brooklyn-new-york-12-09-2026/event/000064E906170F09",
-      "title": "Eloise: The Drama Queen Tour",
-      "uid": "1343@nycmetal",
-      "venue": "warsaw",
-      "verdict": "other"
-    },
-    {
-      "acts": [],
-      "date": "2026-12-09",
-      "doors": "7:00 PM",
-      "ends": "2026-12-09T23:00:00-05:00",
-      "genres": [],
-      "id": "show-alphaville-6a97a32fb45d1e00016cfdbb",
-      "label": "UNKNOWN",
-      "night": "Wednesday, December 9",
-      "particulars": [
-        "Free",
-        "21+",
-        "presented by ALPHAVILLE"
-      ],
-      "starts": "2026-12-09T19:00:00-05:00",
-      "tickets": "https://dice.fm/event/bbgkxv-free-chess-night-at-alphaville-9th-dec-alphaville-new-york-tickets",
-      "title": "Free Chess Night at Alphaville",
-      "uid": "105@nycmetal",
-      "venue": "alphaville",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "LIMITER: sonofmidi",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "hardcore",
-            "screamo"
-          ],
-          "headliner": false,
-          "name": "Do no harm",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "djLE",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "alternative"
-          ],
-          "headliner": false,
-          "name": "JET RED!",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-09",
-      "doors": "7:00 PM",
-      "ends": "2026-12-09T23:00:00-05:00",
-      "genres": [
-        "hardcore",
-        "screamo",
-        "alternative"
-      ],
-      "id": "show-trans-pecos-201439",
-      "label": "HEAVY",
-      "night": "Wednesday, December 9",
-      "particulars": [
-        "All ages"
-      ],
-      "starts": "2026-12-09T19:00:00-05:00",
-      "tickets": "https://tickets.venuepilot.com/e/7pm-limiter-2026-12-09-trans-pecos-ridgewood-queens-2d8b35",
-      "title": "LIMITER: sonofmidi, Do no harm, djLE, JET RED!",
-      "uid": "7972@nycmetal",
-      "venue": "trans-pecos",
-      "verdict": "heavy"
-    },
-    {
-      "acts": [],
-      "date": "2026-12-09",
-      "doors": "7:00 PM",
-      "ends": "2026-12-09T23:00:00-05:00",
-      "genres": [],
-      "id": "show-cassette-6aeb83e85f27440001c4209e",
-      "label": "UNKNOWN",
-      "night": "Wednesday, December 9",
-      "particulars": [
-        "Free",
-        "21+",
-        "OFF SALE",
-        "presented by Cassette"
-      ],
-      "starts": "2026-12-09T19:00:00-05:00",
-      "tickets": "https://dice.fm/event/kxp3wp-matsuzaka-ramen-pop-up-9th-dec-cassette-new-york-city-tickets",
-      "title": "MATSUZAKA RAMEN POP-UP",
-      "uid": "137@nycmetal",
-      "venue": "cassette",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative",
-            "folk",
-            "blues",
-            "singer-songwriter",
-            "indie-rock",
-            "americana"
-          ],
-          "headliner": true,
-          "name": "Shakey Graves",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "folk"
-          ],
-          "headliner": false,
-          "name": "Jobi Riccio",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-09",
-      "doors": "7:00 PM",
-      "ends": "2026-12-09T23:00:00-05:00",
-      "genres": [
-        "alternative",
-        "americana",
-        "blues",
-        "folk",
-        "indie-rock",
-        "singer-songwriter"
-      ],
-      "id": "show-webster-hall-1446599",
-      "label": "OTHER",
-      "night": "Wednesday, December 9",
-      "particulars": [
-        "16+"
-      ],
-      "starts": "2026-12-09T19:00:00-05:00",
-      "tickets": "https://www.axs.com/events/1446599/shakey-graves-fondness-etc-tour-tickets",
-      "title": "Shakey Graves - Fondness, Etc. Tour",
-      "uid": "5780@nycmetal",
-      "venue": "webster-hall",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "rock",
-            "alternative",
-            "punk",
-            "indie-rock"
-          ],
-          "headliner": true,
-          "name": "The Dresden Dolls",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-09",
-      "doors": "7:00 PM",
-      "ends": "2026-12-09T23:00:00-05:00",
-      "genres": [
-        "punk",
-        "alternative",
-        "indie-rock",
-        "rock"
-      ],
-      "id": "show-brooklyn-paramount-k7vGF_19lvf2U",
-      "label": "HEAVY",
-      "night": "Wednesday, December 9",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-09T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/the-dresden-dolls-brooklyn-new-york-12-09-2026/event/000064A5EB0543F6",
-      "title": "The Dresden Dolls",
-      "uid": "944@nycmetal",
-      "venue": "brooklyn-paramount",
-      "verdict": "heavy"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative",
-            "psychedelic-rock",
-            "indie-rock",
-            "shoegaze"
-          ],
-          "headliner": false,
-          "name": "Wieuca",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Nice Shirt",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "The Rainclouds",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-09",
-      "doors": "7:00 PM",
-      "ends": "2026-12-09T23:00:00-05:00",
-      "genres": [
-        "post-hardcore",
-        "alternative",
-        "indie-rock",
-        "psychedelic-rock",
-        "rock",
-        "shoegaze"
-      ],
-      "id": "show-the-broadway-6aff3c5d7416676077dced7c",
-      "label": "HEAVY",
-      "night": "Wednesday, December 9",
-      "particulars": [],
-      "starts": "2026-12-09T19:00:00-05:00",
-      "tickets": "https://www.thebroadway.nyc/showcalendar/wieuca-nice-shirt-the-rainclouds",
-      "title": "Wieuca, Nice Shirt + The Rainclouds",
-      "uid": "230@nycmetal",
-      "venue": "the-broadway",
-      "verdict": "heavy"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "Aim for the Bushes",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "pop"
-          ],
-          "headliner": false,
-          "name": "Pair Of Sloths",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "alternative"
-          ],
-          "headliner": false,
-          "name": "Skeeter de Milo",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "punk"
-          ],
-          "headliner": false,
-          "name": "Mo Yung",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-09",
-      "doors": "7:30 PM",
-      "ends": "2026-12-09T23:30:00-05:00",
-      "genres": [
-        "punk",
-        "alternative",
-        "pop"
-      ],
-      "id": "show-tv-eye-43517302",
-      "label": "HEAVY",
-      "night": "Wednesday, December 9",
-      "particulars": [],
-      "starts": "2026-12-09T19:30:00-05:00",
-      "tickets": "https://www.songkick.com/concerts/43517302-aim-for-the-bushes-at-tv-eye",
-      "title": "Aim for the Bushes",
-      "uid": "7988@nycmetal",
-      "venue": "tv-eye",
-      "verdict": "heavy"
-    },
-    {
-      "acts": [],
-      "date": "2026-12-09",
-      "doors": "7:30 PM",
-      "ends": "2026-12-09T23:30:00-05:00",
-      "genres": [],
-      "id": "show-cassette-6ae8fa3a346df80001699cd0",
-      "label": "UNKNOWN",
-      "night": "Wednesday, December 9",
-      "particulars": [
-        "Free",
-        "21+",
-        "OFF SALE",
-        "presented by Cassette"
-      ],
-      "starts": "2026-12-09T19:30:00-05:00",
-      "tickets": "https://dice.fm/event/ekgk6w-clare-austen-smith-period-party-9th-dec-cassette-new-york-city-tickets",
-      "title": "CLARE AUSTEN-SMITH: PERIOD PARTY",
-      "uid": "138@nycmetal",
-      "venue": "cassette",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [],
-      "date": "2026-12-09",
-      "doors": "7:30 PM",
-      "ends": "2026-12-09T23:30:00-05:00",
-      "genres": [],
-      "id": "show-beacon-theatre-G5diZ_493ZIOm",
-      "label": "UNKNOWN",
-      "night": "Wednesday, December 9",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-09T19:30:00-05:00",
-      "tickets": "https://www.ticketmaster.com/elon-golds-hanukkah-tour-2026-new-york-new-york-12-09-2026/event/3B006555D202882E",
-      "title": "Elon Gold's Hanukkah Tour 2026",
-      "uid": "752@nycmetal",
-      "venue": "beacon-theatre",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Suburban Drugs",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Lather!",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "It's Worse",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-09",
-      "doors": "7:30 PM",
-      "ends": "2026-12-09T23:30:00-05:00",
-      "genres": [
-        "rock"
-      ],
-      "id": "show-gold-sounds-6af4c851f0373b0001e87d3f",
-      "label": "OTHER",
-      "night": "Wednesday, December 9",
-      "particulars": [
-        "$15",
-        "21+",
-        "OFF SALE",
-        "presented by Gold Sounds"
-      ],
-      "starts": "2026-12-09T19:30:00-05:00",
-      "tickets": "https://dice.fm/event/783rpv-suburban-drugs-lather-its-worse-9th-dec-gold-sounds-new-york-tickets",
-      "title": "Suburban Drugs // Lather! // It's Worse",
-      "uid": "4@nycmetal",
-      "venue": "gold-sounds",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rock",
-            "indie-rock",
-            "indie-pop",
-            "dream-pop"
-          ],
-          "headliner": true,
-          "name": "Yo La Tengo",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-09",
-      "doors": "7:30 PM",
-      "ends": "2026-12-09T23:30:00-05:00",
-      "genres": [
-        "dream-pop",
-        "indie-pop",
-        "indie-rock",
-        "rock"
-      ],
-      "id": "show-bowery-ballroom-k7vGF_267SW1t",
-      "label": "OTHER",
-      "night": "Wednesday, December 9",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-09T19:30:00-05:00",
-      "tickets": "https://www.ticketmaster.com/the-8-nights-of-hanukkah-with-new-york-new-york-12-09-2026/event/000064F1C4CFD2A9",
-      "title": "The 8 Nights of Hanukkah with Yo La Tengo",
-      "uid": "821@nycmetal",
-      "venue": "bowery-ballroom",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "country"
-          ],
-          "headliner": true,
-          "name": "Puss N Boots",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "jazz"
-          ],
-          "headliner": false,
-          "name": "Norah Jones",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "folk"
-          ],
-          "headliner": false,
-          "name": "Sasha Dobson",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-09",
-      "doors": "8:00 PM",
-      "ends": "2026-12-10T00:00:00-05:00",
-      "genres": [
-        "country",
-        "folk",
-        "jazz"
-      ],
-      "id": "show-brooklyn-bowl-k7vGF_3nXW0Vy",
-      "label": "OTHER",
-      "night": "Wednesday, December 9",
-      "particulars": [],
-      "starts": "2026-12-09T20:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/puss-n-boots-brooklyn-new-york-12-09-2026/event/0000652ABEF64D39",
-      "title": "Puss N Boots",
-      "uid": "895@nycmetal",
-      "venue": "brooklyn-bowl",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rnb"
-          ],
-          "headliner": true,
-          "name": "Devkota",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "rnb"
-          ],
-          "headliner": false,
-          "name": "NateTaylorr",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "rnb"
-          ],
-          "headliner": false,
-          "name": "Zeke Pujols",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-09",
-      "doors": "9:00 PM",
-      "ends": "2026-12-10T01:00:00-05:00",
-      "genres": [
-        "rnb"
-      ],
-      "id": "show-mercury-lounge-k7vGF_fUM3_iY",
-      "label": "OTHER",
-      "night": "Wednesday, December 9",
-      "particulars": [],
-      "starts": "2026-12-09T21:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/devkota-recovery-nights-new-york-new-york-12-09-2026/event/0000654DB7499B30",
-      "title": "Devkota: Recovery Nights",
-      "uid": "1194@nycmetal",
-      "venue": "mercury-lounge",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "Not That Famous",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-09",
-      "doors": "9:00 PM",
-      "ends": "2026-12-10T01:00:00-05:00",
-      "genres": [],
-      "id": "show-berlin-14395454",
-      "label": "UNKNOWN",
-      "night": "Wednesday, December 9",
-      "particulars": [
-        "21+"
-      ],
-      "starts": "2026-12-09T21:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/not-that-famous-berlin-tickets/14395454",
-      "title": "Not That Famous",
-      "uid": "10682@nycmetal",
-      "venue": "berlin",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "Joey Cash",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "dgnr8",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-09",
-      "doors": "9:30 PM",
-      "ends": "2026-12-10T01:30:00-05:00",
-      "genres": [],
-      "id": "show-night-club-101-14393404",
-      "label": "UNKNOWN",
-      "night": "Wednesday, December 9",
-      "particulars": [],
-      "starts": "2026-12-09T21:30:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/joey-cash-dgnr8-night-club-101-tickets/14393404",
-      "title": "Joey Cash, dgnr8",
-      "uid": "11353@nycmetal",
-      "venue": "night-club-101",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
           "filing": "unfiled",
           "genres": [],
           "headliner": true,
@@ -55148,7 +54261,7 @@
   ],
   "venues": [
     {
-      "ahead": "31 shows ahead",
+      "ahead": "30 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
       "read": "read Dec 9, 10:00 PM",
@@ -55172,7 +54285,7 @@
       "url": "https://www.barclayscenter.com/"
     },
     {
-      "ahead": "68 shows ahead",
+      "ahead": "67 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
       "read": "read Dec 9, 10:00 PM",
@@ -55180,7 +54293,7 @@
       "url": "https://www.msg.com/beacon-theatre"
     },
     {
-      "ahead": "32 shows ahead",
+      "ahead": "30 shows ahead",
       "name": "Berlin",
       "neighborhood": "East Village",
       "read": "read Dec 9, 4:00 AM",
@@ -55188,7 +54301,7 @@
       "url": "https://berlin.nyc/"
     },
     {
-      "ahead": "74 shows ahead",
+      "ahead": "73 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
       "read": "read Dec 9, 10:00 PM",
@@ -55204,7 +54317,7 @@
       "url": "https://bronxlandia.nyc/"
     },
     {
-      "ahead": "57 shows ahead",
+      "ahead": "56 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
       "read": "read Dec 9, 10:00 PM",
@@ -55212,7 +54325,7 @@
       "url": "https://www.brooklynbowl.com/brooklyn"
     },
     {
-      "ahead": "60 shows ahead",
+      "ahead": "59 shows ahead",
       "name": "Brooklyn Paramount",
       "neighborhood": "Downtown Brooklyn",
       "read": "read Dec 9, 10:00 PM",
@@ -55228,7 +54341,7 @@
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
     {
-      "ahead": "31 shows ahead",
+      "ahead": "29 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
       "read": "read Dec 9, 10:00 PM",
@@ -55268,7 +54381,7 @@
       "url": "https://www.foresthillsstadium.com/"
     },
     {
-      "ahead": "19 shows ahead",
+      "ahead": "18 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
       "read": "read Dec 9, 10:00 PM",
@@ -55316,7 +54429,7 @@
       "url": "https://knockdown.center/"
     },
     {
-      "ahead": "69 shows ahead",
+      "ahead": "68 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
       "read": "read Dec 9, 10:01 PM",
@@ -55348,7 +54461,7 @@
       "url": "https://www.markethotel.org/"
     },
     {
-      "ahead": "92 shows ahead",
+      "ahead": "90 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
       "read": "read Dec 9, 10:01 PM",
@@ -55356,7 +54469,7 @@
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
     {
-      "ahead": "55 shows ahead",
+      "ahead": "52 shows ahead",
       "name": "Night Club 101",
       "neighborhood": "East Village",
       "read": "read Dec 9, 4:02 AM",
@@ -55380,7 +54493,7 @@
       "url": "https://pioneerworks.org/"
     },
     {
-      "ahead": "34 shows ahead",
+      "ahead": "33 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
       "read": "read Dec 9, 10:01 PM",
@@ -55412,7 +54525,7 @@
       "url": "https://www.sonyhall.com/"
     },
     {
-      "ahead": "36 shows ahead",
+      "ahead": "35 shows ahead",
       "name": "TV Eye",
       "neighborhood": "Ridgewood",
       "read": "read Dec 9, 10:02 PM",
@@ -55436,7 +54549,7 @@
       "url": "https://www.theboweryelectric.com/"
     },
     {
-      "ahead": "13 shows ahead",
+      "ahead": "12 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
       "read": "read Dec 9, 10:02 PM",
@@ -55476,7 +54589,7 @@
       "url": "https://www.thebrooklynmonarch.com/venues"
     },
     {
-      "ahead": "18 shows ahead",
+      "ahead": "17 shows ahead",
       "name": "Trans-Pecos",
       "neighborhood": "Ridgewood",
       "read": "read Dec 9, 10:02 PM",
@@ -55500,7 +54613,7 @@
       "url": "https://www.union-pool.com/"
     },
     {
-      "ahead": "40 shows ahead",
+      "ahead": "39 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
       "read": "read Dec 9, 10:02 PM",
@@ -55508,7 +54621,7 @@
       "url": "https://www.warsawconcerts.com/"
     },
     {
-      "ahead": "50 shows ahead",
+      "ahead": "49 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
       "read": "read Dec 9, 10:02 PM",

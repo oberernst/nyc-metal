@@ -8,21 +8,6 @@ X-WR-CALNAME:NYC Metal
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 BEGIN:VEVENT
-UID:5824@nycmetal
-DTSTAMP:20261210T030136Z
-DTSTART:20261209T233000Z
-DTEND:20261210T033000Z
-SUMMARY:Bit Brigade “The Legend of Zelda” + “Castlevania” + “Tetr
- is” LIVE @ Racket
-LOCATION:Racket\, 431 W 16th St\, New York\, NY 10011
-DESCRIPTION:Bill: Bit Brigade (rock\, post-rock)\, Slowly Crushed (metal\, 
- doom-metal\, experimental\, post-rock)\nAges: 18+\nTickets: https://www.ax
- s.com/events/1620741/bit-brigade-the-legend-of-zelda-castlevania-tetris-li
- ve-tickets
-URL:https://www.axs.com/events/1620741/bit-brigade-the-legend-of-zelda-cast
- levania-tetris-live-tickets
-END:VEVENT
-BEGIN:VEVENT
 UID:7989@nycmetal
 DTSTAMP:20261210T030209Z
 DTSTART:20261211T000000Z
