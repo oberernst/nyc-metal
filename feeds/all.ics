@@ -165,7 +165,7 @@ URL:https://www.axs.com/events/1476920/rhye-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:8037@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20261211T000000Z
 DTEND:20261211T040000Z
 SUMMARY:Steven Page @ Le Poisson Rouge
@@ -390,7 +390,7 @@ URL:https://www.ticketmaster.com/tall-heights-new-york-new-york-12-11-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:8038@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20261211T233000Z
 DTEND:20261212T033000Z
 SUMMARY:King Buffalo @ Le Poisson Rouge
@@ -755,7 +755,7 @@ URL:https://dice.fm/event/532r6d-only-fire-reysha-rami-live-angel-money-dj-
 END:VEVENT
 BEGIN:VEVENT
 UID:8039@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20261212T040000Z
 DTEND:20261212T080000Z
 SUMMARY:Nightmare Before Xmas @ Le Poisson Rouge
@@ -1288,7 +1288,7 @@ URL:https://dice.fm/event/nyloo3-gothicumbia-ivy-oh-amores-horrorchata-12th
 END:VEVENT
 BEGIN:VEVENT
 UID:8040@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20261213T040000Z
 DTEND:20261213T080000Z
 SUMMARY:Herbert Holler's Jams @ Le Poisson Rouge
@@ -1471,7 +1471,7 @@ URL:https://www.ticketweb.com/event/bentley-anderson-african-american-sound
 END:VEVENT
 BEGIN:VEVENT
 UID:8041@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20261213T233000Z
 DTEND:20261214T033000Z
 SUMMARY:Bettye LaVette @ Le Poisson Rouge
@@ -1973,7 +1973,7 @@ URL:https://dice.fm/event/yyo29x-free-pure-chaos-open-mic-comedy-15th-dec-a
 END:VEVENT
 BEGIN:VEVENT
 UID:8042@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20261215T233000Z
 DTEND:20261216T033000Z
 SUMMARY:The Bean Tones @ Le Poisson Rouge
@@ -2308,7 +2308,7 @@ URL:https://dice.fm/event/eo9a2w-the-fiery-furnaces-16th-dec-union-pool-new
 END:VEVENT
 BEGIN:VEVENT
 UID:8043@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20261217T000000Z
 DTEND:20261217T040000Z
 SUMMARY:UNKLE SOUNDS @ Le Poisson Rouge
@@ -2528,7 +2528,7 @@ URL:https://www.ticketmaster.com/do-si-dontcha-yall-stars-country-brooklyn-
 END:VEVENT
 BEGIN:VEVENT
 UID:8044@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20261217T233000Z
 DTEND:20261218T033000Z
 SUMMARY:Jon McLaughlin @ Le Poisson Rouge
@@ -2804,7 +2804,7 @@ URL:https://dice.fm/event/nvr8el-texas-is-the-reason-garden-variety-common-
 END:VEVENT
 BEGIN:VEVENT
 UID:8045@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20261218T230000Z
 DTEND:20261219T030000Z
 SUMMARY:The Slackers @ Le Poisson Rouge
@@ -3118,7 +3118,7 @@ URL:https://dice.fm/event/992m79-the-british-invasion-a-britpop-dance-party
 END:VEVENT
 BEGIN:VEVENT
 UID:8046@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20261219T040000Z
 DTEND:20261219T080000Z
 SUMMARY:The Golden Age of EDM Party @ Le Poisson Rouge
@@ -3156,7 +3156,7 @@ URL:https://www.ticketmaster.com/broadway-rave-feat-the-lost-boys-brooklyn-
 END:VEVENT
 BEGIN:VEVENT
 UID:8048@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20261219T220000Z
 DTEND:20261220T020000Z
 SUMMARY:Matinee Social Club: 90s vs. 00s Decade Battle @ Le Poisson Rouge
@@ -3534,7 +3534,7 @@ URL:https://dice.fm/event/m2bq89-perreo-intenso-noche-buena-19th-dec-elsewh
 END:VEVENT
 BEGIN:VEVENT
 UID:8047@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20261220T040000Z
 DTEND:20261220T080000Z
 SUMMARY:Emo Night Brooklyn @ Le Poisson Rouge
@@ -3649,7 +3649,7 @@ URL:https://www.ticketmaster.com/ednas-goldfish-moved-from-gramercy-theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:8049@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20261220T233000Z
 DTEND:20261221T033000Z
 SUMMARY:The Weight Band @ Le Poisson Rouge
@@ -4598,14 +4598,14 @@ URL:https://dice.fm/event/kxp9wo-dylan-brady-nick-len-30th-dec-elsewhere-br
 END:VEVENT
 BEGIN:VEVENT
 UID:8050@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20261231T043000Z
 DTEND:20261231T083000Z
 SUMMARY:A Phish After-Party @ Le Poisson Rouge
 LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
-DESCRIPTION:Bill: John Medeski (jazz)\, Billy Martin (jazz)\, Scott Metzger
-  (rock)\, Nels Cline (rock\, jazz\, experimental)\nPrice: $45-$125\nAges: 
- 21+\nTickets: https://lpr.com/lpr_events/phish26nyc/
+DESCRIPTION:Bill: A Phish After-Party\, John Medeski (jazz)\, Billy Martin 
+ (jazz)\, Scott Metzger (rock)\, Nels Cline (rock\, jazz\, experimental)\nP
+ rice: $45-$125\nAges: 21+\nTickets: https://lpr.com/lpr_events/phish26nyc/
 URL:https://lpr.com/lpr_events/phish26nyc/
 END:VEVENT
 BEGIN:VEVENT
@@ -4799,19 +4799,6 @@ URL:https://www.ticketmaster.com/express-entry-ripe-not-a-concert-brooklyn-
  new-york-12-31-2026/event/0000651BE135FAF2
 END:VEVENT
 BEGIN:VEVENT
-UID:15665@nycmetal
-DTSTAMP:20261210T090040Z
-DTSTART:20270101T030000Z
-DTEND:20270101T070000Z
-SUMMARY:NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast 
- @ The Bowery Electric
-LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
-DESCRIPTION:Bill: DJ (dance)\nAges: 21+\nTickets: https://www.ticketweb.com
- /event/new-years-eve-party-2027-bowery-palace-tickets/15095043
-URL:https://www.ticketweb.com/event/new-years-eve-party-2027-bowery-palace-
- tickets/15095043
-END:VEVENT
-BEGIN:VEVENT
 UID:15479@nycmetal
 DTSTAMP:20261210T090009Z
 DTSTART:20270101T030000Z
@@ -4823,6 +4810,19 @@ DESCRIPTION:Bill: SONofMIDI (pop)\nAges: 21+\nTickets: https://www.ticketwe
  b.com/event/new-years-eve-party-2027-berlin-tickets/15095343
 URL:https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets
  /15095343
+END:VEVENT
+BEGIN:VEVENT
+UID:15665@nycmetal
+DTSTAMP:20261210T090040Z
+DTSTART:20270101T030000Z
+DTEND:20270101T070000Z
+SUMMARY:NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast 
+ @ The Bowery Electric
+LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
+DESCRIPTION:Bill: DJ (dance)\nAges: 21+\nTickets: https://www.ticketweb.com
+ /event/new-years-eve-party-2027-bowery-palace-tickets/15095043
+URL:https://www.ticketweb.com/event/new-years-eve-party-2027-bowery-palace-
+ tickets/15095043
 END:VEVENT
 BEGIN:VEVENT
 UID:952@nycmetal
@@ -4904,7 +4904,7 @@ URL:https://www.ticketmaster.com/waterwheel-foundation-preshow-celebration-
 END:VEVENT
 BEGIN:VEVENT
 UID:23491@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270101T230000Z
 DTEND:20270102T030000Z
 SUMMARY:Herbert Holler’s Freedom™ Party NYC @ Le Poisson Rouge
@@ -5162,7 +5162,7 @@ URL:https://dice.fm/event/eo9y5o-armana-khan-friends-2nd-jan-elsewhere-broo
 END:VEVENT
 BEGIN:VEVENT
 UID:8051@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270103T043000Z
 DTEND:20270103T083000Z
 SUMMARY:The Breaks @ Le Poisson Rouge
@@ -5691,7 +5691,7 @@ URL:https://www.ticketweb.com/event/happy-wife-bowery-palace-tickets/150811
 END:VEVENT
 BEGIN:VEVENT
 UID:18558@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270109T040000Z
 DTEND:20270109T080000Z
 SUMMARY:Gimme Gimme Disco @ Le Poisson Rouge
@@ -6152,7 +6152,7 @@ URL:https://www.ticketmaster.com/tender-misfit-new-york-new-york-01-12-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:8052@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270113T000000Z
 DTEND:20270113T040000Z
 SUMMARY:Jean-Michel Blais @ Le Poisson Rouge
@@ -6256,7 +6256,7 @@ URL:https://www.ticketmaster.com/bright-eyes-performing-wide-awake-and-broo
 END:VEVENT
 BEGIN:VEVENT
 UID:8053@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270114T230000Z
 DTEND:20270115T030000Z
 SUMMARY:Artwork Records Night 03 Lakecia Benjamin\, Sullivan Fortner\, Tyre
@@ -6321,15 +6321,15 @@ URL:https://www.songkick.com/concerts/43561590-venus-x-at-tv-eye
 END:VEVENT
 BEGIN:VEVENT
 UID:8054@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270115T223000Z
 DTEND:20270116T023000Z
 SUMMARY:Winter Jazzfest Manhattan Marathon @ Le Poisson Rouge
 LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
-DESCRIPTION:Bill: Julius Rodriguez (jazz)\, Donny McCaslin (jazz)\, Melanie
-  Charles (soul)\, The Greyboy Allstars (jazz\, funk)\, Marc Ribot (experim
- ental\, rock)\, Chad Taylor (jazz)\nPrice: $95-$586\nAges: 18+\nTickets: h
- ttps://lpr.com/lpr_events/wjfm27nyc/
+DESCRIPTION:Bill: Winter Jazzfest Manhattan Marathon\, Julius Rodriguez (ja
+ zz)\, Donny McCaslin (jazz)\, Melanie Charles (soul)\, The Greyboy Allstar
+ s (jazz\, funk)\, Marc Ribot (experimental\, rock)\, Chad Taylor (jazz)\nP
+ rice: $95-$586\nAges: 18+\nTickets: https://lpr.com/lpr_events/wjfm27nyc/
 URL:https://lpr.com/lpr_events/wjfm27nyc/
 END:VEVENT
 BEGIN:VEVENT
@@ -6530,6 +6530,17 @@ URL:https://dice.fm/event/yy2rax-4-year-anniversary-bias-cam-girl-ka-wai-na
  ri-oomfcon-15th-jan-elsewhere-brooklyn-new-york-tickets
 END:VEVENT
 BEGIN:VEVENT
+UID:27668@nycmetal
+DTSTAMP:20261210T191201Z
+DTSTART:20270116T183000Z
+DTEND:20270116T223000Z
+SUMMARY:Yacht House – Day Show @ Le Poisson Rouge
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:Bill: Yacht House – Day Show\nPrice: $18-$160\nAges: 21+\nTic
+ kets: https://lpr.com/lpr_events/yh01e27nyc/
+URL:https://lpr.com/lpr_events/yh01e27nyc/
+END:VEVENT
+BEGIN:VEVENT
 UID:1234@nycmetal
 DTSTAMP:20261210T150127Z
 DTSTART:20270116T230000Z
@@ -6557,7 +6568,7 @@ URL:https://dice.fm/event/bvl7em-obituary-darkest-day-16th-jan-saint-vitus-
 END:VEVENT
 BEGIN:VEVENT
 UID:8055@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270116T230000Z
 DTEND:20270117T030000Z
 SUMMARY:Yacht House @ Le Poisson Rouge
@@ -6804,7 +6815,7 @@ URL:https://www.ticketmaster.com/late-cambrian-bull-thieves-zapbeetle-new-y
 END:VEVENT
 BEGIN:VEVENT
 UID:8056@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270118T010000Z
 DTEND:20270118T050000Z
 SUMMARY:Rewind: 2000s Rave @ Le Poisson Rouge
@@ -6882,15 +6893,16 @@ URL:https://www.ticketmaster.com/bandits-on-the-run-john-gallagher-new-york
 END:VEVENT
 BEGIN:VEVENT
 UID:8057@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270119T000000Z
 DTEND:20270119T040000Z
 SUMMARY:From The Mountaintop @ Le Poisson Rouge
 LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
-DESCRIPTION:Bill: William Parker (jazz)\, Anne Marie Sandy\, gabby fluke-mo
- gul (jazz)\, James Brandon Lewis (jazz)\, Taylor Ho Bynum (jazz)\, Steve S
- well (jazz)\, Ellen Christi (jazz)\, Eri Yamamoto (jazz)\, Diego Hedez\nPr
- ice: $40-$65\nAges: 18+\nTickets: https://lpr.com/lpr_events/ftm27nyc/
+DESCRIPTION:Bill: From The Mountaintop\, William Parker (jazz)\, Anne Marie
+  Sandy\, gabby fluke-mogul (jazz)\, James Brandon Lewis (jazz)\, Taylor Ho
+  Bynum (jazz)\, Steve Swell (jazz)\, Ellen Christi (jazz)\, Eri Yamamoto (
+ jazz)\, Diego Hedez\nPrice: $40-$65\nAges: 18+\nTickets: https://lpr.com/l
+ pr_events/ftm27nyc/
 URL:https://lpr.com/lpr_events/ftm27nyc/
 END:VEVENT
 BEGIN:VEVENT
@@ -7117,7 +7129,7 @@ URL:https://www.ticketweb.com/event/night-hawk-sneaky-miles-bowery-palace-t
 END:VEVENT
 BEGIN:VEVENT
 UID:8058@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270122T000000Z
 DTEND:20270122T040000Z
 SUMMARY:Ollabelle @ Le Poisson Rouge
@@ -7231,7 +7243,7 @@ URL:https://www.ticketmaster.com/the-jack-wharff-band-the-coming-new-york-n
 END:VEVENT
 BEGIN:VEVENT
 UID:8059@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270122T233000Z
 DTEND:20270123T033000Z
 SUMMARY:corto.alto @ Le Poisson Rouge
@@ -7419,7 +7431,7 @@ URL:https://dice.fm/event/vv36ov-sunami-lifes-question-ferment-peace-ritual
 END:VEVENT
 BEGIN:VEVENT
 UID:8060@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270123T233000Z
 DTEND:20270124T033000Z
 SUMMARY:JAMES FELICE @ Le Poisson Rouge
@@ -7583,7 +7595,7 @@ URL:https://dice.fm/event/k67bqp-eli-escobar-open-to-close-23rd-jan-elsewhe
 END:VEVENT
 BEGIN:VEVENT
 UID:13730@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270124T040000Z
 DTEND:20270124T080000Z
 SUMMARY:Rammor @ Le Poisson Rouge
@@ -7978,7 +7990,7 @@ URL:https://www.ticketmaster.com/an-evening-with-john-kiriakou-new-york-new
 END:VEVENT
 BEGIN:VEVENT
 UID:8061@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270129T000000Z
 DTEND:20270129T040000Z
 SUMMARY:Odezenne @ Le Poisson Rouge
@@ -8186,7 +8198,7 @@ URL:https://www.ticketmaster.com/tim-dillon-new-york-new-york-01-29-2027/ev
 END:VEVENT
 BEGIN:VEVENT
 UID:18570@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270130T040000Z
 DTEND:20270130T080000Z
 SUMMARY:CLUB COUNTESS Featuring LUANN @ Le Poisson Rouge
@@ -8224,7 +8236,7 @@ URL:https://www.axs.com/events/1705447/9am-banger-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:8062@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270130T220000Z
 DTEND:20270131T020000Z
 SUMMARY:Matinee Social Club: 90s vs. 00s Decade Battle @ Le Poisson Rouge
@@ -8287,17 +8299,6 @@ URL:https://www.ticketweb.com/event/spirit-ghost-consumables-wyyrrd-night-c
  lub-101-tickets/14408804
 END:VEVENT
 BEGIN:VEVENT
-UID:10889@nycmetal
-DTSTAMP:20261210T090040Z
-DTSTART:20270131T000000Z
-DTEND:20270131T040000Z
-SUMMARY:Bronwyn with The Wildmans @ The Bowery Electric
-LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
-DESCRIPTION:Bill: Bronwyn Keith-Hines (country)\nAges: 21+\nTickets: https:
- //www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844
-URL:https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844
-END:VEVENT
-BEGIN:VEVENT
 UID:25559@nycmetal
 DTSTAMP:20261210T090040Z
 DTSTART:20270131T000000Z
@@ -8309,6 +8310,17 @@ DESCRIPTION:Bill: Bronwyn Keith-Hines (country)\nAges: 21+\nTickets: https:
  15104403
 URL:https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace
  -tickets/15104403
+END:VEVENT
+BEGIN:VEVENT
+UID:10889@nycmetal
+DTSTAMP:20261210T090040Z
+DTSTART:20270131T000000Z
+DTEND:20270131T040000Z
+SUMMARY:Bronwyn with The Wildmans @ The Bowery Electric
+LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
+DESCRIPTION:Bill: Bronwyn Keith-Hines (country)\nAges: 21+\nTickets: https:
+ //www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844
+URL:https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844
 END:VEVENT
 BEGIN:VEVENT
 UID:265@nycmetal
@@ -8502,7 +8514,7 @@ URL:https://www.ticketweb.com/event/candice-lavelle-wormcatcher-berlin-tick
 END:VEVENT
 BEGIN:VEVENT
 UID:8063@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270131T233000Z
 DTEND:20270201T033000Z
 SUMMARY:Everyone Asked About You @ Le Poisson Rouge
@@ -9162,7 +9174,7 @@ URL:https://tickets.venuepilot.com/e/cat-crash-arun-cecil-s-birthday-show-w
 END:VEVENT
 BEGIN:VEVENT
 UID:8064@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270207T000000Z
 DTEND:20270207T040000Z
 SUMMARY:Pearl and the Beard @ Le Poisson Rouge
@@ -9353,7 +9365,7 @@ URL:https://www.ticketweb.com/event/sage-harris-bowery-palace-tickets/14377
 END:VEVENT
 BEGIN:VEVENT
 UID:8065@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270207T233000Z
 DTEND:20270208T033000Z
 SUMMARY:Helado Negro\, Kate Stables (This is the Kit) and Sō Percussion @ 
@@ -9651,7 +9663,7 @@ URL:https://www.ticketweb.com/event/valentinepuss-a-celebration-of-loss-bow
 END:VEVENT
 BEGIN:VEVENT
 UID:8066@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270212T003000Z
 DTEND:20270212T043000Z
 SUMMARY:Cloud Nothings @ Le Poisson Rouge
@@ -9713,7 +9725,7 @@ URL:https://www.ticketmaster.com/the-lemonheads-brooklyn-new-york-02-11-202
 END:VEVENT
 BEGIN:VEVENT
 UID:8067@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270212T233000Z
 DTEND:20270213T033000Z
 SUMMARY:Snail Mail (Solo) @ Le Poisson Rouge
@@ -10007,7 +10019,7 @@ URL:https://www.ticketmaster.com/the-rock-and-roll-playhouse-plays-brooklyn
 END:VEVENT
 BEGIN:VEVENT
 UID:8068@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270215T000000Z
 DTEND:20270215T040000Z
 SUMMARY:Filthy Gorgeous Burlesque Valentine’s Day Spectacular! @ Le Poiss
@@ -10137,13 +10149,14 @@ URL:https://www.ticketmaster.com/emmaline-new-york-new-york-02-16-2027/even
 END:VEVENT
 BEGIN:VEVENT
 UID:8069@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270217T230000Z
 DTEND:20270218T030000Z
 SUMMARY:Bing & Ruth @ Le Poisson Rouge
 LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
-DESCRIPTION:Bill: David Moore (singer-songwriter\, ambient)\nPrice: $25\nAg
- es: 16+\nTickets: https://lpr.com/lpr_events/bnr27nyc/
+DESCRIPTION:Bill: Bing & Ruth (alternative\, ambient)\, David Moore (singer
+ -songwriter\, ambient)\nPrice: $25\nAges: 16+\nTickets: https://lpr.com/lp
+ r_events/bnr27nyc/
 URL:https://lpr.com/lpr_events/bnr27nyc/
 END:VEVENT
 BEGIN:VEVENT
@@ -10262,7 +10275,7 @@ URL:https://www.ticketweb.com/event/cheetah-chrome-the-dead-boys-bowery-pal
 END:VEVENT
 BEGIN:VEVENT
 UID:8070@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270219T000000Z
 DTEND:20270219T040000Z
 SUMMARY:Jamie Duffy @ Le Poisson Rouge
@@ -10877,7 +10890,7 @@ URL:https://www.ticketmaster.com/thao-new-york-new-york-02-24-2027/event/00
 END:VEVENT
 BEGIN:VEVENT
 UID:8071@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270225T233000Z
 DTEND:20270226T033000Z
 SUMMARY:galdive & rum.gold @ Le Poisson Rouge
@@ -10961,7 +10974,7 @@ URL:https://www.ticketmaster.com/luca-fogale-new-york-new-york-02-26-2027/e
 END:VEVENT
 BEGIN:VEVENT
 UID:8073@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270226T233000Z
 DTEND:20270227T033000Z
 SUMMARY:Romare (live) @ Le Poisson Rouge
@@ -11070,13 +11083,13 @@ URL:https://dice.fm/event/3komwp-ocula-conrad-26th-feb-elsewhere-brooklyn-n
 END:VEVENT
 BEGIN:VEVENT
 UID:8072@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270227T040000Z
 DTEND:20270227T080000Z
-SUMMARY:HEATED RIVALRY NIGHT @ Le Poisson Rouge
+SUMMARY:HEATED DANCE PARTY @ Le Poisson Rouge
 LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
-DESCRIPTION:Bill: HEATED RIVALRY NIGHT\nPrice: $15-$110\nAges: 21+\nTickets
- : https://lpr.com/lpr_events/bnet12661/
+DESCRIPTION:Bill: HEATED DANCE PARTY\nPrice: $15-$110\nAges: 21+\nTickets: 
+ https://lpr.com/lpr_events/bnet12661/
 URL:https://lpr.com/lpr_events/bnet12661/
 END:VEVENT
 BEGIN:VEVENT
@@ -11301,7 +11314,7 @@ URL:https://www.ticketmaster.com/pepper-new-york-new-york-02-28-2027/event/
 END:VEVENT
 BEGIN:VEVENT
 UID:8074@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270301T000000Z
 DTEND:20270301T040000Z
 SUMMARY:Saul Williams @ Le Poisson Rouge
@@ -11350,7 +11363,7 @@ URL:https://www.ticketmaster.com/colby-new-york-new-york-03-02-2027/event/0
 END:VEVENT
 BEGIN:VEVENT
 UID:8075@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270302T233000Z
 DTEND:20270303T033000Z
 SUMMARY:The Arcadian Wild @ Le Poisson Rouge
@@ -11444,7 +11457,7 @@ URL:https://www.ticketmaster.com/needtobreathe-the-long-surrender-tour-broo
 END:VEVENT
 BEGIN:VEVENT
 UID:8076@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270304T233000Z
 DTEND:20270305T033000Z
 SUMMARY:BEYOND CREATION @ Le Poisson Rouge
@@ -11973,7 +11986,7 @@ URL:https://www.ticketmaster.com/gabriel-jacoby-gutta-child-tour-new-york-n
 END:VEVENT
 BEGIN:VEVENT
 UID:8077@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270312T000000Z
 DTEND:20270312T040000Z
 SUMMARY:Knapsack @ Le Poisson Rouge
@@ -12052,7 +12065,7 @@ URL:https://dice.fm/event/99ewoo-trophy-wife-the-sewing-club-12th-mar-saint
 END:VEVENT
 BEGIN:VEVENT
 UID:22344@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270312T233000Z
 DTEND:20270313T033000Z
 SUMMARY:Bell X1 @ Le Poisson Rouge
@@ -12508,7 +12521,7 @@ URL:https://www.ticketmaster.com/dashboard-confessional-unplugged-25th-anni
 END:VEVENT
 BEGIN:VEVENT
 UID:8078@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270317T230000Z
 DTEND:20270318T030000Z
 SUMMARY:Land of Talk x SOAK @ Le Poisson Rouge
@@ -12619,7 +12632,7 @@ URL:https://www.ticketweb.com/event/thehiz-berlin-tickets/14446054
 END:VEVENT
 BEGIN:VEVENT
 UID:8079@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270318T223000Z
 DTEND:20270319T023000Z
 SUMMARY:Jake Xerxes Fussell @ Le Poisson Rouge
@@ -12746,7 +12759,7 @@ URL:https://www.ticketmaster.com/cassandra-coleman-end-of-your-love-new-yor
 END:VEVENT
 BEGIN:VEVENT
 UID:8080@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270319T220000Z
 DTEND:20270320T020000Z
 SUMMARY:Robyn Hitchcock @ Le Poisson Rouge
@@ -13221,7 +13234,7 @@ URL:https://www.ticketmaster.com/ronnie-wood-and-his-ammo-band-new-york-new
 END:VEVENT
 BEGIN:VEVENT
 UID:8081@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270324T223000Z
 DTEND:20270325T023000Z
 SUMMARY:This Is The Kit @ Le Poisson Rouge
@@ -13384,7 +13397,7 @@ URL:https://www.axs.com/events/1666193/jersey-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:8083@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270325T230000Z
 DTEND:20270326T030000Z
 SUMMARY:SML @ Le Poisson Rouge
@@ -13433,7 +13446,7 @@ URL:https://www.ticketmaster.com/michelle-branch-everywhere-and-back-again-
 END:VEVENT
 BEGIN:VEVENT
 UID:8082@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270326T020000Z
 DTEND:20270326T060000Z
 SUMMARY:SML @ Le Poisson Rouge
@@ -13498,7 +13511,7 @@ URL:https://www.ticketmaster.com/stomach-book-new-york-new-york-03-26-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:8084@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270326T230000Z
 DTEND:20270327T030000Z
 SUMMARY:Darlingside @ Le Poisson Rouge
@@ -13598,7 +13611,7 @@ URL:https://dice.fm/event/eon6ny-metal-church-armored-saint-27th-mar-saint-
 END:VEVENT
 BEGIN:VEVENT
 UID:8085@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270327T223000Z
 DTEND:20270328T023000Z
 SUMMARY:Christian Kuria @ Le Poisson Rouge
@@ -13788,14 +13801,15 @@ URL:https://www.ticketmaster.com/brooklyn-nets-v-golden-state-warriors-broo
 END:VEVENT
 BEGIN:VEVENT
 UID:27320@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270330T223000Z
 DTEND:20270331T023000Z
 SUMMARY:goat (jp) @ Le Poisson Rouge
 LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
-DESCRIPTION:Bill: Leila Bordreuil (drone\, dark-ambient)\, Lee Ranaldo (roc
- k\, alternative\, noise-rock\, experimental\, noise)\nPrice: $35\nAges: 16
- +\nTickets: https://lpr.com/lpr_events/goat27nyc/
+DESCRIPTION:Bill: goat (psychedelic-rock)\, Leila Bordreuil (drone\, dark-a
+ mbient)\, Lee Ranaldo (rock\, alternative\, noise-rock\, experimental\, no
+ ise)\nPrice: $35\nAges: 16+\nTickets: https://lpr.com/lpr_events/goat27nyc
+ /
 URL:https://lpr.com/lpr_events/goat27nyc/
 END:VEVENT
 BEGIN:VEVENT
@@ -14035,7 +14049,7 @@ URL:https://www.ticketmaster.com/morat-yem-world-tour-2027-brooklyn-new-yor
 END:VEVENT
 BEGIN:VEVENT
 UID:8086@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270402T223000Z
 DTEND:20270403T023000Z
 SUMMARY:Helena Deland @ Le Poisson Rouge
@@ -14187,7 +14201,7 @@ URL:https://www.ticketmaster.com/king-gnu-brooklyn-new-york-04-03-2027/even
 END:VEVENT
 BEGIN:VEVENT
 UID:8087@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270403T223000Z
 DTEND:20270404T023000Z
 SUMMARY:Teenage Fanclub @ Le Poisson Rouge
@@ -14321,7 +14335,7 @@ URL:https://www.axs.com/events/1671938/the-plot-in-you-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:8088@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270404T223000Z
 DTEND:20270405T023000Z
 SUMMARY:Teenage Fanclub @ Le Poisson Rouge
@@ -14566,7 +14580,7 @@ URL:https://www.ticketweb.com/event/world-news-night-club-101-tickets/14367
 END:VEVENT
 BEGIN:VEVENT
 UID:8089@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270408T230000Z
 DTEND:20270409T030000Z
 SUMMARY:Alex Cameron @ Le Poisson Rouge
@@ -14984,7 +14998,7 @@ URL:https://www.axs.com/events/1730734/david-kushner-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:8090@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270413T230000Z
 DTEND:20270414T030000Z
 SUMMARY:Singuila @ Le Poisson Rouge
@@ -15438,7 +15452,7 @@ URL:https://www.ticketmaster.com/panchiko-new-york-new-york-04-20-2027/even
 END:VEVENT
 BEGIN:VEVENT
 UID:8091@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270420T223000Z
 DTEND:20270421T023000Z
 SUMMARY:Tony Hadley @ Le Poisson Rouge
@@ -15590,7 +15604,7 @@ URL:https://www.ticketmaster.com/bigxthaplug-better-over-time-tour-brooklyn
 END:VEVENT
 BEGIN:VEVENT
 UID:8092@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270422T230000Z
 DTEND:20270423T030000Z
 SUMMARY:Cursive @ Le Poisson Rouge
@@ -15788,7 +15802,7 @@ URL:https://www.ticketmaster.com/meldrop-new-york-new-york-04-24-2027/event
 END:VEVENT
 BEGIN:VEVENT
 UID:8093@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270424T223000Z
 DTEND:20270425T023000Z
 SUMMARY:Cleopatrick @ Le Poisson Rouge
@@ -15847,7 +15861,7 @@ URL:https://www.ticketmaster.com/kaylee-rose-new-york-new-york-04-24-2027/e
 END:VEVENT
 BEGIN:VEVENT
 UID:8094@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270425T223000Z
 DTEND:20270426T023000Z
 SUMMARY:Dirty Projectors (solo) @ Le Poisson Rouge
@@ -16126,7 +16140,7 @@ URL:https://www.axs.com/events/1694756/leo-middea-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:8095@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270430T223000Z
 DTEND:20270501T023000Z
 SUMMARY:Sam Amidon @ Le Poisson Rouge
@@ -16333,7 +16347,7 @@ URL:https://www.ticketmaster.com/sim-hooman-after-all-world-tour-new-york-n
 END:VEVENT
 BEGIN:VEVENT
 UID:8096@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270504T223000Z
 DTEND:20270505T023000Z
 SUMMARY:The Limiñanas @ Le Poisson Rouge
@@ -16716,7 +16730,7 @@ URL:https://www.ticketmaster.com/carly-rae-jepsen-day-and-night-new-york-ne
 END:VEVENT
 BEGIN:VEVENT
 UID:8097@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270516T223000Z
 DTEND:20270517T023000Z
 SUMMARY:Hot 8 Brass Band @ Le Poisson Rouge
@@ -16806,7 +16820,7 @@ URL:https://www.ticketmaster.com/frank-turner-the-sleeping-souls-last-new-y
 END:VEVENT
 BEGIN:VEVENT
 UID:8098@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270519T223000Z
 DTEND:20270520T023000Z
 SUMMARY:Miko Marks @ Le Poisson Rouge
@@ -17595,7 +17609,7 @@ URL:https://www.axs.com/events/1644736/fontaines-dc-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:8099@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20271002T221500Z
 DTEND:20271003T021500Z
 SUMMARY:maudlin of the Well @ Le Poisson Rouge

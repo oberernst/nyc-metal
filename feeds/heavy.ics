@@ -78,7 +78,7 @@ URL:https://dice.fm/event/k622x8-darkest-hour-judiciary-nehemiah-justificat
 END:VEVENT
 BEGIN:VEVENT
 UID:8038@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20261211T233000Z
 DTEND:20261212T033000Z
 SUMMARY:King Buffalo @ Le Poisson Rouge
@@ -556,7 +556,7 @@ URL:https://dice.fm/event/nvr8el-texas-is-the-reason-garden-variety-common-
 END:VEVENT
 BEGIN:VEVENT
 UID:8045@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20261218T230000Z
 DTEND:20261219T030000Z
 SUMMARY:The Slackers @ Le Poisson Rouge
@@ -1540,7 +1540,7 @@ URL:https://dice.fm/event/lqax3l-conrad-taylor-flash-gea-bkg-sangarang-dian
 END:VEVENT
 BEGIN:VEVENT
 UID:8063@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270131T233000Z
 DTEND:20270201T033000Z
 SUMMARY:Everyone Asked About You @ Le Poisson Rouge
@@ -1878,7 +1878,7 @@ URL:https://www.ticketmaster.com/wsou-presents-meshuggah-the-fortyyear-anom
 END:VEVENT
 BEGIN:VEVENT
 UID:8076@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270304T233000Z
 DTEND:20270305T033000Z
 SUMMARY:BEYOND CREATION @ Le Poisson Rouge
@@ -2288,14 +2288,15 @@ URL:https://www.ticketmaster.com/cowboy-hunters-america-takeover-new-york-n
 END:VEVENT
 BEGIN:VEVENT
 UID:27320@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270330T223000Z
 DTEND:20270331T023000Z
 SUMMARY:goat (jp) @ Le Poisson Rouge
 LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
-DESCRIPTION:Bill: Leila Bordreuil (drone\, dark-ambient)\, Lee Ranaldo (roc
- k\, alternative\, noise-rock\, experimental\, noise)\nPrice: $35\nAges: 16
- +\nTickets: https://lpr.com/lpr_events/goat27nyc/
+DESCRIPTION:Bill: goat (psychedelic-rock)\, Leila Bordreuil (drone\, dark-a
+ mbient)\, Lee Ranaldo (rock\, alternative\, noise-rock\, experimental\, no
+ ise)\nPrice: $35\nAges: 16+\nTickets: https://lpr.com/lpr_events/goat27nyc
+ /
 URL:https://lpr.com/lpr_events/goat27nyc/
 END:VEVENT
 BEGIN:VEVENT
@@ -2549,7 +2550,7 @@ URL:https://www.ticketmaster.com/nothing-but-thieves-the-stray-dogs-brookly
 END:VEVENT
 BEGIN:VEVENT
 UID:8092@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270422T230000Z
 DTEND:20270423T030000Z
 SUMMARY:Cursive @ Le Poisson Rouge
@@ -2699,7 +2700,7 @@ URL:https://www.ticketmaster.com/sim-hooman-after-all-world-tour-new-york-n
 END:VEVENT
 BEGIN:VEVENT
 UID:8096@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20270504T223000Z
 DTEND:20270505T023000Z
 SUMMARY:The Limiñanas @ Le Poisson Rouge
@@ -2953,7 +2954,7 @@ URL:https://www.axs.com/events/1644736/fontaines-dc-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:8099@nycmetal
-DTSTAMP:20261210T150114Z
+DTSTAMP:20261210T191201Z
 DTSTART:20271002T221500Z
 DTEND:20271003T021500Z
 SUMMARY:maudlin of the Well @ Le Poisson Rouge

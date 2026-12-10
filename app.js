@@ -225,8 +225,11 @@ const render = (data) => {
 
   const tickets = (show) => show.tickets && h("a", { class: "tickets", href: show.tickets }, "TICKETS");
 
+  // A browser can hold a copy of shows.json that gives no headings.
+  const heading = (show) => ("heading" in show ? show.heading : show.acts.length === 0 && show.title);
+
   const billing = (show) => [
-    show.acts.length === 0 && h("h4", { class: "title" }, show.title),
+    heading(show) && h("h4", { class: "title" }, heading(show)),
     h("ul", { class: "bill" }, show.acts.map(act)),
   ];
 
