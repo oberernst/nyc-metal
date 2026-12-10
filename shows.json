@@ -570,7 +570,7 @@
           "headliner": false,
           "name": "Cinder Well",
           "note": "Matched to a band from the New York area",
-          "time": "6:45 PM"
+          "time": "6:30 PM"
         }
       ],
       "date": "2026-12-10",
@@ -1529,7 +1529,7 @@
           "headliner": false,
           "name": "Emma Ruth Rundle",
           "note": "Matched to a band from the New York area",
-          "time": null
+          "time": "10:50 PM"
         },
         {
           "filing": "strong",
@@ -1541,7 +1541,7 @@
           "headliner": false,
           "name": "Cinder Well",
           "note": "Matched to a band from the New York area",
-          "time": null
+          "time": "10:00 PM"
         }
       ],
       "date": "2026-12-10",
@@ -4308,6 +4308,14 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "The Vinyl Word Verses Birthday Bash",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
           "filing": "strong",
           "genres": [
             "rock",
@@ -4349,7 +4357,7 @@
         "singer-songwriter",
         "synthpop"
       ],
-      "heading": "The Vinyl Word Verses Birthday Bash",
+      "heading": null,
       "id": "show-alphaville-6b0b52fafa635d00012b8269",
       "label": "OTHER",
       "night": "Saturday, December 12",
@@ -4924,6 +4932,14 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "RIDGEWOOD RENDEZVOUS DRAG SHOW",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
           "filing": "weak",
           "genres": [
             "pop"
@@ -4940,7 +4956,7 @@
       "genres": [
         "pop"
       ],
-      "heading": "RIDGEWOOD RENDEZVOUS DRAG SHOW",
+      "heading": null,
       "id": "show-cassette-6aeb85578dda160001dcf602",
       "label": "OTHER",
       "night": "Saturday, December 12",
@@ -8419,6 +8435,14 @@
           "filing": "unfiled",
           "genres": [],
           "headliner": false,
+          "name": "DAVE BURTON'S 60TH BIRTHDAY PARTY",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
           "name": "James Simmons",
           "note": "Not classified yet",
           "time": null
@@ -8452,7 +8476,7 @@
       "doors": "7:30 PM",
       "ends": "2026-12-16T23:30:00-05:00",
       "genres": [],
-      "heading": "DAVE BURTON'S 60TH BIRTHDAY PARTY",
+      "heading": null,
       "id": "show-cassette-6af3691ce492660001402de5",
       "label": "UNKNOWN",
       "night": "Wednesday, December 16",
@@ -9217,15 +9241,31 @@
           "name": "Be Genius",
           "note": "Not classified yet",
           "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "death-metal",
+            "post-rock",
+            "electronic"
+          ],
+          "headliner": true,
+          "name": "Cicada",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
         }
       ],
       "date": "2026-12-17",
       "doors": "7:00 PM",
       "ends": "2026-12-17T23:00:00-05:00",
-      "genres": [],
+      "genres": [
+        "death-metal",
+        "electronic",
+        "post-rock"
+      ],
       "heading": null,
       "id": "show-trans-pecos-197167",
-      "label": "UNKNOWN",
+      "label": "METAL?",
       "night": "Thursday, December 17",
       "particulars": [
         "All ages"
@@ -9235,7 +9275,7 @@
       "title": "moonbby x genius Present: Be Genius",
       "uid": "7977@nycmetal",
       "venue": "trans-pecos",
-      "verdict": "unknown"
+      "verdict": "possible"
     },
     {
       "acts": [
@@ -10952,6 +10992,14 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Shabe Yalda with Club Joon",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
           "filing": "weak",
           "genres": [
             "hip-hop"
@@ -10976,7 +11024,7 @@
       "genres": [
         "hip-hop"
       ],
-      "heading": "Shabe Yalda with Club Joon",
+      "heading": null,
       "id": "show-elsewhere-6af1da37f39ccf00013eb473",
       "label": "OTHER",
       "night": "Friday, December 18",
@@ -12185,6 +12233,14 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "RIDGEWOOD RENDEZVOUS DRAG SHOW",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
           "filing": "weak",
           "genres": [
             "pop"
@@ -12201,7 +12257,7 @@
       "genres": [
         "pop"
       ],
-      "heading": "RIDGEWOOD RENDEZVOUS DRAG SHOW",
+      "heading": null,
       "id": "show-cassette-6aeb8557c4cc0d0001a96966",
       "label": "OTHER",
       "night": "Saturday, December 19",
@@ -14122,6 +14178,14 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "RIDGEWOOD RENDEZVOUS DRAG SHOW",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
           "filing": "weak",
           "genres": [
             "pop"
@@ -14138,7 +14202,7 @@
       "genres": [
         "pop"
       ],
-      "heading": "RIDGEWOOD RENDEZVOUS DRAG SHOW",
+      "heading": null,
       "id": "show-cassette-6aeb85578dda160001dcf603",
       "label": "OTHER",
       "night": "Saturday, December 26",
@@ -15559,6 +15623,14 @@
           "filing": "unfiled",
           "genres": [],
           "headliner": false,
+          "name": "NEW YEAR'S EVE AT CASSETTE",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
           "name": "DJ PRESKOOL",
           "note": "Not classified yet",
           "time": null
@@ -15568,7 +15640,7 @@
       "doors": "7:30 PM",
       "ends": "2026-12-31T23:30:00-05:00",
       "genres": [],
-      "heading": "NEW YEAR'S EVE AT CASSETTE",
+      "heading": null,
       "id": "show-cassette-6b19ac595573b70001f41b58",
       "label": "UNKNOWN",
       "night": "Thursday, December 31",
@@ -15785,6 +15857,38 @@
           "filing": "unfiled",
           "genres": [],
           "headliner": false,
+          "name": "Telescreens New Years Eve Residency Night 1",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "alternative",
+            "punk",
+            "rock",
+            "indie-rock",
+            "indie-pop"
+          ],
+          "headliner": false,
+          "name": "Persona 749",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
+          "headliner": false,
+          "name": "Torture and the Desert Spiders",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
           "name": "The Telescreens",
           "note": "Not classified yet",
           "time": null
@@ -15793,10 +15897,16 @@
       "date": "2026-12-31",
       "doors": "8:00 PM",
       "ends": "2027-01-01T00:00:00-05:00",
-      "genres": [],
-      "heading": "Telescreens New Years Eve Residency Night 1",
+      "genres": [
+        "punk",
+        "alternative",
+        "indie-pop",
+        "indie-rock",
+        "rock"
+      ],
+      "heading": null,
       "id": "show-alphaville-6b073a6914cafa0001b6c9ff",
-      "label": "UNKNOWN",
+      "label": "HEAVY",
       "night": "Thursday, December 31",
       "particulars": [
         "$18.56",
@@ -15804,11 +15914,11 @@
         "presented by ALPHAVILLE"
       ],
       "starts": "2026-12-31T20:00:00-05:00",
-      "tickets": "https://dice.fm/event/bvl2vk-telescreens-new-years-eve-residency-night-1-31st-dec-alphaville-new-york-tickets",
-      "title": "Telescreens New Years Eve Residency Night 1",
+      "tickets": "https://dice.fm/event/bvl2vk-telescreens-new-years-eve-residency-night-1-w-persona-749-torture-and-the-desert-spiders-31st-dec-alphaville-new-york-tickets",
+      "title": "Telescreens New Years Eve Residency Night 1 w/ Persona 749, Torture and the Desert Spiders",
       "uid": "24284@nycmetal",
       "venue": "alphaville",
-      "verdict": "unknown"
+      "verdict": "heavy"
     },
     {
       "acts": [
@@ -16018,6 +16128,116 @@
         {
           "filing": "unfiled",
           "genres": [],
+          "headliner": false,
+          "name": "New Year's Eve: Time Travel",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Alex English",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "techno"
+          ],
+          "headliner": false,
+          "name": "Andi",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "80's Baby",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Ohaileigh",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "metal",
+            "death-metal"
+          ],
+          "headliner": false,
+          "name": "Boiled Angel",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
+          "headliner": false,
+          "name": "Special Guest",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
+          "headliner": false,
+          "name": "Anarchy 99",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Hatechild",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-31",
+      "doors": "9:00 PM",
+      "ends": "2027-01-01T01:00:00-05:00",
+      "genres": [
+        "death-metal",
+        "metal",
+        "nu-metal",
+        "electronic",
+        "rock",
+        "techno"
+      ],
+      "heading": null,
+      "id": "show-saint-vitus-6b1adc432c81f4000188fc3b",
+      "label": "METAL",
+      "night": "Thursday, December 31",
+      "particulars": [
+        "21+",
+        "presented by Saint Vitus"
+      ],
+      "starts": "2026-12-31T21:00:00-05:00",
+      "tickets": "https://dice.fm/event/vv3ryv-new-years-eve-time-travel-31st-dec-saint-vitus-new-york-city-tickets",
+      "title": "New Year's Eve: Time Travel",
+      "uid": "28555@nycmetal",
+      "venue": "saint-vitus",
+      "verdict": "metal"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
           "headliner": true,
           "name": "Heated Rivalry Night New Year's Eve",
           "note": "Not classified yet",
@@ -16095,39 +16315,6 @@
     {
       "acts": [
         {
-          "filing": "weak",
-          "genres": [
-            "pop"
-          ],
-          "headliner": true,
-          "name": "SONofMIDI",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "10:00 PM",
-      "ends": "2027-01-01T02:00:00-05:00",
-      "genres": [
-        "pop"
-      ],
-      "heading": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-      "id": "show-berlin-15095343",
-      "label": "OTHER",
-      "night": "Thursday, December 31",
-      "particulars": [
-        "21+"
-      ],
-      "starts": "2026-12-31T22:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets/15095343",
-      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-      "uid": "15479@nycmetal",
-      "venue": "berlin",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
           "filing": "strong",
           "genres": [
             "dance"
@@ -16156,6 +16343,39 @@
       "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
       "uid": "15665@nycmetal",
       "venue": "bowery-electric",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
+          "headliner": true,
+          "name": "SONofMIDI",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2026-12-31",
+      "doors": "10:00 PM",
+      "ends": "2027-01-01T02:00:00-05:00",
+      "genres": [
+        "pop"
+      ],
+      "heading": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+      "id": "show-berlin-15095343",
+      "label": "OTHER",
+      "night": "Thursday, December 31",
+      "particulars": [
+        "21+"
+      ],
+      "starts": "2026-12-31T22:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets/15095343",
+      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+      "uid": "15479@nycmetal",
+      "venue": "berlin",
       "verdict": "other"
     },
     {
@@ -16793,7 +17013,7 @@
             "shoegaze"
           ],
           "headliner": false,
-          "name": "Laveda",
+          "name": "LaVeda",
           "note": "Matched to a band from the New York area",
           "time": null
         },
@@ -16811,7 +17031,7 @@
             "heavy-metal",
             "power-metal"
           ],
-          "headliner": false,
+          "headliner": true,
           "name": "warmachine",
           "note": "Name-only match: a band of this name plays these genres",
           "time": null
@@ -17184,6 +17404,14 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "RIDGEWOOD RENDEZVOUS DRAG SHOW",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
           "filing": "weak",
           "genres": [
             "pop"
@@ -17200,7 +17428,7 @@
       "genres": [
         "pop"
       ],
-      "heading": "RIDGEWOOD RENDEZVOUS DRAG SHOW",
+      "heading": null,
       "id": "show-cassette-6aeb8558206bf30001dd1ccd",
       "label": "OTHER",
       "night": "Saturday, January 2",
@@ -18710,21 +18938,86 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Throw the Dogs in the Fire: Film Benefit Show",
-          "note": "Not classified yet",
+          "filing": "weak",
+          "genres": [
+            "alternative"
+          ],
+          "headliner": true,
+          "name": "Skeeter de Milo",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
       "date": "2027-01-08",
       "doors": "7:00 PM",
       "ends": "2027-01-08T23:00:00-05:00",
-      "genres": [],
+      "genres": [
+        "alternative"
+      ],
+      "heading": null,
+      "id": "show-the-gutter-43559875",
+      "label": "OTHER",
+      "night": "Friday, January 8",
+      "particulars": [],
+      "starts": "2027-01-08T19:00:00-05:00",
+      "tickets": "https://www.songkick.com/concerts/43559875-skeeter-de-milo-at-gutter-williamsburg",
+      "title": "Skeeter de Milo",
+      "uid": "12753@nycmetal",
+      "venue": "the-gutter",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Throw the Dogs in the Fire: Film Benefit Show",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "hip-hop"
+          ],
+          "headliner": true,
+          "name": "dupontpavilion",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
+          "headliner": false,
+          "name": "The Dallas Cowboys",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
+          "headliner": false,
+          "name": "Josephine's Next Million Miles",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-08",
+      "doors": "7:00 PM",
+      "ends": "2027-01-08T23:00:00-05:00",
+      "genres": [
+        "electronic",
+        "hip-hop",
+        "pop"
+      ],
       "heading": null,
       "id": "show-trans-pecos-206519",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "night": "Friday, January 8",
       "particulars": [
         "All ages"
@@ -18734,7 +19027,7 @@
       "title": "Throw the Dogs in the Fire: Film Benefit Show",
       "uid": "23711@nycmetal",
       "venue": "trans-pecos",
-      "verdict": "unknown"
+      "verdict": "other"
     },
     {
       "acts": [
@@ -19028,37 +19321,6 @@
       "uid": "18558@nycmetal",
       "venue": "le-poisson-rouge",
       "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "alternative"
-          ],
-          "headliner": true,
-          "name": "Skeeter de Milo",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2027-01-08",
-      "doors": "TBA",
-      "ends": "2027-01-09T00:00:00-05:00",
-      "genres": [
-        "alternative"
-      ],
-      "heading": null,
-      "id": "show-the-gutter-43559875",
-      "label": "OTHER",
-      "night": "Friday, January 8",
-      "particulars": [],
-      "starts": null,
-      "tickets": "https://www.songkick.com/concerts/43559875-skeeter-de-milo-at-gutter-williamsburg",
-      "title": "Skeeter de Milo",
-      "uid": "12753@nycmetal",
-      "venue": "the-gutter",
-      "verdict": "other"
     },
     {
       "acts": [
@@ -19598,6 +19860,14 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "RIDGEWOOD RENDEZVOUS DRAG SHOW",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
           "filing": "weak",
           "genres": [
             "pop"
@@ -19614,7 +19884,7 @@
       "genres": [
         "pop"
       ],
-      "heading": "RIDGEWOOD RENDEZVOUS DRAG SHOW",
+      "heading": null,
       "id": "show-cassette-6aeb8557206bf300010f8135",
       "label": "OTHER",
       "night": "Saturday, January 9",
@@ -19760,8 +20030,8 @@
         "presented by Elsewhere"
       ],
       "starts": "2027-01-09T23:00:00-05:00",
-      "tickets": "https://dice.fm/event/nyva78-hellotones-el-hijo-de-pueblayork-gio-sandz-marvelito-casamiento-of-ambiente-central-9th-jan-elsewhere-brooklyn-new-york-tickets",
-      "title": "hellotones \"El Hijo de PueblaYork\" - Gio Sandz, Marvelito, *CASAMIENTO (Of Ambiente Central)",
+      "tickets": "https://dice.fm/event/nyva78-hellotones-el-hijo-de-pueblayork-gio-sandz-marvelito-casamiento-of-ambiente-central-more-9th-jan-elsewhere-brooklyn-new-york-tickets",
+      "title": "hellotones \"El Hijo de PueblaYork\" - Gio Sandz, Marvelito, *CASAMIENTO (Of Ambiente Central) + more",
       "uid": "13290@nycmetal",
       "venue": "elsewhere",
       "verdict": "other"
@@ -20037,6 +20307,88 @@
       "uid": "1016@nycmetal",
       "venue": "gramercy-theatre",
       "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "folk",
+            "indie-rock"
+          ],
+          "headliner": false,
+          "name": "Lilah Larson",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Infinite Jess",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
+          "headliner": false,
+          "name": "Hecht",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Shafiee",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "punk"
+          ],
+          "headliner": false,
+          "name": "Stanley",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "DJ Cassandra Jenkins",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-10",
+      "doors": "7:00 PM",
+      "ends": "2027-01-10T23:00:00-05:00",
+      "genres": [
+        "punk",
+        "folk",
+        "indie-rock",
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-union-pool-6b1b0857bd035000016cb14f",
+      "label": "HEAVY",
+      "night": "Sunday, January 10",
+      "particulars": [
+        "$18.70",
+        "presented by Union Pool"
+      ],
+      "starts": "2027-01-10T19:00:00-05:00",
+      "tickets": "https://dice.fm/event/dlkepv-lilah-larson-record-release-infinite-jess-hecht-shafiee-stanley-dj-cassandra-jenkins-10th-jan-union-pool-new-york-tickets",
+      "title": "Lilah Larson (Record Release) • Infinite Jess • Hecht / Shafiee / Stanley • DJ Cassandra Jenkins",
+      "uid": "28914@nycmetal",
+      "venue": "union-pool",
+      "verdict": "heavy"
     },
     {
       "acts": [],
@@ -27331,6 +27683,78 @@
     {
       "acts": [
         {
+          "filing": "strong",
+          "genres": [
+            "post-punk",
+            "indie-rock"
+          ],
+          "headliner": true,
+          "name": "Bloodsports",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "hip-hop",
+            "pop"
+          ],
+          "headliner": false,
+          "name": "Cortisa Star",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "pop"
+          ],
+          "headliner": false,
+          "name": "Suzy Clue",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "pop",
+            "electronic",
+            "alternative",
+            "shoegaze"
+          ],
+          "headliner": false,
+          "name": "Drook",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-30",
+      "doors": "6:00 PM",
+      "ends": "2027-01-30T22:00:00-05:00",
+      "genres": [
+        "alternative",
+        "electronic",
+        "hip-hop",
+        "indie-rock",
+        "pop",
+        "post-punk",
+        "shoegaze"
+      ],
+      "heading": "Autonomy Forever: An Abortion Access Benefit",
+      "id": "show-bowery-ballroom-k7vGF_bEpLCjZ",
+      "label": "OTHER",
+      "night": "Saturday, January 30",
+      "particulars": [],
+      "starts": "2027-01-30T18:00:00-05:00",
+      "tickets": "https://www.ticketmaster.com/autonomy-forever-an-abortion-access-benefit-new-york-new-york-01-30-2027/event/00006589D67CE700",
+      "title": "Autonomy Forever: An Abortion Access Benefit",
+      "uid": "27898@nycmetal",
+      "venue": "bowery-ballroom",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
           "filing": "unfiled",
           "genres": [],
           "headliner": true,
@@ -30485,7 +30909,7 @@
             "pop"
           ],
           "headliner": false,
-          "name": "HEATED DANCE PARTY",
+          "name": "HEATED DANCE PARTY: The Ultimate Rivalry Night",
           "note": "Filed under this genre by the ticket seller",
           "time": null
         }
@@ -30502,8 +30926,8 @@
       "night": "Saturday, February 6",
       "particulars": [],
       "starts": "2027-02-06T23:30:00-05:00",
-      "tickets": "https://www.ticketmaster.com/heated-dance-party-brooklyn-new-york-02-06-2027/event/0000656CD65D54D4",
-      "title": "HEATED DANCE PARTY",
+      "tickets": "https://www.ticketmaster.com/heated-dance-party-the-ultimate-rivalry-brooklyn-new-york-02-06-2027/event/0000656CD65D54D4",
+      "title": "HEATED DANCE PARTY: The Ultimate Rivalry Night",
       "uid": "925@nycmetal",
       "venue": "brooklyn-bowl",
       "verdict": "other"
@@ -31284,6 +31708,102 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "NEW YORK FASHION WEEK TITUS RUNWAY FEB 2027",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
+          "headliner": false,
+          "name": "Show One",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "TITUS Noir",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-02-11",
+      "doors": "4:00 PM",
+      "ends": "2027-02-11T20:00:00-05:00",
+      "genres": [
+        "pop"
+      ],
+      "heading": null,
+      "id": "show-webster-hall-1738328",
+      "label": "OTHER",
+      "night": "Thursday, February 11",
+      "particulars": [
+        "All ages",
+        "presented by TITUS PRODUCTION"
+      ],
+      "starts": "2027-02-11T16:00:00-05:00",
+      "tickets": "https://www.axs.com/events/1738328/new-york-fashion-week-titus-runway-feb-2027-tickets",
+      "title": "NEW YORK FASHION WEEK TITUS RUNWAY FEB 2027",
+      "uid": "28864@nycmetal",
+      "venue": "webster-hall",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "NEW YORK FASHION WEEK TITUS RUNWAY FEB 2027",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Show Two",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "TITUS Studio",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-02-11",
+      "doors": "5:30 PM",
+      "ends": "2027-02-11T21:30:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-webster-hall-1738343",
+      "label": "UNKNOWN",
+      "night": "Thursday, February 11",
+      "particulars": [
+        "All ages",
+        "presented by TITUS PRODUCTION"
+      ],
+      "starts": "2027-02-11T17:30:00-05:00",
+      "tickets": "https://www.axs.com/events/1738343/new-york-fashion-week-titus-runway-feb-2027-tickets",
+      "title": "NEW YORK FASHION WEEK TITUS RUNWAY FEB 2027",
+      "uid": "28865@nycmetal",
+      "venue": "webster-hall",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "alternative",
@@ -31558,6 +32078,52 @@
       "uid": "8066@nycmetal",
       "venue": "le-poisson-rouge",
       "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "NEW YORK FASHION WEEK TITUS RUNWAY FEB 2027",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Show Three",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "TITUS Finale",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-02-11",
+      "doors": "7:30 PM",
+      "ends": "2027-02-11T23:30:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-webster-hall-1738344",
+      "label": "UNKNOWN",
+      "night": "Thursday, February 11",
+      "particulars": [
+        "All ages",
+        "presented by TITUS PRODUCTION"
+      ],
+      "starts": "2027-02-11T19:30:00-05:00",
+      "tickets": "https://www.axs.com/events/1738344/new-york-fashion-week-titus-runway-feb-2027-tickets",
+      "title": "NEW YORK FASHION WEEK TITUS RUNWAY FEB 2027",
+      "uid": "28866@nycmetal",
+      "venue": "webster-hall",
+      "verdict": "unknown"
     },
     {
       "acts": [
@@ -34638,37 +35204,6 @@
         {
           "filing": "strong",
           "genres": [
-            "country"
-          ],
-          "headliner": false,
-          "name": "Daniel Donato's Cosmic Country",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2027-02-20",
-      "doors": "8:00 PM",
-      "ends": "2027-02-21T00:00:00-05:00",
-      "genres": [
-        "country"
-      ],
-      "heading": null,
-      "id": "show-beacon-theatre-rZ7HnEZ1AfCokf",
-      "label": "OTHER",
-      "night": "Saturday, February 20",
-      "particulars": [],
-      "starts": "2027-02-20T20:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-theatre-tickets/14391194",
-      "title": "Daniel Donato's Cosmic Country",
-      "uid": "778@nycmetal",
-      "venue": "beacon-theatre",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
             "blues"
           ],
           "headliner": true,
@@ -34692,6 +35227,37 @@
       "tickets": "https://www.ticketmaster.com/daniel-donatos-cosmic-country-new-york-new-york-02-20-2027/event/3B00654FF1B36AB2",
       "title": "Daniel Donato's Cosmic Country",
       "uid": "777@nycmetal",
+      "venue": "beacon-theatre",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "country"
+          ],
+          "headliner": false,
+          "name": "Daniel Donato's Cosmic Country",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-02-20",
+      "doors": "8:00 PM",
+      "ends": "2027-02-21T00:00:00-05:00",
+      "genres": [
+        "country"
+      ],
+      "heading": null,
+      "id": "show-beacon-theatre-rZ7HnEZ1AfCokf",
+      "label": "OTHER",
+      "night": "Saturday, February 20",
+      "particulars": [],
+      "starts": "2027-02-20T20:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-theatre-tickets/14391194",
+      "title": "Daniel Donato's Cosmic Country",
+      "uid": "778@nycmetal",
       "venue": "beacon-theatre",
       "verdict": "other"
     },
@@ -36795,13 +37361,28 @@
           "name": "Forrest Nolan",
           "note": "Filed under this genre by the ticket seller",
           "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "singer-songwriter",
+            "indie-rock",
+            "indie-pop"
+          ],
+          "headliner": false,
+          "name": "Lola Blue",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
         }
       ],
       "date": "2027-03-01",
       "doors": "7:00 PM",
       "ends": "2027-03-01T23:00:00-05:00",
       "genres": [
-        "pop"
+        "indie-pop",
+        "indie-rock",
+        "pop",
+        "singer-songwriter"
       ],
       "heading": null,
       "id": "show-bowery-ballroom-k7vGF_9J08ATI",
@@ -47188,8 +47769,7 @@
       "label": "OTHER",
       "night": "Friday, April 9",
       "particulars": [
-        "16+",
-        "OFF SALE"
+        "16+"
       ],
       "starts": "2027-04-09T19:00:00-04:00",
       "tickets": "https://www.ticketmaster.com/greyson-chance-presents-love-odyssey-the-new-york-new-york-04-09-2027/event/00006583F17B545C",
@@ -54628,9 +55208,7 @@
       "id": "show-madison-square-garden-G5diZ_b5cJ4cB",
       "label": "OTHER",
       "night": "Thursday, May 27",
-      "particulars": [
-        "OFF SALE"
-      ],
+      "particulars": [],
       "starts": "2027-05-27T19:00:00-04:00",
       "tickets": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-new-york-new-york-05-27-2027/event/3B006582ED995B7A",
       "title": "Ella Langley - The Dandelion Tour",
@@ -54754,9 +55332,7 @@
       "id": "show-madison-square-garden-G5diZ_b5ctPcT",
       "label": "OTHER",
       "night": "Friday, May 28",
-      "particulars": [
-        "OFF SALE"
-      ],
+      "particulars": [],
       "starts": "2027-05-28T19:00:00-04:00",
       "tickets": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-new-york-new-york-05-28-2027/event/3B006582EDA65B7F",
       "title": "Ella Langley - The Dandelion Tour",
@@ -55972,6 +56548,82 @@
         {
           "filing": "strong",
           "genres": [
+            "electronic",
+            "jazz",
+            "dance",
+            "house"
+          ],
+          "headliner": true,
+          "name": "Barry Can't Swim",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "heavy-metal",
+            "death-metal",
+            "thrash-metal",
+            "electronic"
+          ],
+          "headliner": false,
+          "name": "salute",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "electronic",
+            "techno"
+          ],
+          "headliner": false,
+          "name": "HAAi",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Beewack",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-07-17",
+      "doors": "5:00 PM",
+      "ends": "2027-07-17T21:00:00-04:00",
+      "genres": [
+        "death-metal",
+        "heavy-metal",
+        "thrash-metal",
+        "dance",
+        "electronic",
+        "house",
+        "jazz",
+        "techno"
+      ],
+      "heading": null,
+      "id": "show-forest-hills-stadium-1726921",
+      "label": "METAL",
+      "night": "Saturday, July 17",
+      "particulars": [
+        "18+",
+        "COMING SOON"
+      ],
+      "starts": "2027-07-17T17:00:00-04:00",
+      "tickets": "https://www.axs.com/events/1726921/barry-cant-swim-tickets",
+      "title": "Barry Can't Swim",
+      "uid": "28175@nycmetal",
+      "venue": "forest-hills-stadium",
+      "verdict": "metal"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
             "rock",
             "alternative",
             "heavy-metal",
@@ -56621,7 +57273,7 @@
       "ahead": "30 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
-      "read": "read Dec 10, 10:00 AM",
+      "read": "read Dec 10, 4:00 PM",
       "slug": "alphaville",
       "url": "https://www.alphavillebk.com/"
     },
@@ -56637,7 +57289,7 @@
       "ahead": "88 shows ahead",
       "name": "Barclays Center",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 10, 10:00 AM",
+      "read": "read Dec 10, 4:00 PM",
       "slug": "barclays-center",
       "url": "https://www.barclayscenter.com/"
     },
@@ -56645,7 +57297,7 @@
       "ahead": "67 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 10, 10:00 AM",
+      "read": "read Dec 10, 4:00 PM",
       "slug": "beacon-theatre",
       "url": "https://www.msg.com/beacon-theatre"
     },
@@ -56658,10 +57310,10 @@
       "url": "https://berlin.nyc/"
     },
     {
-      "ahead": "73 shows ahead",
+      "ahead": "74 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 10, 10:00 AM",
+      "read": "read Dec 10, 4:00 PM",
       "slug": "bowery-ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/"
     },
@@ -56669,7 +57321,7 @@
       "ahead": "1 show ahead",
       "name": "Bronxlandia",
       "neighborhood": "Hunts Point",
-      "read": "read Dec 10, 10:02 AM",
+      "read": "read Dec 10, 4:02 PM",
       "slug": "bronxlandia",
       "url": "https://bronxlandia.nyc/"
     },
@@ -56677,7 +57329,7 @@
       "ahead": "56 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 10, 10:00 AM",
+      "read": "read Dec 10, 4:00 PM",
       "slug": "brooklyn-bowl",
       "url": "https://www.brooklynbowl.com/brooklyn"
     },
@@ -56685,7 +57337,7 @@
       "ahead": "59 shows ahead",
       "name": "Brooklyn Paramount",
       "neighborhood": "Downtown Brooklyn",
-      "read": "read Dec 10, 10:00 AM",
+      "read": "read Dec 10, 4:00 PM",
       "slug": "brooklyn-paramount",
       "url": "https://www.brooklynparamount.com/"
     },
@@ -56693,7 +57345,7 @@
       "ahead": "47 shows ahead",
       "name": "Brooklyn Steel",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 10, 10:00 AM",
+      "read": "read Dec 10, 4:00 PM",
       "slug": "brooklyn-steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
@@ -56701,7 +57353,7 @@
       "ahead": "30 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 10, 10:00 AM",
+      "read": "read Dec 10, 4:00 PM",
       "slug": "cassette",
       "url": "https://dice.fm/venue/cassette-922xo"
     },
@@ -56709,7 +57361,7 @@
       "ahead": "3 shows ahead",
       "name": "Citi Field",
       "neighborhood": "Flushing",
-      "read": "read Dec 10, 10:02 AM",
+      "read": "read Dec 10, 4:02 PM",
       "slug": "citi-field",
       "url": "https://www.mlb.com/mets/ballpark"
     },
@@ -56725,15 +57377,15 @@
       "ahead": "19 shows ahead",
       "name": "Elsewhere",
       "neighborhood": "Bushwick",
-      "read": "read Dec 10, 10:00 AM",
+      "read": "read Dec 10, 4:01 PM",
       "slug": "elsewhere",
       "url": "https://www.elsewhere.club/"
     },
     {
-      "ahead": "8 shows ahead",
+      "ahead": "9 shows ahead",
       "name": "Forest Hills Stadium",
       "neighborhood": "Forest Hills",
-      "read": "read Dec 10, 10:01 AM",
+      "read": "read Dec 10, 4:01 PM",
       "slug": "forest-hills-stadium",
       "url": "https://www.foresthillsstadium.com/"
     },
@@ -56741,7 +57393,7 @@
       "ahead": "18 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
-      "read": "read Dec 10, 10:01 AM",
+      "read": "read Dec 10, 4:01 PM",
       "slug": "gold-sounds",
       "url": "https://www.goldsounds.bar/"
     },
@@ -56749,7 +57401,7 @@
       "ahead": "78 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
-      "read": "read Dec 10, 10:01 AM",
+      "read": "read Dec 10, 4:01 PM",
       "slug": "gramercy-theatre",
       "url": "https://www.thegramercytheatre.com/"
     },
@@ -56757,7 +57409,7 @@
       "ahead": "2 shows ahead",
       "name": "Hammerstein Ballroom",
       "neighborhood": "Midtown",
-      "read": "read Dec 10, 10:01 AM",
+      "read": "read Dec 10, 4:01 PM",
       "slug": "hammerstein-ballroom",
       "url": "https://www.themanhattancenter.com/"
     },
@@ -56765,7 +57417,7 @@
       "ahead": "69 shows ahead",
       "name": "Irving Plaza",
       "neighborhood": "Union Square",
-      "read": "read Dec 10, 10:01 AM",
+      "read": "read Dec 10, 4:01 PM",
       "slug": "irving-plaza",
       "url": "https://www.irvingplaza.com/"
     },
@@ -56773,7 +57425,7 @@
       "ahead": "2 shows ahead",
       "name": "Kings Theatre",
       "neighborhood": "Flatbush",
-      "read": "read Dec 10, 10:01 AM",
+      "read": "read Dec 10, 4:01 PM",
       "slug": "kings-theatre",
       "url": "https://www.kingstheatre.com/"
     },
@@ -56781,7 +57433,7 @@
       "ahead": "4 shows ahead",
       "name": "Knockdown Center",
       "neighborhood": "Maspeth",
-      "read": "read Dec 10, 10:01 AM",
+      "read": "read Dec 10, 4:01 PM",
       "slug": "knockdown-center",
       "url": "https://knockdown.center/"
     },
@@ -56789,7 +57441,7 @@
       "ahead": "70 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 10, 2:12 PM",
+      "read": "read Dec 10, 4:01 PM",
       "slug": "le-poisson-rouge",
       "url": "https://lpr.com/"
     },
@@ -56797,7 +57449,7 @@
       "ahead": "2 shows ahead",
       "name": "Lucky 13 Saloon",
       "neighborhood": "Gowanus",
-      "read": "read Dec 10, 10:02 AM",
+      "read": "read Dec 10, 4:02 PM",
       "slug": "lucky-13-saloon",
       "url": "https://www.lucky13saloon.com/"
     },
@@ -56805,7 +57457,7 @@
       "ahead": "34 shows ahead",
       "name": "Madison Square Garden",
       "neighborhood": "Midtown",
-      "read": "read Dec 10, 10:01 AM",
+      "read": "read Dec 10, 4:01 PM",
       "slug": "madison-square-garden",
       "url": "https://www.msg.com/madison-square-garden"
     },
@@ -56813,7 +57465,7 @@
       "ahead": "3 shows ahead",
       "name": "Market Hotel",
       "neighborhood": "Bushwick",
-      "read": "read Dec 10, 10:01 AM",
+      "read": "read Dec 10, 4:01 PM",
       "slug": "market-hotel",
       "url": "https://www.markethotel.org/"
     },
@@ -56821,7 +57473,7 @@
       "ahead": "91 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 10, 10:01 AM",
+      "read": "read Dec 10, 4:01 PM",
       "slug": "mercury-lounge",
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
@@ -56837,7 +57489,7 @@
       "ahead": "10 shows ahead",
       "name": "Palladium Times Square",
       "neighborhood": "Times Square",
-      "read": "read Dec 10, 10:01 AM",
+      "read": "read Dec 10, 4:01 PM",
       "slug": "palladium-times-square",
       "url": "https://www.palladiumtimessquare.com/"
     },
@@ -56845,7 +57497,7 @@
       "ahead": "7 shows ahead",
       "name": "Pioneer Works",
       "neighborhood": "Red Hook",
-      "read": "read Dec 10, 10:02 AM",
+      "read": "read Dec 10, 4:02 PM",
       "slug": "pioneer-works",
       "url": "https://pioneerworks.org/"
     },
@@ -56853,7 +57505,7 @@
       "ahead": "33 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
-      "read": "read Dec 10, 10:01 AM",
+      "read": "read Dec 10, 4:01 PM",
       "slug": "racket",
       "url": "https://www.racketnyc.com/"
     },
@@ -56861,15 +57513,15 @@
       "ahead": "1 show ahead",
       "name": "Rubulad",
       "neighborhood": "Bushwick",
-      "read": "read Dec 10, 10:02 AM",
+      "read": "read Dec 10, 4:02 PM",
       "slug": "rubulad",
       "url": "https://www.songkick.com/venues/119067-rubulad"
     },
     {
-      "ahead": "31 shows ahead",
+      "ahead": "32 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
-      "read": "read Dec 10, 10:01 AM",
+      "read": "read Dec 10, 4:01 PM",
       "slug": "saint-vitus",
       "url": "https://www.saintvitusbar.com/"
     },
@@ -56877,7 +57529,7 @@
       "ahead": "56 shows ahead",
       "name": "Sony Hall",
       "neighborhood": "Times Square",
-      "read": "read Dec 10, 10:02 AM",
+      "read": "read Dec 10, 4:02 PM",
       "slug": "sony-hall",
       "url": "https://www.sonyhall.com/"
     },
@@ -56885,7 +57537,7 @@
       "ahead": "38 shows ahead",
       "name": "TV Eye",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 10, 10:02 AM",
+      "read": "read Dec 10, 4:02 PM",
       "slug": "tv-eye",
       "url": "https://tveyenyc.com/"
     },
@@ -56893,7 +57545,7 @@
       "ahead": "19 shows ahead",
       "name": "Terminal 5",
       "neighborhood": "Hell's Kitchen",
-      "read": "read Dec 10, 10:02 AM",
+      "read": "read Dec 10, 4:02 PM",
       "slug": "terminal-5",
       "url": "https://www.bowerypresents.com/terminal-5"
     },
@@ -56909,7 +57561,7 @@
       "ahead": "12 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
-      "read": "read Dec 10, 10:02 AM",
+      "read": "read Dec 10, 4:02 PM",
       "slug": "the-broadway",
       "url": "https://www.thebroadway.nyc/"
     },
@@ -56917,7 +57569,7 @@
       "ahead": "2 shows ahead",
       "name": "The Brooklyn Monarch",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 10, 10:00 AM",
+      "read": "read Dec 10, 4:00 PM",
       "slug": "brooklyn-monarch",
       "url": "https://www.thebrooklynmonarch.com/"
     },
@@ -56925,7 +57577,7 @@
       "ahead": "3 shows ahead",
       "name": "The Gutter",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 10, 10:02 AM",
+      "read": "read Dec 10, 4:02 PM",
       "slug": "the-gutter",
       "url": "https://gutterbarbowl.com/williamsburg"
     },
@@ -56941,7 +57593,7 @@
       "ahead": "2 shows ahead",
       "name": "The Meadows",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 10, 10:02 AM",
+      "read": "read Dec 10, 4:02 PM",
       "slug": "the-meadows",
       "url": "https://www.thebrooklynmonarch.com/venues"
     },
@@ -56949,7 +57601,7 @@
       "ahead": "17 shows ahead",
       "name": "Trans-Pecos",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 10, 10:02 AM",
+      "read": "read Dec 10, 4:02 PM",
       "slug": "trans-pecos",
       "url": "https://www.thetranspecos.com/"
     },
@@ -56957,15 +57609,15 @@
       "ahead": "4 shows ahead",
       "name": "Under the K Bridge Park",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 10, 10:02 AM",
+      "read": "read Dec 10, 4:02 PM",
       "slug": "under-the-k-bridge",
       "url": "https://underthekbridge.org/"
     },
     {
-      "ahead": "32 shows ahead",
+      "ahead": "33 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 10, 10:02 AM",
+      "read": "read Dec 10, 4:02 PM",
       "slug": "union-pool",
       "url": "https://www.union-pool.com/"
     },
@@ -56973,15 +57625,15 @@
       "ahead": "39 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 10, 10:02 AM",
+      "read": "read Dec 10, 4:02 PM",
       "slug": "warsaw",
       "url": "https://www.warsawconcerts.com/"
     },
     {
-      "ahead": "49 shows ahead",
+      "ahead": "52 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
-      "read": "read Dec 10, 10:02 AM",
+      "read": "read Dec 10, 4:02 PM",
       "slug": "webster-hall",
       "url": "https://www.websterhall.com/"
     }
