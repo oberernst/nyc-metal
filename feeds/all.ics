@@ -4799,19 +4799,6 @@ URL:https://www.ticketmaster.com/express-entry-ripe-not-a-concert-brooklyn-
  new-york-12-31-2026/event/0000651BE135FAF2
 END:VEVENT
 BEGIN:VEVENT
-UID:15479@nycmetal
-DTSTAMP:20261210T090009Z
-DTSTART:20270101T030000Z
-DTEND:20270101T070000Z
-SUMMARY:NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast 
- @ Berlin
-LOCATION:Berlin\, 25 Avenue A\, New York\, NY 10009
-DESCRIPTION:Bill: SONofMIDI (pop)\nAges: 21+\nTickets: https://www.ticketwe
- b.com/event/new-years-eve-party-2027-berlin-tickets/15095343
-URL:https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets
- /15095343
-END:VEVENT
-BEGIN:VEVENT
 UID:15665@nycmetal
 DTSTAMP:20261210T090040Z
 DTSTART:20270101T030000Z
@@ -4823,6 +4810,19 @@ DESCRIPTION:Bill: DJ (dance)\nAges: 21+\nTickets: https://www.ticketweb.com
  /event/new-years-eve-party-2027-bowery-palace-tickets/15095043
 URL:https://www.ticketweb.com/event/new-years-eve-party-2027-bowery-palace-
  tickets/15095043
+END:VEVENT
+BEGIN:VEVENT
+UID:15479@nycmetal
+DTSTAMP:20261210T090009Z
+DTSTART:20270101T030000Z
+DTEND:20270101T070000Z
+SUMMARY:NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast 
+ @ Berlin
+LOCATION:Berlin\, 25 Avenue A\, New York\, NY 10009
+DESCRIPTION:Bill: SONofMIDI (pop)\nAges: 21+\nTickets: https://www.ticketwe
+ b.com/event/new-years-eve-party-2027-berlin-tickets/15095343
+URL:https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets
+ /15095343
 END:VEVENT
 BEGIN:VEVENT
 UID:952@nycmetal
@@ -10605,19 +10605,6 @@ DESCRIPTION:Bill: ALLEYCVT (electronic)\, Kompany (electronic)\, Machaki (e
 URL:https://www.axs.com/events/1655375/alleycvt-tickets
 END:VEVENT
 BEGIN:VEVENT
-UID:778@nycmetal
-DTSTAMP:20261210T090005Z
-DTSTART:20270221T010000Z
-DTEND:20270221T050000Z
-SUMMARY:Daniel Donato's Cosmic Country @ Beacon Theatre
-LOCATION:Beacon Theatre\, 2124 Broadway\, New York\, NY 10023
-DESCRIPTION:Bill: Daniel Donato's Cosmic Country (country)\nTickets: https:
- //www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-theatre-tic
- kets/14391194
-URL:https://www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-th
- eatre-tickets/14391194
-END:VEVENT
-BEGIN:VEVENT
 UID:777@nycmetal
 DTSTAMP:20261210T090005Z
 DTSTART:20270221T010000Z
@@ -10629,6 +10616,19 @@ DESCRIPTION:Bill: Daniel Donato (blues)\nTickets: https://www.ticketmaster.
  54FF1B36AB2
 URL:https://www.ticketmaster.com/daniel-donatos-cosmic-country-new-york-new
  -york-02-20-2027/event/3B00654FF1B36AB2
+END:VEVENT
+BEGIN:VEVENT
+UID:778@nycmetal
+DTSTAMP:20261210T090005Z
+DTSTART:20270221T010000Z
+DTEND:20270221T050000Z
+SUMMARY:Daniel Donato's Cosmic Country @ Beacon Theatre
+LOCATION:Beacon Theatre\, 2124 Broadway\, New York\, NY 10023
+DESCRIPTION:Bill: Daniel Donato's Cosmic Country (country)\nTickets: https:
+ //www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-theatre-tic
+ kets/14391194
+URL:https://www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-th
+ eatre-tickets/14391194
 END:VEVENT
 BEGIN:VEVENT
 UID:1167@nycmetal
