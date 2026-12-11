@@ -98,6 +98,7 @@ a { color: inherit; }
 /* Capitals are for short labels only, and every one of them is set here. */
 .chip,
 .unit,
+.search label,
 .strip-day,
 .total,
 .download,
@@ -179,10 +180,37 @@ a { color: inherit; }
   grid-area: controls;
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
-  grid-template-areas: "scopes ranges" "strip strip" "genres genres";
+  grid-template-areas: "search search" "scopes ranges" "strip strip" "genres genres";
   gap: 18px 24px;
   align-items: center;
 }
+
+.search {
+  grid-area: search;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 14px;
+  border: 1px solid var(--edge);
+  transition: border-color 0.15s;
+}
+
+.search:hover { border-color: var(--brass); }
+.search:has(input:focus-visible) { border-color: var(--brass); outline: 2px solid var(--brass); outline-offset: 3px; }
+.search label { color: var(--ash); white-space: nowrap; }
+
+.search input {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ivory);
+  font: 400 var(--size-body)/1.4 var(--text);
+}
+
+.search input:focus-visible { outline: none; }
 
 .controls nav { display: flex; flex-wrap: wrap; align-items: center; }
 .scopes { grid-area: scopes; }
@@ -359,6 +387,17 @@ a { color: inherit; }
 }
 
 .empty a { color: var(--brass); }
+
+.later {
+  margin: 28px 0 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--rule);
+  color: var(--ash);
+  text-align: center;
+}
+
+.later a { color: var(--brass); }
+.empty + .later { margin-top: 20px; padding-top: 0; border-top: 0; }
 
 .night { margin-top: 28px; }
 
@@ -601,7 +640,7 @@ a { color: inherit; }
 
   .controls {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "scopes" "ranges" "strip" "fold" "genres";
+    grid-template-areas: "search" "scopes" "ranges" "strip" "fold" "genres";
   }
 
   .chip { min-height: 40px; }

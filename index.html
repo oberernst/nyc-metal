@@ -32,7 +32,20 @@
           Heavy shows in the five boroughs, read off the venues' own calendars
         </p>
       </header>
-      <section class="controls" id="controls"></section>
+      <section class="controls" id="controls">
+        <form id="search" class="search" role="search">
+          <label for="act">FIND A BAND</label>
+          <input
+            type="search"
+            id="act"
+            name="act"
+            autocomplete="off"
+            autocapitalize="words"
+            spellcheck="false"
+            enterkeyhint="search"
+          />
+        </form>
+      </section>
       <section id="venues" class="panel venues-panel">
         <h2>VENUES</h2>
         <nav aria-label="Venue"><ul class="venues" id="venue-list"></ul></nav>

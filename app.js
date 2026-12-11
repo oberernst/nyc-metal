@@ -2,6 +2,8 @@ const RANGES = [7, 14, 30, 60];
 const SPANS = [1, 2, 3, ...RANGES];
 const DAYS = 30;
 const STRIP = 14;
+const NAME = 80;
+const PAUSE = 150;
 const SCOPE = "metal";
 const SCOPES = [
   ["metal", "METAL"],
@@ -25,6 +27,13 @@ const h = (tag, attrs, ...children) => {
 };
 
 const fill = (node, ...children) => node.replaceChildren(...children.flat().filter(present));
+
+// What is drawn after a node that has to stay in the page: taken out and put back, the
+// search box would lose the keyboard in the middle of a name.
+const follow = (node, ...children) => {
+  while (node.nextSibling) node.nextSibling.remove();
+  node.after(...children.flat().filter(present));
+};
 
 const today = () => {
   const parts = new Intl.DateTimeFormat("en-US", {
@@ -72,6 +81,18 @@ const strip = (date, now) => {
   return Array.from({ length: STRIP }, (_night, index) => shift(first, index));
 };
 
+// A name is looked for by its words, whatever their case, accents and punctuation, and a
+// name with an apostrophe as one word too: "Slaughter's" answers to "slaughter" and "slaughters".
+const plain = (text) => text.normalize("NFD").replace(/\p{Mn}/gu, "").toLowerCase();
+const wordsOf = (text) => text.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+const said = (text) => [...wordsOf(plain(text)), ...wordsOf(plain(text).replace(/['’]/g, ""))];
+const printed = (show) => [show.title, ...show.acts.map((act) => act.name)].flatMap(said);
+
+const named = (text) => {
+  const squeezed = (text || "").split(/\s+/).filter(Boolean).join(" ");
+  return [...squeezed].slice(0, NAME).join("").trimEnd() || null;
+};
+
 // The address carries the whole view; anything unreadable in it falls back to the default.
 const read = (data, now) => {
   const params = new URLSearchParams(location.search);
@@ -86,6 +107,7 @@ const read = (data, now) => {
     days: SPANS.includes(days) ? days : DAYS,
     scope: Object.hasOwn(data.scopes, scope) ? scope : SCOPE,
     venue: params.get("venue") || null,
+    act: named(params.get("act")),
     genres: genres.sort(),
   };
 };
@@ -97,6 +119,7 @@ const address = (view, now) => {
   if (view.scope !== SCOPE) params.set("scope", view.scope);
   if (view.venue) params.set("venue", view.venue);
   if (view.genres.length > 0) params.set("genre", view.genres.join(" "));
+  if (view.act) params.set("act", view.act);
   const query = params.toString();
   return query ? `?${query}` : location.pathname;
 };
@@ -151,6 +174,11 @@ const render = (data) => {
     ]),
   );
 
+  const box = document.getElementById("act");
+  if (named(box.value) !== view.act) box.value = view.act || "";
+
+  const asked = wordsOf(plain(view.act || ""));
+  const bills = (show) => asked.every((word) => show.words.some((spoken) => spoken.startsWith(word)));
   const carries = (show) => view.genres.length === 0 || view.genres.some((slug) => show.genres.includes(slug));
   // A browser can hold a copy of the document older than this script, in which a show has
   // no end: such a show stays listed.
@@ -158,16 +186,20 @@ const render = (data) => {
     (show) =>
       data.scopes[view.scope].includes(show.verdict) &&
       (!view.venue || show.venue === view.venue) &&
-      !(Date.parse(show.ends) < moment),
+      !(Date.parse(show.ends) < moment) &&
+      bills(show),
   );
   const inView = stillOn.filter((show) => show.date >= view.date && show.date <= last);
   const shown = inView.filter(carries);
-  const perNight = Map.groupBy(stillOn.filter(carries), (show) => show.date);
+  const listable = stillOn.filter(carries);
+  const perNight = Map.groupBy(listable, (show) => show.date);
+  const later = view.act ? listable.filter((show) => show.date > last) : [];
   const counts = data.genres
     .map(({ slug }) => [slug, inView.filter((show) => show.genres.includes(slug)).length])
     .filter(([_slug, count]) => count > 0);
 
   const applied = [
+    ...(view.act ? [{ name: `“${view.act}”`, genre: null, drop: { act: null } }] : []),
     ...view.genres.map((slug) => ({
       name: slug,
       genre: slug,
@@ -179,7 +211,7 @@ const render = (data) => {
 
   listed = {
     uids: new Set(shown.map((show) => show.uid)),
-    name: [FILE, view.venue, ...view.genres, view.date, view.days === 1 ? "1-night" : `${view.days}-nights`].filter(present).join("-") + ".ics",
+    name: [FILE, view.venue, asked.join("-") || null, ...view.genres, view.date, view.days === 1 ? "1-night" : `${view.days}-nights`].filter(present).join("-") + ".ics",
   };
 
   document.title = [words, ...applied.filter(({ genre }) => !genre).map(({ name }) => name), view.genres.join(", "), BRAND]
@@ -283,8 +315,8 @@ const render = (data) => {
       rows.map(article),
     );
 
-  fill(
-    document.getElementById("controls"),
+  follow(
+    document.getElementById("search"),
     h(
       "nav",
       { class: "scopes", "aria-label": "How wide a net" },
@@ -404,7 +436,8 @@ const render = (data) => {
         ),
       ),
     ),
-    applied.length > 1 && h("li", {}, link("clear", { genres: [], venue: null }, { class: "chip" }, "CLEAR ALL")),
+    applied.length > 1 &&
+      h("li", {}, link("clear", { genres: [], venue: null, act: null }, { class: "chip" }, "CLEAR ALL")),
   );
 
   const feed = `feeds/${view.scope}.ics`;
@@ -423,7 +456,8 @@ const render = (data) => {
         "p",
         { class: "empty" },
         "Nothing heavy on the books for these nights. ",
-        applied.length > 0 && link("clear-empty", { genres: [], venue: null }, {}, "Drop what it is narrowed to."),
+        applied.length > 0 &&
+          link("clear-empty", { genres: [], venue: null, act: null }, {}, "Drop what it is narrowed to."),
         " ",
         view.scope !== "all" && link("widen", { scope: "all", genres: [] }, {}, "See everything the venues have listed."),
       ),
@@ -435,6 +469,13 @@ const render = (data) => {
         night.houses.map(house),
       ),
     ),
+    later.length > 0 &&
+      h(
+        "p",
+        { class: "later" },
+        `${tally(later.length)} after these nights. `,
+        link("next", { date: later[0].date }, {}, `The next is on ${later[0].night}.`),
+      ),
   );
 
   fill(
@@ -478,7 +519,34 @@ const download = (link) =>
     })
     .catch(() => location.assign(link.href));
 
+// A name being typed takes the place of the address it was typed at, so the way back is
+// to the page before the search and not to every letter of it.
+const search = (data) => {
+  const box = document.getElementById("act");
+  let waiting;
+
+  const look = () => {
+    clearTimeout(waiting);
+    const now = today();
+    history.replaceState(null, "", address({ ...read(data, now), act: named(box.value) }, now));
+    render(data);
+  };
+
+  box.addEventListener("input", () => {
+    clearTimeout(waiting);
+    waiting = setTimeout(look, PAUSE);
+  });
+
+  document.getElementById("search").addEventListener("submit", (event) => {
+    event.preventDefault();
+    look();
+    box.blur();
+  });
+};
+
 const start = (data) => {
+  for (const show of data.shows) show.words = printed(show);
+
   document.addEventListener("click", (event) => {
     const plain = event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey;
 
@@ -502,6 +570,7 @@ const start = (data) => {
     document.querySelector(`a[data-view="${CSS.escape(link.dataset.view)}"]`)?.focus({ preventScroll: true });
   });
   window.addEventListener("popstate", () => render(data));
+  search(data);
   render(data);
 };
 
