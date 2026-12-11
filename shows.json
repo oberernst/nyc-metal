@@ -409,1186 +409,6 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "The Paisley Fields",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "singer-songwriter"
-          ],
-          "headliner": false,
-          "name": "Stefan Weiner",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "americana"
-          ],
-          "headliner": false,
-          "name": "Jane O'Neill",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "6:00 PM",
-      "ends": "2026-12-10T22:00:00-05:00",
-      "genres": [
-        "americana",
-        "singer-songwriter"
-      ],
-      "heading": "Americana Holigay",
-      "id": "show-berlin-14377444",
-      "label": "OTHER",
-      "night": "Thursday, December 10",
-      "particulars": [
-        "21+"
-      ],
-      "starts": "2026-12-10T18:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/americana-holigay-berlin-tickets/14377444",
-      "title": "Americana Holigay",
-      "uid": "10683@nycmetal",
-      "venue": "berlin",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Antonia Mila",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "6:00 PM",
-      "ends": "2026-12-10T22:00:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-mercury-lounge-k7vGF_9EGNB9S",
-      "label": "UNKNOWN",
-      "night": "Thursday, December 10",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-10T18:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/antonia-mila-new-york-new-york-12-10-2026/event/00006579CC8FA5F3",
-      "title": "Antonia Mila",
-      "uid": "1195@nycmetal",
-      "venue": "mercury-lounge",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "alternative"
-          ],
-          "headliner": true,
-          "name": "Brett Cameron Steinberg",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative",
-            "indie-pop"
-          ],
-          "headliner": false,
-          "name": "OUTER SHAPES",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "singer-songwriter"
-          ],
-          "headliner": false,
-          "name": "Corey Quinn",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "6:00 PM",
-      "ends": "2026-12-10T22:00:00-05:00",
-      "genres": [
-        "alternative",
-        "indie-pop",
-        "singer-songwriter"
-      ],
-      "heading": null,
-      "id": "show-bowery-electric-14419134",
-      "label": "OTHER",
-      "night": "Thursday, December 10",
-      "particulars": [
-        "21+"
-      ],
-      "starts": "2026-12-10T18:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/brett-cameron-steinberg-outer-bowery-palace-tickets/14419134",
-      "title": "Brett Cameron Steinberg | OUTER SHAPES | Corey Quinn",
-      "uid": "10864@nycmetal",
-      "venue": "bowery-electric",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "post-rock",
-            "ambient",
-            "folk",
-            "experimental",
-            "singer-songwriter",
-            "dream-pop",
-            "rock",
-            "drone"
-          ],
-          "headliner": false,
-          "name": "Emma Ruth Rundle",
-          "note": "Matched to a band from the New York area",
-          "time": "7:30 PM"
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "folk",
-            "experimental",
-            "singer-songwriter"
-          ],
-          "headliner": false,
-          "name": "Cinder Well",
-          "note": "Matched to a band from the New York area",
-          "time": "6:30 PM"
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "6:00 PM",
-      "ends": "2026-12-10T22:00:00-05:00",
-      "genres": [
-        "ambient",
-        "dream-pop",
-        "drone",
-        "experimental",
-        "folk",
-        "post-rock",
-        "rock",
-        "singer-songwriter"
-      ],
-      "heading": null,
-      "id": "show-saint-vitus-6acfd4fed30e0900013f0ab6",
-      "label": "OTHER",
-      "night": "Thursday, December 10",
-      "particulars": [
-        "$32.84",
-        "21+",
-        "OFF SALE",
-        "presented by Saint Vitus"
-      ],
-      "starts": "2026-12-10T18:00:00-05:00",
-      "tickets": "https://dice.fm/event/3o8ndv-emma-ruth-rundle-cinder-well-early-show-10th-dec-saint-vitus-new-york-city-tickets",
-      "title": "Emma Ruth Rundle, Cinder Well: Early Show",
-      "uid": "73@nycmetal",
-      "venue": "saint-vitus",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "jazz"
-          ],
-          "headliner": true,
-          "name": "Chase Elodia",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "singer-songwriter"
-          ],
-          "headliner": false,
-          "name": "Anjoli Simone",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "progressive-rock"
-          ],
-          "headliner": false,
-          "name": "Elora",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "6:30 PM",
-      "ends": "2026-12-10T22:30:00-05:00",
-      "genres": [
-        "jazz",
-        "progressive-rock",
-        "singer-songwriter"
-      ],
-      "heading": null,
-      "id": "show-night-club-101-14352444",
-      "label": "OTHER",
-      "night": "Thursday, December 10",
-      "particulars": [],
-      "starts": "2026-12-10T18:30:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/chase-elodia-anjoli-simone-elora-night-club-101-tickets/14352444",
-      "title": "Chase Elodia, Anjoli Simone, Elora",
-      "uid": "11354@nycmetal",
-      "venue": "night-club-101",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "Chicks in the Office",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "7:00 PM",
-      "ends": "2026-12-10T23:00:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-webster-hall-1608380",
-      "label": "UNKNOWN",
-      "night": "Thursday, December 10",
-      "particulars": [
-        "18+"
-      ],
-      "starts": "2026-12-10T19:00:00-05:00",
-      "tickets": "https://www.axs.com/events/1608380/chicks-in-the-office-tickets",
-      "title": "Chicks in the Office",
-      "uid": "5781@nycmetal",
-      "venue": "webster-hall",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "grindcore",
-            "hardcore"
-          ],
-          "headliner": true,
-          "name": "Deaf Club",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "mathcore"
-          ],
-          "headliner": false,
-          "name": "Thin",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "punk",
-            "noise",
-            "hardcore",
-            "drone"
-          ],
-          "headliner": false,
-          "name": "PILLOWBITER",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "7:00 PM",
-      "ends": "2026-12-10T23:00:00-05:00",
-      "genres": [
-        "grindcore",
-        "mathcore",
-        "hardcore",
-        "noise",
-        "punk",
-        "drone"
-      ],
-      "heading": null,
-      "id": "show-tv-eye-43443348",
-      "label": "METAL",
-      "night": "Thursday, December 10",
-      "particulars": [],
-      "starts": "2026-12-10T19:00:00-05:00",
-      "tickets": "https://www.songkick.com/concerts/43443348-deaf-club-at-tv-eye",
-      "title": "Deaf Club",
-      "uid": "7989@nycmetal",
-      "venue": "tv-eye",
-      "verdict": "metal"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "ETHICS MAG LAUNCH",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "7:00 PM",
-      "ends": "2026-12-10T23:00:00-05:00",
-      "genres": [],
-      "heading": "Ethics Magazine",
-      "id": "show-night-club-101-15068563",
-      "label": "UNKNOWN",
-      "night": "Thursday, December 10",
-      "particulars": [],
-      "starts": "2026-12-10T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/ethics-magazine-night-club-101-tickets/15068563",
-      "title": "Ethics Magazine",
-      "uid": "11355@nycmetal",
-      "venue": "night-club-101",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "metal",
-            "heavy-metal",
-            "thrash-metal",
-            "hardcore"
-          ],
-          "headliner": true,
-          "name": "GWAR",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "black-metal",
-            "speed-metal",
-            "heavy-metal",
-            "punk",
-            "thrash-metal",
-            "metal"
-          ],
-          "headliner": false,
-          "name": "Midnight",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "metal"
-          ],
-          "headliner": false,
-          "name": "Mac Sabbath",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "thrash-metal",
-            "crossover-thrash",
-            "punk"
-          ],
-          "headliner": false,
-          "name": "X-Cops",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "7:00 PM",
-      "ends": "2026-12-10T23:00:00-05:00",
-      "genres": [
-        "black-metal",
-        "crossover-thrash",
-        "heavy-metal",
-        "metal",
-        "speed-metal",
-        "thrash-metal",
-        "hardcore",
-        "punk"
-      ],
-      "heading": null,
-      "id": "show-palladium-times-square-k7vGF_a6mmVJI",
-      "label": "METAL",
-      "night": "Thursday, December 10",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-10T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/gwar-new-york-city-new-york-12-10-2026/event/00006491EEBB49A8",
-      "title": "GWAR",
-      "uid": "1276@nycmetal",
-      "venue": "palladium-times-square",
-      "verdict": "metal"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "electronic",
-            "pop",
-            "dance",
-            "punk",
-            "new-wave",
-            "indie-rock",
-            "synthpop"
-          ],
-          "headliner": true,
-          "name": "LCD Soundsystem",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "rock",
-            "indie-rock"
-          ],
-          "headliner": false,
-          "name": "Victoryland",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "7:00 PM",
-      "ends": "2026-12-10T23:00:00-05:00",
-      "genres": [
-        "punk",
-        "dance",
-        "electronic",
-        "indie-rock",
-        "new-wave",
-        "pop",
-        "rock",
-        "synthpop"
-      ],
-      "heading": null,
-      "id": "show-knockdown-center-1636866",
-      "label": "HEAVY",
-      "night": "Thursday, December 10",
-      "particulars": [
-        "18+"
-      ],
-      "starts": "2026-12-10T19:00:00-05:00",
-      "tickets": "https://www.axs.com/events/1636866/lcd-soundsystem-tickets",
-      "title": "LCD Soundsystem",
-      "uid": "5927@nycmetal",
-      "venue": "knockdown-center",
-      "verdict": "heavy"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "indie-rock",
-            "pop"
-          ],
-          "headliner": false,
-          "name": "MANAS",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "jazz",
-            "experimental"
-          ],
-          "headliner": false,
-          "name": "Blacks' Myths",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "7:00 PM",
-      "ends": "2026-12-10T23:00:00-05:00",
-      "genres": [
-        "experimental",
-        "indie-rock",
-        "jazz",
-        "pop"
-      ],
-      "heading": null,
-      "id": "show-union-pool-6aa9becea469040001bec8d2",
-      "label": "OTHER",
-      "night": "Thursday, December 10",
-      "particulars": [
-        "$24.42",
-        "OFF SALE",
-        "presented by Union Pool"
-      ],
-      "starts": "2026-12-10T19:00:00-05:00",
-      "tickets": "https://dice.fm/event/8e7692-manas-blacks-myths-with-visuals-by-spencer-bewley-10th-dec-union-pool-new-york-tickets",
-      "title": "MANAS • Blacks' Myths (with visuals by Spencer Bewley)",
-      "uid": "247@nycmetal",
-      "venue": "union-pool",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "electronic",
-            "pop",
-            "dance",
-            "house",
-            "indie-rock",
-            "soul",
-            "rnb",
-            "alternative",
-            "techno"
-          ],
-          "headliner": true,
-          "name": "Rhye",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "electronic"
-          ],
-          "headliner": false,
-          "name": "Van Der Laan",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "7:00 PM",
-      "ends": "2026-12-10T23:00:00-05:00",
-      "genres": [
-        "alternative",
-        "dance",
-        "electronic",
-        "house",
-        "indie-rock",
-        "pop",
-        "rnb",
-        "soul",
-        "techno"
-      ],
-      "heading": null,
-      "id": "show-brooklyn-steel-1476920",
-      "label": "OTHER",
-      "night": "Thursday, December 10",
-      "particulars": [
-        "16+"
-      ],
-      "starts": "2026-12-10T19:00:00-05:00",
-      "tickets": "https://www.axs.com/events/1476920/rhye-tickets",
-      "title": "Rhye",
-      "uid": "5864@nycmetal",
-      "venue": "brooklyn-steel",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "singer-songwriter"
-          ],
-          "headliner": true,
-          "name": "Steven Page",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "7:00 PM",
-      "ends": "2026-12-10T23:00:00-05:00",
-      "genres": [
-        "singer-songwriter"
-      ],
-      "heading": null,
-      "id": "show-le-poisson-rouge-71345",
-      "label": "OTHER",
-      "night": "Thursday, December 10",
-      "particulars": [
-        "$30-$50",
-        "16+"
-      ],
-      "starts": "2026-12-10T19:00:00-05:00",
-      "tickets": "https://lpr.com/lpr_events/spt26nyc/",
-      "title": "Steven Page",
-      "uid": "8037@nycmetal",
-      "venue": "le-poisson-rouge",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative",
-            "shoegaze"
-          ],
-          "headliner": true,
-          "name": "they are gutting a body of water",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "alternative",
-            "punk",
-            "experimental",
-            "post-punk"
-          ],
-          "headliner": false,
-          "name": "The Taxidermists",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "screamo",
-            "emoviolence"
-          ],
-          "headliner": false,
-          "name": "Cash Only Tony's",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "7:00 PM",
-      "ends": "2026-12-10T23:00:00-05:00",
-      "genres": [
-        "emoviolence",
-        "punk",
-        "screamo",
-        "alternative",
-        "experimental",
-        "post-punk",
-        "shoegaze"
-      ],
-      "heading": null,
-      "id": "show-warsaw-k7vGF_51UMlXi",
-      "label": "HEAVY",
-      "night": "Thursday, December 10",
-      "particulars": [
-        "All ages",
-        "OFF SALE"
-      ],
-      "starts": "2026-12-10T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/they-are-gutting-a-body-of-brooklyn-new-york-12-10-2026/event/000064B2B6DEBFAC",
-      "title": "they are gutting a body of water",
-      "uid": "1344@nycmetal",
-      "venue": "warsaw",
-      "verdict": "heavy"
-    },
-    {
-      "acts": [],
-      "date": "2026-12-10",
-      "doors": "7:30 PM",
-      "ends": "2026-12-10T23:30:00-05:00",
-      "genres": [],
-      "heading": "Brooklyn Nets v. New Orleans Pelicans: Pre-Game Pass (Watch Warm-Ups)",
-      "id": "show-barclays-center-1AdZZ_9GkzeaFIr",
-      "label": "UNKNOWN",
-      "night": "Thursday, December 10",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-10T19:30:00-05:00",
-      "tickets": "https://www.ticketmaster.com/brooklyn-nets-v-new-orleans-pelicans-brooklyn-new-york-12-10-2026/event/3000657E02248A1E",
-      "title": "Brooklyn Nets v. New Orleans Pelicans: Pre-Game Pass (Watch Warm-Ups)",
-      "uid": "665@nycmetal",
-      "venue": "barclays-center",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [],
-      "date": "2026-12-10",
-      "doors": "7:30 PM",
-      "ends": "2026-12-10T23:30:00-05:00",
-      "genres": [],
-      "heading": "Elon Gold's Hanukkah Tour 2026",
-      "id": "show-beacon-theatre-G5diZ_ASu4P43",
-      "label": "UNKNOWN",
-      "night": "Thursday, December 10",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-10T19:30:00-05:00",
-      "tickets": "https://www.ticketmaster.com/elon-golds-hanukkah-tour-2026-new-york-new-york-12-10-2026/event/3B00645CCD565552",
-      "title": "Elon Gold's Hanukkah Tour 2026",
-      "uid": "753@nycmetal",
-      "venue": "beacon-theatre",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative",
-            "indie-rock",
-            "folk"
-          ],
-          "headliner": false,
-          "name": "Love of Everything",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative",
-            "indie-rock",
-            "experimental",
-            "art-rock",
-            "math-rock"
-          ],
-          "headliner": false,
-          "name": "True Summit",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Animal, Surrender!",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "7:30 PM",
-      "ends": "2026-12-10T23:30:00-05:00",
-      "genres": [
-        "alternative",
-        "art-rock",
-        "experimental",
-        "folk",
-        "indie-rock",
-        "math-rock",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-gold-sounds-6af5ea815673f900016f6f67",
-      "label": "OTHER",
-      "night": "Thursday, December 10",
-      "particulars": [
-        "$15",
-        "21+",
-        "OFF SALE",
-        "presented by Gold Sounds"
-      ],
-      "starts": "2026-12-10T19:30:00-05:00",
-      "tickets": "https://dice.fm/event/3kqlvl-love-of-everything-true-summit-animal-surrender-10th-dec-gold-sounds-new-york-tickets",
-      "title": "Love of Everything // True Summit // Animal, Surrender !",
-      "uid": "5@nycmetal",
-      "venue": "gold-sounds",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rock",
-            "indie-rock",
-            "indie-pop",
-            "dream-pop"
-          ],
-          "headliner": true,
-          "name": "Yo La Tengo",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "7:30 PM",
-      "ends": "2026-12-10T23:30:00-05:00",
-      "genres": [
-        "dream-pop",
-        "indie-pop",
-        "indie-rock",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-bowery-ballroom-k7vGF_26AIubz",
-      "label": "OTHER",
-      "night": "Thursday, December 10",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-10T19:30:00-05:00",
-      "tickets": "https://www.ticketmaster.com/the-8-nights-of-hanukkah-with-new-york-new-york-12-10-2026/event/000064F1C5A0D638",
-      "title": "The 8 Nights of Hanukkah with Yo La Tengo",
-      "uid": "822@nycmetal",
-      "venue": "bowery-ballroom",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "pop"
-          ],
-          "headliner": true,
-          "name": "Tom Hambridge",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "5-time Grammy Award Winning Songwriter & Vocalist",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "7:30 PM",
-      "ends": "2026-12-10T23:30:00-05:00",
-      "genres": [
-        "pop"
-      ],
-      "heading": null,
-      "id": "show-iridium-14393104",
-      "label": "OTHER",
-      "night": "Thursday, December 10",
-      "particulars": [
-        "CANCELLED"
-      ],
-      "starts": "2026-12-10T19:30:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/tom-hambridge-5-time-grammy-iridium-tickets/14393104",
-      "title": "Tom Hambridge, 5-time Grammy Award Winning Songwriter & Vocalist",
-      "uid": "11127@nycmetal",
-      "venue": "iridium",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "singer-songwriter",
-            "country"
-          ],
-          "headliner": false,
-          "name": "Prairie Princess",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Too Many Horses",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Zoë Pete Ford",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "8:00 PM",
-      "ends": "2026-12-11T00:00:00-05:00",
-      "genres": [
-        "country",
-        "singer-songwriter"
-      ],
-      "heading": null,
-      "id": "show-the-broadway-6ae231a099e7cd6744e1950a",
-      "label": "OTHER",
-      "night": "Thursday, December 10",
-      "particulars": [],
-      "starts": "2026-12-10T20:00:00-05:00",
-      "tickets": "https://www.thebroadway.nyc/showcalendar/prairie-princess-too-many-horses-zo-pete-ford",
-      "title": "Prairie Princess, Too Many Horses + Zoë Pete Ford",
-      "uid": "231@nycmetal",
-      "venue": "the-broadway",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "folk"
-          ],
-          "headliner": true,
-          "name": "Jaren",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "9:00 PM",
-      "ends": "2026-12-11T01:00:00-05:00",
-      "genres": [
-        "folk"
-      ],
-      "heading": null,
-      "id": "show-berlin-14395484",
-      "label": "OTHER",
-      "night": "Thursday, December 10",
-      "particulars": [
-        "21+"
-      ],
-      "starts": "2026-12-10T21:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/jaren-berlin-tickets/14395484",
-      "title": "Jaren",
-      "uid": "10684@nycmetal",
-      "venue": "berlin",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rock"
-          ],
-          "headliner": true,
-          "name": "Joe Jordan",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "country"
-          ],
-          "headliner": false,
-          "name": "Blake Tyler",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "9:00 PM",
-      "ends": "2026-12-11T01:00:00-05:00",
-      "genres": [
-        "country",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-mercury-lounge-k7vGF_uQhxnvq",
-      "label": "OTHER",
-      "night": "Thursday, December 10",
-      "particulars": [],
-      "starts": "2026-12-10T21:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/joe-jordan-the-heart-sessions-tour-new-york-new-york-12-10-2026/event/000064D69B8AA05D",
-      "title": "Joe Jordan: The Heart Sessions Tour",
-      "uid": "1196@nycmetal",
-      "venue": "mercury-lounge",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative",
-            "garage-rock"
-          ],
-          "headliner": true,
-          "name": "Reigning Sound",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "The Country Westerns",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "9:00 PM",
-      "ends": "2026-12-11T01:00:00-05:00",
-      "genres": [
-        "alternative",
-        "garage-rock"
-      ],
-      "heading": null,
-      "id": "show-bowery-electric-14392854",
-      "label": "OTHER",
-      "night": "Thursday, December 10",
-      "particulars": [
-        "21+",
-        "SOLD OUT"
-      ],
-      "starts": "2026-12-10T21:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/reigning-sound-the-country-bowery-palace-tickets/14392854",
-      "title": "Reigning Sound | The Country Westerns",
-      "uid": "10865@nycmetal",
-      "venue": "bowery-electric",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "experimental",
-            "pop"
-          ],
-          "headliner": true,
-          "name": "$quib",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": ".cutspace",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "June & Her Band",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "9:30 PM",
-      "ends": "2026-12-11T01:30:00-05:00",
-      "genres": [
-        "experimental",
-        "pop"
-      ],
-      "heading": null,
-      "id": "show-night-club-101-14416634",
-      "label": "OTHER",
-      "night": "Thursday, December 10",
-      "particulars": [],
-      "starts": "2026-12-10T21:30:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/quib-cutspace-june-her-night-club-101-tickets/14416634",
-      "title": "$quib, .cutspace, June & Her Band",
-      "uid": "11356@nycmetal",
-      "venue": "night-club-101",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "post-rock",
-            "ambient",
-            "folk",
-            "experimental",
-            "singer-songwriter",
-            "dream-pop",
-            "rock",
-            "drone"
-          ],
-          "headliner": false,
-          "name": "Emma Ruth Rundle",
-          "note": "Matched to a band from the New York area",
-          "time": "10:50 PM"
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "folk",
-            "experimental",
-            "singer-songwriter"
-          ],
-          "headliner": false,
-          "name": "Cinder Well",
-          "note": "Matched to a band from the New York area",
-          "time": "10:00 PM"
-        }
-      ],
-      "date": "2026-12-10",
-      "doors": "9:30 PM",
-      "ends": "2026-12-11T01:30:00-05:00",
-      "genres": [
-        "ambient",
-        "dream-pop",
-        "drone",
-        "experimental",
-        "folk",
-        "post-rock",
-        "rock",
-        "singer-songwriter"
-      ],
-      "heading": null,
-      "id": "show-saint-vitus-6a62cb33117f8300011c7343",
-      "label": "OTHER",
-      "night": "Thursday, December 10",
-      "particulars": [
-        "$39.41",
-        "21+",
-        "SOLD OUT",
-        "presented by Saint Vitus"
-      ],
-      "starts": "2026-12-10T21:30:00-05:00",
-      "tickets": "https://dice.fm/event/bb9pkg-emma-ruth-rundle-cinder-well-10th-dec-saint-vitus-new-york-city-tickets",
-      "title": "Emma Ruth Rundle, Cinder Well",
-      "uid": "74@nycmetal",
-      "venue": "saint-vitus",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
           "filing": "weak",
           "genres": [
             "pop"
@@ -16382,39 +15202,6 @@
     {
       "acts": [
         {
-          "filing": "strong",
-          "genres": [
-            "dance"
-          ],
-          "headliner": true,
-          "name": "DJ",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "10:00 PM",
-      "ends": "2027-01-01T02:00:00-05:00",
-      "genres": [
-        "dance"
-      ],
-      "heading": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-      "id": "show-bowery-electric-15095043",
-      "label": "OTHER",
-      "night": "Thursday, December 31",
-      "particulars": [
-        "21+"
-      ],
-      "starts": "2026-12-31T22:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-bowery-palace-tickets/15095043",
-      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-      "uid": "15665@nycmetal",
-      "venue": "bowery-electric",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
           "filing": "weak",
           "genres": [
             "pop"
@@ -16443,6 +15230,39 @@
       "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
       "uid": "15479@nycmetal",
       "venue": "berlin",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "dance"
+          ],
+          "headliner": true,
+          "name": "DJ",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2026-12-31",
+      "doors": "10:00 PM",
+      "ends": "2027-01-01T02:00:00-05:00",
+      "genres": [
+        "dance"
+      ],
+      "heading": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+      "id": "show-bowery-electric-15095043",
+      "label": "OTHER",
+      "night": "Thursday, December 31",
+      "particulars": [
+        "21+"
+      ],
+      "starts": "2026-12-31T22:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-bowery-palace-tickets/15095043",
+      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+      "uid": "15665@nycmetal",
+      "venue": "bowery-electric",
       "verdict": "other"
     },
     {
@@ -28007,16 +26827,16 @@
         "country"
       ],
       "heading": "Bronwyn with The Wildmans",
-      "id": "show-bowery-electric-14302844",
+      "id": "show-bowery-electric-15104403",
       "label": "OTHER",
       "night": "Saturday, January 30",
       "particulars": [
         "21+"
       ],
       "starts": "2027-01-30T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844",
+      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/15104403",
       "title": "Bronwyn with The Wildmans",
-      "uid": "10889@nycmetal",
+      "uid": "25559@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other"
     },
@@ -28040,16 +26860,16 @@
         "country"
       ],
       "heading": "Bronwyn with The Wildmans",
-      "id": "show-bowery-electric-15104403",
+      "id": "show-bowery-electric-14302844",
       "label": "OTHER",
       "night": "Saturday, January 30",
       "particulars": [
         "21+"
       ],
       "starts": "2027-01-30T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/15104403",
+      "tickets": "https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844",
       "title": "Bronwyn with The Wildmans",
-      "uid": "25559@nycmetal",
+      "uid": "10889@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other"
     },
@@ -35129,37 +33949,6 @@
         {
           "filing": "strong",
           "genres": [
-            "country"
-          ],
-          "headliner": false,
-          "name": "Daniel Donato's Cosmic Country",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2027-02-20",
-      "doors": "8:00 PM",
-      "ends": "2027-02-21T00:00:00-05:00",
-      "genres": [
-        "country"
-      ],
-      "heading": null,
-      "id": "show-beacon-theatre-rZ7HnEZ1AfCokf",
-      "label": "OTHER",
-      "night": "Saturday, February 20",
-      "particulars": [],
-      "starts": "2027-02-20T20:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-theatre-tickets/14391194",
-      "title": "Daniel Donato's Cosmic Country",
-      "uid": "778@nycmetal",
-      "venue": "beacon-theatre",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
             "blues"
           ],
           "headliner": true,
@@ -35183,6 +33972,37 @@
       "tickets": "https://www.ticketmaster.com/daniel-donatos-cosmic-country-new-york-new-york-02-20-2027/event/3B00654FF1B36AB2",
       "title": "Daniel Donato's Cosmic Country",
       "uid": "777@nycmetal",
+      "venue": "beacon-theatre",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "country"
+          ],
+          "headliner": false,
+          "name": "Daniel Donato's Cosmic Country",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-02-20",
+      "doors": "8:00 PM",
+      "ends": "2027-02-21T00:00:00-05:00",
+      "genres": [
+        "country"
+      ],
+      "heading": null,
+      "id": "show-beacon-theatre-rZ7HnEZ1AfCokf",
+      "label": "OTHER",
+      "night": "Saturday, February 20",
+      "particulars": [],
+      "starts": "2027-02-20T20:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-theatre-tickets/14391194",
+      "title": "Daniel Donato's Cosmic Country",
+      "uid": "778@nycmetal",
       "venue": "beacon-theatre",
       "verdict": "other"
     },
@@ -57244,7 +56064,7 @@
       "url": "https://www.barfreda.com/"
     },
     {
-      "ahead": "88 shows ahead",
+      "ahead": "87 shows ahead",
       "name": "Barclays Center",
       "neighborhood": "Prospect Heights",
       "read": "read Dec 10, 10:00 PM",
@@ -57252,7 +56072,7 @@
       "url": "https://www.barclayscenter.com/"
     },
     {
-      "ahead": "67 shows ahead",
+      "ahead": "66 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
       "read": "read Dec 10, 10:00 PM",
@@ -57260,7 +56080,7 @@
       "url": "https://www.msg.com/beacon-theatre"
     },
     {
-      "ahead": "32 shows ahead",
+      "ahead": "30 shows ahead",
       "name": "Berlin",
       "neighborhood": "East Village",
       "read": "read Dec 10, 4:00 AM",
@@ -57268,7 +56088,7 @@
       "url": "https://berlin.nyc/"
     },
     {
-      "ahead": "75 shows ahead",
+      "ahead": "74 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
       "read": "read Dec 10, 10:00 PM",
@@ -57300,7 +56120,7 @@
       "url": "https://www.brooklynparamount.com/"
     },
     {
-      "ahead": "47 shows ahead",
+      "ahead": "46 shows ahead",
       "name": "Brooklyn Steel",
       "neighborhood": "East Williamsburg",
       "read": "read Dec 10, 10:00 PM",
@@ -57348,7 +56168,7 @@
       "url": "https://www.foresthillsstadium.com/"
     },
     {
-      "ahead": "18 shows ahead",
+      "ahead": "17 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
       "read": "read Dec 10, 10:01 PM",
@@ -57388,7 +56208,7 @@
       "url": "https://www.kingstheatre.com/"
     },
     {
-      "ahead": "4 shows ahead",
+      "ahead": "3 shows ahead",
       "name": "Knockdown Center",
       "neighborhood": "Maspeth",
       "read": "read Dec 10, 10:01 PM",
@@ -57396,7 +56216,7 @@
       "url": "https://knockdown.center/"
     },
     {
-      "ahead": "70 shows ahead",
+      "ahead": "69 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
       "read": "read Dec 10, 10:01 PM",
@@ -57428,7 +56248,7 @@
       "url": "https://www.markethotel.org/"
     },
     {
-      "ahead": "91 shows ahead",
+      "ahead": "89 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
       "read": "read Dec 10, 10:01 PM",
@@ -57436,7 +56256,7 @@
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
     {
-      "ahead": "56 shows ahead",
+      "ahead": "53 shows ahead",
       "name": "Night Club 101",
       "neighborhood": "East Village",
       "read": "read Dec 10, 4:02 AM",
@@ -57444,7 +56264,7 @@
       "url": "https://www.nightclub101.com/"
     },
     {
-      "ahead": "10 shows ahead",
+      "ahead": "9 shows ahead",
       "name": "Palladium Times Square",
       "neighborhood": "Times Square",
       "read": "read Dec 10, 10:01 PM",
@@ -57476,7 +56296,7 @@
       "url": "https://www.songkick.com/venues/119067-rubulad"
     },
     {
-      "ahead": "32 shows ahead",
+      "ahead": "30 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
       "read": "read Dec 10, 10:01 PM",
@@ -57492,7 +56312,7 @@
       "url": "https://www.sonyhall.com/"
     },
     {
-      "ahead": "38 shows ahead",
+      "ahead": "37 shows ahead",
       "name": "TV Eye",
       "neighborhood": "Ridgewood",
       "read": "read Dec 10, 10:02 PM",
@@ -57508,7 +56328,7 @@
       "url": "https://www.bowerypresents.com/terminal-5"
     },
     {
-      "ahead": "53 shows ahead",
+      "ahead": "51 shows ahead",
       "name": "The Bowery Electric",
       "neighborhood": "East Village",
       "read": "read Dec 10, 4:00 AM",
@@ -57516,7 +56336,7 @@
       "url": "https://www.theboweryelectric.com/"
     },
     {
-      "ahead": "12 shows ahead",
+      "ahead": "11 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
       "read": "read Dec 10, 10:02 PM",
@@ -57540,7 +56360,7 @@
       "url": "https://gutterbarbowl.com/williamsburg"
     },
     {
-      "ahead": "26 shows ahead",
+      "ahead": "25 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
       "read": "read Dec 10, 4:01 AM",
@@ -57572,7 +56392,7 @@
       "url": "https://underthekbridge.org/"
     },
     {
-      "ahead": "33 shows ahead",
+      "ahead": "32 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
       "read": "read Dec 10, 10:02 PM",
@@ -57580,7 +56400,7 @@
       "url": "https://www.union-pool.com/"
     },
     {
-      "ahead": "39 shows ahead",
+      "ahead": "38 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
       "read": "read Dec 10, 10:02 PM",
@@ -57588,7 +56408,7 @@
       "url": "https://www.warsawconcerts.com/"
     },
     {
-      "ahead": "49 shows ahead",
+      "ahead": "48 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
       "read": "read Dec 10, 10:02 PM",

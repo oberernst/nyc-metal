@@ -8,334 +8,6 @@ X-WR-CALNAME:NYC Metal · everything
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 BEGIN:VEVENT
-UID:10683@nycmetal
-DTSTAMP:20261210T090009Z
-DTSTART:20261210T230000Z
-DTEND:20261211T030000Z
-SUMMARY:Americana Holigay @ Berlin
-LOCATION:Berlin\, 25 Avenue A\, New York\, NY 10009
-DESCRIPTION:Bill: The Paisley Fields\, Stefan Weiner (singer-songwriter)\, 
- Jane O'Neill (americana)\nAges: 21+\nTickets: https://www.ticketweb.com/ev
- ent/americana-holigay-berlin-tickets/14377444
-URL:https://www.ticketweb.com/event/americana-holigay-berlin-tickets/143774
- 44
-END:VEVENT
-BEGIN:VEVENT
-UID:1195@nycmetal
-DTSTAMP:20261211T030132Z
-DTSTART:20261210T230000Z
-DTEND:20261211T030000Z
-SUMMARY:Antonia Mila @ Mercury Lounge
-LOCATION:Mercury Lounge\, 217 E Houston St\, New York\, NY 10002
-DESCRIPTION:Bill: Antonia Mila\nTickets: https://www.ticketmaster.com/anton
- ia-mila-new-york-new-york-12-10-2026/event/00006579CC8FA5F3
-URL:https://www.ticketmaster.com/antonia-mila-new-york-new-york-12-10-2026/
- event/00006579CC8FA5F3
-END:VEVENT
-BEGIN:VEVENT
-UID:10864@nycmetal
-DTSTAMP:20261210T090040Z
-DTSTART:20261210T230000Z
-DTEND:20261211T030000Z
-SUMMARY:Brett Cameron Steinberg | OUTER SHAPES | Corey Quinn @ The Bowery E
- lectric
-LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
-DESCRIPTION:Bill: Brett Cameron Steinberg (alternative)\, OUTER SHAPES (alt
- ernative\, indie-pop)\, Corey Quinn (singer-songwriter)\nAges: 21+\nTicket
- s: https://www.ticketweb.com/event/brett-cameron-steinberg-outer-bowery-pa
- lace-tickets/14419134
-URL:https://www.ticketweb.com/event/brett-cameron-steinberg-outer-bowery-pa
- lace-tickets/14419134
-END:VEVENT
-BEGIN:VEVENT
-UID:73@nycmetal
-DTSTAMP:20261211T030142Z
-DTSTART:20261210T230000Z
-DTEND:20261211T030000Z
-SUMMARY:Emma Ruth Rundle\, Cinder Well: Early Show @ Saint Vitus
-LOCATION:Saint Vitus\, 428 Troutman St\, Brooklyn\, NY 11237
-DESCRIPTION:Bill: Emma Ruth Rundle (post-rock\, ambient\, folk\, experiment
- al\, singer-songwriter\, dream-pop\, rock\, drone)\, Cinder Well (folk\, e
- xperimental\, singer-songwriter)\nPrice: $32.84\nAges: 21+\nTickets: https
- ://dice.fm/event/3o8ndv-emma-ruth-rundle-cinder-well-early-show-10th-dec-s
- aint-vitus-new-york-city-tickets
-URL:https://dice.fm/event/3o8ndv-emma-ruth-rundle-cinder-well-early-show-10
- th-dec-saint-vitus-new-york-city-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:11354@nycmetal
-DTSTAMP:20261210T090226Z
-DTSTART:20261210T233000Z
-DTEND:20261211T033000Z
-SUMMARY:Chase Elodia\, Anjoli Simone\, Elora @ Night Club 101
-LOCATION:Night Club 101\, 101 Avenue A\, New York\, NY 10009
-DESCRIPTION:Bill: Chase Elodia (jazz)\, Anjoli Simone (singer-songwriter)\,
-  Elora (progressive-rock)\nTickets: https://www.ticketweb.com/event/chase-
- elodia-anjoli-simone-elora-night-club-101-tickets/14352444
-URL:https://www.ticketweb.com/event/chase-elodia-anjoli-simone-elora-night-
- club-101-tickets/14352444
-END:VEVENT
-BEGIN:VEVENT
-UID:5781@nycmetal
-DTSTAMP:20261211T030254Z
-DTSTART:20261211T000000Z
-DTEND:20261211T040000Z
-SUMMARY:Chicks in the Office @ Webster Hall
-LOCATION:Webster Hall\, 125 E 11th St\, New York\, NY 10003
-DESCRIPTION:Bill: Chicks in the Office\nAges: 18+\nTickets: https://www.axs
- .com/events/1608380/chicks-in-the-office-tickets
-URL:https://www.axs.com/events/1608380/chicks-in-the-office-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:7989@nycmetal
-DTSTAMP:20261211T030220Z
-DTSTART:20261211T000000Z
-DTEND:20261211T040000Z
-SUMMARY:Deaf Club @ TV Eye
-LOCATION:TV Eye\, 1647 Weirfield St\, Ridgewood\, NY 11385
-DESCRIPTION:Bill: Deaf Club (grindcore\, hardcore)\, Thin (mathcore)\, PILL
- OWBITER (punk\, noise\, hardcore\, drone)\nTickets: https://www.songkick.c
- om/concerts/43443348-deaf-club-at-tv-eye
-URL:https://www.songkick.com/concerts/43443348-deaf-club-at-tv-eye
-END:VEVENT
-BEGIN:VEVENT
-UID:11355@nycmetal
-DTSTAMP:20261210T090226Z
-DTSTART:20261211T000000Z
-DTEND:20261211T040000Z
-SUMMARY:Ethics Magazine @ Night Club 101
-LOCATION:Night Club 101\, 101 Avenue A\, New York\, NY 10009
-DESCRIPTION:Bill: ETHICS MAG LAUNCH\nTickets: https://www.ticketweb.com/eve
- nt/ethics-magazine-night-club-101-tickets/15068563
-URL:https://www.ticketweb.com/event/ethics-magazine-night-club-101-tickets/
- 15068563
-END:VEVENT
-BEGIN:VEVENT
-UID:1276@nycmetal
-DTSTAMP:20261211T030138Z
-DTSTART:20261211T000000Z
-DTEND:20261211T040000Z
-SUMMARY:GWAR @ Palladium Times Square
-LOCATION:Palladium Times Square\, 1515 Broadway\, New York\, NY 10036
-DESCRIPTION:Bill: GWAR (metal\, heavy-metal\, thrash-metal\, hardcore)\, Mi
- dnight (black-metal\, speed-metal\, heavy-metal\, punk\, thrash-metal\, me
- tal)\, Mac Sabbath (metal)\, X-Cops (thrash-metal\, crossover-thrash\, pun
- k)\nTickets: https://www.ticketmaster.com/gwar-new-york-city-new-york-12-1
- 0-2026/event/00006491EEBB49A8
-URL:https://www.ticketmaster.com/gwar-new-york-city-new-york-12-10-2026/eve
- nt/00006491EEBB49A8
-END:VEVENT
-BEGIN:VEVENT
-UID:5927@nycmetal
-DTSTAMP:20261211T030125Z
-DTSTART:20261211T000000Z
-DTEND:20261211T040000Z
-SUMMARY:LCD Soundsystem @ Knockdown Center
-LOCATION:Knockdown Center\, 52-19 Flushing Ave\, Maspeth\, NY 11378
-DESCRIPTION:Bill: LCD Soundsystem (electronic\, pop\, dance\, punk\, new-wa
- ve\, indie-rock\, synthpop)\, Victoryland (rock\, indie-rock)\nAges: 18+\n
- Tickets: https://www.axs.com/events/1636866/lcd-soundsystem-tickets
-URL:https://www.axs.com/events/1636866/lcd-soundsystem-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:247@nycmetal
-DTSTAMP:20261211T030234Z
-DTSTART:20261211T000000Z
-DTEND:20261211T040000Z
-SUMMARY:MANAS • Blacks' Myths (with visuals by Spencer Bewley) @ Union Po
- ol
-LOCATION:Union Pool\, 484 Union Ave\, Brooklyn\, NY 11211
-DESCRIPTION:Bill: MANAS (indie-rock\, pop)\, Blacks' Myths (jazz\, experime
- ntal)\nPrice: $24.42\nTickets: https://dice.fm/event/8e7692-manas-blacks-m
- yths-with-visuals-by-spencer-bewley-10th-dec-union-pool-new-york-tickets
-URL:https://dice.fm/event/8e7692-manas-blacks-myths-with-visuals-by-spencer
- -bewley-10th-dec-union-pool-new-york-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:5864@nycmetal
-DTSTAMP:20261211T030023Z
-DTSTART:20261211T000000Z
-DTEND:20261211T040000Z
-SUMMARY:Rhye @ Brooklyn Steel
-LOCATION:Brooklyn Steel\, 319 Frost St\, Brooklyn\, NY 11222
-DESCRIPTION:Bill: Rhye (electronic\, pop\, dance\, house\, indie-rock\, sou
- l\, rnb\, alternative\, techno)\, Van Der Laan (electronic)\nAges: 16+\nTi
- ckets: https://www.axs.com/events/1476920/rhye-tickets
-URL:https://www.axs.com/events/1476920/rhye-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:8037@nycmetal
-DTSTAMP:20261211T030126Z
-DTSTART:20261211T000000Z
-DTEND:20261211T040000Z
-SUMMARY:Steven Page @ Le Poisson Rouge
-LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
-DESCRIPTION:Bill: Steven Page (singer-songwriter)\nPrice: $30-$50\nAges: 16
- +\nTickets: https://lpr.com/lpr_events/spt26nyc/
-URL:https://lpr.com/lpr_events/spt26nyc/
-END:VEVENT
-BEGIN:VEVENT
-UID:1344@nycmetal
-DTSTAMP:20261211T030253Z
-DTSTART:20261211T000000Z
-DTEND:20261211T040000Z
-SUMMARY:they are gutting a body of water @ Warsaw
-LOCATION:Warsaw\, 261 Driggs Ave\, Brooklyn\, NY 11222
-DESCRIPTION:Bill: they are gutting a body of water (alternative\, shoegaze)
- \, The Taxidermists (alternative\, punk\, experimental\, post-punk)\, Cash
-  Only Tony's (screamo\, emoviolence)\nAges: All ages\nTickets: https://www
- .ticketmaster.com/they-are-gutting-a-body-of-brooklyn-new-york-12-10-2026/
- event/000064B2B6DEBFAC
-URL:https://www.ticketmaster.com/they-are-gutting-a-body-of-brooklyn-new-yo
- rk-12-10-2026/event/000064B2B6DEBFAC
-END:VEVENT
-BEGIN:VEVENT
-UID:665@nycmetal
-DTSTAMP:20261211T030000Z
-DTSTART:20261211T003000Z
-DTEND:20261211T043000Z
-SUMMARY:Brooklyn Nets v. New Orleans Pelicans: Pre-Game Pass (Watch Warm-Up
- s) @ Barclays Center
-LOCATION:Barclays Center\, 620 Atlantic Ave\, Brooklyn\, NY 11217
-DESCRIPTION:Tickets: https://www.ticketmaster.com/brooklyn-nets-v-new-orlea
- ns-pelicans-brooklyn-new-york-12-10-2026/event/3000657E02248A1E
-URL:https://www.ticketmaster.com/brooklyn-nets-v-new-orleans-pelicans-brook
- lyn-new-york-12-10-2026/event/3000657E02248A1E
-END:VEVENT
-BEGIN:VEVENT
-UID:753@nycmetal
-DTSTAMP:20261211T030002Z
-DTSTART:20261211T003000Z
-DTEND:20261211T043000Z
-SUMMARY:Elon Gold's Hanukkah Tour 2026 @ Beacon Theatre
-LOCATION:Beacon Theatre\, 2124 Broadway\, New York\, NY 10023
-DESCRIPTION:Tickets: https://www.ticketmaster.com/elon-golds-hanukkah-tour-
- 2026-new-york-new-york-12-10-2026/event/3B00645CCD565552
-URL:https://www.ticketmaster.com/elon-golds-hanukkah-tour-2026-new-york-new
- -york-12-10-2026/event/3B00645CCD565552
-END:VEVENT
-BEGIN:VEVENT
-UID:5@nycmetal
-DTSTAMP:20261211T030104Z
-DTSTART:20261211T003000Z
-DTEND:20261211T043000Z
-SUMMARY:Love of Everything // True Summit // Animal\, Surrender ! @ Gold So
- unds
-LOCATION:Gold Sounds\, 44 Wilson Ave\, Brooklyn\, NY 11237
-DESCRIPTION:Bill: Love of Everything (alternative\, indie-rock\, folk)\, Tr
- ue Summit (alternative\, indie-rock\, experimental\, art-rock\, math-rock)
- \, Animal\, Surrender! (rock)\nPrice: $15\nAges: 21+\nTickets: https://dic
- e.fm/event/3kqlvl-love-of-everything-true-summit-animal-surrender-10th-dec
- -gold-sounds-new-york-tickets
-URL:https://dice.fm/event/3kqlvl-love-of-everything-true-summit-animal-surr
- ender-10th-dec-gold-sounds-new-york-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:822@nycmetal
-DTSTAMP:20261211T030006Z
-DTSTART:20261211T003000Z
-DTEND:20261211T043000Z
-SUMMARY:The 8 Nights of Hanukkah with Yo La Tengo @ Bowery Ballroom
-LOCATION:Bowery Ballroom\, 6 Delancey St\, New York\, NY 10002
-DESCRIPTION:Bill: Yo La Tengo (rock\, indie-rock\, indie-pop\, dream-pop)\n
- Tickets: https://www.ticketmaster.com/the-8-nights-of-hanukkah-with-new-yo
- rk-new-york-12-10-2026/event/000064F1C5A0D638
-URL:https://www.ticketmaster.com/the-8-nights-of-hanukkah-with-new-york-new
- -york-12-10-2026/event/000064F1C5A0D638
-END:VEVENT
-BEGIN:VEVENT
-UID:11127@nycmetal
-DTSTAMP:20261210T090156Z
-DTSTART:20261211T003000Z
-DTEND:20261211T043000Z
-SUMMARY:Tom Hambridge\, 5-time Grammy Award Winning Songwriter & Vocalist @
-  The Iridium
-LOCATION:The Iridium\, 1650 Broadway\, New York\, NY 10019
-DESCRIPTION:Bill: Tom Hambridge (pop)\, 5-time Grammy Award Winning Songwri
- ter & Vocalist\nTickets: https://www.ticketweb.com/event/tom-hambridge-5-t
- ime-grammy-iridium-tickets/14393104
-URL:https://www.ticketweb.com/event/tom-hambridge-5-time-grammy-iridium-tic
- kets/14393104
-END:VEVENT
-BEGIN:VEVENT
-UID:231@nycmetal
-DTSTAMP:20261211T030218Z
-DTSTART:20261211T010000Z
-DTEND:20261211T050000Z
-SUMMARY:Prairie Princess\, Too Many Horses + Zoë Pete Ford @ The Broadway
-LOCATION:The Broadway\, 1272 Broadway\, Brooklyn\, NY 11221
-DESCRIPTION:Bill: Prairie Princess (singer-songwriter\, country)\, Too Many
-  Horses\, Zoë Pete Ford\nTickets: https://www.thebroadway.nyc/showcalenda
- r/prairie-princess-too-many-horses-zo-pete-ford
-URL:https://www.thebroadway.nyc/showcalendar/prairie-princess-too-many-hors
- es-zo-pete-ford
-END:VEVENT
-BEGIN:VEVENT
-UID:10684@nycmetal
-DTSTAMP:20261210T090009Z
-DTSTART:20261211T020000Z
-DTEND:20261211T060000Z
-SUMMARY:Jaren @ Berlin
-LOCATION:Berlin\, 25 Avenue A\, New York\, NY 10009
-DESCRIPTION:Bill: Jaren (folk)\nAges: 21+\nTickets: https://www.ticketweb.c
- om/event/jaren-berlin-tickets/14395484
-URL:https://www.ticketweb.com/event/jaren-berlin-tickets/14395484
-END:VEVENT
-BEGIN:VEVENT
-UID:1196@nycmetal
-DTSTAMP:20261211T030132Z
-DTSTART:20261211T020000Z
-DTEND:20261211T060000Z
-SUMMARY:Joe Jordan: The Heart Sessions Tour @ Mercury Lounge
-LOCATION:Mercury Lounge\, 217 E Houston St\, New York\, NY 10002
-DESCRIPTION:Bill: Joe Jordan (rock)\, Blake Tyler (country)\nTickets: https
- ://www.ticketmaster.com/joe-jordan-the-heart-sessions-tour-new-york-new-yo
- rk-12-10-2026/event/000064D69B8AA05D
-URL:https://www.ticketmaster.com/joe-jordan-the-heart-sessions-tour-new-yor
- k-new-york-12-10-2026/event/000064D69B8AA05D
-END:VEVENT
-BEGIN:VEVENT
-UID:10865@nycmetal
-DTSTAMP:20261210T090040Z
-DTSTART:20261211T020000Z
-DTEND:20261211T060000Z
-SUMMARY:Reigning Sound | The Country Westerns @ The Bowery Electric
-LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
-DESCRIPTION:Bill: Reigning Sound (alternative\, garage-rock)\, The Country 
- Westerns\nAges: 21+\nTickets: https://www.ticketweb.com/event/reigning-sou
- nd-the-country-bowery-palace-tickets/14392854
-URL:https://www.ticketweb.com/event/reigning-sound-the-country-bowery-palac
- e-tickets/14392854
-END:VEVENT
-BEGIN:VEVENT
-UID:11356@nycmetal
-DTSTAMP:20261210T090226Z
-DTSTART:20261211T023000Z
-DTEND:20261211T063000Z
-SUMMARY:$quib\, .cutspace\, June & Her Band @ Night Club 101
-LOCATION:Night Club 101\, 101 Avenue A\, New York\, NY 10009
-DESCRIPTION:Bill: $quib (experimental\, pop)\, .cutspace\, June & Her Band\
- nTickets: https://www.ticketweb.com/event/quib-cutspace-june-her-night-clu
- b-101-tickets/14416634
-URL:https://www.ticketweb.com/event/quib-cutspace-june-her-night-club-101-t
- ickets/14416634
-END:VEVENT
-BEGIN:VEVENT
-UID:74@nycmetal
-DTSTAMP:20261211T030142Z
-DTSTART:20261211T023000Z
-DTEND:20261211T063000Z
-SUMMARY:Emma Ruth Rundle\, Cinder Well @ Saint Vitus
-LOCATION:Saint Vitus\, 428 Troutman St\, Brooklyn\, NY 11237
-DESCRIPTION:Bill: Emma Ruth Rundle (post-rock\, ambient\, folk\, experiment
- al\, singer-songwriter\, dream-pop\, rock\, drone)\, Cinder Well (folk\, e
- xperimental\, singer-songwriter)\nPrice: $39.41\nAges: 21+\nTickets: https
- ://dice.fm/event/bb9pkg-emma-ruth-rundle-cinder-well-10th-dec-saint-vitus-
- new-york-city-tickets
-URL:https://dice.fm/event/bb9pkg-emma-ruth-rundle-cinder-well-10th-dec-sain
- t-vitus-new-york-city-tickets
-END:VEVENT
-BEGIN:VEVENT
 UID:10866@nycmetal
 DTSTAMP:20261210T090040Z
 DTSTART:20261211T224500Z
@@ -4823,19 +4495,6 @@ URL:https://www.ticketmaster.com/express-entry-ripe-not-a-concert-brooklyn-
  new-york-12-31-2026/event/0000651BE135FAF2
 END:VEVENT
 BEGIN:VEVENT
-UID:15665@nycmetal
-DTSTAMP:20261210T090040Z
-DTSTART:20270101T030000Z
-DTEND:20270101T070000Z
-SUMMARY:NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast 
- @ The Bowery Electric
-LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
-DESCRIPTION:Bill: DJ (dance)\nAges: 21+\nTickets: https://www.ticketweb.com
- /event/new-years-eve-party-2027-bowery-palace-tickets/15095043
-URL:https://www.ticketweb.com/event/new-years-eve-party-2027-bowery-palace-
- tickets/15095043
-END:VEVENT
-BEGIN:VEVENT
 UID:15479@nycmetal
 DTSTAMP:20261210T090009Z
 DTSTART:20270101T030000Z
@@ -4847,6 +4506,19 @@ DESCRIPTION:Bill: SONofMIDI (pop)\nAges: 21+\nTickets: https://www.ticketwe
  b.com/event/new-years-eve-party-2027-berlin-tickets/15095343
 URL:https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets
  /15095343
+END:VEVENT
+BEGIN:VEVENT
+UID:15665@nycmetal
+DTSTAMP:20261210T090040Z
+DTSTART:20270101T030000Z
+DTEND:20270101T070000Z
+SUMMARY:NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast 
+ @ The Bowery Electric
+LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
+DESCRIPTION:Bill: DJ (dance)\nAges: 21+\nTickets: https://www.ticketweb.com
+ /event/new-years-eve-party-2027-bowery-palace-tickets/15095043
+URL:https://www.ticketweb.com/event/new-years-eve-party-2027-bowery-palace-
+ tickets/15095043
 END:VEVENT
 BEGIN:VEVENT
 UID:952@nycmetal
@@ -8356,17 +8028,6 @@ URL:https://www.ticketweb.com/event/spirit-ghost-consumables-wyyrrd-night-c
  lub-101-tickets/14408804
 END:VEVENT
 BEGIN:VEVENT
-UID:10889@nycmetal
-DTSTAMP:20261210T090040Z
-DTSTART:20270131T000000Z
-DTEND:20270131T040000Z
-SUMMARY:Bronwyn with The Wildmans @ The Bowery Electric
-LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
-DESCRIPTION:Bill: Bronwyn Keith-Hines (country)\nAges: 21+\nTickets: https:
- //www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844
-URL:https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844
-END:VEVENT
-BEGIN:VEVENT
 UID:25559@nycmetal
 DTSTAMP:20261210T090040Z
 DTSTART:20270131T000000Z
@@ -8378,6 +8039,17 @@ DESCRIPTION:Bill: Bronwyn Keith-Hines (country)\nAges: 21+\nTickets: https:
  15104403
 URL:https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace
  -tickets/15104403
+END:VEVENT
+BEGIN:VEVENT
+UID:10889@nycmetal
+DTSTAMP:20261210T090040Z
+DTSTART:20270131T000000Z
+DTEND:20270131T040000Z
+SUMMARY:Bronwyn with The Wildmans @ The Bowery Electric
+LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
+DESCRIPTION:Bill: Bronwyn Keith-Hines (country)\nAges: 21+\nTickets: https:
+ //www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844
+URL:https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844
 END:VEVENT
 BEGIN:VEVENT
 UID:265@nycmetal
@@ -10674,19 +10346,6 @@ DESCRIPTION:Bill: ALLEYCVT (electronic)\, Kompany (electronic)\, Machaki (e
 URL:https://www.axs.com/events/1655375/alleycvt-tickets
 END:VEVENT
 BEGIN:VEVENT
-UID:778@nycmetal
-DTSTAMP:20261211T030002Z
-DTSTART:20270221T010000Z
-DTEND:20270221T050000Z
-SUMMARY:Daniel Donato's Cosmic Country @ Beacon Theatre
-LOCATION:Beacon Theatre\, 2124 Broadway\, New York\, NY 10023
-DESCRIPTION:Bill: Daniel Donato's Cosmic Country (country)\nTickets: https:
- //www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-theatre-tic
- kets/14391194
-URL:https://www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-th
- eatre-tickets/14391194
-END:VEVENT
-BEGIN:VEVENT
 UID:777@nycmetal
 DTSTAMP:20261211T030002Z
 DTSTART:20270221T010000Z
@@ -10698,6 +10357,19 @@ DESCRIPTION:Bill: Daniel Donato (blues)\nTickets: https://www.ticketmaster.
  54FF1B36AB2
 URL:https://www.ticketmaster.com/daniel-donatos-cosmic-country-new-york-new
  -york-02-20-2027/event/3B00654FF1B36AB2
+END:VEVENT
+BEGIN:VEVENT
+UID:778@nycmetal
+DTSTAMP:20261211T030002Z
+DTSTART:20270221T010000Z
+DTEND:20270221T050000Z
+SUMMARY:Daniel Donato's Cosmic Country @ Beacon Theatre
+LOCATION:Beacon Theatre\, 2124 Broadway\, New York\, NY 10023
+DESCRIPTION:Bill: Daniel Donato's Cosmic Country (country)\nTickets: https:
+ //www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-theatre-tic
+ kets/14391194
+URL:https://www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-th
+ eatre-tickets/14391194
 END:VEVENT
 BEGIN:VEVENT
 UID:1167@nycmetal

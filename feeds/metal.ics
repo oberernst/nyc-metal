@@ -8,33 +8,6 @@ X-WR-CALNAME:NYC Metal
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 BEGIN:VEVENT
-UID:7989@nycmetal
-DTSTAMP:20261211T030220Z
-DTSTART:20261211T000000Z
-DTEND:20261211T040000Z
-SUMMARY:Deaf Club @ TV Eye
-LOCATION:TV Eye\, 1647 Weirfield St\, Ridgewood\, NY 11385
-DESCRIPTION:Bill: Deaf Club (grindcore\, hardcore)\, Thin (mathcore)\, PILL
- OWBITER (punk\, noise\, hardcore\, drone)\nTickets: https://www.songkick.c
- om/concerts/43443348-deaf-club-at-tv-eye
-URL:https://www.songkick.com/concerts/43443348-deaf-club-at-tv-eye
-END:VEVENT
-BEGIN:VEVENT
-UID:1276@nycmetal
-DTSTAMP:20261211T030138Z
-DTSTART:20261211T000000Z
-DTEND:20261211T040000Z
-SUMMARY:GWAR @ Palladium Times Square
-LOCATION:Palladium Times Square\, 1515 Broadway\, New York\, NY 10036
-DESCRIPTION:Bill: GWAR (metal\, heavy-metal\, thrash-metal\, hardcore)\, Mi
- dnight (black-metal\, speed-metal\, heavy-metal\, punk\, thrash-metal\, me
- tal)\, Mac Sabbath (metal)\, X-Cops (thrash-metal\, crossover-thrash\, pun
- k)\nTickets: https://www.ticketmaster.com/gwar-new-york-city-new-york-12-1
- 0-2026/event/00006491EEBB49A8
-URL:https://www.ticketmaster.com/gwar-new-york-city-new-york-12-10-2026/eve
- nt/00006491EEBB49A8
-END:VEVENT
-BEGIN:VEVENT
 UID:75@nycmetal
 DTSTAMP:20261211T030142Z
 DTSTART:20261211T230000Z
