@@ -626,7 +626,9 @@
       "id": "show-mercury-lounge-k7vGF_3ROfPcC",
       "label": "OTHER",
       "night": "Friday, December 11",
-      "particulars": [],
+      "particulars": [
+        "OFF SALE"
+      ],
       "starts": "2026-12-11T18:00:00-05:00",
       "tickets": "https://www.ticketmaster.com/tall-heights-new-york-new-york-12-11-2026/event/0000652BE0525B4E",
       "title": "Tall Heights",
@@ -872,7 +874,7 @@
       "night": "Friday, December 11",
       "particulars": [
         "$26.86",
-        "SOLD OUT",
+        "OFF SALE",
         "presented by Union Pool"
       ],
       "starts": "2026-12-11T19:00:00-05:00",
@@ -926,74 +928,6 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Colebrooke",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "progressive-metal",
-            "death-metal",
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "KORTEX",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "rock",
-            "alternative"
-          ],
-          "headliner": false,
-          "name": "The Scrabs",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "*with special guest Max Sweeney*",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-11",
-      "doors": "7:00 PM",
-      "ends": "2026-12-11T23:00:00-05:00",
-      "genres": [
-        "death-metal",
-        "progressive-metal",
-        "alternative",
-        "hip-hop",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-alphaville-6af637bb153c1d000168c398",
-      "label": "METAL?",
-      "night": "Friday, December 11",
-      "particulars": [
-        "$24.05",
-        "21+",
-        "presented by ALPHAVILLE"
-      ],
-      "starts": "2026-12-11T19:00:00-05:00",
-      "tickets": "https://dice.fm/event/bvl5rv-colebrooke-kortex-the-scrabs-11th-dec-alphaville-new-york-tickets",
-      "title": "Colebrooke, KORTEX , The Scrabs",
-      "uid": "106@nycmetal",
-      "venue": "alphaville",
-      "verdict": "possible"
-    },
-    {
-      "acts": [
-        {
           "filing": "weak",
           "genres": [
             "hip-hop"
@@ -1027,7 +961,7 @@
       "particulars": [
         "$39.10",
         "All ages",
-        "SOLD OUT",
+        "OFF SALE",
         "presented by Move Forward Music"
       ],
       "starts": "2026-12-11T19:00:00-05:00",
@@ -1047,7 +981,9 @@
       "id": "show-beacon-theatre-G5diZ_19pggYM",
       "label": "UNKNOWN",
       "night": "Friday, December 11",
-      "particulars": [],
+      "particulars": [
+        "OFF SALE"
+      ],
       "starts": "2026-12-11T19:00:00-05:00",
       "tickets": "https://www.ticketmaster.com/jerry-seinfeld-new-york-new-york-12-11-2026/event/3B0064A5D6D75C37",
       "title": "Jerry Seinfeld",
@@ -1278,7 +1214,8 @@
       "label": "OTHER",
       "night": "Friday, December 11",
       "particulars": [
-        "18+"
+        "18+",
+        "OFF SALE"
       ],
       "starts": "2026-12-11T19:00:00-05:00",
       "tickets": "https://www.ticketmaster.com/skilla-baby-the-price-of-fame-new-york-new-york-12-11-2026/event/00006555E097CB13",
@@ -1517,7 +1454,9 @@
       "id": "show-madison-square-garden-G5diZ_KFryGKv",
       "label": "OTHER",
       "night": "Friday, December 11",
-      "particulars": [],
+      "particulars": [
+        "OFF SALE"
+      ],
       "starts": "2026-12-11T19:00:00-05:00",
       "tickets": "https://www.ticketmaster.com/z100s-jingle-ball-presented-by-capital-new-york-new-york-12-11-2026/event/3B0065321EE4C4C1",
       "title": "Z100's Jingle Ball Presented by Capital One",
@@ -1706,7 +1645,9 @@
       "id": "show-bowery-ballroom-k7vGF_26k6WPP",
       "label": "OTHER",
       "night": "Friday, December 11",
-      "particulars": [],
+      "particulars": [
+        "OFF SALE"
+      ],
       "starts": "2026-12-11T19:30:00-05:00",
       "tickets": "https://www.ticketmaster.com/the-8-nights-of-hanukkah-with-new-york-new-york-12-11-2026/event/000064F1C61FD965",
       "title": "The 8 Nights of Hanukkah with Yo La Tengo",
@@ -1981,6 +1922,7 @@
       "particulars": [
         "$13.06",
         "21+",
+        "OFF SALE",
         "presented by ALPHAVILLE"
       ],
       "starts": "2026-12-11T22:30:00-05:00",
@@ -3797,50 +3739,6 @@
       "title": "Amtrac",
       "uid": "5827@nycmetal",
       "venue": "racket",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "RIDGEWOOD RENDEZVOUS DRAG SHOW",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "pop"
-          ],
-          "headliner": false,
-          "name": "Nicky O",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-12",
-      "doors": "10:00 PM",
-      "ends": "2026-12-13T02:00:00-05:00",
-      "genres": [
-        "pop"
-      ],
-      "heading": null,
-      "id": "show-cassette-6aeb85578dda160001dcf602",
-      "label": "OTHER",
-      "night": "Saturday, December 12",
-      "particulars": [
-        "Free",
-        "21+",
-        "OFF SALE",
-        "presented by Cassette"
-      ],
-      "starts": "2026-12-12T22:00:00-05:00",
-      "tickets": "https://dice.fm/event/5woe9w-ridgewood-rendezvous-drag-show-12th-dec-cassette-new-york-city-tickets",
-      "title": "RIDGEWOOD RENDEZVOUS DRAG SHOW",
-      "uid": "140@nycmetal",
-      "venue": "cassette",
       "verdict": "other"
     },
     {
@@ -5751,41 +5649,6 @@
       "title": "SHOSHANA BEAN: Live at the Beacon, One Night Only",
       "uid": "758@nycmetal",
       "venue": "beacon-theatre",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "dance",
-            "hip-hop"
-          ],
-          "headliner": true,
-          "name": "Azealia Banks",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-14",
-      "doors": "8:00 PM",
-      "ends": "2026-12-15T00:00:00-05:00",
-      "genres": [
-        "dance",
-        "hip-hop"
-      ],
-      "heading": null,
-      "id": "show-sony-hall-k7v1FvPOtOoqFvG",
-      "label": "OTHER",
-      "night": "Monday, December 14",
-      "particulars": [
-        "All ages"
-      ],
-      "starts": "2026-12-14T20:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/azealia-banks-liquorice-champagne-a-holiday-new-york-new-york-12-14-2026/event/000065829811748B",
-      "title": "Azealia Banks - Liquorice Champagne: A Holiday Jazz Revue",
-      "uid": "1290@nycmetal",
-      "venue": "sony-hall",
       "verdict": "other"
     },
     {
@@ -15220,39 +15083,6 @@
     {
       "acts": [
         {
-          "filing": "weak",
-          "genres": [
-            "pop"
-          ],
-          "headliner": true,
-          "name": "SONofMIDI",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "10:00 PM",
-      "ends": "2027-01-01T02:00:00-05:00",
-      "genres": [
-        "pop"
-      ],
-      "heading": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-      "id": "show-berlin-15095343",
-      "label": "OTHER",
-      "night": "Thursday, December 31",
-      "particulars": [
-        "21+"
-      ],
-      "starts": "2026-12-31T22:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets/15095343",
-      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-      "uid": "15479@nycmetal",
-      "venue": "berlin",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
           "filing": "strong",
           "genres": [
             "dance"
@@ -15281,6 +15111,39 @@
       "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
       "uid": "15665@nycmetal",
       "venue": "bowery-electric",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
+          "headliner": true,
+          "name": "SONofMIDI",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2026-12-31",
+      "doors": "10:00 PM",
+      "ends": "2027-01-01T02:00:00-05:00",
+      "genres": [
+        "pop"
+      ],
+      "heading": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+      "id": "show-berlin-15095343",
+      "label": "OTHER",
+      "night": "Thursday, December 31",
+      "particulars": [
+        "21+"
+      ],
+      "starts": "2026-12-31T22:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets/15095343",
+      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+      "uid": "15479@nycmetal",
+      "venue": "berlin",
       "verdict": "other"
     },
     {
@@ -15356,6 +15219,22 @@
           "name": "William Black",
           "note": "Name-only match: a band of this name plays these genres",
           "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "SPORTMODE",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "echod",
+          "note": "Not classified yet",
+          "time": null
         }
       ],
       "date": "2026-12-31",
@@ -15372,7 +15251,7 @@
         "21+"
       ],
       "starts": "2026-12-31T22:00:00-05:00",
-      "tickets": "https://www.axs.com/events/1610753/william-black-new-year-s-eve-tickets",
+      "tickets": "https://www.axs.com/events/1610753/william-black-new-years-eve-tickets",
       "title": "William Black New Year's Eve",
       "uid": "5868@nycmetal",
       "venue": "brooklyn-steel",
@@ -15697,6 +15576,45 @@
       "uid": "10880@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Telescreens New Years Eve Residency Night 2",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "The Telescreens",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-01",
+      "doors": "7:00 PM",
+      "ends": "2027-01-01T23:00:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-alphaville-6b073ac414cafa00018468d1",
+      "label": "UNKNOWN",
+      "night": "Friday, January 1",
+      "particulars": [
+        "$18.56",
+        "21+",
+        "presented by ALPHAVILLE"
+      ],
+      "starts": "2027-01-01T19:00:00-05:00",
+      "tickets": "https://dice.fm/event/yy2dyx-telescreens-new-years-eve-residency-night-2-1st-jan-alphaville-new-york-tickets",
+      "title": "Telescreens New Years Eve Residency Night 2",
+      "uid": "31766@nycmetal",
+      "venue": "alphaville",
+      "verdict": "unknown"
     },
     {
       "acts": [
@@ -19462,6 +19380,28 @@
       "tickets": "https://dice.fm/event/vvpw8d-karaoke-night-10th-jan-cassette-new-york-city-tickets",
       "title": "KARAOKE NIGHT",
       "uid": "25610@nycmetal",
+      "venue": "cassette",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-01-11",
+      "doors": "5:00 PM",
+      "ends": "2027-01-11T21:00:00-05:00",
+      "genres": [],
+      "heading": "BOUBOUKI GREEK POP-UP",
+      "id": "show-cassette-6aeb849e86dc2200017286c6",
+      "label": "UNKNOWN",
+      "night": "Monday, January 11",
+      "particulars": [
+        "Free",
+        "21+",
+        "presented by Cassette"
+      ],
+      "starts": "2027-01-11T17:00:00-05:00",
+      "tickets": "https://dice.fm/event/vvpwed-boubouki-greek-pop-up-11th-jan-cassette-new-york-city-tickets",
+      "title": "BOUBOUKI GREEK POP-UP",
+      "uid": "31826@nycmetal",
       "venue": "cassette",
       "verdict": "unknown"
     },
@@ -50401,6 +50341,41 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
+          "headliner": false,
+          "name": "Quest",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-04-23",
+      "doors": "10:30 PM",
+      "ends": "2027-04-24T02:30:00-04:00",
+      "genres": [
+        "electronic"
+      ],
+      "heading": null,
+      "id": "show-elsewhere-6b1c62b6ac715700019a6138",
+      "label": "OTHER",
+      "night": "Friday, April 23",
+      "particulars": [
+        "$46.92",
+        "21+",
+        "presented by Elsewhere"
+      ],
+      "starts": "2027-04-23T22:30:00-04:00",
+      "tickets": "https://dice.fm/event/eko2yo-quest-extended-set-23rd-apr-elsewhere-brooklyn-new-york-tickets",
+      "title": "Quest (Extended Set)",
+      "uid": "31787@nycmetal",
+      "venue": "elsewhere",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "pop"
@@ -54873,6 +54848,37 @@
       "verdict": "other"
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "pop"
+          ],
+          "headliner": true,
+          "name": "Danz CM",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-06-04",
+      "doors": "9:00 PM",
+      "ends": "2027-06-05T01:00:00-04:00",
+      "genres": [
+        "pop"
+      ],
+      "heading": null,
+      "id": "show-mercury-lounge-k7vGF_bRtUyQz",
+      "label": "OTHER",
+      "night": "Friday, June 4",
+      "particulars": [],
+      "starts": "2027-06-04T21:00:00-04:00",
+      "tickets": "https://www.ticketmaster.com/danz-cm-new-york-new-york-06-04-2027/event/0000658BE9DB96B8",
+      "title": "Danz CM",
+      "uid": "32125@nycmetal",
+      "venue": "mercury-lounge",
+      "verdict": "other"
+    },
+    {
       "acts": [],
       "date": "2027-06-05",
       "doors": "7:00 PM",
@@ -56608,7 +56614,7 @@
       "ahead": "30 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
-      "read": "read Dec 11, 4:00 PM",
+      "read": "read Dec 11, 10:00 PM",
       "slug": "alphaville",
       "url": "https://www.alphavillebk.com/"
     },
@@ -56624,7 +56630,7 @@
       "ahead": "87 shows ahead",
       "name": "Barclays Center",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 11, 4:00 PM",
+      "read": "read Dec 11, 10:00 PM",
       "slug": "barclays-center",
       "url": "https://www.barclayscenter.com/"
     },
@@ -56632,7 +56638,7 @@
       "ahead": "67 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 11, 4:00 PM",
+      "read": "read Dec 11, 10:00 PM",
       "slug": "beacon-theatre",
       "url": "https://www.msg.com/beacon-theatre"
     },
@@ -56648,7 +56654,7 @@
       "ahead": "75 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 11, 4:00 PM",
+      "read": "read Dec 11, 10:00 PM",
       "slug": "bowery-ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/"
     },
@@ -56656,7 +56662,7 @@
       "ahead": "1 show ahead",
       "name": "Bronxlandia",
       "neighborhood": "Hunts Point",
-      "read": "read Dec 11, 4:02 PM",
+      "read": "read Dec 11, 10:02 PM",
       "slug": "bronxlandia",
       "url": "https://bronxlandia.nyc/"
     },
@@ -56664,7 +56670,7 @@
       "ahead": "56 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 11, 4:00 PM",
+      "read": "read Dec 11, 10:00 PM",
       "slug": "brooklyn-bowl",
       "url": "https://www.brooklynbowl.com/brooklyn"
     },
@@ -56672,7 +56678,7 @@
       "ahead": "60 shows ahead",
       "name": "Brooklyn Paramount",
       "neighborhood": "Downtown Brooklyn",
-      "read": "read Dec 11, 4:00 PM",
+      "read": "read Dec 11, 10:00 PM",
       "slug": "brooklyn-paramount",
       "url": "https://www.brooklynparamount.com/"
     },
@@ -56680,7 +56686,7 @@
       "ahead": "46 shows ahead",
       "name": "Brooklyn Steel",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 11, 4:00 PM",
+      "read": "read Dec 11, 10:00 PM",
       "slug": "brooklyn-steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
@@ -56688,7 +56694,7 @@
       "ahead": "30 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 11, 4:00 PM",
+      "read": "read Dec 11, 10:00 PM",
       "slug": "cassette",
       "url": "https://dice.fm/venue/cassette-922xo"
     },
@@ -56696,7 +56702,7 @@
       "ahead": "3 shows ahead",
       "name": "Citi Field",
       "neighborhood": "Flushing",
-      "read": "read Dec 11, 4:02 PM",
+      "read": "read Dec 11, 10:02 PM",
       "slug": "citi-field",
       "url": "https://www.mlb.com/mets/ballpark"
     },
@@ -56709,10 +56715,10 @@
       "url": "https://dromnyc.com/"
     },
     {
-      "ahead": "20 shows ahead",
+      "ahead": "21 shows ahead",
       "name": "Elsewhere",
       "neighborhood": "Bushwick",
-      "read": "read Dec 11, 9:00 PM",
+      "read": "read Dec 11, 10:00 PM",
       "slug": "elsewhere",
       "url": "https://www.elsewhere.club/"
     },
@@ -56720,7 +56726,7 @@
       "ahead": "9 shows ahead",
       "name": "Forest Hills Stadium",
       "neighborhood": "Forest Hills",
-      "read": "read Dec 11, 4:00 PM",
+      "read": "read Dec 11, 10:00 PM",
       "slug": "forest-hills-stadium",
       "url": "https://www.foresthillsstadium.com/"
     },
@@ -56728,7 +56734,7 @@
       "ahead": "17 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
-      "read": "read Dec 11, 4:00 PM",
+      "read": "read Dec 11, 10:00 PM",
       "slug": "gold-sounds",
       "url": "https://www.goldsounds.bar/"
     },
@@ -56736,7 +56742,7 @@
       "ahead": "77 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
-      "read": "read Dec 11, 4:00 PM",
+      "read": "read Dec 11, 10:01 PM",
       "slug": "gramercy-theatre",
       "url": "https://www.thegramercytheatre.com/"
     },
@@ -56744,7 +56750,7 @@
       "ahead": "2 shows ahead",
       "name": "Hammerstein Ballroom",
       "neighborhood": "Midtown",
-      "read": "read Dec 11, 4:01 PM",
+      "read": "read Dec 11, 10:01 PM",
       "slug": "hammerstein-ballroom",
       "url": "https://www.themanhattancenter.com/"
     },
@@ -56752,7 +56758,7 @@
       "ahead": "69 shows ahead",
       "name": "Irving Plaza",
       "neighborhood": "Union Square",
-      "read": "read Dec 11, 4:01 PM",
+      "read": "read Dec 11, 10:01 PM",
       "slug": "irving-plaza",
       "url": "https://www.irvingplaza.com/"
     },
@@ -56760,7 +56766,7 @@
       "ahead": "2 shows ahead",
       "name": "Kings Theatre",
       "neighborhood": "Flatbush",
-      "read": "read Dec 11, 9:01 PM",
+      "read": "read Dec 11, 10:01 PM",
       "slug": "kings-theatre",
       "url": "https://www.kingstheatre.com/"
     },
@@ -56768,7 +56774,7 @@
       "ahead": "3 shows ahead",
       "name": "Knockdown Center",
       "neighborhood": "Maspeth",
-      "read": "read Dec 11, 9:01 PM",
+      "read": "read Dec 11, 10:01 PM",
       "slug": "knockdown-center",
       "url": "https://knockdown.center/"
     },
@@ -56776,7 +56782,7 @@
       "ahead": "69 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 11, 9:01 PM",
+      "read": "read Dec 11, 10:01 PM",
       "slug": "le-poisson-rouge",
       "url": "https://lpr.com/"
     },
@@ -56784,7 +56790,7 @@
       "ahead": "2 shows ahead",
       "name": "Lucky 13 Saloon",
       "neighborhood": "Gowanus",
-      "read": "read Dec 11, 4:02 PM",
+      "read": "read Dec 11, 10:02 PM",
       "slug": "lucky-13-saloon",
       "url": "https://www.lucky13saloon.com/"
     },
@@ -56792,7 +56798,7 @@
       "ahead": "34 shows ahead",
       "name": "Madison Square Garden",
       "neighborhood": "Midtown",
-      "read": "read Dec 11, 9:01 PM",
+      "read": "read Dec 11, 10:01 PM",
       "slug": "madison-square-garden",
       "url": "https://www.msg.com/madison-square-garden"
     },
@@ -56800,15 +56806,15 @@
       "ahead": "3 shows ahead",
       "name": "Market Hotel",
       "neighborhood": "Bushwick",
-      "read": "read Dec 11, 9:01 PM",
+      "read": "read Dec 11, 10:01 PM",
       "slug": "market-hotel",
       "url": "https://www.markethotel.org/"
     },
     {
-      "ahead": "92 shows ahead",
+      "ahead": "93 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 11, 4:01 PM",
+      "read": "read Dec 11, 10:01 PM",
       "slug": "mercury-lounge",
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
@@ -56824,7 +56830,7 @@
       "ahead": "9 shows ahead",
       "name": "Palladium Times Square",
       "neighborhood": "Times Square",
-      "read": "read Dec 11, 4:01 PM",
+      "read": "read Dec 11, 10:01 PM",
       "slug": "palladium-times-square",
       "url": "https://www.palladiumtimessquare.com/"
     },
@@ -56832,7 +56838,7 @@
       "ahead": "7 shows ahead",
       "name": "Pioneer Works",
       "neighborhood": "Red Hook",
-      "read": "read Dec 11, 4:02 PM",
+      "read": "read Dec 11, 10:02 PM",
       "slug": "pioneer-works",
       "url": "https://pioneerworks.org/"
     },
@@ -56840,7 +56846,7 @@
       "ahead": "33 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
-      "read": "read Dec 11, 4:01 PM",
+      "read": "read Dec 11, 10:01 PM",
       "slug": "racket",
       "url": "https://www.racketnyc.com/"
     },
@@ -56848,7 +56854,7 @@
       "ahead": "1 show ahead",
       "name": "Rubulad",
       "neighborhood": "Bushwick",
-      "read": "read Dec 11, 4:02 PM",
+      "read": "read Dec 11, 10:02 PM",
       "slug": "rubulad",
       "url": "https://www.songkick.com/venues/119067-rubulad"
     },
@@ -56856,15 +56862,15 @@
       "ahead": "31 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
-      "read": "read Dec 11, 4:01 PM",
+      "read": "read Dec 11, 10:01 PM",
       "slug": "saint-vitus",
       "url": "https://www.saintvitusbar.com/"
     },
     {
-      "ahead": "55 shows ahead",
+      "ahead": "54 shows ahead",
       "name": "Sony Hall",
       "neighborhood": "Times Square",
-      "read": "read Dec 11, 4:02 PM",
+      "read": "read Dec 11, 10:02 PM",
       "slug": "sony-hall",
       "url": "https://www.sonyhall.com/"
     },
@@ -56872,7 +56878,7 @@
       "ahead": "37 shows ahead",
       "name": "TV Eye",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 11, 4:02 PM",
+      "read": "read Dec 11, 10:02 PM",
       "slug": "tv-eye",
       "url": "https://tveyenyc.com/"
     },
@@ -56880,7 +56886,7 @@
       "ahead": "20 shows ahead",
       "name": "Terminal 5",
       "neighborhood": "Hell's Kitchen",
-      "read": "read Dec 11, 4:02 PM",
+      "read": "read Dec 11, 10:02 PM",
       "slug": "terminal-5",
       "url": "https://www.bowerypresents.com/terminal-5"
     },
@@ -56896,7 +56902,7 @@
       "ahead": "11 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
-      "read": "read Dec 11, 4:02 PM",
+      "read": "read Dec 11, 10:02 PM",
       "slug": "the-broadway",
       "url": "https://www.thebroadway.nyc/"
     },
@@ -56904,7 +56910,7 @@
       "ahead": "2 shows ahead",
       "name": "The Brooklyn Monarch",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 11, 4:00 PM",
+      "read": "read Dec 11, 10:00 PM",
       "slug": "brooklyn-monarch",
       "url": "https://www.thebrooklynmonarch.com/"
     },
@@ -56912,7 +56918,7 @@
       "ahead": "3 shows ahead",
       "name": "The Gutter",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 11, 4:02 PM",
+      "read": "read Dec 11, 10:02 PM",
       "slug": "the-gutter",
       "url": "https://gutterbarbowl.com/williamsburg"
     },
@@ -56928,7 +56934,7 @@
       "ahead": "2 shows ahead",
       "name": "The Meadows",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 11, 4:02 PM",
+      "read": "read Dec 11, 10:02 PM",
       "slug": "the-meadows",
       "url": "https://www.thebrooklynmonarch.com/venues"
     },
@@ -56936,7 +56942,7 @@
       "ahead": "19 shows ahead",
       "name": "Trans-Pecos",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 11, 4:02 PM",
+      "read": "read Dec 11, 10:02 PM",
       "slug": "trans-pecos",
       "url": "https://www.thetranspecos.com/"
     },
@@ -56944,7 +56950,7 @@
       "ahead": "4 shows ahead",
       "name": "Under the K Bridge Park",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 11, 4:02 PM",
+      "read": "read Dec 11, 10:02 PM",
       "slug": "under-the-k-bridge",
       "url": "https://underthekbridge.org/"
     },
@@ -56952,7 +56958,7 @@
       "ahead": "32 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 11, 4:02 PM",
+      "read": "read Dec 11, 10:02 PM",
       "slug": "union-pool",
       "url": "https://www.union-pool.com/"
     },
@@ -56960,7 +56966,7 @@
       "ahead": "38 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 11, 4:02 PM",
+      "read": "read Dec 11, 10:02 PM",
       "slug": "warsaw",
       "url": "https://www.warsawconcerts.com/"
     },
@@ -56968,7 +56974,7 @@
       "ahead": "51 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
-      "read": "read Dec 11, 4:02 PM",
+      "read": "read Dec 11, 10:02 PM",
       "slug": "webster-hall",
       "url": "https://www.websterhall.com/"
     }
