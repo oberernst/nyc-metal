@@ -403,1216 +403,6 @@
   },
   "shows": [
     {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "DJ PRESS PLAY",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "12:00 PM",
-      "ends": "2026-12-13T16:00:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-pioneer-works-43513988",
-      "label": "UNKNOWN",
-      "night": "Sunday, December 13",
-      "particulars": [],
-      "starts": "2026-12-13T12:00:00-05:00",
-      "tickets": "https://www.songkick.com/concerts/43513988-dj-press-play-at-pioneer-works",
-      "title": "DJ PRESS PLAY",
-      "uid": "8022@nycmetal",
-      "venue": "pioneer-works",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Holiday Market",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "12:00 PM",
-      "ends": "2026-12-13T16:00:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-alphaville-6b04eaf32faee50001ef3d28",
-      "label": "UNKNOWN",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "Free",
-        "21+",
-        "OFF SALE",
-        "presented by ALPHAVILLE"
-      ],
-      "starts": "2026-12-13T12:00:00-05:00",
-      "tickets": "https://dice.fm/event/5wo6d8-holiday-market-13th-dec-alphaville-new-york-tickets",
-      "title": "Holiday Market",
-      "uid": "111@nycmetal",
-      "venue": "alphaville",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Back to the NYHC Roots: Holiday Slamboree & Winter Coat Drive",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "hardcore",
-            "crossover-thrash",
-            "metalcore"
-          ],
-          "headliner": true,
-          "name": "Sworn Enemy",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "My War",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "punk",
-            "hardcore"
-          ],
-          "headliner": false,
-          "name": "Total Meltdown",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "punk"
-          ],
-          "headliner": false,
-          "name": "Corporate Plants",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "hardcore"
-          ],
-          "headliner": false,
-          "name": "DJ SDK Sound",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "2:00 PM",
-      "ends": "2026-12-13T18:00:00-05:00",
-      "genres": [
-        "crossover-thrash",
-        "metalcore",
-        "hardcore",
-        "punk"
-      ],
-      "heading": null,
-      "id": "show-bowery-electric-14366894",
-      "label": "METAL",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "16+"
-      ],
-      "starts": "2026-12-13T14:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/back-to-the-nyhc-roots-bowery-palace-tickets/14366894",
-      "title": "Back to the NYHC Roots: Holiday Slamboree & Winter Coat Drive",
-      "uid": "10867@nycmetal",
-      "venue": "bowery-electric",
-      "verdict": "metal"
-    },
-    {
-      "acts": [],
-      "date": "2026-12-13",
-      "doors": "3:00 PM",
-      "ends": "2026-12-13T19:00:00-05:00",
-      "genres": [],
-      "heading": "Brooklyn Nets v. Boston Celtics: Pre-Game Pass (Watch Warm-Ups)",
-      "id": "show-barclays-center-1AdZZ_8GkleigA4",
-      "label": "UNKNOWN",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-13T15:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/brooklyn-nets-v-boston-celtics-pregame-brooklyn-new-york-12-13-2026/event/3000650AC2B35155",
-      "title": "Brooklyn Nets v. Boston Celtics: Pre-Game Pass (Watch Warm-Ups)",
-      "uid": "667@nycmetal",
-      "venue": "barclays-center",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative",
-            "folk"
-          ],
-          "headliner": true,
-          "name": "The Last Bison",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "5:00 PM",
-      "ends": "2026-12-13T21:00:00-05:00",
-      "genres": [
-        "alternative",
-        "folk"
-      ],
-      "heading": null,
-      "id": "show-mercury-lounge-k7vGF_8RwMjQC",
-      "label": "OTHER",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-13T17:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/the-last-bison-new-york-new-york-12-13-2026/event/0000650BF2DDC68E",
-      "title": "The Last Bison",
-      "uid": "1201@nycmetal",
-      "venue": "mercury-lounge",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rnb"
-          ],
-          "headliner": true,
-          "name": "Tamar Braxton",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "6:00 PM",
-      "ends": "2026-12-13T22:00:00-05:00",
-      "genres": [
-        "rnb"
-      ],
-      "heading": null,
-      "id": "show-warsaw-k7vGF_3N4SK62",
-      "label": "OTHER",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "All ages",
-        "OFF SALE"
-      ],
-      "starts": "2026-12-13T18:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/an-intimate-evening-with-tamar-braxton-brooklyn-new-york-12-13-2026/event/00006528D5CD31CF",
-      "title": "An Intimate Evening With Tamar Braxton",
-      "uid": "1346@nycmetal",
-      "venue": "warsaw",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "noise-rock",
-            "sludge-metal"
-          ],
-          "headliner": false,
-          "name": "Whores",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "punk",
-            "noise-rock"
-          ],
-          "headliner": false,
-          "name": "Venus Twins",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "noise-rock"
-          ],
-          "headliner": false,
-          "name": "Foreign Body",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "6:00 PM",
-      "ends": "2026-12-13T22:00:00-05:00",
-      "genres": [
-        "sludge-metal",
-        "noise-rock",
-        "punk"
-      ],
-      "heading": null,
-      "id": "show-saint-vitus-6abc09e08639b10001c7edd0",
-      "label": "METAL?",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "$39.40",
-        "21+",
-        "OFF SALE",
-        "presented by Saint Vitus"
-      ],
-      "starts": "2026-12-13T18:00:00-05:00",
-      "tickets": "https://dice.fm/event/wwnv2x-whores-venus-twins-foreign-body-13th-dec-saint-vitus-new-york-city-tickets",
-      "title": "Whores, Venus Twins, Foreign Body",
-      "uid": "79@nycmetal",
-      "venue": "saint-vitus",
-      "verdict": "possible"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "electronic",
-            "experimental"
-          ],
-          "headliner": true,
-          "name": "Bentley Anderson",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "electronic"
-          ],
-          "headliner": false,
-          "name": "African American Sound Recordings",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "sludge-metal",
-            "doom-metal",
-            "hardcore"
-          ],
-          "headliner": false,
-          "name": "Stubborn",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "6:30 PM",
-      "ends": "2026-12-13T22:30:00-05:00",
-      "genres": [
-        "doom-metal",
-        "sludge-metal",
-        "hardcore",
-        "electronic",
-        "experimental"
-      ],
-      "heading": null,
-      "id": "show-night-club-101-14441814",
-      "label": "METAL",
-      "night": "Sunday, December 13",
-      "particulars": [],
-      "starts": "2026-12-13T18:30:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/bentley-anderson-african-american-sound-night-club-101-tickets/14441814",
-      "title": "Bentley Anderson, African American Sound Recordings, Stubborn",
-      "uid": "11362@nycmetal",
-      "venue": "night-club-101",
-      "verdict": "metal"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rock",
-            "blues",
-            "funk",
-            "country",
-            "soul",
-            "americana",
-            "gospel",
-            "rnb"
-          ],
-          "headliner": true,
-          "name": "Bettye LaVette",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "6:30 PM",
-      "ends": "2026-12-13T22:30:00-05:00",
-      "genres": [
-        "americana",
-        "blues",
-        "country",
-        "funk",
-        "gospel",
-        "rnb",
-        "rock",
-        "soul"
-      ],
-      "heading": null,
-      "id": "show-le-poisson-rouge-72006",
-      "label": "OTHER",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "$35-$55",
-        "18+"
-      ],
-      "starts": "2026-12-13T18:30:00-05:00",
-      "tickets": "https://lpr.com/lpr_events/bl26nyc/",
-      "title": "Bettye LaVette",
-      "uid": "8041@nycmetal",
-      "venue": "le-poisson-rouge",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "Miss Video 4 U",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "6:30 PM",
-      "ends": "2026-12-13T22:30:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-night-club-101-15098803",
-      "label": "UNKNOWN",
-      "night": "Sunday, December 13",
-      "particulars": [],
-      "starts": "2026-12-13T18:30:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/miss-video-4-u-night-club-101-tickets/15098803",
-      "title": "Miss Video 4 U",
-      "uid": "21095@nycmetal",
-      "venue": "night-club-101",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Bort and Steve",
-          "note": "Not classified yet",
-          "time": "8:00 PM"
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Joe Crates & Jeremy Patterson",
-          "note": "Not classified yet",
-          "time": "7:00 PM"
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "7:00 PM",
-      "ends": "2026-12-13T23:00:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-alphaville-6ac513510c2462000116faaf",
-      "label": "UNKNOWN",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "Free",
-        "21+",
-        "OFF SALE",
-        "presented by ALPHAVILLE"
-      ],
-      "starts": "2026-12-13T19:00:00-05:00",
-      "tickets": "https://dice.fm/event/v356md-bort-and-steve-joe-crates-jeremy-patterson-dj-13th-dec-alphaville-new-york-tickets",
-      "title": "Bort and Steve, Joe Crates & Jeremy Patterson (DJ)",
-      "uid": "112@nycmetal",
-      "venue": "alphaville",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "electronic",
-            "pop",
-            "dance",
-            "punk",
-            "new-wave",
-            "indie-rock",
-            "synthpop"
-          ],
-          "headliner": true,
-          "name": "LCD Soundsystem",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "rock",
-            "indie-rock"
-          ],
-          "headliner": false,
-          "name": "Victoryland",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "7:00 PM",
-      "ends": "2026-12-13T23:00:00-05:00",
-      "genres": [
-        "punk",
-        "dance",
-        "electronic",
-        "indie-rock",
-        "new-wave",
-        "pop",
-        "rock",
-        "synthpop"
-      ],
-      "heading": null,
-      "id": "show-knockdown-center-1636873",
-      "label": "HEAVY",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "18+"
-      ],
-      "starts": "2026-12-13T19:00:00-05:00",
-      "tickets": "https://www.axs.com/events/1636873/lcd-soundsystem-tickets",
-      "title": "LCD Soundsystem",
-      "uid": "5930@nycmetal",
-      "venue": "knockdown-center",
-      "verdict": "heavy"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rnb"
-          ],
-          "headliner": true,
-          "name": "Mack Keane",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "rnb"
-          ],
-          "headliner": false,
-          "name": "EJ Ross",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "7:00 PM",
-      "ends": "2026-12-13T23:00:00-05:00",
-      "genres": [
-        "rnb"
-      ],
-      "heading": null,
-      "id": "show-bowery-ballroom-k7vGF_3xQvzvU",
-      "label": "OTHER",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-13T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/mack-keane-new-york-new-york-12-13-2026/event/000065289A078076",
-      "title": "Mack Keane",
-      "uid": "825@nycmetal",
-      "venue": "bowery-ballroom",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "indie-rock",
-            "alternative",
-            "indie-pop"
-          ],
-          "headliner": true,
-          "name": "Miniature Tigers",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "pop",
-            "electronic",
-            "indie-pop"
-          ],
-          "headliner": false,
-          "name": "the booyah! kids",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "7:00 PM",
-      "ends": "2026-12-13T23:00:00-05:00",
-      "genres": [
-        "alternative",
-        "electronic",
-        "indie-pop",
-        "indie-rock",
-        "pop"
-      ],
-      "heading": null,
-      "id": "show-racket-1516037",
-      "label": "OTHER",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "18+"
-      ],
-      "starts": "2026-12-13T19:00:00-05:00",
-      "tickets": "https://www.axs.com/events/1516037/miniature-tigers-tickets",
-      "title": "Miniature Tigers",
-      "uid": "5828@nycmetal",
-      "venue": "racket",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Paul Hazan",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "alternative"
-          ],
-          "headliner": false,
-          "name": "Michel Noir",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop",
-            "electronic",
-            "ambient"
-          ],
-          "headliner": false,
-          "name": "Postmark",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "7:00 PM",
-      "ends": "2026-12-13T23:00:00-05:00",
-      "genres": [
-        "alternative",
-        "ambient",
-        "electronic",
-        "hip-hop"
-      ],
-      "heading": null,
-      "id": "show-the-broadway-6b16e4a367672f28adb378f8",
-      "label": "OTHER",
-      "night": "Sunday, December 13",
-      "particulars": [],
-      "starts": "2026-12-13T19:00:00-05:00",
-      "tickets": "https://www.thebroadway.nyc/showcalendar/paul-hazan-w-michel-noir-postmark",
-      "title": "Paul Hazan w/ Michel Noir + Postmark",
-      "uid": "13795@nycmetal",
-      "venue": "the-broadway",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "jazz",
-            "pop"
-          ],
-          "headliner": true,
-          "name": "Pink Martini",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "7:00 PM",
-      "ends": "2026-12-13T23:00:00-05:00",
-      "genres": [
-        "jazz",
-        "pop"
-      ],
-      "heading": "Pink Martini All-Stars present A Season of Stars",
-      "id": "show-brooklyn-paramount-k7vGF_u53h-YH",
-      "label": "OTHER",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-13T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/pink-martini-allstars-present-a-season-brooklyn-new-york-12-13-2026/event/000064D2D26E1C3C",
-      "title": "Pink Martini All-Stars present A Season of Stars",
-      "uid": "948@nycmetal",
-      "venue": "brooklyn-paramount",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": true,
-          "name": "A Boogie Wit Da Hoodie",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "Cash Cobain",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "reggae"
-          ],
-          "headliner": false,
-          "name": "Malie Donn",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "rnb"
-          ],
-          "headliner": false,
-          "name": "kwn",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "7:00 PM",
-      "ends": "2026-12-13T23:00:00-05:00",
-      "genres": [
-        "hip-hop",
-        "reggae",
-        "rnb"
-      ],
-      "heading": "Power 105.1 Power Sessions",
-      "id": "show-hammerstein-ballroom-k7vGF_p5e9_GO",
-      "label": "OTHER",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-13T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/power-1051-power-sessions-new-york-new-york-12-13-2026/event/00006562C25D9320",
-      "title": "Power 105.1 Power Sessions",
-      "uid": "1082@nycmetal",
-      "venue": "hammerstein-ballroom",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "The Last Waltz",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "7:00 PM",
-      "ends": "2026-12-13T23:00:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-union-pool-6ace7703b18c5b0001d5e713",
-      "label": "UNKNOWN",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "$26.86",
-        "OFF SALE",
-        "presented by Union Pool"
-      ],
-      "starts": "2026-12-13T19:00:00-05:00",
-      "tickets": "https://dice.fm/event/mxw5rk-the-last-waltz-performed-by-stagefright-13th-dec-union-pool-new-york-tickets",
-      "title": "The Last Waltz (performed by Stagefright)",
-      "uid": "250@nycmetal",
-      "venue": "union-pool",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": true,
-          "name": "bleood",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "7:00 PM",
-      "ends": "2026-12-13T23:00:00-05:00",
-      "genres": [
-        "hip-hop"
-      ],
-      "heading": null,
-      "id": "show-irving-plaza-k7v17_o7KG7WkVc",
-      "label": "OTHER",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "16+",
-        "RESCHEDULED"
-      ],
-      "starts": "2026-12-13T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/bleood-kill-your-idols-tour-new-york-new-york-12-13-2026/event/0000651113F46D2D",
-      "title": "bleood - Kill Your Idols Tour",
-      "uid": "1088@nycmetal",
-      "venue": "irving-plaza",
-      "verdict": "other"
-    },
-    {
-      "acts": [],
-      "date": "2026-12-13",
-      "doors": "7:30 PM",
-      "ends": "2026-12-13T23:30:00-05:00",
-      "genres": [],
-      "heading": "John Oliver & Seth Meyers",
-      "id": "show-beacon-theatre-G5diZ_ae3Negi",
-      "label": "UNKNOWN",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-13T19:30:00-05:00",
-      "tickets": "https://www.ticketmaster.com/john-oliver-seth-meyers-new-york-new-york-12-13-2026/event/3B006490928C2D6C",
-      "title": "John Oliver & Seth Meyers",
-      "uid": "757@nycmetal",
-      "venue": "beacon-theatre",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [],
-      "date": "2026-12-13",
-      "doors": "7:30 PM",
-      "ends": "2026-12-13T23:30:00-05:00",
-      "genres": [],
-      "heading": "MOVIE TRIVIA",
-      "id": "show-cassette-6b16fe23ac4bbd00010c5653",
-      "label": "UNKNOWN",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "Free",
-        "21+",
-        "OFF SALE",
-        "presented by Cassette"
-      ],
-      "starts": "2026-12-13T19:30:00-05:00",
-      "tickets": "https://dice.fm/event/x9em53-movie-trivia-13th-dec-cassette-new-york-city-tickets",
-      "title": "MOVIE TRIVIA",
-      "uid": "13312@nycmetal",
-      "venue": "cassette",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "electronic"
-          ],
-          "headliner": false,
-          "name": "Purity Filter",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "electronic",
-            "dance"
-          ],
-          "headliner": false,
-          "name": "CubeNatural",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative",
-            "shoegaze"
-          ],
-          "headliner": false,
-          "name": "Full Body 2",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "techno"
-          ],
-          "headliner": false,
-          "name": "rainsdeaf",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "hardcore",
-            "electronic"
-          ],
-          "headliner": false,
-          "name": "yuurusu",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "7:30 PM",
-      "ends": "2026-12-13T23:30:00-05:00",
-      "genres": [
-        "hardcore",
-        "alternative",
-        "dance",
-        "electronic",
-        "shoegaze",
-        "techno"
-      ],
-      "heading": null,
-      "id": "show-gold-sounds-6b0b35f3fa635d0001f2cc51",
-      "label": "HEAVY",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "$19",
-        "21+",
-        "OFF SALE",
-        "presented by Gold Sounds"
-      ],
-      "starts": "2026-12-13T19:30:00-05:00",
-      "tickets": "https://dice.fm/event/yy25br-purity-filter-cubenatural-full-body-2-rainsdeaf-yuruusu-13th-dec-gold-sounds-new-york-tickets",
-      "title": "Purity Filter //CubeNatural //Full Body 2 // Rainsdeaf //Yuruusu",
-      "uid": "7@nycmetal",
-      "venue": "gold-sounds",
-      "verdict": "heavy"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Caissons",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "progressive-metal",
-            "progressive-rock"
-          ],
-          "headliner": false,
-          "name": "Visual Cliff",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Alester",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "8:00 PM",
-      "ends": "2026-12-14T00:00:00-05:00",
-      "genres": [
-        "progressive-metal",
-        "progressive-rock",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-mercury-lounge-k7vGF_pl7wmAF",
-      "label": "METAL?",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-13T20:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/caissons-visual-cliff-alester-new-york-new-york-12-13-2026/event/0000656AC4CAE148",
-      "title": "Caissons, Visual Cliff, Alester",
-      "uid": "1202@nycmetal",
-      "venue": "mercury-lounge",
-      "verdict": "possible"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "electronic",
-            "pop",
-            "alternative",
-            "ska",
-            "hip-hop",
-            "reggae",
-            "gospel"
-          ],
-          "headliner": true,
-          "name": "MATISYAHU",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "pop"
-          ],
-          "headliner": false,
-          "name": "Brothers of Redemption",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "8:00 PM",
-      "ends": "2026-12-14T00:00:00-05:00",
-      "genres": [
-        "alternative",
-        "electronic",
-        "gospel",
-        "hip-hop",
-        "pop",
-        "reggae",
-        "ska"
-      ],
-      "heading": null,
-      "id": "show-brooklyn-bowl-k7vGF_324XuDU",
-      "label": "OTHER",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "All ages"
-      ],
-      "starts": "2026-12-13T20:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/matisyahu-festival-of-lights-brooklyn-new-york-12-13-2026/event/00006523D5F8DEF6",
-      "title": "Matisyahu - Festival of Lights",
-      "uid": "899@nycmetal",
-      "venue": "brooklyn-bowl",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Hanukkah Rocks",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "Benjamin & The Mavens",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "8:30 PM",
-      "ends": "2026-12-14T00:30:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-bowery-electric-14446064",
-      "label": "UNKNOWN",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "21+"
-      ],
-      "starts": "2026-12-13T20:30:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/hanukkah-rocks-bowery-palace-tickets/14446064",
-      "title": "Hanukkah Rocks",
-      "uid": "10868@nycmetal",
-      "venue": "bowery-electric",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rnb"
-          ],
-          "headliner": true,
-          "name": "Tamar Braxton",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "9:00 PM",
-      "ends": "2026-12-14T01:00:00-05:00",
-      "genres": [
-        "rnb"
-      ],
-      "heading": null,
-      "id": "show-warsaw-k7vGF_3N45wHR",
-      "label": "OTHER",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "All ages"
-      ],
-      "starts": "2026-12-13T21:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/an-intimate-evening-with-tamar-braxton-brooklyn-new-york-12-13-2026/event/00006528D52F2F2F",
-      "title": "An Intimate Evening With Tamar Braxton",
-      "uid": "1347@nycmetal",
-      "venue": "warsaw",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "The Giveback 2026 Toy and Coat Drive. ",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "The Giveback 2027 Toy and Coat Drive. ",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "9:30 PM",
-      "ends": "2026-12-14T01:30:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-night-club-101-15089693",
-      "label": "UNKNOWN",
-      "night": "Sunday, December 13",
-      "particulars": [],
-      "starts": "2026-12-13T21:30:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/the-giveback-2026-toy-and-night-club-101-tickets/15089693",
-      "title": "The Giveback 2026 Toy and Coat Drive. ",
-      "uid": "11363@nycmetal",
-      "venue": "night-club-101",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "KARAOKE NIGHT",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-13",
-      "doors": "10:00 PM",
-      "ends": "2026-12-14T02:00:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-cassette-6aeb85e33ed1900001a81655",
-      "label": "UNKNOWN",
-      "night": "Sunday, December 13",
-      "particulars": [
-        "Free",
-        "21+",
-        "presented by Cassette"
-      ],
-      "starts": "2026-12-13T22:00:00-05:00",
-      "tickets": "https://dice.fm/event/99em86-karaoke-night-13th-dec-cassette-new-york-city-tickets",
-      "title": "KARAOKE NIGHT",
-      "uid": "141@nycmetal",
-      "venue": "cassette",
-      "verdict": "unknown"
-    },
-    {
       "acts": [],
       "date": "2026-12-14",
       "doors": "5:00 PM",
@@ -11680,47 +10470,6 @@
           "time": null
         },
         {
-          "filing": "weak",
-          "genres": [
-            "pop"
-          ],
-          "headliner": true,
-          "name": "SONofMIDI",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "10:00 PM",
-      "ends": "2027-01-01T02:00:00-05:00",
-      "genres": [
-        "pop"
-      ],
-      "heading": null,
-      "id": "show-berlin-15095343",
-      "label": "OTHER",
-      "night": "Thursday, December 31",
-      "particulars": [
-        "21+"
-      ],
-      "starts": "2026-12-31T22:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets/15095343",
-      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-      "uid": "15479@nycmetal",
-      "venue": "berlin",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
           "filing": "strong",
           "genres": [
             "dance"
@@ -11749,6 +10498,47 @@
       "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
       "uid": "15665@nycmetal",
       "venue": "bowery-electric",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
+          "headliner": true,
+          "name": "SONofMIDI",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2026-12-31",
+      "doors": "10:00 PM",
+      "ends": "2027-01-01T02:00:00-05:00",
+      "genres": [
+        "pop"
+      ],
+      "heading": null,
+      "id": "show-berlin-15095343",
+      "label": "OTHER",
+      "night": "Thursday, December 31",
+      "particulars": [
+        "21+"
+      ],
+      "starts": "2026-12-31T22:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets/15095343",
+      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+      "uid": "15479@nycmetal",
+      "venue": "berlin",
       "verdict": "other"
     },
     {
@@ -23839,16 +22629,16 @@
         "country"
       ],
       "heading": null,
-      "id": "show-bowery-electric-14302844",
+      "id": "show-bowery-electric-15104403",
       "label": "OTHER",
       "night": "Saturday, January 30",
       "particulars": [
         "21+"
       ],
       "starts": "2027-01-30T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844",
+      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/15104403",
       "title": "Bronwyn with The Wildmans",
-      "uid": "10889@nycmetal",
+      "uid": "25559@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other"
     },
@@ -23880,16 +22670,16 @@
         "country"
       ],
       "heading": null,
-      "id": "show-bowery-electric-15104403",
+      "id": "show-bowery-electric-14302844",
       "label": "OTHER",
       "night": "Saturday, January 30",
       "particulars": [
         "21+"
       ],
       "starts": "2027-01-30T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/15104403",
+      "tickets": "https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844",
       "title": "Bronwyn with The Wildmans",
-      "uid": "25559@nycmetal",
+      "uid": "10889@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other"
     },
@@ -31269,37 +30059,6 @@
         {
           "filing": "strong",
           "genres": [
-            "blues"
-          ],
-          "headliner": true,
-          "name": "Daniel Donato",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2027-02-20",
-      "doors": "8:00 PM",
-      "ends": "2027-02-21T00:00:00-05:00",
-      "genres": [
-        "blues"
-      ],
-      "heading": null,
-      "id": "show-beacon-theatre-G5diZ_fTsiUnw",
-      "label": "OTHER",
-      "night": "Saturday, February 20",
-      "particulars": [],
-      "starts": "2027-02-20T20:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/daniel-donatos-cosmic-country-new-york-new-york-02-20-2027/event/3B00654FF1B36AB2",
-      "title": "Daniel Donato's Cosmic Country",
-      "uid": "777@nycmetal",
-      "venue": "beacon-theatre",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
             "country"
           ],
           "headliner": false,
@@ -31323,6 +30082,37 @@
       "tickets": "https://www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-theatre-tickets/14391194",
       "title": "Daniel Donato's Cosmic Country",
       "uid": "778@nycmetal",
+      "venue": "beacon-theatre",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "blues"
+          ],
+          "headliner": true,
+          "name": "Daniel Donato",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-02-20",
+      "doors": "8:00 PM",
+      "ends": "2027-02-21T00:00:00-05:00",
+      "genres": [
+        "blues"
+      ],
+      "heading": null,
+      "id": "show-beacon-theatre-G5diZ_fTsiUnw",
+      "label": "OTHER",
+      "night": "Saturday, February 20",
+      "particulars": [],
+      "starts": "2027-02-20T20:00:00-05:00",
+      "tickets": "https://www.ticketmaster.com/daniel-donatos-cosmic-country-new-york-new-york-02-20-2027/event/3B00654FF1B36AB2",
+      "title": "Daniel Donato's Cosmic Country",
+      "uid": "777@nycmetal",
       "venue": "beacon-theatre",
       "verdict": "other"
     },
@@ -53843,7 +52633,7 @@
   ],
   "venues": [
     {
-      "ahead": "30 shows ahead",
+      "ahead": "28 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
       "read": "read Dec 13, 10:00 PM",
@@ -53859,7 +52649,7 @@
       "url": "https://www.barfreda.com/"
     },
     {
-      "ahead": "86 shows ahead",
+      "ahead": "85 shows ahead",
       "name": "Barclays Center",
       "neighborhood": "Prospect Heights",
       "read": "read Dec 13, 10:00 PM",
@@ -53867,7 +52657,7 @@
       "url": "https://www.barclayscenter.com/"
     },
     {
-      "ahead": "64 shows ahead",
+      "ahead": "63 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
       "read": "read Dec 13, 10:00 PM",
@@ -53883,7 +52673,7 @@
       "url": "https://berlin.nyc/"
     },
     {
-      "ahead": "73 shows ahead",
+      "ahead": "72 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
       "read": "read Dec 13, 10:00 PM",
@@ -53899,7 +52689,7 @@
       "url": "https://bronxlandia.nyc/"
     },
     {
-      "ahead": "53 shows ahead",
+      "ahead": "52 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
       "read": "read Dec 13, 10:00 PM",
@@ -53907,7 +52697,7 @@
       "url": "https://www.brooklynbowl.com/brooklyn"
     },
     {
-      "ahead": "56 shows ahead",
+      "ahead": "55 shows ahead",
       "name": "Brooklyn Paramount",
       "neighborhood": "Downtown Brooklyn",
       "read": "read Dec 13, 10:00 PM",
@@ -53923,7 +52713,7 @@
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
     {
-      "ahead": "30 shows ahead",
+      "ahead": "28 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
       "read": "read Dec 13, 10:00 PM",
@@ -53963,7 +52753,7 @@
       "url": "https://www.foresthillsstadium.com/"
     },
     {
-      "ahead": "14 shows ahead",
+      "ahead": "13 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
       "read": "read Dec 13, 10:00 PM",
@@ -53979,7 +52769,7 @@
       "url": "https://www.thegramercytheatre.com/"
     },
     {
-      "ahead": "2 shows ahead",
+      "ahead": "1 show ahead",
       "name": "Hammerstein Ballroom",
       "neighborhood": "Midtown",
       "read": "read Dec 13, 10:01 PM",
@@ -53987,7 +52777,7 @@
       "url": "https://www.themanhattancenter.com/"
     },
     {
-      "ahead": "67 shows ahead",
+      "ahead": "66 shows ahead",
       "name": "Irving Plaza",
       "neighborhood": "Union Square",
       "read": "read Dec 13, 10:01 PM",
@@ -54003,7 +52793,7 @@
       "url": "https://www.kingstheatre.com/"
     },
     {
-      "ahead": "1 show ahead",
+      "ahead": "0 shows ahead",
       "name": "Knockdown Center",
       "neighborhood": "Maspeth",
       "read": "read Dec 13, 10:01 PM",
@@ -54011,7 +52801,7 @@
       "url": "https://knockdown.center/"
     },
     {
-      "ahead": "66 shows ahead",
+      "ahead": "65 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
       "read": "read Dec 13, 10:01 PM",
@@ -54043,7 +52833,7 @@
       "url": "https://www.markethotel.org/"
     },
     {
-      "ahead": "89 shows ahead",
+      "ahead": "87 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
       "read": "read Dec 13, 10:01 PM",
@@ -54051,7 +52841,7 @@
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
     {
-      "ahead": "51 shows ahead",
+      "ahead": "48 shows ahead",
       "name": "Night Club 101",
       "neighborhood": "East Village",
       "read": "read Dec 12, 4:02 AM",
@@ -54067,7 +52857,7 @@
       "url": "https://www.palladiumtimessquare.com/"
     },
     {
-      "ahead": "7 shows ahead",
+      "ahead": "6 shows ahead",
       "name": "Pioneer Works",
       "neighborhood": "Red Hook",
       "read": "read Dec 13, 10:02 PM",
@@ -54075,7 +52865,7 @@
       "url": "https://pioneerworks.org/"
     },
     {
-      "ahead": "30 shows ahead",
+      "ahead": "29 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
       "read": "read Dec 13, 10:01 PM",
@@ -54091,7 +52881,7 @@
       "url": "https://www.songkick.com/venues/119067-rubulad"
     },
     {
-      "ahead": "30 shows ahead",
+      "ahead": "29 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
       "read": "read Dec 13, 10:01 PM",
@@ -54123,7 +52913,7 @@
       "url": "https://www.bowerypresents.com/terminal-5"
     },
     {
-      "ahead": "50 shows ahead",
+      "ahead": "48 shows ahead",
       "name": "The Bowery Electric",
       "neighborhood": "East Village",
       "read": "read Dec 12, 4:00 AM",
@@ -54131,7 +52921,7 @@
       "url": "https://www.theboweryelectric.com/"
     },
     {
-      "ahead": "8 shows ahead",
+      "ahead": "7 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
       "read": "read Dec 13, 10:02 PM",
@@ -54187,7 +52977,7 @@
       "url": "https://underthekbridge.org/"
     },
     {
-      "ahead": "31 shows ahead",
+      "ahead": "30 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
       "read": "read Dec 13, 10:02 PM",
@@ -54195,7 +52985,7 @@
       "url": "https://www.union-pool.com/"
     },
     {
-      "ahead": "36 shows ahead",
+      "ahead": "34 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
       "read": "read Dec 13, 10:02 PM",

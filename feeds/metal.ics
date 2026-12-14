@@ -8,65 +8,6 @@ X-WR-CALNAME:NYC Metal
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 BEGIN:VEVENT
-UID:10867@nycmetal
-DTSTAMP:20261212T090040Z
-DTSTART:20261213T190000Z
-DTEND:20261213T230000Z
-SUMMARY:Back to the NYHC Roots: Holiday Slamboree & Winter Coat Drive @ The
-  Bowery Electric
-LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
-DESCRIPTION:Bill: Back to the NYHC Roots: Holiday Slamboree & Winter Coat D
- rive\, Sworn Enemy (hardcore\, crossover-thrash\, metalcore)\, My War\, To
- tal Meltdown (punk\, hardcore)\, Corporate Plants (punk)\, DJ SDK Sound (h
- ardcore)\nAges: 16+\nTickets: https://www.ticketweb.com/event/back-to-the-
- nyhc-roots-bowery-palace-tickets/14366894
-URL:https://www.ticketweb.com/event/back-to-the-nyhc-roots-bowery-palace-ti
- ckets/14366894
-END:VEVENT
-BEGIN:VEVENT
-UID:79@nycmetal
-DTSTAMP:20261214T030128Z
-DTSTART:20261213T230000Z
-DTEND:20261214T030000Z
-SUMMARY:Whores\, Venus Twins\, Foreign Body @ Saint Vitus
-LOCATION:Saint Vitus\, 428 Troutman St\, Brooklyn\, NY 11237
-DESCRIPTION:Bill: Whores (noise-rock\, sludge-metal)\, Venus Twins (punk\, 
- noise-rock)\, Foreign Body (noise-rock)\nPrice: $39.40\nAges: 21+\nTickets
- : https://dice.fm/event/wwnv2x-whores-venus-twins-foreign-body-13th-dec-sa
- int-vitus-new-york-city-tickets
-URL:https://dice.fm/event/wwnv2x-whores-venus-twins-foreign-body-13th-dec-s
- aint-vitus-new-york-city-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:11362@nycmetal
-DTSTAMP:20261212T090230Z
-DTSTART:20261213T233000Z
-DTEND:20261214T033000Z
-SUMMARY:Bentley Anderson\, African American Sound Recordings\, Stubborn @ N
- ight Club 101
-LOCATION:Night Club 101\, 101 Avenue A\, New York\, NY 10009
-DESCRIPTION:Bill: Bentley Anderson (electronic\, experimental)\, African Am
- erican Sound Recordings (electronic)\, Stubborn (sludge-metal\, doom-metal
- \, hardcore)\nTickets: https://www.ticketweb.com/event/bentley-anderson-af
- rican-american-sound-night-club-101-tickets/14441814
-URL:https://www.ticketweb.com/event/bentley-anderson-african-american-sound
- -night-club-101-tickets/14441814
-END:VEVENT
-BEGIN:VEVENT
-UID:1202@nycmetal
-DTSTAMP:20261214T030118Z
-DTSTART:20261214T010000Z
-DTEND:20261214T050000Z
-SUMMARY:Caissons\, Visual Cliff\, Alester @ Mercury Lounge
-LOCATION:Mercury Lounge\, 217 E Houston St\, New York\, NY 10002
-DESCRIPTION:Bill: Caissons (rock)\, Visual Cliff (progressive-metal\, progr
- essive-rock)\, Alester (rock)\nTickets: https://www.ticketmaster.com/caiss
- ons-visual-cliff-alester-new-york-new-york-12-13-2026/event/0000656AC4CAE1
- 48
-URL:https://www.ticketmaster.com/caissons-visual-cliff-alester-new-york-new
- -york-12-13-2026/event/0000656AC4CAE148
-END:VEVENT
-BEGIN:VEVENT
 UID:11365@nycmetal
 DTSTAMP:20261212T090230Z
 DTSTART:20261215T000000Z

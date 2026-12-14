@@ -8,374 +8,6 @@ X-WR-CALNAME:NYC Metal · everything
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 BEGIN:VEVENT
-UID:8022@nycmetal
-DTSTAMP:20261214T030208Z
-DTSTART:20261213T170000Z
-DTEND:20261213T210000Z
-SUMMARY:DJ PRESS PLAY @ Pioneer Works
-LOCATION:Pioneer Works\, 159 Pioneer St\, Brooklyn\, NY 11231
-DESCRIPTION:Bill: DJ PRESS PLAY\nTickets: https://www.songkick.com/concerts
- /43513988-dj-press-play-at-pioneer-works
-URL:https://www.songkick.com/concerts/43513988-dj-press-play-at-pioneer-wor
- ks
-END:VEVENT
-BEGIN:VEVENT
-UID:111@nycmetal
-DTSTAMP:20261214T030000Z
-DTSTART:20261213T170000Z
-DTEND:20261213T210000Z
-SUMMARY:Holiday Market @ Alphaville
-LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
-DESCRIPTION:Bill: Holiday Market\nPrice: Free\nAges: 21+\nTickets: https://
- dice.fm/event/5wo6d8-holiday-market-13th-dec-alphaville-new-york-tickets
-URL:https://dice.fm/event/5wo6d8-holiday-market-13th-dec-alphaville-new-yor
- k-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:10867@nycmetal
-DTSTAMP:20261212T090040Z
-DTSTART:20261213T190000Z
-DTEND:20261213T230000Z
-SUMMARY:Back to the NYHC Roots: Holiday Slamboree & Winter Coat Drive @ The
-  Bowery Electric
-LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
-DESCRIPTION:Bill: Back to the NYHC Roots: Holiday Slamboree & Winter Coat D
- rive\, Sworn Enemy (hardcore\, crossover-thrash\, metalcore)\, My War\, To
- tal Meltdown (punk\, hardcore)\, Corporate Plants (punk)\, DJ SDK Sound (h
- ardcore)\nAges: 16+\nTickets: https://www.ticketweb.com/event/back-to-the-
- nyhc-roots-bowery-palace-tickets/14366894
-URL:https://www.ticketweb.com/event/back-to-the-nyhc-roots-bowery-palace-ti
- ckets/14366894
-END:VEVENT
-BEGIN:VEVENT
-UID:667@nycmetal
-DTSTAMP:20261214T030000Z
-DTSTART:20261213T200000Z
-DTEND:20261214T000000Z
-SUMMARY:Brooklyn Nets v. Boston Celtics: Pre-Game Pass (Watch Warm-Ups) @ B
- arclays Center
-LOCATION:Barclays Center\, 620 Atlantic Ave\, Brooklyn\, NY 11217
-DESCRIPTION:Tickets: https://www.ticketmaster.com/brooklyn-nets-v-boston-ce
- ltics-pregame-brooklyn-new-york-12-13-2026/event/3000650AC2B35155
-URL:https://www.ticketmaster.com/brooklyn-nets-v-boston-celtics-pregame-bro
- oklyn-new-york-12-13-2026/event/3000650AC2B35155
-END:VEVENT
-BEGIN:VEVENT
-UID:1201@nycmetal
-DTSTAMP:20261214T030118Z
-DTSTART:20261213T220000Z
-DTEND:20261214T020000Z
-SUMMARY:The Last Bison @ Mercury Lounge
-LOCATION:Mercury Lounge\, 217 E Houston St\, New York\, NY 10002
-DESCRIPTION:Bill: The Last Bison (alternative\, folk)\nTickets: https://www
- .ticketmaster.com/the-last-bison-new-york-new-york-12-13-2026/event/000065
- 0BF2DDC68E
-URL:https://www.ticketmaster.com/the-last-bison-new-york-new-york-12-13-202
- 6/event/0000650BF2DDC68E
-END:VEVENT
-BEGIN:VEVENT
-UID:1346@nycmetal
-DTSTAMP:20261214T030223Z
-DTSTART:20261213T230000Z
-DTEND:20261214T030000Z
-SUMMARY:An Intimate Evening With Tamar Braxton @ Warsaw
-LOCATION:Warsaw\, 261 Driggs Ave\, Brooklyn\, NY 11222
-DESCRIPTION:Bill: Tamar Braxton (rnb)\nAges: All ages\nTickets: https://www
- .ticketmaster.com/an-intimate-evening-with-tamar-braxton-brooklyn-new-york
- -12-13-2026/event/00006528D5CD31CF
-URL:https://www.ticketmaster.com/an-intimate-evening-with-tamar-braxton-bro
- oklyn-new-york-12-13-2026/event/00006528D5CD31CF
-END:VEVENT
-BEGIN:VEVENT
-UID:79@nycmetal
-DTSTAMP:20261214T030128Z
-DTSTART:20261213T230000Z
-DTEND:20261214T030000Z
-SUMMARY:Whores\, Venus Twins\, Foreign Body @ Saint Vitus
-LOCATION:Saint Vitus\, 428 Troutman St\, Brooklyn\, NY 11237
-DESCRIPTION:Bill: Whores (noise-rock\, sludge-metal)\, Venus Twins (punk\, 
- noise-rock)\, Foreign Body (noise-rock)\nPrice: $39.40\nAges: 21+\nTickets
- : https://dice.fm/event/wwnv2x-whores-venus-twins-foreign-body-13th-dec-sa
- int-vitus-new-york-city-tickets
-URL:https://dice.fm/event/wwnv2x-whores-venus-twins-foreign-body-13th-dec-s
- aint-vitus-new-york-city-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:11362@nycmetal
-DTSTAMP:20261212T090230Z
-DTSTART:20261213T233000Z
-DTEND:20261214T033000Z
-SUMMARY:Bentley Anderson\, African American Sound Recordings\, Stubborn @ N
- ight Club 101
-LOCATION:Night Club 101\, 101 Avenue A\, New York\, NY 10009
-DESCRIPTION:Bill: Bentley Anderson (electronic\, experimental)\, African Am
- erican Sound Recordings (electronic)\, Stubborn (sludge-metal\, doom-metal
- \, hardcore)\nTickets: https://www.ticketweb.com/event/bentley-anderson-af
- rican-american-sound-night-club-101-tickets/14441814
-URL:https://www.ticketweb.com/event/bentley-anderson-african-american-sound
- -night-club-101-tickets/14441814
-END:VEVENT
-BEGIN:VEVENT
-UID:8041@nycmetal
-DTSTAMP:20261214T030112Z
-DTSTART:20261213T233000Z
-DTEND:20261214T033000Z
-SUMMARY:Bettye LaVette @ Le Poisson Rouge
-LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
-DESCRIPTION:Bill: Bettye LaVette (rock\, blues\, funk\, country\, soul\, am
- ericana\, gospel\, rnb)\nPrice: $35-$55\nAges: 18+\nTickets: https://lpr.c
- om/lpr_events/bl26nyc/
-URL:https://lpr.com/lpr_events/bl26nyc/
-END:VEVENT
-BEGIN:VEVENT
-UID:21095@nycmetal
-DTSTAMP:20261212T090230Z
-DTSTART:20261213T233000Z
-DTEND:20261214T033000Z
-SUMMARY:Miss Video 4 U @ Night Club 101
-LOCATION:Night Club 101\, 101 Avenue A\, New York\, NY 10009
-DESCRIPTION:Bill: Miss Video 4 U\nTickets: https://www.ticketweb.com/event/
- miss-video-4-u-night-club-101-tickets/15098803
-URL:https://www.ticketweb.com/event/miss-video-4-u-night-club-101-tickets/1
- 5098803
-END:VEVENT
-BEGIN:VEVENT
-UID:112@nycmetal
-DTSTAMP:20261214T030000Z
-DTSTART:20261214T000000Z
-DTEND:20261214T040000Z
-SUMMARY:Bort and Steve\, Joe Crates & Jeremy Patterson (DJ) @ Alphaville
-LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
-DESCRIPTION:Bill: Bort and Steve\, Joe Crates & Jeremy Patterson\nPrice: Fr
- ee\nAges: 21+\nTickets: https://dice.fm/event/v356md-bort-and-steve-joe-cr
- ates-jeremy-patterson-dj-13th-dec-alphaville-new-york-tickets
-URL:https://dice.fm/event/v356md-bort-and-steve-joe-crates-jeremy-patterson
- -dj-13th-dec-alphaville-new-york-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:5930@nycmetal
-DTSTAMP:20261214T030111Z
-DTSTART:20261214T000000Z
-DTEND:20261214T040000Z
-SUMMARY:LCD Soundsystem @ Knockdown Center
-LOCATION:Knockdown Center\, 52-19 Flushing Ave\, Maspeth\, NY 11378
-DESCRIPTION:Bill: LCD Soundsystem (electronic\, pop\, dance\, punk\, new-wa
- ve\, indie-rock\, synthpop)\, Victoryland (rock\, indie-rock)\nAges: 18+\n
- Tickets: https://www.axs.com/events/1636873/lcd-soundsystem-tickets
-URL:https://www.axs.com/events/1636873/lcd-soundsystem-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:825@nycmetal
-DTSTAMP:20261214T030013Z
-DTSTART:20261214T000000Z
-DTEND:20261214T040000Z
-SUMMARY:Mack Keane @ Bowery Ballroom
-LOCATION:Bowery Ballroom\, 6 Delancey St\, New York\, NY 10002
-DESCRIPTION:Bill: Mack Keane (rnb)\, EJ Ross (rnb)\nTickets: https://www.ti
- cketmaster.com/mack-keane-new-york-new-york-12-13-2026/event/000065289A078
- 076
-URL:https://www.ticketmaster.com/mack-keane-new-york-new-york-12-13-2026/ev
- ent/000065289A078076
-END:VEVENT
-BEGIN:VEVENT
-UID:5828@nycmetal
-DTSTAMP:20261214T030127Z
-DTSTART:20261214T000000Z
-DTEND:20261214T040000Z
-SUMMARY:Miniature Tigers @ Racket
-LOCATION:Racket\, 431 W 16th St\, New York\, NY 10011
-DESCRIPTION:Bill: Miniature Tigers (indie-rock\, alternative\, indie-pop)\,
-  the booyah! kids (pop\, electronic\, indie-pop)\nAges: 18+\nTickets: http
- s://www.axs.com/events/1516037/miniature-tigers-tickets
-URL:https://www.axs.com/events/1516037/miniature-tigers-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:13795@nycmetal
-DTSTAMP:20261214T030203Z
-DTSTART:20261214T000000Z
-DTEND:20261214T040000Z
-SUMMARY:Paul Hazan w/ Michel Noir + Postmark @ The Broadway
-LOCATION:The Broadway\, 1272 Broadway\, Brooklyn\, NY 11221
-DESCRIPTION:Bill: Paul Hazan\, Michel Noir (alternative)\, Postmark (hip-ho
- p\, electronic\, ambient)\nTickets: https://www.thebroadway.nyc/showcalend
- ar/paul-hazan-w-michel-noir-postmark
-URL:https://www.thebroadway.nyc/showcalendar/paul-hazan-w-michel-noir-postm
- ark
-END:VEVENT
-BEGIN:VEVENT
-UID:948@nycmetal
-DTSTAMP:20261214T030024Z
-DTSTART:20261214T000000Z
-DTEND:20261214T040000Z
-SUMMARY:Pink Martini All-Stars present A Season of Stars @ Brooklyn Paramou
- nt
-LOCATION:Brooklyn Paramount\, 385 Flatbush Ave Ext\, Brooklyn\, NY 11201
-DESCRIPTION:Bill: Pink Martini (jazz\, pop)\nTickets: https://www.ticketmas
- ter.com/pink-martini-allstars-present-a-season-brooklyn-new-york-12-13-202
- 6/event/000064D2D26E1C3C
-URL:https://www.ticketmaster.com/pink-martini-allstars-present-a-season-bro
- oklyn-new-york-12-13-2026/event/000064D2D26E1C3C
-END:VEVENT
-BEGIN:VEVENT
-UID:1082@nycmetal
-DTSTAMP:20261214T030108Z
-DTSTART:20261214T000000Z
-DTEND:20261214T040000Z
-SUMMARY:Power 105.1 Power Sessions @ Hammerstein Ballroom
-LOCATION:Hammerstein Ballroom\, 311 W 34th St\, New York\, NY 10001
-DESCRIPTION:Bill: A Boogie Wit Da Hoodie (hip-hop)\, Cash Cobain (hip-hop)\
- , Malie Donn (reggae)\, kwn (rnb)\nTickets: https://www.ticketmaster.com/p
- ower-1051-power-sessions-new-york-new-york-12-13-2026/event/00006562C25D93
- 20
-URL:https://www.ticketmaster.com/power-1051-power-sessions-new-york-new-yor
- k-12-13-2026/event/00006562C25D9320
-END:VEVENT
-BEGIN:VEVENT
-UID:250@nycmetal
-DTSTAMP:20261214T030215Z
-DTSTART:20261214T000000Z
-DTEND:20261214T040000Z
-SUMMARY:The Last Waltz (performed by Stagefright) @ Union Pool
-LOCATION:Union Pool\, 484 Union Ave\, Brooklyn\, NY 11211
-DESCRIPTION:Bill: The Last Waltz\nPrice: $26.86\nTickets: https://dice.fm/e
- vent/mxw5rk-the-last-waltz-performed-by-stagefright-13th-dec-union-pool-ne
- w-york-tickets
-URL:https://dice.fm/event/mxw5rk-the-last-waltz-performed-by-stagefright-13
- th-dec-union-pool-new-york-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:1088@nycmetal
-DTSTAMP:20261214T030109Z
-DTSTART:20261214T000000Z
-DTEND:20261214T040000Z
-SUMMARY:bleood - Kill Your Idols Tour @ Irving Plaza
-LOCATION:Irving Plaza\, 17 Irving Pl\, New York\, NY 10003
-DESCRIPTION:Bill: bleood (hip-hop)\nAges: 16+\nTickets: https://www.ticketm
- aster.com/bleood-kill-your-idols-tour-new-york-new-york-12-13-2026/event/0
- 000651113F46D2D
-URL:https://www.ticketmaster.com/bleood-kill-your-idols-tour-new-york-new-y
- ork-12-13-2026/event/0000651113F46D2D
-END:VEVENT
-BEGIN:VEVENT
-UID:757@nycmetal
-DTSTAMP:20261214T030010Z
-DTSTART:20261214T003000Z
-DTEND:20261214T043000Z
-SUMMARY:John Oliver & Seth Meyers @ Beacon Theatre
-LOCATION:Beacon Theatre\, 2124 Broadway\, New York\, NY 10023
-DESCRIPTION:Tickets: https://www.ticketmaster.com/john-oliver-seth-meyers-n
- ew-york-new-york-12-13-2026/event/3B006490928C2D6C
-URL:https://www.ticketmaster.com/john-oliver-seth-meyers-new-york-new-york-
- 12-13-2026/event/3B006490928C2D6C
-END:VEVENT
-BEGIN:VEVENT
-UID:13312@nycmetal
-DTSTAMP:20261214T030030Z
-DTSTART:20261214T003000Z
-DTEND:20261214T043000Z
-SUMMARY:MOVIE TRIVIA @ Cassette
-LOCATION:Cassette\, 68-38 Forest Ave\, Ridgewood\, NY 11385
-DESCRIPTION:Price: Free\nAges: 21+\nTickets: https://dice.fm/event/x9em53-m
- ovie-trivia-13th-dec-cassette-new-york-city-tickets
-URL:https://dice.fm/event/x9em53-movie-trivia-13th-dec-cassette-new-york-ci
- ty-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:7@nycmetal
-DTSTAMP:20261214T030054Z
-DTSTART:20261214T003000Z
-DTEND:20261214T043000Z
-SUMMARY:Purity Filter //CubeNatural //Full Body 2 // Rainsdeaf //Yuruusu @ 
- Gold Sounds
-LOCATION:Gold Sounds\, 44 Wilson Ave\, Brooklyn\, NY 11237
-DESCRIPTION:Bill: Purity Filter (electronic)\, CubeNatural (electronic\, da
- nce)\, Full Body 2 (alternative\, shoegaze)\, rainsdeaf (techno)\, yuurusu
-  (hardcore\, electronic)\nPrice: $19\nAges: 21+\nTickets: https://dice.fm/
- event/yy25br-purity-filter-cubenatural-full-body-2-rainsdeaf-yuruusu-13th-
- dec-gold-sounds-new-york-tickets
-URL:https://dice.fm/event/yy25br-purity-filter-cubenatural-full-body-2-rain
- sdeaf-yuruusu-13th-dec-gold-sounds-new-york-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:1202@nycmetal
-DTSTAMP:20261214T030118Z
-DTSTART:20261214T010000Z
-DTEND:20261214T050000Z
-SUMMARY:Caissons\, Visual Cliff\, Alester @ Mercury Lounge
-LOCATION:Mercury Lounge\, 217 E Houston St\, New York\, NY 10002
-DESCRIPTION:Bill: Caissons (rock)\, Visual Cliff (progressive-metal\, progr
- essive-rock)\, Alester (rock)\nTickets: https://www.ticketmaster.com/caiss
- ons-visual-cliff-alester-new-york-new-york-12-13-2026/event/0000656AC4CAE1
- 48
-URL:https://www.ticketmaster.com/caissons-visual-cliff-alester-new-york-new
- -york-12-13-2026/event/0000656AC4CAE148
-END:VEVENT
-BEGIN:VEVENT
-UID:899@nycmetal
-DTSTAMP:20261214T030018Z
-DTSTART:20261214T010000Z
-DTEND:20261214T050000Z
-SUMMARY:Matisyahu - Festival of Lights @ Brooklyn Bowl
-LOCATION:Brooklyn Bowl\, 61 Wythe Ave\, Brooklyn\, NY 11249
-DESCRIPTION:Bill: MATISYAHU (electronic\, pop\, alternative\, ska\, hip-hop
- \, reggae\, gospel)\, Brothers of Redemption (pop)\nAges: All ages\nTicket
- s: https://www.ticketmaster.com/matisyahu-festival-of-lights-brooklyn-new-
- york-12-13-2026/event/00006523D5F8DEF6
-URL:https://www.ticketmaster.com/matisyahu-festival-of-lights-brooklyn-new-
- york-12-13-2026/event/00006523D5F8DEF6
-END:VEVENT
-BEGIN:VEVENT
-UID:10868@nycmetal
-DTSTAMP:20261212T090040Z
-DTSTART:20261214T013000Z
-DTEND:20261214T053000Z
-SUMMARY:Hanukkah Rocks @ The Bowery Electric
-LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
-DESCRIPTION:Bill: Hanukkah Rocks\, Benjamin & The Mavens\nAges: 21+\nTicket
- s: https://www.ticketweb.com/event/hanukkah-rocks-bowery-palace-tickets/14
- 446064
-URL:https://www.ticketweb.com/event/hanukkah-rocks-bowery-palace-tickets/14
- 446064
-END:VEVENT
-BEGIN:VEVENT
-UID:1347@nycmetal
-DTSTAMP:20261214T030223Z
-DTSTART:20261214T020000Z
-DTEND:20261214T060000Z
-SUMMARY:An Intimate Evening With Tamar Braxton @ Warsaw
-LOCATION:Warsaw\, 261 Driggs Ave\, Brooklyn\, NY 11222
-DESCRIPTION:Bill: Tamar Braxton (rnb)\nAges: All ages\nTickets: https://www
- .ticketmaster.com/an-intimate-evening-with-tamar-braxton-brooklyn-new-york
- -12-13-2026/event/00006528D52F2F2F
-URL:https://www.ticketmaster.com/an-intimate-evening-with-tamar-braxton-bro
- oklyn-new-york-12-13-2026/event/00006528D52F2F2F
-END:VEVENT
-BEGIN:VEVENT
-UID:11363@nycmetal
-DTSTAMP:20261212T090230Z
-DTSTART:20261214T023000Z
-DTEND:20261214T063000Z
-SUMMARY:The Giveback 2026 Toy and Coat Drive.  @ Night Club 101
-LOCATION:Night Club 101\, 101 Avenue A\, New York\, NY 10009
-DESCRIPTION:Bill: The Giveback 2026 Toy and Coat Drive. \, The Giveback 20
- 27 Toy and Coat Drive. \nTickets: https://www.ticketweb.com/event/the-giv
- eback-2026-toy-and-night-club-101-tickets/15089693
-URL:https://www.ticketweb.com/event/the-giveback-2026-toy-and-night-club-10
- 1-tickets/15089693
-END:VEVENT
-BEGIN:VEVENT
-UID:141@nycmetal
-DTSTAMP:20261214T030030Z
-DTSTART:20261214T030000Z
-DTEND:20261214T070000Z
-SUMMARY:KARAOKE NIGHT @ Cassette
-LOCATION:Cassette\, 68-38 Forest Ave\, Ridgewood\, NY 11385
-DESCRIPTION:Bill: KARAOKE NIGHT\nPrice: Free\nAges: 21+\nTickets: https://d
- ice.fm/event/99em86-karaoke-night-13th-dec-cassette-new-york-city-tickets
-URL:https://dice.fm/event/99em86-karaoke-night-13th-dec-cassette-new-york-c
- ity-tickets
-END:VEVENT
-BEGIN:VEVENT
 UID:142@nycmetal
 DTSTAMP:20261214T030030Z
 DTSTART:20261214T220000Z
@@ -3484,20 +3116,6 @@ URL:https://www.ticketmaster.com/express-entry-ripe-not-a-concert-brooklyn-
  new-york-12-31-2026/event/0000651BE135FAF2
 END:VEVENT
 BEGIN:VEVENT
-UID:15479@nycmetal
-DTSTAMP:20261212T090014Z
-DTSTART:20270101T030000Z
-DTEND:20270101T070000Z
-SUMMARY:NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast 
- @ Berlin
-LOCATION:Berlin\, 25 Avenue A\, New York\, NY 10009
-DESCRIPTION:Bill: NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midni
- ght Toast\, SONofMIDI (pop)\nAges: 21+\nTickets: https://www.ticketweb.com
- /event/new-years-eve-party-2027-berlin-tickets/15095343
-URL:https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets
- /15095343
-END:VEVENT
-BEGIN:VEVENT
 UID:15665@nycmetal
 DTSTAMP:20261212T090040Z
 DTSTART:20270101T030000Z
@@ -3510,6 +3128,20 @@ DESCRIPTION:Bill: NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midni
  t/new-years-eve-party-2027-bowery-palace-tickets/15095043
 URL:https://www.ticketweb.com/event/new-years-eve-party-2027-bowery-palace-
  tickets/15095043
+END:VEVENT
+BEGIN:VEVENT
+UID:15479@nycmetal
+DTSTAMP:20261212T090014Z
+DTSTART:20270101T030000Z
+DTEND:20270101T070000Z
+SUMMARY:NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast 
+ @ Berlin
+LOCATION:Berlin\, 25 Avenue A\, New York\, NY 10009
+DESCRIPTION:Bill: NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midni
+ ght Toast\, SONofMIDI (pop)\nAges: 21+\nTickets: https://www.ticketweb.com
+ /event/new-years-eve-party-2027-berlin-tickets/15095343
+URL:https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets
+ /15095343
 END:VEVENT
 BEGIN:VEVENT
 UID:952@nycmetal
@@ -7165,18 +6797,6 @@ URL:https://www.ticketweb.com/event/spirit-ghost-consumables-wyyrrd-night-c
  lub-101-tickets/14408804
 END:VEVENT
 BEGIN:VEVENT
-UID:10889@nycmetal
-DTSTAMP:20261212T090040Z
-DTSTART:20270131T000000Z
-DTEND:20270131T040000Z
-SUMMARY:Bronwyn with The Wildmans @ The Bowery Electric
-LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
-DESCRIPTION:Bill: Bronwyn with The Wildmans\, Bronwyn Keith-Hines (country)
- \nAges: 21+\nTickets: https://www.ticketweb.com/event/bronwyn-bowery-palac
- e-tickets/14302844
-URL:https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844
-END:VEVENT
-BEGIN:VEVENT
 UID:25559@nycmetal
 DTSTAMP:20261212T090040Z
 DTSTART:20270131T000000Z
@@ -7188,6 +6808,18 @@ DESCRIPTION:Bill: Bronwyn with The Wildmans\, Bronwyn Keith-Hines (country)
  dmans-bowery-palace-tickets/15104403
 URL:https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace
  -tickets/15104403
+END:VEVENT
+BEGIN:VEVENT
+UID:10889@nycmetal
+DTSTAMP:20261212T090040Z
+DTSTART:20270131T000000Z
+DTEND:20270131T040000Z
+SUMMARY:Bronwyn with The Wildmans @ The Bowery Electric
+LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
+DESCRIPTION:Bill: Bronwyn with The Wildmans\, Bronwyn Keith-Hines (country)
+ \nAges: 21+\nTickets: https://www.ticketweb.com/event/bronwyn-bowery-palac
+ e-tickets/14302844
+URL:https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844
 END:VEVENT
 BEGIN:VEVENT
 UID:265@nycmetal
@@ -9564,19 +9196,6 @@ DESCRIPTION:Bill: ALLEYCVT (electronic)\, Kompany (electronic)\, Machaki (e
 URL:https://www.axs.com/events/1655375/alleycvt-tickets
 END:VEVENT
 BEGIN:VEVENT
-UID:777@nycmetal
-DTSTAMP:20261214T030010Z
-DTSTART:20270221T010000Z
-DTEND:20270221T050000Z
-SUMMARY:Daniel Donato's Cosmic Country @ Beacon Theatre
-LOCATION:Beacon Theatre\, 2124 Broadway\, New York\, NY 10023
-DESCRIPTION:Bill: Daniel Donato (blues)\nTickets: https://www.ticketmaster.
- com/daniel-donatos-cosmic-country-new-york-new-york-02-20-2027/event/3B006
- 54FF1B36AB2
-URL:https://www.ticketmaster.com/daniel-donatos-cosmic-country-new-york-new
- -york-02-20-2027/event/3B00654FF1B36AB2
-END:VEVENT
-BEGIN:VEVENT
 UID:778@nycmetal
 DTSTAMP:20261214T030010Z
 DTSTART:20270221T010000Z
@@ -9588,6 +9207,19 @@ DESCRIPTION:Bill: Daniel Donato's Cosmic Country (country)\nTickets: https:
  kets/14391194
 URL:https://www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-th
  eatre-tickets/14391194
+END:VEVENT
+BEGIN:VEVENT
+UID:777@nycmetal
+DTSTAMP:20261214T030010Z
+DTSTART:20270221T010000Z
+DTEND:20270221T050000Z
+SUMMARY:Daniel Donato's Cosmic Country @ Beacon Theatre
+LOCATION:Beacon Theatre\, 2124 Broadway\, New York\, NY 10023
+DESCRIPTION:Bill: Daniel Donato (blues)\nTickets: https://www.ticketmaster.
+ com/daniel-donatos-cosmic-country-new-york-new-york-02-20-2027/event/3B006
+ 54FF1B36AB2
+URL:https://www.ticketmaster.com/daniel-donatos-cosmic-country-new-york-new
+ -york-02-20-2027/event/3B00654FF1B36AB2
 END:VEVENT
 BEGIN:VEVENT
 UID:1167@nycmetal
