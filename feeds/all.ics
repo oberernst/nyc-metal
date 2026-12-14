@@ -3128,20 +3128,6 @@ URL:https://www.ticketmaster.com/express-entry-ripe-not-a-concert-brooklyn-
  new-york-12-31-2026/event/0000651BE135FAF2
 END:VEVENT
 BEGIN:VEVENT
-UID:15665@nycmetal
-DTSTAMP:20261214T090036Z
-DTSTART:20270101T030000Z
-DTEND:20270101T070000Z
-SUMMARY:NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast 
- @ The Bowery Electric
-LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
-DESCRIPTION:Bill: NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midni
- ght Toast\, DJ (dance)\nAges: 21+\nTickets: https://www.ticketweb.com/even
- t/new-years-eve-party-2027-bowery-palace-tickets/15095043
-URL:https://www.ticketweb.com/event/new-years-eve-party-2027-bowery-palace-
- tickets/15095043
-END:VEVENT
-BEGIN:VEVENT
 UID:15479@nycmetal
 DTSTAMP:20261214T090010Z
 DTSTART:20270101T030000Z
@@ -3154,6 +3140,20 @@ DESCRIPTION:Bill: NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midni
  /event/new-years-eve-party-2027-berlin-tickets/15095343
 URL:https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets
  /15095343
+END:VEVENT
+BEGIN:VEVENT
+UID:15665@nycmetal
+DTSTAMP:20261214T090036Z
+DTSTART:20270101T030000Z
+DTEND:20270101T070000Z
+SUMMARY:NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast 
+ @ The Bowery Electric
+LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
+DESCRIPTION:Bill: NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midni
+ ght Toast\, DJ (dance)\nAges: 21+\nTickets: https://www.ticketweb.com/even
+ t/new-years-eve-party-2027-bowery-palace-tickets/15095043
+URL:https://www.ticketweb.com/event/new-years-eve-party-2027-bowery-palace-
+ tickets/15095043
 END:VEVENT
 BEGIN:VEVENT
 UID:952@nycmetal
@@ -6887,6 +6887,18 @@ URL:https://www.ticketweb.com/event/spirit-ghost-consumables-wyyrrd-night-c
  lub-101-tickets/14408804
 END:VEVENT
 BEGIN:VEVENT
+UID:10889@nycmetal
+DTSTAMP:20261214T090036Z
+DTSTART:20270131T000000Z
+DTEND:20270131T040000Z
+SUMMARY:Bronwyn with The Wildmans @ The Bowery Electric
+LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
+DESCRIPTION:Bill: Bronwyn with The Wildmans\, Bronwyn Keith-Hines (country)
+ \nAges: 21+\nTickets: https://www.ticketweb.com/event/bronwyn-bowery-palac
+ e-tickets/14302844
+URL:https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844
+END:VEVENT
+BEGIN:VEVENT
 UID:25559@nycmetal
 DTSTAMP:20261214T090036Z
 DTSTART:20270131T000000Z
@@ -6898,18 +6910,6 @@ DESCRIPTION:Bill: Bronwyn with The Wildmans\, Bronwyn Keith-Hines (country)
  dmans-bowery-palace-tickets/15104403
 URL:https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace
  -tickets/15104403
-END:VEVENT
-BEGIN:VEVENT
-UID:10889@nycmetal
-DTSTAMP:20261214T090036Z
-DTSTART:20270131T000000Z
-DTEND:20270131T040000Z
-SUMMARY:Bronwyn with The Wildmans @ The Bowery Electric
-LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
-DESCRIPTION:Bill: Bronwyn with The Wildmans\, Bronwyn Keith-Hines (country)
- \nAges: 21+\nTickets: https://www.ticketweb.com/event/bronwyn-bowery-palac
- e-tickets/14302844
-URL:https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844
 END:VEVENT
 BEGIN:VEVENT
 UID:265@nycmetal
