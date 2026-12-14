@@ -8313,7 +8313,7 @@
       "label": "UNKNOWN",
       "night": "Saturday, December 26",
       "particulars": [
-        "$33.58",
+        "$36.19",
         "21+",
         "presented by Elsewhere"
       ],
@@ -9608,6 +9608,16 @@
           "name": "Nick León",
           "note": "Matched to a band from the New York area",
           "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
+          "headliner": false,
+          "name": "monica.com",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
         }
       ],
       "date": "2026-12-30",
@@ -9627,8 +9637,8 @@
         "presented by Elsewhere"
       ],
       "starts": "2026-12-30T22:30:00-05:00",
-      "tickets": "https://dice.fm/event/kxp9wo-dylan-brady-nick-len-30th-dec-elsewhere-brooklyn-new-york-tickets",
-      "title": "Dylan Brady, Nick León",
+      "tickets": "https://dice.fm/event/kxp9wo-dylan-brady-nick-len-monicacom-30th-dec-elsewhere-brooklyn-new-york-tickets",
+      "title": "Dylan Brady, Nick León, monica.com",
       "uid": "167@nycmetal",
       "venue": "elsewhere",
       "verdict": "other"
@@ -11601,6 +11611,43 @@
     {
       "acts": [
         {
+          "filing": "strong",
+          "genres": [
+            "dance",
+            "electronic",
+            "house"
+          ],
+          "headliner": true,
+          "name": "Ian Asher",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-01-02",
+      "doors": "8:00 PM",
+      "ends": "2027-01-03T00:00:00-05:00",
+      "genres": [
+        "dance",
+        "electronic",
+        "house"
+      ],
+      "heading": null,
+      "id": "show-terminal-5-1662610",
+      "label": "OTHER",
+      "night": "Saturday, January 2",
+      "particulars": [
+        "18+"
+      ],
+      "starts": "2027-01-02T20:00:00-05:00",
+      "tickets": "https://www.axs.com/events/1662610/ian-asher-tickets",
+      "title": "Ian Asher",
+      "uid": "5910@nycmetal",
+      "venue": "terminal-5",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
           "filing": "unfiled",
           "genres": [],
           "headliner": true,
@@ -11624,43 +11671,6 @@
       "uid": "913@nycmetal",
       "venue": "brooklyn-bowl",
       "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "dance",
-            "electronic",
-            "house"
-          ],
-          "headliner": true,
-          "name": "Ian Asher",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2027-01-02",
-      "doors": "9:00 PM",
-      "ends": "2027-01-03T01:00:00-05:00",
-      "genres": [
-        "dance",
-        "electronic",
-        "house"
-      ],
-      "heading": null,
-      "id": "show-terminal-5-1662610",
-      "label": "OTHER",
-      "night": "Saturday, January 2",
-      "particulars": [
-        "18+"
-      ],
-      "starts": "2027-01-02T21:00:00-05:00",
-      "tickets": "https://www.axs.com/events/1662610/ian-asher-tickets",
-      "title": "Ian Asher",
-      "uid": "5910@nycmetal",
-      "venue": "terminal-5",
-      "verdict": "other"
     },
     {
       "acts": [
@@ -16876,8 +16886,9 @@
       "label": "METAL",
       "night": "Saturday, January 16",
       "particulars": [
-        "$45.97",
+        "$55.17",
         "18+",
+        "SOLD OUT",
         "presented by Saint Vitus"
       ],
       "starts": "2027-01-16T18:00:00-05:00",
@@ -17716,6 +17727,65 @@
       "uid": "1021@nycmetal",
       "venue": "gramercy-theatre",
       "verdict": "unknown"
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Drummers Can Achieve",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Seedy and the Maybes",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "indie-rock",
+            "rock"
+          ],
+          "headliner": false,
+          "name": "Old Monk",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "indie-rock"
+          ],
+          "headliner": false,
+          "name": "The Planes",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-17",
+      "doors": "8:00 PM",
+      "ends": "2027-01-18T00:00:00-05:00",
+      "genres": [
+        "indie-rock",
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-the-broadway-6b1afbf9f7ccd917371916c4",
+      "label": "OTHER",
+      "night": "Sunday, January 17",
+      "particulars": [],
+      "starts": "2027-01-17T20:00:00-05:00",
+      "tickets": "https://www.thebroadway.nyc/showcalendar/drummers-can-achieve-seedy-and-the-maybes-old-monk-the-planes",
+      "title": "Drummers Can Achieve, Seedy and the Maybes, Old Monk + The Planes",
+      "uid": "40798@nycmetal",
+      "venue": "the-broadway",
+      "verdict": "other"
     },
     {
       "acts": [
@@ -26439,6 +26509,39 @@
     {
       "acts": [
         {
+          "filing": "strong",
+          "genres": [
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Big Easy In The Big Apple: Mardi Gras with the Beignet Boiz",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-02-09",
+      "doors": "8:00 PM",
+      "ends": "2027-02-10T00:00:00-05:00",
+      "genres": [
+        "jazz"
+      ],
+      "heading": null,
+      "id": "show-brooklyn-bowl-k7vGF_bl4OYWF",
+      "label": "OTHER",
+      "night": "Tuesday, February 9",
+      "particulars": [
+        "OFF SALE"
+      ],
+      "starts": "2027-02-09T20:00:00-05:00",
+      "tickets": "https://www.ticketmaster.com/big-easy-in-the-big-apple-brooklyn-new-york-02-09-2027/event/0000658AD5830F48",
+      "title": "Big Easy In The Big Apple: Mardi Gras with the Beignet Boiz",
+      "uid": "40096@nycmetal",
+      "venue": "brooklyn-bowl",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
           "filing": "weak",
           "genres": [
             "hard-rock",
@@ -28119,6 +28222,100 @@
         {
           "filing": "strong",
           "genres": [
+            "reggae"
+          ],
+          "headliner": true,
+          "name": "Reggae Fest",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "rnb"
+          ],
+          "headliner": false,
+          "name": "Keith Sweat",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "reggae"
+          ],
+          "headliner": false,
+          "name": "Spragga Benz",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "reggae"
+          ],
+          "headliner": false,
+          "name": "Lady Lava",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "reggae"
+          ],
+          "headliner": false,
+          "name": "Mr. Vegas",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "reggae"
+          ],
+          "headliner": false,
+          "name": "Christopher Martin",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "reggae"
+          ],
+          "headliner": false,
+          "name": "Wayne Wonder",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-02-13",
+      "doors": "8:00 PM",
+      "ends": "2027-02-14T00:00:00-05:00",
+      "genres": [
+        "reggae",
+        "rnb"
+      ],
+      "heading": null,
+      "id": "show-barclays-center-1AdZZ_bGkBfQ3QV",
+      "label": "OTHER",
+      "night": "Saturday, February 13",
+      "particulars": [
+        "OFF SALE"
+      ],
+      "starts": "2027-02-13T20:00:00-05:00",
+      "tickets": "https://www.ticketmaster.com/reggae-fest-lovers-rock-brooklyn-new-york-02-13-2027/event/3000658E946926B4",
+      "title": "Reggae Fest Lover's Rock",
+      "uid": "39867@nycmetal",
+      "venue": "barclays-center",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
             "electronic"
           ],
           "headliner": true,
@@ -29453,12 +29650,34 @@
           "name": "Swimming Paul",
           "note": "Matched to a band from the New York area",
           "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "alternative",
+            "electronic"
+          ],
+          "headliner": false,
+          "name": "Erez",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
+          "headliner": false,
+          "name": "Slaycey",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
         }
       ],
       "date": "2027-02-19",
       "doors": "7:00 PM",
       "ends": "2027-02-19T23:00:00-05:00",
       "genres": [
+        "alternative",
         "dance",
         "electronic",
         "house"
@@ -31369,6 +31588,26 @@
       "verdict": "unknown"
     },
     {
+      "acts": [],
+      "date": "2027-02-25",
+      "doors": "7:30 PM",
+      "ends": "2027-02-25T23:30:00-05:00",
+      "genres": [],
+      "heading": "NY Comedy Festival Presents Bill Burr Live",
+      "id": "show-beacon-theatre-G5diZ_bl_g6uw",
+      "label": "UNKNOWN",
+      "night": "Thursday, February 25",
+      "particulars": [
+        "OFF SALE"
+      ],
+      "starts": "2027-02-25T19:30:00-05:00",
+      "tickets": "https://www.ticketmaster.com/ny-comedy-festival-presents-bill-burr-new-york-new-york-02-25-2027/event/3B00658AD9D47372",
+      "title": "NY Comedy Festival Presents Bill Burr Live",
+      "uid": "39946@nycmetal",
+      "venue": "beacon-theatre",
+      "verdict": "unknown"
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -31564,6 +31803,26 @@
       "uid": "5844@nycmetal",
       "venue": "racket",
       "verdict": "other"
+    },
+    {
+      "acts": [],
+      "date": "2027-02-26",
+      "doors": "7:30 PM",
+      "ends": "2027-02-26T23:30:00-05:00",
+      "genres": [],
+      "heading": "NY Comedy Festival Presents Bill Burr Live",
+      "id": "show-beacon-theatre-G5diZ_bl_zEuX",
+      "label": "UNKNOWN",
+      "night": "Friday, February 26",
+      "particulars": [
+        "OFF SALE"
+      ],
+      "starts": "2027-02-26T19:30:00-05:00",
+      "tickets": "https://www.ticketmaster.com/ny-comedy-festival-presents-bill-burr-new-york-new-york-02-26-2027/event/3B00658AD9E2737E",
+      "title": "NY Comedy Festival Presents Bill Burr Live",
+      "uid": "39947@nycmetal",
+      "venue": "beacon-theatre",
+      "verdict": "unknown"
     },
     {
       "acts": [],
@@ -44302,6 +44561,17 @@
           "name": "Orca",
           "note": "Name-only match: a band of this name plays these genres",
           "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "indie-pop",
+            "indie-rock"
+          ],
+          "headliner": false,
+          "name": "Kinji",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
         }
       ],
       "date": "2027-04-14",
@@ -44310,7 +44580,9 @@
       "genres": [
         "death-metal",
         "groove-metal",
-        "hardcore"
+        "hardcore",
+        "indie-pop",
+        "indie-rock"
       ],
       "heading": null,
       "id": "show-mercury-lounge-k7vGF_bmU0Cwx",
@@ -45913,12 +46185,26 @@
           "name": "Gus Dapperton",
           "note": "Filed under this genre by the ticket seller",
           "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "pop",
+            "electronic",
+            "indie-pop"
+          ],
+          "headliner": false,
+          "name": "the booyah! kids",
+          "note": "Matched to a band from the New York area",
+          "time": null
         }
       ],
       "date": "2027-04-21",
       "doors": "7:00 PM",
       "ends": "2027-04-21T23:00:00-04:00",
       "genres": [
+        "electronic",
+        "indie-pop",
         "pop"
       ],
       "heading": null,
@@ -48836,6 +49122,39 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "progressive-rock",
+            "alternative"
+          ],
+          "headliner": true,
+          "name": "zouz",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-05-06",
+      "doors": "7:00 PM",
+      "ends": "2027-05-06T23:00:00-04:00",
+      "genres": [
+        "alternative",
+        "progressive-rock"
+      ],
+      "heading": null,
+      "id": "show-tv-eye-43574928",
+      "label": "OTHER",
+      "night": "Thursday, May 6",
+      "particulars": [],
+      "starts": "2027-05-06T19:00:00-04:00",
+      "tickets": "https://www.songkick.com/concerts/43574928-zouz-at-tv-eye",
+      "title": "zouz",
+      "uid": "40854@nycmetal",
+      "venue": "tv-eye",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "pop"
@@ -49076,6 +49395,24 @@
       "verdict": "other"
     },
     {
+      "acts": [],
+      "date": "2027-05-09",
+      "doors": "1:00 PM",
+      "ends": "2027-05-09T17:00:00-04:00",
+      "genres": [],
+      "heading": "New York Liberty v. Toronto Tempo: Pre-Game Pass (Watch Warm-Ups)",
+      "id": "show-barclays-center-1kGZvPx9GAu4vQm",
+      "label": "UNKNOWN",
+      "night": "Sunday, May 9",
+      "particulars": [],
+      "starts": "2027-05-09T13:00:00-04:00",
+      "tickets": "https://www.ticketmaster.com/new-york-liberty-v-toronto-tempo-brooklyn-new-york-05-09-2027/event/300065897D5416AE",
+      "title": "New York Liberty v. Toronto Tempo: Pre-Game Pass (Watch Warm-Ups)",
+      "uid": "39912@nycmetal",
+      "venue": "barclays-center",
+      "verdict": "unknown"
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -49255,6 +49592,24 @@
       "uid": "1376@nycmetal",
       "venue": "warsaw",
       "verdict": "other"
+    },
+    {
+      "acts": [],
+      "date": "2027-05-12",
+      "doors": "8:00 PM",
+      "ends": "2027-05-13T00:00:00-04:00",
+      "genres": [],
+      "heading": "New York Liberty v. Washington Mystics: Pre-Game Pass (Watch Warm-Ups)",
+      "id": "show-barclays-center-1kGZvPx9GAupvQw",
+      "label": "UNKNOWN",
+      "night": "Wednesday, May 12",
+      "particulars": [],
+      "starts": "2027-05-12T20:00:00-04:00",
+      "tickets": "https://www.ticketmaster.com/new-york-liberty-v-washington-mystics-brooklyn-new-york-05-12-2027/event/300065897D5816B2",
+      "title": "New York Liberty v. Washington Mystics: Pre-Game Pass (Watch Warm-Ups)",
+      "uid": "39913@nycmetal",
+      "venue": "barclays-center",
+      "verdict": "unknown"
     },
     {
       "acts": [
@@ -49878,6 +50233,24 @@
       "verdict": "other"
     },
     {
+      "acts": [],
+      "date": "2027-05-17",
+      "doors": "7:00 PM",
+      "ends": "2027-05-17T23:00:00-04:00",
+      "genres": [],
+      "heading": "New York Liberty v. Golden State Valkyries: Pre-Game Pass (Warm-Ups)",
+      "id": "show-barclays-center-1kGZvPx9GAu9vQU",
+      "label": "UNKNOWN",
+      "night": "Monday, May 17",
+      "particulars": [],
+      "starts": "2027-05-17T19:00:00-04:00",
+      "tickets": "https://www.ticketmaster.com/new-york-liberty-v-golden-state-brooklyn-new-york-05-17-2027/event/300065897D5C16B6",
+      "title": "New York Liberty v. Golden State Valkyries: Pre-Game Pass (Warm-Ups)",
+      "uid": "39915@nycmetal",
+      "venue": "barclays-center",
+      "verdict": "unknown"
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -50092,6 +50465,24 @@
       "uid": "8098@nycmetal",
       "venue": "le-poisson-rouge",
       "verdict": "other"
+    },
+    {
+      "acts": [],
+      "date": "2027-05-19",
+      "doors": "7:00 PM",
+      "ends": "2027-05-19T23:00:00-04:00",
+      "genres": [],
+      "heading": "New York Liberty v. Los Angeles Sparks: Pre-Game Pass (Watch Warm-Ups)",
+      "id": "show-barclays-center-1kGZvPx9GAubsQB",
+      "label": "UNKNOWN",
+      "night": "Wednesday, May 19",
+      "particulars": [],
+      "starts": "2027-05-19T19:00:00-04:00",
+      "tickets": "https://www.ticketmaster.com/new-york-liberty-v-los-angeles-brooklyn-new-york-05-19-2027/event/300065897D6316BA",
+      "title": "New York Liberty v. Los Angeles Sparks: Pre-Game Pass (Watch Warm-Ups)",
+      "uid": "39916@nycmetal",
+      "venue": "barclays-center",
+      "verdict": "unknown"
     },
     {
       "acts": [
@@ -51296,6 +51687,24 @@
       "verdict": "unknown"
     },
     {
+      "acts": [],
+      "date": "2027-06-05",
+      "doors": "7:00 PM",
+      "ends": "2027-06-05T23:00:00-04:00",
+      "genres": [],
+      "heading": "New York Liberty v. Houston Comets: Pre-Game Pass (Watch Warm-Ups)",
+      "id": "show-barclays-center-1kGZvPx9GAuKoQt",
+      "label": "UNKNOWN",
+      "night": "Saturday, June 5",
+      "particulars": [],
+      "starts": "2027-06-05T19:00:00-04:00",
+      "tickets": "https://www.ticketmaster.com/new-york-liberty-v-houston-comets-brooklyn-new-york-06-05-2027/event/300065897D4D16A9",
+      "title": "New York Liberty v. Houston Comets: Pre-Game Pass (Watch Warm-Ups)",
+      "uid": "39919@nycmetal",
+      "venue": "barclays-center",
+      "verdict": "unknown"
+    },
+    {
       "acts": [
         {
           "filing": "weak",
@@ -51442,6 +51851,42 @@
       "title": "Chaunte Wayans: Apparently, I'm Grown",
       "uid": "1079@nycmetal",
       "venue": "gramercy-theatre",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-06-11",
+      "doors": "7:30 PM",
+      "ends": "2027-06-11T23:30:00-04:00",
+      "genres": [],
+      "heading": "New York Liberty v. Chicago Sky: Pre-Game Pass (Watch Warm-Ups)",
+      "id": "show-barclays-center-16dZZ_bPyG7Ivf_",
+      "label": "UNKNOWN",
+      "night": "Friday, June 11",
+      "particulars": [],
+      "starts": "2027-06-11T19:30:00-04:00",
+      "tickets": "https://www.ticketmaster.com/new-york-liberty-v-chicago-sky-brooklyn-new-york-06-11-2027/event/3000658979A01519",
+      "title": "New York Liberty v. Chicago Sky: Pre-Game Pass (Watch Warm-Ups)",
+      "uid": "39920@nycmetal",
+      "venue": "barclays-center",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-06-13",
+      "doors": "8:00 PM",
+      "ends": "2027-06-14T00:00:00-04:00",
+      "genres": [],
+      "heading": "New York Liberty v. Atlanta Dream: Pre-Game Pass (Watch Warm-Ups)",
+      "id": "show-barclays-center-16dZZ_bPyG7tvfj",
+      "label": "UNKNOWN",
+      "night": "Sunday, June 13",
+      "particulars": [],
+      "starts": "2027-06-13T20:00:00-04:00",
+      "tickets": "https://www.ticketmaster.com/new-york-liberty-v-atlanta-dream-brooklyn-new-york-06-13-2027/event/3000658979A4151C",
+      "title": "New York Liberty v. Atlanta Dream: Pre-Game Pass (Watch Warm-Ups)",
+      "uid": "39921@nycmetal",
+      "venue": "barclays-center",
       "verdict": "unknown"
     },
     {
@@ -51748,6 +52193,24 @@
       "uid": "5907@nycmetal",
       "venue": "brooklyn-steel",
       "verdict": "other"
+    },
+    {
+      "acts": [],
+      "date": "2027-06-19",
+      "doors": "2:00 PM",
+      "ends": "2027-06-19T18:00:00-04:00",
+      "genres": [],
+      "heading": "New York Liberty v. Atlanta Dream: Pre-Game Pass (Watch Warm-Ups)",
+      "id": "show-barclays-center-16dZZ_bPyG7nvfr",
+      "label": "UNKNOWN",
+      "night": "Saturday, June 19",
+      "particulars": [],
+      "starts": "2027-06-19T14:00:00-04:00",
+      "tickets": "https://www.ticketmaster.com/new-york-liberty-v-atlanta-dream-brooklyn-new-york-06-19-2027/event/3000658979A8151E",
+      "title": "New York Liberty v. Atlanta Dream: Pre-Game Pass (Watch Warm-Ups)",
+      "uid": "39922@nycmetal",
+      "venue": "barclays-center",
+      "verdict": "unknown"
     },
     {
       "acts": [
@@ -52142,6 +52605,72 @@
       "verdict": "other"
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "rnb"
+          ],
+          "headliner": true,
+          "name": "Earth, Wind & Fire",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-06-25",
+      "doors": "8:00 PM",
+      "ends": "2027-06-26T00:00:00-04:00",
+      "genres": [
+        "rnb"
+      ],
+      "heading": null,
+      "id": "show-beacon-theatre-G5diZ_bRSWMw1",
+      "label": "OTHER",
+      "night": "Friday, June 25",
+      "particulars": [
+        "OFF SALE"
+      ],
+      "starts": "2027-06-25T20:00:00-04:00",
+      "tickets": "https://www.ticketmaster.com/earth-wind-fire-new-york-new-york-06-25-2027/event/3B00658BF3F77C8A",
+      "title": "Earth, Wind & Fire",
+      "uid": "39984@nycmetal",
+      "venue": "beacon-theatre",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "rnb"
+          ],
+          "headliner": true,
+          "name": "Earth, Wind & Fire",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-06-26",
+      "doors": "8:00 PM",
+      "ends": "2027-06-27T00:00:00-04:00",
+      "genres": [
+        "rnb"
+      ],
+      "heading": null,
+      "id": "show-beacon-theatre-G5diZ_bRST9w8",
+      "label": "OTHER",
+      "night": "Saturday, June 26",
+      "particulars": [
+        "OFF SALE"
+      ],
+      "starts": "2027-06-26T20:00:00-04:00",
+      "tickets": "https://www.ticketmaster.com/earth-wind-fire-new-york-new-york-06-26-2027/event/3B00658BF3FD7C90",
+      "title": "Earth, Wind & Fire",
+      "uid": "39985@nycmetal",
+      "venue": "beacon-theatre",
+      "verdict": "other"
+    },
+    {
       "acts": [],
       "date": "2027-07-09",
       "doors": "8:00 PM",
@@ -52157,6 +52686,24 @@
       "title": "Franco Escamilla - \"El Juicio\" Tour",
       "uid": "1181@nycmetal",
       "venue": "madison-square-garden",
+      "verdict": "unknown"
+    },
+    {
+      "acts": [],
+      "date": "2027-07-10",
+      "doors": "1:00 PM",
+      "ends": "2027-07-10T17:00:00-04:00",
+      "genres": [],
+      "heading": "New York Liberty v. Las Vegas Aces: Pre-Game Pass (Watch Warm-Ups)",
+      "id": "show-barclays-center-16dZZ_bPyG7lofx",
+      "label": "UNKNOWN",
+      "night": "Saturday, July 10",
+      "particulars": [],
+      "starts": "2027-07-10T13:00:00-04:00",
+      "tickets": "https://www.ticketmaster.com/new-york-liberty-v-las-vegas-brooklyn-new-york-07-10-2027/event/3000658979AD1522",
+      "title": "New York Liberty v. Las Vegas Aces: Pre-Game Pass (Watch Warm-Ups)",
+      "uid": "39923@nycmetal",
+      "venue": "barclays-center",
       "verdict": "unknown"
     },
     {
@@ -52220,6 +52767,24 @@
       "uid": "1183@nycmetal",
       "venue": "madison-square-garden",
       "verdict": "other"
+    },
+    {
+      "acts": [],
+      "date": "2027-07-12",
+      "doors": "7:30 PM",
+      "ends": "2027-07-12T23:30:00-04:00",
+      "genres": [],
+      "heading": "New York Liberty v. Seattle Storm: Pre-Game Pass (Watch Warm-Ups)",
+      "id": "show-barclays-center-16dZZ_bPyG7iofi",
+      "label": "UNKNOWN",
+      "night": "Monday, July 12",
+      "particulars": [],
+      "starts": "2027-07-12T19:30:00-04:00",
+      "tickets": "https://www.ticketmaster.com/new-york-liberty-v-seattle-storm-brooklyn-new-york-07-12-2027/event/3000658979B1152C",
+      "title": "New York Liberty v. Seattle Storm: Pre-Game Pass (Watch Warm-Ups)",
+      "uid": "39924@nycmetal",
+      "venue": "barclays-center",
+      "verdict": "unknown"
     },
     {
       "acts": [],
@@ -52353,7 +52918,7 @@
         "COMING SOON"
       ],
       "starts": "2027-07-17T17:00:00-04:00",
-      "tickets": "https://www.axs.com/events/1726921/barry-cant-swim-tickets",
+      "tickets": "https://www.axs.com/events/1726921/barry-can-t-swim-tickets",
       "title": "Barry Can't Swim",
       "uid": "28175@nycmetal",
       "venue": "forest-hills-stadium",
@@ -53006,6 +53571,39 @@
       "uid": "1378@nycmetal",
       "venue": "warsaw",
       "verdict": "heavy"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "folk"
+          ],
+          "headliner": true,
+          "name": "Ed Maverick",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-11-04",
+      "doors": "7:00 PM",
+      "ends": "2027-11-04T23:00:00-04:00",
+      "genres": [
+        "folk"
+      ],
+      "heading": null,
+      "id": "show-brooklyn-paramount-k7vGF_bR7I3Oo",
+      "label": "OTHER",
+      "night": "Thursday, November 4",
+      "particulars": [
+        "OFF SALE"
+      ],
+      "starts": "2027-11-04T19:00:00-04:00",
+      "tickets": "https://www.ticketmaster.com/ed-maverick-brooklyn-new-york-11-04-2027/event/0000658BC4A12811",
+      "title": "Ed Maverick",
+      "uid": "40174@nycmetal",
+      "venue": "brooklyn-paramount",
+      "verdict": "other"
     }
   ],
   "venues": [
@@ -53013,7 +53611,7 @@
       "ahead": "30 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
-      "read": "read Dec 14, 10:00 AM",
+      "read": "read Dec 14, 4:00 PM",
       "slug": "alphaville",
       "url": "https://www.alphavillebk.com/"
     },
@@ -53026,18 +53624,18 @@
       "url": "https://www.barfreda.com/"
     },
     {
-      "ahead": "85 shows ahead",
+      "ahead": "96 shows ahead",
       "name": "Barclays Center",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 14, 10:00 AM",
+      "read": "read Dec 14, 4:00 PM",
       "slug": "barclays-center",
       "url": "https://www.barclayscenter.com/"
     },
     {
-      "ahead": "63 shows ahead",
+      "ahead": "67 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 14, 10:00 AM",
+      "read": "read Dec 14, 4:00 PM",
       "slug": "beacon-theatre",
       "url": "https://www.msg.com/beacon-theatre"
     },
@@ -53053,7 +53651,7 @@
       "ahead": "72 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 14, 10:00 AM",
+      "read": "read Dec 14, 4:00 PM",
       "slug": "bowery-ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/"
     },
@@ -53066,18 +53664,18 @@
       "url": "https://bronxlandia.nyc/"
     },
     {
-      "ahead": "52 shows ahead",
+      "ahead": "53 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 14, 10:00 AM",
+      "read": "read Dec 14, 4:00 PM",
       "slug": "brooklyn-bowl",
       "url": "https://www.brooklynbowl.com/brooklyn"
     },
     {
-      "ahead": "55 shows ahead",
+      "ahead": "56 shows ahead",
       "name": "Brooklyn Paramount",
       "neighborhood": "Downtown Brooklyn",
-      "read": "read Dec 14, 10:00 AM",
+      "read": "read Dec 14, 4:00 PM",
       "slug": "brooklyn-paramount",
       "url": "https://www.brooklynparamount.com/"
     },
@@ -53085,7 +53683,7 @@
       "ahead": "44 shows ahead",
       "name": "Brooklyn Steel",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 14, 10:00 AM",
+      "read": "read Dec 14, 4:00 PM",
       "slug": "brooklyn-steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
@@ -53093,7 +53691,7 @@
       "ahead": "30 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 14, 10:00 AM",
+      "read": "read Dec 14, 4:00 PM",
       "slug": "cassette",
       "url": "https://dice.fm/venue/cassette-922xo"
     },
@@ -53101,7 +53699,7 @@
       "ahead": "3 shows ahead",
       "name": "Citi Field",
       "neighborhood": "Flushing",
-      "read": "read Dec 14, 10:02 AM",
+      "read": "read Dec 14, 4:02 PM",
       "slug": "citi-field",
       "url": "https://www.mlb.com/mets/ballpark"
     },
@@ -53117,7 +53715,7 @@
       "ahead": "20 shows ahead",
       "name": "Elsewhere",
       "neighborhood": "Bushwick",
-      "read": "read Dec 14, 10:00 AM",
+      "read": "read Dec 14, 4:00 PM",
       "slug": "elsewhere",
       "url": "https://www.elsewhere.club/"
     },
@@ -53125,7 +53723,7 @@
       "ahead": "9 shows ahead",
       "name": "Forest Hills Stadium",
       "neighborhood": "Forest Hills",
-      "read": "read Dec 14, 10:01 AM",
+      "read": "read Dec 14, 4:01 PM",
       "slug": "forest-hills-stadium",
       "url": "https://www.foresthillsstadium.com/"
     },
@@ -53133,7 +53731,7 @@
       "ahead": "13 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
-      "read": "read Dec 14, 10:01 AM",
+      "read": "read Dec 14, 4:01 PM",
       "slug": "gold-sounds",
       "url": "https://www.goldsounds.bar/"
     },
@@ -53141,7 +53739,7 @@
       "ahead": "75 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
-      "read": "read Dec 14, 10:01 AM",
+      "read": "read Dec 14, 4:01 PM",
       "slug": "gramercy-theatre",
       "url": "https://www.thegramercytheatre.com/"
     },
@@ -53149,7 +53747,7 @@
       "ahead": "1 show ahead",
       "name": "Hammerstein Ballroom",
       "neighborhood": "Midtown",
-      "read": "read Dec 14, 10:01 AM",
+      "read": "read Dec 14, 4:01 PM",
       "slug": "hammerstein-ballroom",
       "url": "https://www.themanhattancenter.com/"
     },
@@ -53157,7 +53755,7 @@
       "ahead": "66 shows ahead",
       "name": "Irving Plaza",
       "neighborhood": "Union Square",
-      "read": "read Dec 14, 10:01 AM",
+      "read": "read Dec 14, 4:01 PM",
       "slug": "irving-plaza",
       "url": "https://www.irvingplaza.com/"
     },
@@ -53165,7 +53763,7 @@
       "ahead": "2 shows ahead",
       "name": "Kings Theatre",
       "neighborhood": "Flatbush",
-      "read": "read Dec 14, 10:01 AM",
+      "read": "read Dec 14, 4:01 PM",
       "slug": "kings-theatre",
       "url": "https://www.kingstheatre.com/"
     },
@@ -53181,7 +53779,7 @@
       "ahead": "67 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 14, 10:01 AM",
+      "read": "read Dec 14, 4:01 PM",
       "slug": "le-poisson-rouge",
       "url": "https://lpr.com/"
     },
@@ -53189,7 +53787,7 @@
       "ahead": "1 show ahead",
       "name": "Lucky 13 Saloon",
       "neighborhood": "Gowanus",
-      "read": "read Dec 14, 10:02 AM",
+      "read": "read Dec 14, 4:02 PM",
       "slug": "lucky-13-saloon",
       "url": "https://www.lucky13saloon.com/"
     },
@@ -53197,7 +53795,7 @@
       "ahead": "32 shows ahead",
       "name": "Madison Square Garden",
       "neighborhood": "Midtown",
-      "read": "read Dec 14, 10:01 AM",
+      "read": "read Dec 14, 4:01 PM",
       "slug": "madison-square-garden",
       "url": "https://www.msg.com/madison-square-garden"
     },
@@ -53205,7 +53803,7 @@
       "ahead": "3 shows ahead",
       "name": "Market Hotel",
       "neighborhood": "Bushwick",
-      "read": "read Dec 14, 10:01 AM",
+      "read": "read Dec 14, 4:01 PM",
       "slug": "market-hotel",
       "url": "https://www.markethotel.org/"
     },
@@ -53213,7 +53811,7 @@
       "ahead": "89 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 14, 10:01 AM",
+      "read": "read Dec 14, 4:01 PM",
       "slug": "mercury-lounge",
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
@@ -53229,7 +53827,7 @@
       "ahead": "8 shows ahead",
       "name": "Palladium Times Square",
       "neighborhood": "Times Square",
-      "read": "read Dec 14, 10:01 AM",
+      "read": "read Dec 14, 4:01 PM",
       "slug": "palladium-times-square",
       "url": "https://www.palladiumtimessquare.com/"
     },
@@ -53237,7 +53835,7 @@
       "ahead": "6 shows ahead",
       "name": "Pioneer Works",
       "neighborhood": "Red Hook",
-      "read": "read Dec 14, 10:02 AM",
+      "read": "read Dec 14, 4:02 PM",
       "slug": "pioneer-works",
       "url": "https://pioneerworks.org/"
     },
@@ -53245,7 +53843,7 @@
       "ahead": "29 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
-      "read": "read Dec 14, 10:01 AM",
+      "read": "read Dec 14, 4:01 PM",
       "slug": "racket",
       "url": "https://www.racketnyc.com/"
     },
@@ -53253,7 +53851,7 @@
       "ahead": "1 show ahead",
       "name": "Rubulad",
       "neighborhood": "Bushwick",
-      "read": "read Dec 14, 10:02 AM",
+      "read": "read Dec 14, 4:02 PM",
       "slug": "rubulad",
       "url": "https://www.songkick.com/venues/119067-rubulad"
     },
@@ -53261,7 +53859,7 @@
       "ahead": "30 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
-      "read": "read Dec 14, 10:01 AM",
+      "read": "read Dec 14, 4:01 PM",
       "slug": "saint-vitus",
       "url": "https://www.saintvitusbar.com/"
     },
@@ -53269,15 +53867,15 @@
       "ahead": "52 shows ahead",
       "name": "Sony Hall",
       "neighborhood": "Times Square",
-      "read": "read Dec 14, 10:02 AM",
+      "read": "read Dec 14, 4:02 PM",
       "slug": "sony-hall",
       "url": "https://www.sonyhall.com/"
     },
     {
-      "ahead": "34 shows ahead",
+      "ahead": "35 shows ahead",
       "name": "TV Eye",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 14, 10:02 AM",
+      "read": "read Dec 14, 4:02 PM",
       "slug": "tv-eye",
       "url": "https://tveyenyc.com/"
     },
@@ -53285,7 +53883,7 @@
       "ahead": "19 shows ahead",
       "name": "Terminal 5",
       "neighborhood": "Hell's Kitchen",
-      "read": "read Dec 14, 10:02 AM",
+      "read": "read Dec 14, 4:02 PM",
       "slug": "terminal-5",
       "url": "https://www.bowerypresents.com/terminal-5"
     },
@@ -53298,10 +53896,10 @@
       "url": "https://www.theboweryelectric.com/"
     },
     {
-      "ahead": "8 shows ahead",
+      "ahead": "9 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
-      "read": "read Dec 14, 10:02 AM",
+      "read": "read Dec 14, 4:02 PM",
       "slug": "the-broadway",
       "url": "https://www.thebroadway.nyc/"
     },
@@ -53309,7 +53907,7 @@
       "ahead": "2 shows ahead",
       "name": "The Brooklyn Monarch",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 14, 10:00 AM",
+      "read": "read Dec 14, 4:00 PM",
       "slug": "brooklyn-monarch",
       "url": "https://www.thebrooklynmonarch.com/"
     },
@@ -53317,7 +53915,7 @@
       "ahead": "3 shows ahead",
       "name": "The Gutter",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 14, 10:02 AM",
+      "read": "read Dec 14, 4:02 PM",
       "slug": "the-gutter",
       "url": "https://gutterbarbowl.com/williamsburg"
     },
@@ -53333,7 +53931,7 @@
       "ahead": "1 show ahead",
       "name": "The Meadows",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 14, 10:02 AM",
+      "read": "read Dec 14, 4:02 PM",
       "slug": "the-meadows",
       "url": "https://www.thebrooklynmonarch.com/venues"
     },
@@ -53341,7 +53939,7 @@
       "ahead": "16 shows ahead",
       "name": "Trans-Pecos",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 14, 10:02 AM",
+      "read": "read Dec 14, 4:02 PM",
       "slug": "trans-pecos",
       "url": "https://www.thetranspecos.com/"
     },
@@ -53349,7 +53947,7 @@
       "ahead": "4 shows ahead",
       "name": "Under the K Bridge Park",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 14, 10:02 AM",
+      "read": "read Dec 14, 4:02 PM",
       "slug": "under-the-k-bridge",
       "url": "https://underthekbridge.org/"
     },
@@ -53357,7 +53955,7 @@
       "ahead": "30 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 14, 10:02 AM",
+      "read": "read Dec 14, 4:02 PM",
       "slug": "union-pool",
       "url": "https://www.union-pool.com/"
     },
@@ -53365,7 +53963,7 @@
       "ahead": "34 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 14, 10:02 AM",
+      "read": "read Dec 14, 4:02 PM",
       "slug": "warsaw",
       "url": "https://www.warsawconcerts.com/"
     },
@@ -53373,7 +53971,7 @@
       "ahead": "49 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
-      "read": "read Dec 14, 10:02 AM",
+      "read": "read Dec 14, 4:02 PM",
       "slug": "webster-hall",
       "url": "https://www.websterhall.com/"
     }
