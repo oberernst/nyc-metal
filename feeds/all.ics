@@ -6810,18 +6810,6 @@ URL:https://www.ticketweb.com/event/spirit-ghost-consumables-wyyrrd-night-c
  lub-101-tickets/14408804
 END:VEVENT
 BEGIN:VEVENT
-UID:10889@nycmetal
-DTSTAMP:20261215T090040Z
-DTSTART:20270131T000000Z
-DTEND:20270131T040000Z
-SUMMARY:Bronwyn with The Wildmans @ The Bowery Electric
-LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
-DESCRIPTION:Bill: Bronwyn with The Wildmans\, Bronwyn Keith-Hines (country)
- \nAges: 21+\nTickets: https://www.ticketweb.com/event/bronwyn-bowery-palac
- e-tickets/14302844
-URL:https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844
-END:VEVENT
-BEGIN:VEVENT
 UID:25559@nycmetal
 DTSTAMP:20261215T090040Z
 DTSTART:20270131T000000Z
@@ -6833,6 +6821,18 @@ DESCRIPTION:Bill: Bronwyn with The Wildmans\, Bronwyn Keith-Hines (country)
  dmans-bowery-palace-tickets/15104403
 URL:https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace
  -tickets/15104403
+END:VEVENT
+BEGIN:VEVENT
+UID:10889@nycmetal
+DTSTAMP:20261215T090040Z
+DTSTART:20270131T000000Z
+DTEND:20270131T040000Z
+SUMMARY:Bronwyn with The Wildmans @ The Bowery Electric
+LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
+DESCRIPTION:Bill: Bronwyn with The Wildmans\, Bronwyn Keith-Hines (country)
+ \nAges: 21+\nTickets: https://www.ticketweb.com/event/bronwyn-bowery-palac
+ e-tickets/14302844
+URL:https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844
 END:VEVENT
 BEGIN:VEVENT
 UID:265@nycmetal
