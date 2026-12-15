@@ -8,32 +8,6 @@ X-WR-CALNAME:NYC Metal
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 BEGIN:VEVENT
-UID:11365@nycmetal
-DTSTAMP:20261214T090217Z
-DTSTART:20261215T000000Z
-DTEND:20261215T040000Z
-SUMMARY:rocknite.ny @ Night Club 101
-LOCATION:Night Club 101\, 101 Avenue A\, New York\, NY 10009
-DESCRIPTION:Bill: rocknite.ny\, Freya (metalcore\, hardcore)\, Isabella Ash
- ton\, Valetinna\, The Projections (punk)\nTickets: https://www.ticketweb.c
- om/event/rockniteny-night-club-101-tickets/15086313
-URL:https://www.ticketweb.com/event/rockniteny-night-club-101-tickets/15086
- 313
-END:VEVENT
-BEGIN:VEVENT
-UID:10689@nycmetal
-DTSTAMP:20261214T090010Z
-DTSTART:20261215T010000Z
-DTEND:20261215T050000Z
-SUMMARY:The Cabaret Burlesque presents: Code Red @ Berlin
-LOCATION:Berlin\, 25 Avenue A\, New York\, NY 10009
-DESCRIPTION:Bill: Code Red (thrash-metal\, metal)\, Cabaret Burlesque\nAges
- : 21+\nTickets: https://www.ticketweb.com/event/the-cabaret-burlesque-pres
- ents-code-berlin-tickets/15052623
-URL:https://www.ticketweb.com/event/the-cabaret-burlesque-presents-code-ber
- lin-tickets/15052623
-END:VEVENT
-BEGIN:VEVENT
 UID:7993@nycmetal
 DTSTAMP:20261215T030212Z
 DTSTART:20261216T020000Z

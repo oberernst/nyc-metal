@@ -8,198 +8,6 @@ X-WR-CALNAME:NYC Metal · everything
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 BEGIN:VEVENT
-UID:142@nycmetal
-DTSTAMP:20261215T030031Z
-DTSTART:20261214T220000Z
-DTEND:20261215T020000Z
-SUMMARY:BOUBOUKI GREEK POP-UP @ Cassette
-LOCATION:Cassette\, 68-38 Forest Ave\, Ridgewood\, NY 11385
-DESCRIPTION:Price: Free\nAges: 21+\nTickets: https://dice.fm/event/99emb6-b
- oubouki-greek-pop-up-14th-dec-cassette-new-york-city-tickets
-URL:https://dice.fm/event/99emb6-boubouki-greek-pop-up-14th-dec-cassette-ne
- w-york-city-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:1203@nycmetal
-DTSTAMP:20261215T030122Z
-DTSTART:20261214T230000Z
-DTEND:20261215T030000Z
-SUMMARY:Rozes @ Mercury Lounge
-LOCATION:Mercury Lounge\, 217 E Houston St\, New York\, NY 10002
-DESCRIPTION:Bill: Rozes (pop)\nTickets: https://www.ticketmaster.com/rozes-
- new-york-new-york-12-14-2026/event/0000655EA3BC8D02
-URL:https://www.ticketmaster.com/rozes-new-york-new-york-12-14-2026/event/0
- 000655EA3BC8D02
-END:VEVENT
-BEGIN:VEVENT
-UID:113@nycmetal
-DTSTAMP:20261215T030002Z
-DTSTART:20261214T233000Z
-DTEND:20261215T033000Z
-SUMMARY:Yard Sale Comedy Open Mic @ Alphaville
-LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
-DESCRIPTION:Price: Free\nAges: 21+\nTickets: https://dice.fm/event/lq8all-y
- ard-sale-comedy-open-mic-14th-dec-alphaville-new-york-tickets
-URL:https://dice.fm/event/lq8all-yard-sale-comedy-open-mic-14th-dec-alphavi
- lle-new-york-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:826@nycmetal
-DTSTAMP:20261215T030011Z
-DTSTART:20261215T000000Z
-DTEND:20261215T040000Z
-SUMMARY:Christmas in New York with EJAE: A Holiday Show! @ Bowery Ballroom
-LOCATION:Bowery Ballroom\, 6 Delancey St\, New York\, NY 10002
-DESCRIPTION:Bill: EJAE (pop)\nTickets: https://www.ticketmaster.com/christm
- as-in-new-york-with-ejae-new-york-new-york-12-14-2026/event/0000656ACBDDFD
- 6C
-URL:https://www.ticketmaster.com/christmas-in-new-york-with-ejae-new-york-n
- ew-york-12-14-2026/event/0000656ACBDDFD6C
-END:VEVENT
-BEGIN:VEVENT
-UID:10869@nycmetal
-DTSTAMP:20261214T090036Z
-DTSTART:20261215T000000Z
-DTEND:20261215T040000Z
-SUMMARY:Continental Shelf | Charity Run | A Glass Box @ The Bowery Electric
-LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
-DESCRIPTION:Bill: Continental Shelf (indie-rock\, post-punk)\, Charity Run 
- (indie-rock)\, A Glass Box (alternative\, rock\, emo)\nAges: 21+\nTickets:
-  https://www.ticketweb.com/event/continental-shelf-charity-run-bowery-pala
- ce-tickets/15076973
-URL:https://www.ticketweb.com/event/continental-shelf-charity-run-bowery-pa
- lace-tickets/15076973
-END:VEVENT
-BEGIN:VEVENT
-UID:8@nycmetal
-DTSTAMP:20261214T210107Z
-DTSTART:20261215T000000Z
-DTEND:20261215T040000Z
-SUMMARY:Massa Nera // Shy\, Low // Burial Dance // Mayakovsky @ Gold Sounds
-LOCATION:Gold Sounds\, 44 Wilson Ave\, Brooklyn\, NY 11237
-DESCRIPTION:Bill: Massa Nera (punk\, screamo)\, Shy\, Low (post-rock)\, Bur
- ial Dance (punk\, screamo\, hardcore)\, Mayakovsky (punk\, hardcore\, emo)
- \nPrice: $17.31\nAges: All ages\nTickets: https://dice.fm/event/g7odga-mas
- sa-nera-shy-low-burial-dance-mayakovsky-14th-dec-gold-sounds-new-york-tick
- ets
-URL:https://dice.fm/event/g7odga-massa-nera-shy-low-burial-dance-mayakovsky
- -14th-dec-gold-sounds-new-york-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:11364@nycmetal
-DTSTAMP:20261214T090217Z
-DTSTART:20261215T000000Z
-DTEND:20261215T040000Z
-SUMMARY:Reunion Shorts @ Night Club 101
-LOCATION:Night Club 101\, 101 Avenue A\, New York\, NY 10009
-DESCRIPTION:Bill: Reunion Shorts\, Reunion Film Screening\nTickets: https:/
- /www.ticketweb.com/event/reunion-shorts-night-club-101-tickets/15068703
-URL:https://www.ticketweb.com/event/reunion-shorts-night-club-101-tickets/1
- 5068703
-END:VEVENT
-BEGIN:VEVENT
-UID:1006@nycmetal
-DTSTAMP:20261215T030107Z
-DTSTART:20261215T000000Z
-DTEND:20261215T040000Z
-SUMMARY:Russell Howard @ Gramercy Theatre
-LOCATION:Gramercy Theatre\, 127 E 23rd St\, New York\, NY 10010
-DESCRIPTION:Ages: 16+\nTickets: https://www.ticketmaster.com/russell-howard
- -new-york-new-york-12-14-2026/event/00006522C2D6C7CD
-URL:https://www.ticketmaster.com/russell-howard-new-york-new-york-12-14-202
- 6/event/00006522C2D6C7CD
-END:VEVENT
-BEGIN:VEVENT
-UID:11365@nycmetal
-DTSTAMP:20261214T090217Z
-DTSTART:20261215T000000Z
-DTEND:20261215T040000Z
-SUMMARY:rocknite.ny @ Night Club 101
-LOCATION:Night Club 101\, 101 Avenue A\, New York\, NY 10009
-DESCRIPTION:Bill: rocknite.ny\, Freya (metalcore\, hardcore)\, Isabella Ash
- ton\, Valetinna\, The Projections (punk)\nTickets: https://www.ticketweb.c
- om/event/rockniteny-night-club-101-tickets/15086313
-URL:https://www.ticketweb.com/event/rockniteny-night-club-101-tickets/15086
- 313
-END:VEVENT
-BEGIN:VEVENT
-UID:143@nycmetal
-DTSTAMP:20261215T030031Z
-DTSTART:20261215T003000Z
-DTEND:20261215T043000Z
-SUMMARY:EBBA\, AGGIE MILLER\, MAYA KEREN @ Cassette
-LOCATION:Cassette\, 68-38 Forest Ave\, Ridgewood\, NY 11385
-DESCRIPTION:Bill: EBBA (punk)\, Aggie Miller (rock)\, Maya Keren (singer-so
- ngwriter)\nPrice: $18.04\nAges: 21+\nTickets: https://dice.fm/event/8v3dpr
- -ebba-aggie-miller-maya-keren-14th-dec-cassette-new-york-city-tickets
-URL:https://dice.fm/event/8v3dpr-ebba-aggie-miller-maya-keren-14th-dec-cass
- ette-new-york-city-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:758@nycmetal
-DTSTAMP:20261215T030007Z
-DTSTART:20261215T003000Z
-DTEND:20261215T043000Z
-SUMMARY:SHOSHANA BEAN: Live at the Beacon\, One Night Only @ Beacon Theatre
-LOCATION:Beacon Theatre\, 2124 Broadway\, New York\, NY 10023
-DESCRIPTION:Bill: Shoshana Bean (rnb)\nTickets: https://www.ticketmaster.co
- m/shoshana-bean-live-at-the-beacon-new-york-new-york-12-14-2026/event/3B00
- 653109EBCEFF
-URL:https://www.ticketmaster.com/shoshana-bean-live-at-the-beacon-new-york-
- new-york-12-14-2026/event/3B00653109EBCEFF
-END:VEVENT
-BEGIN:VEVENT
-UID:10689@nycmetal
-DTSTAMP:20261214T090010Z
-DTSTART:20261215T010000Z
-DTEND:20261215T050000Z
-SUMMARY:The Cabaret Burlesque presents: Code Red @ Berlin
-LOCATION:Berlin\, 25 Avenue A\, New York\, NY 10009
-DESCRIPTION:Bill: Code Red (thrash-metal\, metal)\, Cabaret Burlesque\nAges
- : 21+\nTickets: https://www.ticketweb.com/event/the-cabaret-burlesque-pres
- ents-code-berlin-tickets/15052623
-URL:https://www.ticketweb.com/event/the-cabaret-burlesque-presents-code-ber
- lin-tickets/15052623
-END:VEVENT
-BEGIN:VEVENT
-UID:114@nycmetal
-DTSTAMP:20261215T030002Z
-DTSTART:20261215T013000Z
-DTEND:20261215T053000Z
-SUMMARY:Karaoke Mondays @ Alphaville
-LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
-DESCRIPTION:Bill: Karaoke Mondays\nPrice: Free\nAges: 21+\nTickets: https:/
- /dice.fm/event/m2xbm9-karaoke-mondays-14th-dec-alphaville-new-york-tickets
-URL:https://dice.fm/event/m2xbm9-karaoke-mondays-14th-dec-alphaville-new-yo
- rk-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:251@nycmetal
-DTSTAMP:20261215T030217Z
-DTSTART:20261215T013000Z
-DTEND:20261215T053000Z
-SUMMARY:Rev. Vince Anderson & The Love Choir! @ Union Pool
-LOCATION:Union Pool\, 484 Union Ave\, Brooklyn\, NY 11211
-DESCRIPTION:Bill: Rev. Vince Anderson (blues)\nPrice: Free\nTickets: https:
- //dice.fm/event/6doby7-rev-vince-anderson-the-love-choir-14th-dec-union-po
- ol-new-york-tickets
-URL:https://dice.fm/event/6doby7-rev-vince-anderson-the-love-choir-14th-dec
- -union-pool-new-york-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:1204@nycmetal
-DTSTAMP:20261215T030122Z
-DTSTART:20261215T020000Z
-DTEND:20261215T060000Z
-SUMMARY:Your Old Droog @ Mercury Lounge
-LOCATION:Mercury Lounge\, 217 E Houston St\, New York\, NY 10002
-DESCRIPTION:Bill: Your Old Droog (hip-hop)\, Bruiser Wolf (hip-hop)\nTicket
- s: https://www.ticketmaster.com/your-old-droog-new-york-new-york-12-14-202
- 6/event/00006550CAC9DEC8
-URL:https://www.ticketmaster.com/your-old-droog-new-york-new-york-12-14-202
- 6/event/00006550CAC9DEC8
-END:VEVENT
-BEGIN:VEVENT
 UID:1205@nycmetal
 DTSTAMP:20261215T030122Z
 DTSTART:20261215T230000Z
@@ -6940,18 +6748,6 @@ URL:https://www.ticketweb.com/event/spirit-ghost-consumables-wyyrrd-night-c
  lub-101-tickets/14408804
 END:VEVENT
 BEGIN:VEVENT
-UID:10889@nycmetal
-DTSTAMP:20261214T090036Z
-DTSTART:20270131T000000Z
-DTEND:20270131T040000Z
-SUMMARY:Bronwyn with The Wildmans @ The Bowery Electric
-LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
-DESCRIPTION:Bill: Bronwyn with The Wildmans\, Bronwyn Keith-Hines (country)
- \nAges: 21+\nTickets: https://www.ticketweb.com/event/bronwyn-bowery-palac
- e-tickets/14302844
-URL:https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844
-END:VEVENT
-BEGIN:VEVENT
 UID:25559@nycmetal
 DTSTAMP:20261214T090036Z
 DTSTART:20270131T000000Z
@@ -6963,6 +6759,18 @@ DESCRIPTION:Bill: Bronwyn with The Wildmans\, Bronwyn Keith-Hines (country)
  dmans-bowery-palace-tickets/15104403
 URL:https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace
  -tickets/15104403
+END:VEVENT
+BEGIN:VEVENT
+UID:10889@nycmetal
+DTSTAMP:20261214T090036Z
+DTSTART:20270131T000000Z
+DTEND:20270131T040000Z
+SUMMARY:Bronwyn with The Wildmans @ The Bowery Electric
+LOCATION:The Bowery Electric\, 327 Bowery\, New York\, NY 10003
+DESCRIPTION:Bill: Bronwyn with The Wildmans\, Bronwyn Keith-Hines (country)
+ \nAges: 21+\nTickets: https://www.ticketweb.com/event/bronwyn-bowery-palac
+ e-tickets/14302844
+URL:https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844
 END:VEVENT
 BEGIN:VEVENT
 UID:265@nycmetal
@@ -9369,19 +9177,6 @@ DESCRIPTION:Bill: ALLEYCVT (electronic)\, Kompany (electronic)\, Machaki (e
 URL:https://www.axs.com/events/1655375/alleycvt-tickets
 END:VEVENT
 BEGIN:VEVENT
-UID:777@nycmetal
-DTSTAMP:20261215T030007Z
-DTSTART:20270221T010000Z
-DTEND:20270221T050000Z
-SUMMARY:Daniel Donato's Cosmic Country @ Beacon Theatre
-LOCATION:Beacon Theatre\, 2124 Broadway\, New York\, NY 10023
-DESCRIPTION:Bill: Daniel Donato (blues)\nTickets: https://www.ticketmaster.
- com/daniel-donatos-cosmic-country-new-york-new-york-02-20-2027/event/3B006
- 54FF1B36AB2
-URL:https://www.ticketmaster.com/daniel-donatos-cosmic-country-new-york-new
- -york-02-20-2027/event/3B00654FF1B36AB2
-END:VEVENT
-BEGIN:VEVENT
 UID:778@nycmetal
 DTSTAMP:20261215T030007Z
 DTSTART:20270221T010000Z
@@ -9393,6 +9188,19 @@ DESCRIPTION:Bill: Daniel Donato's Cosmic Country (country)\nTickets: https:
  kets/14391194
 URL:https://www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-th
  eatre-tickets/14391194
+END:VEVENT
+BEGIN:VEVENT
+UID:777@nycmetal
+DTSTAMP:20261215T030007Z
+DTSTART:20270221T010000Z
+DTEND:20270221T050000Z
+SUMMARY:Daniel Donato's Cosmic Country @ Beacon Theatre
+LOCATION:Beacon Theatre\, 2124 Broadway\, New York\, NY 10023
+DESCRIPTION:Bill: Daniel Donato (blues)\nTickets: https://www.ticketmaster.
+ com/daniel-donatos-cosmic-country-new-york-new-york-02-20-2027/event/3B006
+ 54FF1B36AB2
+URL:https://www.ticketmaster.com/daniel-donatos-cosmic-country-new-york-new
+ -york-02-20-2027/event/3B00654FF1B36AB2
 END:VEVENT
 BEGIN:VEVENT
 UID:1167@nycmetal

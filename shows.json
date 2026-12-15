@@ -403,617 +403,6 @@
   },
   "shows": [
     {
-      "acts": [],
-      "date": "2026-12-14",
-      "doors": "5:00 PM",
-      "ends": "2026-12-14T21:00:00-05:00",
-      "genres": [],
-      "heading": "BOUBOUKI GREEK POP-UP",
-      "id": "show-cassette-6aeb849e6e90670001c380ae",
-      "label": "UNKNOWN",
-      "night": "Monday, December 14",
-      "particulars": [
-        "Free",
-        "21+",
-        "OFF SALE",
-        "presented by Cassette"
-      ],
-      "starts": "2026-12-14T17:00:00-05:00",
-      "tickets": "https://dice.fm/event/99emb6-boubouki-greek-pop-up-14th-dec-cassette-new-york-city-tickets",
-      "title": "BOUBOUKI GREEK POP-UP",
-      "uid": "142@nycmetal",
-      "venue": "cassette",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "pop"
-          ],
-          "headliner": true,
-          "name": "Rozes",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-14",
-      "doors": "6:00 PM",
-      "ends": "2026-12-14T22:00:00-05:00",
-      "genres": [
-        "pop"
-      ],
-      "heading": null,
-      "id": "show-mercury-lounge-k7vGF_4BNRFVe",
-      "label": "OTHER",
-      "night": "Monday, December 14",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-14T18:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/rozes-new-york-new-york-12-14-2026/event/0000655EA3BC8D02",
-      "title": "Rozes",
-      "uid": "1203@nycmetal",
-      "venue": "mercury-lounge",
-      "verdict": "other"
-    },
-    {
-      "acts": [],
-      "date": "2026-12-14",
-      "doors": "6:30 PM",
-      "ends": "2026-12-14T22:30:00-05:00",
-      "genres": [],
-      "heading": "Yard Sale Comedy Open Mic",
-      "id": "show-alphaville-6b0deb14f99de8000124f338",
-      "label": "UNKNOWN",
-      "night": "Monday, December 14",
-      "particulars": [
-        "Free",
-        "21+",
-        "OFF SALE",
-        "presented by ALPHAVILLE"
-      ],
-      "starts": "2026-12-14T18:30:00-05:00",
-      "tickets": "https://dice.fm/event/lq8all-yard-sale-comedy-open-mic-14th-dec-alphaville-new-york-tickets",
-      "title": "Yard Sale Comedy Open Mic",
-      "uid": "113@nycmetal",
-      "venue": "alphaville",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "pop"
-          ],
-          "headliner": true,
-          "name": "EJAE",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-14",
-      "doors": "7:00 PM",
-      "ends": "2026-12-14T23:00:00-05:00",
-      "genres": [
-        "pop"
-      ],
-      "heading": null,
-      "id": "show-bowery-ballroom-k7vGF_pl5MLgi",
-      "label": "OTHER",
-      "night": "Monday, December 14",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-14T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/christmas-in-new-york-with-ejae-new-york-new-york-12-14-2026/event/0000656ACBDDFD6C",
-      "title": "Christmas in New York with EJAE: A Holiday Show!",
-      "uid": "826@nycmetal",
-      "venue": "bowery-ballroom",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "indie-rock",
-            "post-punk"
-          ],
-          "headliner": true,
-          "name": "Continental Shelf",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "indie-rock"
-          ],
-          "headliner": false,
-          "name": "Charity Run",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "alternative",
-            "rock",
-            "emo"
-          ],
-          "headliner": false,
-          "name": "A Glass Box",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-14",
-      "doors": "7:00 PM",
-      "ends": "2026-12-14T23:00:00-05:00",
-      "genres": [
-        "alternative",
-        "emo",
-        "indie-rock",
-        "post-punk",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-bowery-electric-15076973",
-      "label": "OTHER",
-      "night": "Monday, December 14",
-      "particulars": [
-        "21+"
-      ],
-      "starts": "2026-12-14T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/continental-shelf-charity-run-bowery-palace-tickets/15076973",
-      "title": "Continental Shelf | Charity Run | A Glass Box",
-      "uid": "10869@nycmetal",
-      "venue": "bowery-electric",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "punk",
-            "screamo"
-          ],
-          "headliner": false,
-          "name": "Massa Nera",
-          "note": "Matched to a band from the New York area",
-          "time": "9:50 PM"
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "post-rock"
-          ],
-          "headliner": false,
-          "name": "Shy, Low",
-          "note": "Matched to a band from the New York area",
-          "time": "9:00 PM"
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "punk",
-            "screamo",
-            "hardcore"
-          ],
-          "headliner": false,
-          "name": "Burial Dance",
-          "note": "Matched to a band from the New York area",
-          "time": "8:20 PM"
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "punk",
-            "hardcore",
-            "emo"
-          ],
-          "headliner": false,
-          "name": "Mayakovsky",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": "7:45 PM"
-        }
-      ],
-      "date": "2026-12-14",
-      "doors": "7:00 PM",
-      "ends": "2026-12-14T23:00:00-05:00",
-      "genres": [
-        "hardcore",
-        "punk",
-        "screamo",
-        "emo",
-        "post-rock"
-      ],
-      "heading": null,
-      "id": "show-gold-sounds-6afd4fe035994c00011354de",
-      "label": "HEAVY",
-      "night": "Monday, December 14",
-      "particulars": [
-        "$17.31",
-        "All ages",
-        "presented by Collective Effort NYC"
-      ],
-      "starts": "2026-12-14T19:00:00-05:00",
-      "tickets": "https://dice.fm/event/g7odga-massa-nera-shy-low-burial-dance-mayakovsky-14th-dec-gold-sounds-new-york-tickets",
-      "title": "Massa Nera // Shy, Low // Burial Dance // Mayakovsky",
-      "uid": "8@nycmetal",
-      "venue": "gold-sounds",
-      "verdict": "heavy"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Reunion Shorts",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "Reunion Film Screening",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-14",
-      "doors": "7:00 PM",
-      "ends": "2026-12-14T23:00:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-night-club-101-15068703",
-      "label": "UNKNOWN",
-      "night": "Monday, December 14",
-      "particulars": [],
-      "starts": "2026-12-14T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/reunion-shorts-night-club-101-tickets/15068703",
-      "title": "Reunion Shorts",
-      "uid": "11364@nycmetal",
-      "venue": "night-club-101",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [],
-      "date": "2026-12-14",
-      "doors": "7:00 PM",
-      "ends": "2026-12-14T23:00:00-05:00",
-      "genres": [],
-      "heading": "Russell Howard",
-      "id": "show-gramercy-theatre-k7vGF_35egiLu",
-      "label": "UNKNOWN",
-      "night": "Monday, December 14",
-      "particulars": [
-        "16+",
-        "OFF SALE"
-      ],
-      "starts": "2026-12-14T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/russell-howard-new-york-new-york-12-14-2026/event/00006522C2D6C7CD",
-      "title": "Russell Howard",
-      "uid": "1006@nycmetal",
-      "venue": "gramercy-theatre",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "rocknite.ny",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "metalcore",
-            "hardcore"
-          ],
-          "headliner": true,
-          "name": "Freya",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Isabella Ashton",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Valetinna",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "punk"
-          ],
-          "headliner": false,
-          "name": "The Projections",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-14",
-      "doors": "7:00 PM",
-      "ends": "2026-12-14T23:00:00-05:00",
-      "genres": [
-        "metalcore",
-        "hardcore",
-        "punk"
-      ],
-      "heading": null,
-      "id": "show-night-club-101-15086313",
-      "label": "METAL",
-      "night": "Monday, December 14",
-      "particulars": [],
-      "starts": "2026-12-14T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/rockniteny-night-club-101-tickets/15086313",
-      "title": "rocknite.ny",
-      "uid": "11365@nycmetal",
-      "venue": "night-club-101",
-      "verdict": "metal"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "punk"
-          ],
-          "headliner": false,
-          "name": "EBBA",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Aggie Miller",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "singer-songwriter"
-          ],
-          "headliner": false,
-          "name": "Maya Keren",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-14",
-      "doors": "7:30 PM",
-      "ends": "2026-12-14T23:30:00-05:00",
-      "genres": [
-        "punk",
-        "rock",
-        "singer-songwriter"
-      ],
-      "heading": null,
-      "id": "show-cassette-6b0c3c6361634900012a9c8b",
-      "label": "HEAVY",
-      "night": "Monday, December 14",
-      "particulars": [
-        "$18.04",
-        "21+",
-        "presented by Cassette"
-      ],
-      "starts": "2026-12-14T19:30:00-05:00",
-      "tickets": "https://dice.fm/event/8v3dpr-ebba-aggie-miller-maya-keren-14th-dec-cassette-new-york-city-tickets",
-      "title": "EBBA, AGGIE MILLER, MAYA KEREN",
-      "uid": "143@nycmetal",
-      "venue": "cassette",
-      "verdict": "heavy"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rnb"
-          ],
-          "headliner": true,
-          "name": "Shoshana Bean",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-14",
-      "doors": "7:30 PM",
-      "ends": "2026-12-14T23:30:00-05:00",
-      "genres": [
-        "rnb"
-      ],
-      "heading": null,
-      "id": "show-beacon-theatre-G5diZ_K7aBHDT",
-      "label": "OTHER",
-      "night": "Monday, December 14",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "starts": "2026-12-14T19:30:00-05:00",
-      "tickets": "https://www.ticketmaster.com/shoshana-bean-live-at-the-beacon-new-york-new-york-12-14-2026/event/3B00653109EBCEFF",
-      "title": "SHOSHANA BEAN: Live at the Beacon, One Night Only",
-      "uid": "758@nycmetal",
-      "venue": "beacon-theatre",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "thrash-metal",
-            "metal"
-          ],
-          "headliner": false,
-          "name": "Code Red",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "Cabaret Burlesque",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-14",
-      "doors": "8:00 PM",
-      "ends": "2026-12-15T00:00:00-05:00",
-      "genres": [
-        "metal",
-        "thrash-metal"
-      ],
-      "heading": null,
-      "id": "show-berlin-15052623",
-      "label": "METAL?",
-      "night": "Monday, December 14",
-      "particulars": [
-        "21+"
-      ],
-      "starts": "2026-12-14T20:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/the-cabaret-burlesque-presents-code-berlin-tickets/15052623",
-      "title": "The Cabaret Burlesque presents: Code Red",
-      "uid": "10689@nycmetal",
-      "venue": "berlin",
-      "verdict": "possible"
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Karaoke Mondays",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-14",
-      "doors": "8:30 PM",
-      "ends": "2026-12-15T00:30:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-alphaville-6b0deab9f99de80001cfc611",
-      "label": "UNKNOWN",
-      "night": "Monday, December 14",
-      "particulars": [
-        "Free",
-        "21+",
-        "OFF SALE",
-        "presented by ALPHAVILLE"
-      ],
-      "starts": "2026-12-14T20:30:00-05:00",
-      "tickets": "https://dice.fm/event/m2xbm9-karaoke-mondays-14th-dec-alphaville-new-york-tickets",
-      "title": "Karaoke Mondays",
-      "uid": "114@nycmetal",
-      "venue": "alphaville",
-      "verdict": "unknown"
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "blues"
-          ],
-          "headliner": false,
-          "name": "Rev. Vince Anderson",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-14",
-      "doors": "8:30 PM",
-      "ends": "2026-12-15T00:30:00-05:00",
-      "genres": [
-        "blues"
-      ],
-      "heading": null,
-      "id": "show-union-pool-6a72445734dfb90001624c27",
-      "label": "OTHER",
-      "night": "Monday, December 14",
-      "particulars": [
-        "Free",
-        "OFF SALE",
-        "presented by "
-      ],
-      "starts": "2026-12-14T20:30:00-05:00",
-      "tickets": "https://dice.fm/event/6doby7-rev-vince-anderson-the-love-choir-14th-dec-union-pool-new-york-tickets",
-      "title": "Rev. Vince Anderson & The Love Choir!",
-      "uid": "251@nycmetal",
-      "venue": "union-pool",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": true,
-          "name": "Your Old Droog",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "Bruiser Wolf",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-14",
-      "doors": "9:00 PM",
-      "ends": "2026-12-15T01:00:00-05:00",
-      "genres": [
-        "hip-hop"
-      ],
-      "heading": null,
-      "id": "show-mercury-lounge-k7vGF_4d1wqDF",
-      "label": "OTHER",
-      "night": "Monday, December 14",
-      "particulars": [],
-      "starts": "2026-12-14T21:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/your-old-droog-new-york-new-york-12-14-2026/event/00006550CAC9DEC8",
-      "title": "Your Old Droog",
-      "uid": "1204@nycmetal",
-      "venue": "mercury-lounge",
-      "verdict": "other"
-    },
-    {
       "acts": [
         {
           "filing": "weak",
@@ -23110,16 +22499,16 @@
         "country"
       ],
       "heading": null,
-      "id": "show-bowery-electric-14302844",
+      "id": "show-bowery-electric-15104403",
       "label": "OTHER",
       "night": "Saturday, January 30",
       "particulars": [
         "21+"
       ],
       "starts": "2027-01-30T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844",
+      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/15104403",
       "title": "Bronwyn with The Wildmans",
-      "uid": "10889@nycmetal",
+      "uid": "25559@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other"
     },
@@ -23151,16 +22540,16 @@
         "country"
       ],
       "heading": null,
-      "id": "show-bowery-electric-15104403",
+      "id": "show-bowery-electric-14302844",
       "label": "OTHER",
       "night": "Saturday, January 30",
       "particulars": [
         "21+"
       ],
       "starts": "2027-01-30T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/15104403",
+      "tickets": "https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844",
       "title": "Bronwyn with The Wildmans",
-      "uid": "25559@nycmetal",
+      "uid": "10889@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other"
     },
@@ -30695,37 +30084,6 @@
         {
           "filing": "strong",
           "genres": [
-            "blues"
-          ],
-          "headliner": true,
-          "name": "Daniel Donato",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2027-02-20",
-      "doors": "8:00 PM",
-      "ends": "2027-02-21T00:00:00-05:00",
-      "genres": [
-        "blues"
-      ],
-      "heading": null,
-      "id": "show-beacon-theatre-G5diZ_fTsiUnw",
-      "label": "OTHER",
-      "night": "Saturday, February 20",
-      "particulars": [],
-      "starts": "2027-02-20T20:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/daniel-donatos-cosmic-country-new-york-new-york-02-20-2027/event/3B00654FF1B36AB2",
-      "title": "Daniel Donato's Cosmic Country",
-      "uid": "777@nycmetal",
-      "venue": "beacon-theatre",
-      "verdict": "other"
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
             "country"
           ],
           "headliner": false,
@@ -30749,6 +30107,37 @@
       "tickets": "https://www.ticketweb.com/event/daniel-donatos-cosmic-country-beacon-theatre-tickets/14391194",
       "title": "Daniel Donato's Cosmic Country",
       "uid": "778@nycmetal",
+      "venue": "beacon-theatre",
+      "verdict": "other"
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "blues"
+          ],
+          "headliner": true,
+          "name": "Daniel Donato",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-02-20",
+      "doors": "8:00 PM",
+      "ends": "2027-02-21T00:00:00-05:00",
+      "genres": [
+        "blues"
+      ],
+      "heading": null,
+      "id": "show-beacon-theatre-G5diZ_fTsiUnw",
+      "label": "OTHER",
+      "night": "Saturday, February 20",
+      "particulars": [],
+      "starts": "2027-02-20T20:00:00-05:00",
+      "tickets": "https://www.ticketmaster.com/daniel-donatos-cosmic-country-new-york-new-york-02-20-2027/event/3B00654FF1B36AB2",
+      "title": "Daniel Donato's Cosmic Country",
+      "uid": "777@nycmetal",
       "venue": "beacon-theatre",
       "verdict": "other"
     },
@@ -53812,7 +53201,7 @@
   ],
   "venues": [
     {
-      "ahead": "30 shows ahead",
+      "ahead": "28 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
       "read": "read Dec 14, 10:00 PM",
@@ -53836,7 +53225,7 @@
       "url": "https://www.barclayscenter.com/"
     },
     {
-      "ahead": "67 shows ahead",
+      "ahead": "66 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
       "read": "read Dec 14, 10:00 PM",
@@ -53844,7 +53233,7 @@
       "url": "https://www.msg.com/beacon-theatre"
     },
     {
-      "ahead": "30 shows ahead",
+      "ahead": "29 shows ahead",
       "name": "Berlin",
       "neighborhood": "East Village",
       "read": "read Dec 14, 4:00 AM",
@@ -53852,7 +53241,7 @@
       "url": "https://berlin.nyc/"
     },
     {
-      "ahead": "72 shows ahead",
+      "ahead": "71 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
       "read": "read Dec 14, 10:00 PM",
@@ -53892,7 +53281,7 @@
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
     {
-      "ahead": "30 shows ahead",
+      "ahead": "28 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
       "read": "read Dec 14, 10:00 PM",
@@ -53932,7 +53321,7 @@
       "url": "https://www.foresthillsstadium.com/"
     },
     {
-      "ahead": "13 shows ahead",
+      "ahead": "12 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
       "read": "read Dec 14, 10:01 PM",
@@ -53940,7 +53329,7 @@
       "url": "https://www.goldsounds.bar/"
     },
     {
-      "ahead": "75 shows ahead",
+      "ahead": "74 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
       "read": "read Dec 14, 10:01 PM",
@@ -54012,7 +53401,7 @@
       "url": "https://www.markethotel.org/"
     },
     {
-      "ahead": "92 shows ahead",
+      "ahead": "90 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
       "read": "read Dec 14, 10:01 PM",
@@ -54020,7 +53409,7 @@
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
     {
-      "ahead": "48 shows ahead",
+      "ahead": "46 shows ahead",
       "name": "Night Club 101",
       "neighborhood": "East Village",
       "read": "read Dec 14, 4:02 AM",
@@ -54092,7 +53481,7 @@
       "url": "https://www.bowerypresents.com/terminal-5"
     },
     {
-      "ahead": "48 shows ahead",
+      "ahead": "47 shows ahead",
       "name": "The Bowery Electric",
       "neighborhood": "East Village",
       "read": "read Dec 14, 4:00 AM",
@@ -54156,7 +53545,7 @@
       "url": "https://underthekbridge.org/"
     },
     {
-      "ahead": "30 shows ahead",
+      "ahead": "29 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
       "read": "read Dec 14, 10:02 PM",

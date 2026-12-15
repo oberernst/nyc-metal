@@ -8,60 +8,6 @@ X-WR-CALNAME:NYC Metal · hardcore & punk too
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 BEGIN:VEVENT
-UID:8@nycmetal
-DTSTAMP:20261214T210107Z
-DTSTART:20261215T000000Z
-DTEND:20261215T040000Z
-SUMMARY:Massa Nera // Shy\, Low // Burial Dance // Mayakovsky @ Gold Sounds
-LOCATION:Gold Sounds\, 44 Wilson Ave\, Brooklyn\, NY 11237
-DESCRIPTION:Bill: Massa Nera (punk\, screamo)\, Shy\, Low (post-rock)\, Bur
- ial Dance (punk\, screamo\, hardcore)\, Mayakovsky (punk\, hardcore\, emo)
- \nPrice: $17.31\nAges: All ages\nTickets: https://dice.fm/event/g7odga-mas
- sa-nera-shy-low-burial-dance-mayakovsky-14th-dec-gold-sounds-new-york-tick
- ets
-URL:https://dice.fm/event/g7odga-massa-nera-shy-low-burial-dance-mayakovsky
- -14th-dec-gold-sounds-new-york-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:11365@nycmetal
-DTSTAMP:20261214T090217Z
-DTSTART:20261215T000000Z
-DTEND:20261215T040000Z
-SUMMARY:rocknite.ny @ Night Club 101
-LOCATION:Night Club 101\, 101 Avenue A\, New York\, NY 10009
-DESCRIPTION:Bill: rocknite.ny\, Freya (metalcore\, hardcore)\, Isabella Ash
- ton\, Valetinna\, The Projections (punk)\nTickets: https://www.ticketweb.c
- om/event/rockniteny-night-club-101-tickets/15086313
-URL:https://www.ticketweb.com/event/rockniteny-night-club-101-tickets/15086
- 313
-END:VEVENT
-BEGIN:VEVENT
-UID:143@nycmetal
-DTSTAMP:20261215T030031Z
-DTSTART:20261215T003000Z
-DTEND:20261215T043000Z
-SUMMARY:EBBA\, AGGIE MILLER\, MAYA KEREN @ Cassette
-LOCATION:Cassette\, 68-38 Forest Ave\, Ridgewood\, NY 11385
-DESCRIPTION:Bill: EBBA (punk)\, Aggie Miller (rock)\, Maya Keren (singer-so
- ngwriter)\nPrice: $18.04\nAges: 21+\nTickets: https://dice.fm/event/8v3dpr
- -ebba-aggie-miller-maya-keren-14th-dec-cassette-new-york-city-tickets
-URL:https://dice.fm/event/8v3dpr-ebba-aggie-miller-maya-keren-14th-dec-cass
- ette-new-york-city-tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:10689@nycmetal
-DTSTAMP:20261214T090010Z
-DTSTART:20261215T010000Z
-DTEND:20261215T050000Z
-SUMMARY:The Cabaret Burlesque presents: Code Red @ Berlin
-LOCATION:Berlin\, 25 Avenue A\, New York\, NY 10009
-DESCRIPTION:Bill: Code Red (thrash-metal\, metal)\, Cabaret Burlesque\nAges
- : 21+\nTickets: https://www.ticketweb.com/event/the-cabaret-burlesque-pres
- ents-code-berlin-tickets/15052623
-URL:https://www.ticketweb.com/event/the-cabaret-burlesque-presents-code-ber
- lin-tickets/15052623
-END:VEVENT
-BEGIN:VEVENT
 UID:10690@nycmetal
 DTSTAMP:20261214T090010Z
 DTSTART:20261215T233000Z
