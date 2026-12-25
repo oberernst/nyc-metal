@@ -105,6 +105,8 @@ a { color: inherit; }
 .subscribe,
 .done,
 .verdict,
+.liking,
+.say button,
 .tickets {
   font: 500 var(--size-label)/1 var(--text);
   letter-spacing: var(--track-label);
@@ -180,7 +182,7 @@ a { color: inherit; }
   grid-area: controls;
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
-  grid-template-areas: "search search" "scopes ranges" "strip strip" "genres genres";
+  grid-template-areas: "search search" "scopes ranges" "likings likings" "strip strip" "genres genres";
   gap: 18px 24px;
   align-items: center;
 }
@@ -214,7 +216,8 @@ a { color: inherit; }
 
 .controls nav { display: flex; flex-wrap: wrap; align-items: center; }
 .scopes { grid-area: scopes; }
-.scopes .chip + .chip, .presets .chip + .chip { margin-left: -1px; }
+.likings { grid-area: likings; }
+.scopes .chip + .chip, .likings .chip + .chip, .presets .chip + .chip { margin-left: -1px; }
 .ranges { grid-area: ranges; gap: 6px; }
 .presets { display: flex; margin-right: 12px; }
 
@@ -463,11 +466,12 @@ a { color: inherit; }
 
 .where { margin: 0 0 2px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; font: inherit; line-height: 1.4; }
 
-.verdict { padding: 5px 7px; border: 1px solid var(--edge); color: var(--ash); font-weight: 600; }
+.verdict, .liking { padding: 5px 7px; border: 1px solid var(--edge); color: var(--ash); font-weight: 600; }
 
 .verdict-metal { background: var(--lacquer); border-color: var(--lacquer); color: #fff6ec; }
 .verdict-possible { border: 1px dashed var(--brass); color: var(--brass); }
 .verdict-heavy { border-color: var(--verdigris); color: var(--verdigris); }
+.liking-yes { border-color: var(--ivory); color: var(--ivory); }
 
 .venue { font-size: 17px; font-weight: 500; letter-spacing: 0.01em; text-decoration: none; }
 .venue:hover { color: var(--brass); }
@@ -539,6 +543,15 @@ a { color: inherit; }
 }
 
 .tickets:hover { background: var(--brass); color: var(--ink); }
+
+.why { margin: 10px 0 0; color: var(--ash); font-size: var(--size-small); line-height: 1.45; }
+.why span + span::before { content: "\00b7"; margin: 0 9px; }
+
+.say { display: flex; margin-top: 12px; }
+.say button { min-height: 24px; padding: 0 10px; border: 1px solid var(--rule); background: none; color: var(--ash); cursor: pointer; }
+.say button + button { margin-left: -1px; }
+.say button:hover { position: relative; border-color: var(--brass); color: var(--brass); }
+.say button[aria-pressed="true"] { position: relative; border-color: var(--brass); color: var(--brass); }
 
 .venues-panel { grid-area: venues; align-self: start; }
 .venues-panel nav { margin-bottom: 18px; }
@@ -640,7 +653,7 @@ a { color: inherit; }
 
   .controls {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "search" "scopes" "ranges" "strip" "fold" "genres";
+    grid-template-areas: "search" "scopes" "likings" "ranges" "strip" "fold" "genres";
   }
 
   .chip { min-height: 40px; }
@@ -649,6 +662,7 @@ a { color: inherit; }
   .controls:not(:has(#genres-fold[aria-expanded="true"])) .genres { display: none; }
   .page:not(:has(#venues-fold[aria-expanded="true"])) > .venues-panel { display: none; }
   .genres .chip { min-height: 36px; }
+  .say button { min-height: 36px; }
   .family { grid-template-columns: minmax(0, 1fr); }
 
   .done {
@@ -675,7 +689,7 @@ a { color: inherit; }
   .strap { margin-top: 18px; font-size: 15px; }
 
   .controls { gap: 12px; }
-  .scopes .chip { flex: 1 1 auto; padding: 0 8px; letter-spacing: 0.06em; }
+  .scopes .chip, .likings .chip { flex: 1 1 auto; padding: 0 8px; letter-spacing: 0.06em; }
   .ranges { gap: 6px 4px; }
   .ranges .chip { flex: 1; padding: 0; }
   .presets { flex-basis: 100%; margin-right: 0; }

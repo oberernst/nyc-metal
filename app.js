@@ -10,6 +10,12 @@ const SCOPES = [
   ["heavy", "+ HARDCORE & PUNK"],
   ["all", "EVERYTHING"],
 ];
+const LIKINGS = [
+  [null, "EVERY SHOW"],
+  ["yes", "PICKS"],
+  ["maybe", "+ MAYBES"],
+];
+const LIKED = { yes: "picks", maybe: "picks-and-maybes" };
 const FILE = "nyc-metal";
 const ZONE = "America/New_York";
 const BRAND = document.title.split(" · ").at(-1);
@@ -99,6 +105,7 @@ const read = (data, now) => {
   const date = params.get("date");
   const days = Number(params.get("days"));
   const scope = params.get("scope");
+  const liking = params.get("liking");
   const asked = (params.get("genre") || "").split(/\s+/);
   const genres = data.genres.map(({ slug }) => slug).filter((slug) => asked.includes(slug));
 
@@ -106,6 +113,9 @@ const read = (data, now) => {
     date: real(date) ? date : now,
     days: SPANS.includes(days) ? days : DAYS,
     scope: Object.hasOwn(data.scopes, scope) ? scope : SCOPE,
+    // A browser can hold a copy of the document written before any show was read for
+    // his taste: it names no likings, and none is taken from the address.
+    liking: Object.hasOwn(data.likings || {}, liking) ? liking : null,
     venue: params.get("venue") || null,
     act: named(params.get("act")),
     genres: genres.sort(),
@@ -117,6 +127,7 @@ const address = (view, now) => {
   if (view.date !== now) params.set("date", view.date);
   if (view.days !== DAYS) params.set("days", view.days);
   if (view.scope !== SCOPE) params.set("scope", view.scope);
+  if (view.liking) params.set("liking", view.liking);
   if (view.venue) params.set("venue", view.venue);
   if (view.genres.length > 0) params.set("genre", view.genres.join(" "));
   if (view.act) params.set("act", view.act);
@@ -180,6 +191,7 @@ const render = (data) => {
   const asked = wordsOf(plain(view.act || ""));
   const bills = (show) => asked.every((word) => show.words.some((spoken) => spoken.startsWith(word)));
   const carries = (show) => view.genres.length === 0 || view.genres.some((slug) => show.genres.includes(slug));
+  const liked = (show) => !view.liking || data.likings[view.liking].includes(show.liking);
   // A browser can hold a copy of the document older than this script, in which a show has
   // no end: such a show stays listed.
   const stillOn = data.shows.filter(
@@ -187,6 +199,7 @@ const render = (data) => {
       data.scopes[view.scope].includes(show.verdict) &&
       (!view.venue || show.venue === view.venue) &&
       !(Date.parse(show.ends) < moment) &&
+      liked(show) &&
       bills(show),
   );
   const inView = stillOn.filter((show) => show.date >= view.date && show.date <= last);
@@ -211,7 +224,7 @@ const render = (data) => {
 
   listed = {
     uids: new Set(shown.map((show) => show.uid)),
-    name: [FILE, view.venue, asked.join("-") || null, ...view.genres, view.date, view.days === 1 ? "1-night" : `${view.days}-nights`].filter(present).join("-") + ".ics",
+    name: [FILE, LIKED[view.liking], view.venue, asked.join("-") || null, ...view.genres, view.date, view.days === 1 ? "1-night" : `${view.days}-nights`].filter(present).join("-") + ".ics",
   };
 
   document.title = [words, ...applied.filter(({ genre }) => !genre).map(({ name }) => name), view.genres.join(", "), BRAND]
@@ -253,7 +266,11 @@ const render = (data) => {
       { class: "when" },
       show.starts ? h("time", { datetime: show.starts }, show.doors) : h("span", {}, show.doors),
       h("span", { class: `verdict verdict-${show.verdict}` }, show.label),
+      show.pick && h("span", { class: `liking liking-${show.liking}` }, show.pick),
     );
+
+  const why = (show) =>
+    (show.why || []).length > 0 && h("p", { class: "why" }, show.why.map((phrase) => h("span", {}, phrase)));
 
   const tickets = (show) => show.tickets && h("a", { class: "tickets", href: show.tickets }, "TICKETS");
 
@@ -299,6 +316,7 @@ const render = (data) => {
                 h("span", {}, `and ${returns.length} more night${returns.length === 1 ? "" : "s"}, to ${returns.at(-1).night}`),
               tickets(show),
             ),
+            why(show),
           ),
         );
 
@@ -322,6 +340,12 @@ const render = (data) => {
       { class: "scopes", "aria-label": "How wide a net" },
       SCOPES.map(([scope, label]) => chip(`scope:${scope}`, view.scope === scope, { scope, genres: [] }, label)),
     ),
+    data.likings &&
+      h(
+        "nav",
+        { class: "likings", "aria-label": "To one listener's taste" },
+        LIKINGS.map(([liking, label]) => chip(`liking:${liking}`, view.liking === liking, { liking }, label)),
+      ),
     h(
       "nav",
       { class: "ranges", "aria-label": "Which nights" },
@@ -460,6 +484,8 @@ const render = (data) => {
           link("clear-empty", { genres: [], venue: null, act: null }, {}, "Drop what it is narrowed to."),
         " ",
         view.scope !== "all" && link("widen", { scope: "all", genres: [] }, {}, "See everything the venues have listed."),
+        " ",
+        view.liking && link("every", { liking: null }, {}, "See every show, picked or not."),
       ),
     agenda(shown).map((night) =>
       h(
