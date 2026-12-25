@@ -420,42 +420,6 @@
           "time": null
         }
       ],
-      "date": "2026-12-24",
-      "doors": "8:00 PM",
-      "ends": "2026-12-25T00:00:00-05:00",
-      "genres": [
-        "gospel"
-      ],
-      "heading": null,
-      "id": "show-sony-hall-k7vGF_3D2YmaA",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Thursday, December 24",
-      "particulars": [
-        "All ages"
-      ],
-      "pick": null,
-      "starts": "2026-12-24T20:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/the-world-famous-harlem-gospel-choir-new-york-new-york-12-24-2026/event/0000652ECFC2E245",
-      "title": "The World Famous Harlem Gospel Choir - Christmas Eve Show",
-      "uid": "1295@nycmetal",
-      "venue": "sony-hall",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "gospel"
-          ],
-          "headliner": true,
-          "name": "Harlem Gospel Choir",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
       "date": "2026-12-25",
       "doors": "8:00 PM",
       "ends": "2026-12-26T00:00:00-05:00",
@@ -2370,19 +2334,21 @@
       "heading": null,
       "id": "show-sony-hall-k7vGF_fLUzWPq",
       "label": "OTHER",
-      "liking": null,
+      "liking": "maybe",
       "night": "Wednesday, December 30",
       "particulars": [
         "All ages"
       ],
-      "pick": null,
+      "pick": "MAYBE",
       "starts": "2026-12-30T23:59:00-05:00",
       "tickets": "https://www.ticketmaster.com/lespecial-a-phish-afterparty-new-york-new-york-12-30-2026/event/00006547F6E3D95D",
       "title": "lespecial - A Phish After-Party",
       "uid": "1300@nycmetal",
       "venue": "sony-hall",
       "verdict": "other",
-      "why": []
+      "why": [
+        "lespecial play heavy, odd-cornered progressive funk-metal as a jam trio, tight and riff-led."
+      ]
     },
     {
       "acts": [],
@@ -39650,12 +39616,12 @@
       "heading": null,
       "id": "show-irving-plaza-k7vGF_fSIUDCM",
       "label": "METAL",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Friday, March 26",
       "particulars": [
         "16+"
       ],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-03-26T18:30:00-04:00",
       "tickets": "https://www.ticketmaster.com/haken-in-a-fever-dream-tour-new-york-new-york-03-26-2027/event/0000654CE8DBB3B7",
       "title": "Haken - In A Fever Dream Tour",
@@ -40117,19 +40083,21 @@
       "heading": null,
       "id": "show-irving-plaza-k7vGF_4dGjXFp",
       "label": "OTHER",
-      "liking": null,
+      "liking": "maybe",
       "night": "Saturday, March 27",
       "particulars": [
         "16+"
       ],
-      "pick": null,
+      "pick": "MAYBE",
       "starts": "2027-03-27T19:00:00-04:00",
       "tickets": "https://www.ticketmaster.com/cornelius-new-york-new-york-03-27-2027/event/00006550CC73E216",
       "title": "Cornelius",
       "uid": "1125@nycmetal",
       "venue": "irving-plaza",
       "verdict": "other",
-      "why": []
+      "why": [
+        "Cornelius builds pop from interlocking rhythmic cells, played to the frame with its visuals: exact and puzzle-like, light and tuneful."
+      ]
     },
     {
       "acts": [],
@@ -43038,21 +43006,23 @@
       "heading": null,
       "id": "show-market-hotel-6b0f231687935b00019e2cc4",
       "label": "OTHER",
-      "liking": null,
+      "liking": "yes",
       "night": "Monday, April 5",
       "particulars": [
         "$26.91",
         "All ages",
         "presented by Minty Boi"
       ],
-      "pick": null,
+      "pick": "PICK",
       "starts": "2027-04-05T18:00:00-04:00",
       "tickets": "https://dice.fm/event/g755pp-minty-boi-presents-neros-day-at-disneyland-with-switch-angel-5th-apr-market-hotel-new-york-tickets",
       "title": "Minty Boi Presents: Nero's Day at Disneyland with Switch Angel",
       "uid": "18376@nycmetal",
       "venue": "market-hotel",
       "verdict": "other",
-      "why": []
+      "why": [
+        "Nero's Day at Disneyland make baroque breakcore: frantic, through-composed electronic music whose rhythms never sit still, in the line of Aphex Twin's fastest work."
+      ]
     },
     {
       "acts": [
@@ -51114,20 +51084,22 @@
       "heading": null,
       "id": "show-le-poisson-rouge-72538",
       "label": "OTHER",
-      "liking": null,
+      "liking": "maybe",
       "night": "Tuesday, May 11",
       "particulars": [
         "$39.50",
         "16+"
       ],
-      "pick": null,
+      "pick": "MAYBE",
       "starts": "2027-05-11T18:00:00-04:00",
       "tickets": "https://lpr.com/lpr_events/gogo27nyc/",
       "title": "GoGo Penguin",
       "uid": "44349@nycmetal",
       "venue": "le-poisson-rouge",
       "verdict": "other",
-      "why": []
+      "why": [
+        "GoGo Penguin are a piano trio playing composed, electronica-shaped rhythm by hand: broken beats and odd cycles played exactly, built from repeating cells and tuneful."
+      ]
     },
     {
       "acts": [
@@ -51264,12 +51236,12 @@
       "heading": null,
       "id": "show-webster-hall-1745601",
       "label": "METAL?",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Wednesday, May 12",
       "particulars": [
         "16+"
       ],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-05-12T19:00:00-04:00",
       "tickets": "https://www.axs.com/events/1745601/alarm-will-sound-tickets",
       "title": "Alarm Will Sound",
@@ -51277,7 +51249,7 @@
       "venue": "webster-hall",
       "verdict": "possible",
       "why": [
-        "A chamber orchestra playing Aphex Twin, SOPHIE and Jlin on acoustic instruments: rhythmically intricate and exact, with nothing heavy in it."
+        "A chamber orchestra playing Aphex Twin, SOPHIE and Jlin on acoustic instruments: intricate composed rhythm, written through and played exactly, with nothing heavy in it."
       ]
     },
     {
@@ -56494,7 +56466,7 @@
       "url": "https://www.saintvitusbar.com/"
     },
     {
-      "ahead": "52 shows ahead",
+      "ahead": "51 shows ahead",
       "name": "Sony Hall",
       "neighborhood": "Times Square",
       "read": "read Dec 24, 6:43 PM",

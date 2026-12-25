@@ -8,20 +8,6 @@ X-WR-CALNAME:NYC Metal · everything
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 BEGIN:VEVENT
-UID:1295@nycmetal
-DTSTAMP:20261224T234339Z
-DTSTART:20261225T010000Z
-DTEND:20261225T050000Z
-SUMMARY:The World Famous Harlem Gospel Choir - Christmas Eve Show @ Sony Ha
- ll
-LOCATION:Sony Hall\, 235 W 46th St\, New York\, NY 10036
-DESCRIPTION:Bill: Harlem Gospel Choir (gospel)\nAges: All ages\nTickets: ht
- tps://www.ticketmaster.com/the-world-famous-harlem-gospel-choir-new-york-n
- ew-york-12-24-2026/event/0000652ECFC2E245
-URL:https://www.ticketmaster.com/the-world-famous-harlem-gospel-choir-new-y
- ork-new-york-12-24-2026/event/0000652ECFC2E245
-END:VEVENT
-BEGIN:VEVENT
 UID:1296@nycmetal
 DTSTAMP:20261224T234339Z
 DTSTART:20261226T010000Z
@@ -576,9 +562,11 @@ DTSTART:20261231T045900Z
 DTEND:20261231T085900Z
 SUMMARY:lespecial - A Phish After-Party @ Sony Hall
 LOCATION:Sony Hall\, 235 W 46th St\, New York\, NY 10036
-DESCRIPTION:Bill: lespecial (rock\, experimental\, progressive-rock)\nAges:
-  All ages\nTickets: https://www.ticketmaster.com/lespecial-a-phish-afterpa
- rty-new-york-new-york-12-30-2026/event/00006547F6E3D95D
+DESCRIPTION:MAYBE · lespecial play heavy\, odd-cornered progressive funk-m
+ etal as a jam trio\, tight and riff-led.\nBill: lespecial (rock\, experime
+ ntal\, progressive-rock)\nAges: All ages\nTickets: https://www.ticketmaste
+ r.com/lespecial-a-phish-afterparty-new-york-new-york-12-30-2026/event/0000
+ 6547F6E3D95D
 URL:https://www.ticketmaster.com/lespecial-a-phish-afterparty-new-york-new-
  york-12-30-2026/event/00006547F6E3D95D
 END:VEVENT
@@ -11420,13 +11408,13 @@ DTSTART:20270326T223000Z
 DTEND:20270327T023000Z
 SUMMARY:Haken - In A Fever Dream Tour @ Irving Plaza
 LOCATION:Irving Plaza\, 17 Irving Pl\, New York\, NY 10003
-DESCRIPTION:MAYBE · near SikTh · Haken play intricate progressive metal i
- n odd metres\, sung and tuneful\, with Thank You Scientist's jazz-rock bef
- ore them.\nBill: Haken (progressive-metal\, rock\, progressive-rock\, meta
- l\, avant-garde-metal)\, Thank You Scientist (rock\, progressive-rock\, ex
- perimental\, funk)\, Einar Solberg (pop\, progressive-rock\, progressive-m
- etal)\nAges: 16+\nTickets: https://www.ticketmaster.com/haken-in-a-fever-d
- ream-tour-new-york-new-york-03-26-2027/event/0000654CE8DBB3B7
+DESCRIPTION:PICK · near SikTh · Haken play intricate progressive metal in
+  odd metres\, sung and tuneful\, with Thank You Scientist's jazz-rock befo
+ re them.\nBill: Haken (progressive-metal\, rock\, progressive-rock\, metal
+ \, avant-garde-metal)\, Thank You Scientist (rock\, progressive-rock\, exp
+ erimental\, funk)\, Einar Solberg (pop\, progressive-rock\, progressive-me
+ tal)\nAges: 16+\nTickets: https://www.ticketmaster.com/haken-in-a-fever-dr
+ eam-tour-new-york-new-york-03-26-2027/event/0000654CE8DBB3B7
 URL:https://www.ticketmaster.com/haken-in-a-fever-dream-tour-new-york-new-y
  ork-03-26-2027/event/0000654CE8DBB3B7
 END:VEVENT
@@ -11561,9 +11549,11 @@ DTSTART:20270327T230000Z
 DTEND:20270328T030000Z
 SUMMARY:Cornelius @ Irving Plaza
 LOCATION:Irving Plaza\, 17 Irving Pl\, New York\, NY 10003
-DESCRIPTION:Bill: Cornelius (psychedelic-rock\, electronic)\nAges: 16+\nTic
- kets: https://www.ticketmaster.com/cornelius-new-york-new-york-03-27-2027/
- event/00006550CC73E216
+DESCRIPTION:MAYBE · Cornelius builds pop from interlocking rhythmic cells\
+ , played to the frame with its visuals: exact and puzzle-like\, light and 
+ tuneful.\nBill: Cornelius (psychedelic-rock\, electronic)\nAges: 16+\nTick
+ ets: https://www.ticketmaster.com/cornelius-new-york-new-york-03-27-2027/e
+ vent/00006550CC73E216
 URL:https://www.ticketmaster.com/cornelius-new-york-new-york-03-27-2027/eve
  nt/00006550CC73E216
 END:VEVENT
@@ -12448,10 +12438,13 @@ DTEND:20270406T020000Z
 SUMMARY:Minty Boi Presents: Nero's Day at Disneyland with Switch Angel @ Ma
  rket Hotel
 LOCATION:Market Hotel\, 1140 Myrtle Ave\, Brooklyn\, NY 11221
-DESCRIPTION:Bill: Nero's Day at Disneyland (electronic)\, Switch Angel (ele
- ctronic\, shoegaze\, dance\, experimental\, pop)\nPrice: $26.91\nAges: All
-  ages\nTickets: https://dice.fm/event/g755pp-minty-boi-presents-neros-day-
- at-disneyland-with-switch-angel-5th-apr-market-hotel-new-york-tickets
+DESCRIPTION:PICK · Nero's Day at Disneyland make baroque breakcore: franti
+ c\, through-composed electronic music whose rhythms never sit still\, in t
+ he line of Aphex Twin's fastest work.\nBill: Nero's Day at Disneyland (ele
+ ctronic)\, Switch Angel (electronic\, shoegaze\, dance\, experimental\, po
+ p)\nPrice: $26.91\nAges: All ages\nTickets: https://dice.fm/event/g755pp-m
+ inty-boi-presents-neros-day-at-disneyland-with-switch-angel-5th-apr-market
+ -hotel-new-york-tickets
 URL:https://dice.fm/event/g755pp-minty-boi-presents-neros-day-at-disneyland
  -with-switch-angel-5th-apr-market-hotel-new-york-tickets
 END:VEVENT
@@ -14897,8 +14890,11 @@ DTSTART:20270511T220000Z
 DTEND:20270512T020000Z
 SUMMARY:GoGo Penguin @ Le Poisson Rouge
 LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
-DESCRIPTION:Bill: GoGo Penguin (post-rock\, jazz\, electronic)\nPrice: $39.
- 50\nAges: 16+\nTickets: https://lpr.com/lpr_events/gogo27nyc/
+DESCRIPTION:MAYBE · GoGo Penguin are a piano trio playing composed\, elect
+ ronica-shaped rhythm by hand: broken beats and odd cycles played exactly\,
+  built from repeating cells and tuneful.\nBill: GoGo Penguin (post-rock\, 
+ jazz\, electronic)\nPrice: $39.50\nAges: 16+\nTickets: https://lpr.com/lpr
+ _events/gogo27nyc/
 URL:https://lpr.com/lpr_events/gogo27nyc/
 END:VEVENT
 BEGIN:VEVENT
@@ -14921,14 +14917,14 @@ DTSTART:20270512T230000Z
 DTEND:20270513T030000Z
 SUMMARY:Alarm Will Sound @ Webster Hall
 LOCATION:Webster Hall\, 125 E 11th St\, New York\, NY 10003
-DESCRIPTION:MAYBE · A chamber orchestra playing Aphex Twin\, SOPHIE and Jl
- in on acoustic instruments: rhythmically intricate and exact\, with nothin
- g heavy in it.\nBill: Alarm Will Sound (classical\, experimental\, electro
- nic)\, SOPHIE (electronic\, pop\, hardcore\, dance\, house\, experimental\
- , hip-hop\, rnb\, techno)\, Aphex Twin (electronic\, pop\, ambient\, house
- \, experimental\, techno\, classical)\, Jlin (electronic)\, more (heavy-me
- tal)\, live on acoustic instruments\nAges: 16+\nTickets: https://www.axs.c
- om/events/1745601/alarm-will-sound-tickets
+DESCRIPTION:PICK · A chamber orchestra playing Aphex Twin\, SOPHIE and Jli
+ n on acoustic instruments: intricate composed rhythm\, written through and
+  played exactly\, with nothing heavy in it.\nBill: Alarm Will Sound (class
+ ical\, experimental\, electronic)\, SOPHIE (electronic\, pop\, hardcore\, 
+ dance\, house\, experimental\, hip-hop\, rnb\, techno)\, Aphex Twin (elect
+ ronic\, pop\, ambient\, house\, experimental\, techno\, classical)\, Jlin 
+ (electronic)\, more (heavy-metal)\, live on acoustic instruments\nAges: 16
+ +\nTickets: https://www.axs.com/events/1745601/alarm-will-sound-tickets
 URL:https://www.axs.com/events/1745601/alarm-will-sound-tickets
 END:VEVENT
 BEGIN:VEVENT

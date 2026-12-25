@@ -191,12 +191,13 @@ const render = (data) => {
   const asked = wordsOf(plain(view.act || ""));
   const bills = (show) => asked.every((word) => show.words.some((spoken) => spoken.startsWith(word)));
   const carries = (show) => view.genres.length === 0 || view.genres.some((slug) => show.genres.includes(slug));
+  // A liking takes in every scope: what he would like is not all filed under metal.
   const liked = (show) => !view.liking || data.likings[view.liking].includes(show.liking);
   // A browser can hold a copy of the document older than this script, in which a show has
   // no end: such a show stays listed.
   const stillOn = data.shows.filter(
     (show) =>
-      data.scopes[view.scope].includes(show.verdict) &&
+      (view.liking || data.scopes[view.scope].includes(show.verdict)) &&
       (!view.venue || show.venue === view.venue) &&
       !(Date.parse(show.ends) < moment) &&
       liked(show) &&
@@ -338,7 +339,9 @@ const render = (data) => {
     h(
       "nav",
       { class: "scopes", "aria-label": "How wide a net" },
-      SCOPES.map(([scope, label]) => chip(`scope:${scope}`, view.scope === scope, { scope, genres: [] }, label)),
+      SCOPES.map(([scope, label]) =>
+        chip(`scope:${scope}`, !view.liking && view.scope === scope, { scope, liking: null, genres: [] }, label),
+      ),
     ),
     data.likings &&
       h(
@@ -483,7 +486,7 @@ const render = (data) => {
         applied.length > 0 &&
           link("clear-empty", { genres: [], venue: null, act: null }, {}, "Drop what it is narrowed to."),
         " ",
-        view.scope !== "all" && link("widen", { scope: "all", genres: [] }, {}, "See everything the venues have listed."),
+        !view.liking && view.scope !== "all" && link("widen", { scope: "all", genres: [] }, {}, "See everything the venues have listed."),
         " ",
         view.liking && link("every", { liking: null }, {}, "See every show, picked or not."),
       ),
