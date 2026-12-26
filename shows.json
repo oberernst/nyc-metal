@@ -408,42 +408,6 @@
   },
   "shows": [
     {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "gospel"
-          ],
-          "headliner": true,
-          "name": "Harlem Gospel Choir",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-25",
-      "doors": "8:00 PM",
-      "ends": "2026-12-26T00:00:00-05:00",
-      "genres": [
-        "gospel"
-      ],
-      "heading": null,
-      "id": "show-sony-hall-k7vGF_3DjvOx9",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Friday, December 25",
-      "particulars": [
-        "All ages"
-      ],
-      "pick": null,
-      "starts": "2026-12-25T20:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/the-world-famous-harlem-gospel-choir-new-york-new-york-12-25-2026/event/0000652EDC060897",
-      "title": "The World Famous Harlem Gospel Choir - Christmas Show",
-      "uid": "1296@nycmetal",
-      "venue": "sony-hall",
-      "verdict": "other",
-      "why": []
-    },
-    {
       "acts": [],
       "date": "2026-12-26",
       "doors": "6:00 PM",
@@ -2347,6 +2311,7 @@
       "venue": "sony-hall",
       "verdict": "other",
       "why": [
+        "near Primus",
         "lespecial play heavy, odd-cornered progressive funk-metal as a jam trio, tight and riff-led."
       ]
     },
@@ -3262,50 +3227,6 @@
           "time": null
         },
         {
-          "filing": "weak",
-          "genres": [
-            "pop"
-          ],
-          "headliner": true,
-          "name": "SONofMIDI",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "10:00 PM",
-      "ends": "2027-01-01T02:00:00-05:00",
-      "genres": [
-        "pop"
-      ],
-      "heading": null,
-      "id": "show-berlin-15095343",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T22:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets/15095343",
-      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-      "uid": "15479@nycmetal",
-      "venue": "berlin",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
           "filing": "strong",
           "genres": [
             "dance"
@@ -3336,6 +3257,50 @@
       "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
       "uid": "15665@nycmetal",
       "venue": "bowery-electric",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
+          "headliner": true,
+          "name": "SONofMIDI",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2026-12-31",
+      "doors": "10:00 PM",
+      "ends": "2027-01-01T02:00:00-05:00",
+      "genres": [
+        "pop"
+      ],
+      "heading": null,
+      "id": "show-berlin-15095343",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Thursday, December 31",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2026-12-31T22:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets/15095343",
+      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+      "uid": "15479@nycmetal",
+      "venue": "berlin",
       "verdict": "other",
       "why": []
     },
@@ -6183,7 +6148,7 @@
       "venue": "irving-plaza",
       "verdict": "metal",
       "why": [
-        "near Decapitated",
+        "near TesseracT",
         "Marked by Entheos in support: syncopated technical death metal with a heavy groove; TesseracT headline with polymetric, mostly sung progressive metal."
       ]
     },
@@ -7631,19 +7596,22 @@
       "heading": null,
       "id": "show-brooklyn-steel-1676077",
       "label": "HEAVY",
-      "liking": null,
+      "liking": "yes",
       "night": "Saturday, January 9",
       "particulars": [
         "16+"
       ],
-      "pick": null,
+      "pick": "PICK",
       "starts": "2027-01-09T19:00:00-05:00",
       "tickets": "https://www.axs.com/events/1676077/portugal-the-man-in-the-mountain-in-the-cloud-15-year-anniversary-tour-tickets",
       "title": "PORTUGAL. THE MAN: IN THE MOUNTAIN IN THE CLOUD – 15 Year Anniversary Tour",
       "uid": "5869@nycmetal",
       "venue": "brooklyn-steel",
       "verdict": "heavy",
-      "why": []
+      "why": [
+        "near Portugal. The Man",
+        "Portugal. The Man play In the Mountain in the Cloud through: psychedelic indie pop with a rock band's weight."
+      ]
     },
     {
       "acts": [
@@ -19620,7 +19588,7 @@
         "country"
       ],
       "heading": null,
-      "id": "show-bowery-electric-14302844",
+      "id": "show-bowery-electric-15104403",
       "label": "OTHER",
       "liking": null,
       "night": "Saturday, January 30",
@@ -19629,9 +19597,9 @@
       ],
       "pick": null,
       "starts": "2027-01-30T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844",
+      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/15104403",
       "title": "Bronwyn with The Wildmans",
-      "uid": "10889@nycmetal",
+      "uid": "25559@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other",
       "why": []
@@ -19664,7 +19632,7 @@
         "country"
       ],
       "heading": null,
-      "id": "show-bowery-electric-15104403",
+      "id": "show-bowery-electric-14302844",
       "label": "OTHER",
       "liking": null,
       "night": "Saturday, January 30",
@@ -19673,9 +19641,9 @@
       ],
       "pick": null,
       "starts": "2027-01-30T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/15104403",
+      "tickets": "https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844",
       "title": "Bronwyn with The Wildmans",
-      "uid": "25559@nycmetal",
+      "uid": "10889@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other",
       "why": []
@@ -27939,7 +27907,7 @@
       "venue": "irving-plaza",
       "verdict": "metal",
       "why": [
-        "near SikTh",
+        "near The Dillinger Escape Plan",
         "Marked by The Callous Daoboys in support: frantic mathcore that turns a corner every few bars, now with pop choruses in it; Boundaries headline with breakdown metalcore."
       ]
     },
@@ -29748,6 +29716,7 @@
       "venue": "tv-eye",
       "verdict": "metal",
       "why": [
+        "near Converge",
         "Chaotic metalcore full of panic chords and sudden turns, still built around breakdowns."
       ]
     },
@@ -32017,7 +31986,7 @@
       "venue": "le-poisson-rouge",
       "verdict": "metal",
       "why": [
-        "near Gorguts",
+        "near Necrophagist",
         "Beyond Creation play fluid, progressive technical death metal over a fretless bass, with Decrepit Birth in support."
       ]
     },
@@ -32438,20 +32407,23 @@
       "heading": null,
       "id": "show-warsaw-k7vGF_aDH6t5h",
       "label": "HEAVY",
-      "liking": null,
+      "liking": "yes",
       "night": "Friday, March 5",
       "particulars": [
         "All ages",
         "RESCHEDULED"
       ],
-      "pick": null,
+      "pick": "PICK",
       "starts": "2027-03-05T19:00:00-05:00",
       "tickets": "https://www.ticketmaster.com/death-from-above-1979-private-lives-brooklyn-new-york-03-05-2027/event/0000649EFC1E92DB",
       "title": "Death From Above 1979: Private Lives Tour",
       "uid": "1355@nycmetal",
       "venue": "warsaw",
       "verdict": "heavy",
-      "why": []
+      "why": [
+        "near Death from Above 1979",
+        "A bass-and-drums dance-punk duo."
+      ]
     },
     {
       "acts": [
@@ -39629,7 +39601,7 @@
       "venue": "irving-plaza",
       "verdict": "metal",
       "why": [
-        "near SikTh",
+        "near TesseracT",
         "Haken play intricate progressive metal in odd metres, sung and tuneful, with Thank You Scientist's jazz-rock before them."
       ]
     },
@@ -42036,7 +42008,7 @@
       "venue": "gramercy-theatre",
       "verdict": "metal",
       "why": [
-        "near Hate Eternal",
+        "near Nile",
         "Nile's technical death metal is dense with riffs, blasting and tempo changes, and Coroner's intricate progressive thrash shares the bill."
       ]
     },
@@ -42532,19 +42504,22 @@
       "heading": null,
       "id": "show-brooklyn-steel-1693152",
       "label": "METAL",
-      "liking": null,
+      "liking": "yes",
       "night": "Sunday, April 4",
       "particulars": [
         "16+"
       ],
-      "pick": null,
+      "pick": "PICK",
       "starts": "2027-04-04T18:00:00-04:00",
       "tickets": "https://www.axs.com/events/1693152/clutch-tickets",
       "title": "Clutch",
       "uid": "5897@nycmetal",
       "venue": "brooklyn-steel",
       "verdict": "metal",
-      "why": []
+      "why": [
+        "near Corrosion of Conformity",
+        "Blues-rooted stoner rock, with Corrosion of Conformity and Agnostic Front in support."
+      ]
     },
     {
       "acts": [
@@ -45335,17 +45310,20 @@
       "heading": null,
       "id": "show-brooklyn-paramount-k7vGF_4z2OMGK",
       "label": "METAL",
-      "liking": null,
+      "liking": "yes",
       "night": "Wednesday, April 14",
       "particulars": [],
-      "pick": null,
+      "pick": "PICK",
       "starts": "2027-04-14T18:00:00-04:00",
       "tickets": "https://www.ticketmaster.com/alexisonfire-poison-the-well-brooklyn-new-york-04-14-2027/event/0000655E0F837313",
       "title": "ALEXISONFIRE & POISON THE WELL",
       "uid": "985@nycmetal",
       "venue": "brooklyn-paramount",
       "verdict": "metal",
-      "why": []
+      "why": [
+        "near Poison the Well",
+        "Post-hardcore of the 2000s, screamed and sung."
+      ]
     },
     {
       "acts": [
@@ -51098,6 +51076,7 @@
       "venue": "le-poisson-rouge",
       "verdict": "other",
       "why": [
+        "near mouse on the keys",
         "GoGo Penguin are a piano trio playing composed, electronica-shaped rhythm by hand: broken beats and odd cycles played exactly, built from repeating cells and tuneful."
       ]
     },
@@ -52719,19 +52698,22 @@
       "heading": null,
       "id": "show-terminal-5-1670034",
       "label": "METAL",
-      "liking": null,
+      "liking": "yes",
       "night": "Saturday, May 22",
       "particulars": [
         "16+"
       ],
-      "pick": null,
+      "pick": "PICK",
       "starts": "2027-05-22T18:00:00-04:00",
       "tickets": "https://www.axs.com/events/1670034/hum-tickets",
       "title": "Hum",
       "uid": "5926@nycmetal",
       "venue": "terminal-5",
       "verdict": "metal",
-      "why": []
+      "why": [
+        "near Pelican",
+        "Hum's heavy, drifting space rock, with Pelican's instrumental post-metal in support."
+      ]
     },
     {
       "acts": [
@@ -54095,10 +54077,10 @@
       "heading": null,
       "id": "show-madison-square-garden-G5diZ_prTFSjT",
       "label": "METAL",
-      "liking": "maybe",
+      "liking": "yes",
       "night": "Tuesday, June 15",
       "particulars": [],
-      "pick": "MAYBE",
+      "pick": "PICK",
       "starts": "2027-06-15T19:00:00-04:00",
       "tickets": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-new-york-new-york-06-15-2027/event/3B006567BF23373F",
       "title": "Megadeth: Vaccination Of The Nations Tour",
@@ -54106,6 +54088,7 @@
       "venue": "madison-square-garden",
       "verdict": "metal",
       "why": [
+        "near Megadeth",
         "Megadeth's thrash is fast, exact and full of riffs, sung and far from extreme, with Anthrax and Kerry King before them."
       ]
     },
@@ -54176,20 +54159,23 @@
       "heading": null,
       "id": "show-forest-hills-stadium-1673205",
       "label": "METAL",
-      "liking": null,
+      "liking": "yes",
       "night": "Thursday, June 17",
       "particulars": [
         "All ages",
         "presented by Live Nation"
       ],
-      "pick": null,
+      "pick": "PICK",
       "starts": "2027-06-17T16:30:00-04:00",
       "tickets": "https://www.axs.com/events/1673205/deftones-tickets",
       "title": "Deftones",
       "uid": "5857@nycmetal",
       "venue": "forest-hills-stadium",
       "verdict": "metal",
-      "why": []
+      "why": [
+        "near Deftones",
+        "Deftones set heavy, syncopated riffs under dreamlike singing; Knocked Loose open with breakdown hardcore."
+      ]
     },
     {
       "acts": [],
@@ -54279,20 +54265,23 @@
       "heading": null,
       "id": "show-forest-hills-stadium-1705189",
       "label": "METAL",
-      "liking": null,
+      "liking": "yes",
       "night": "Friday, June 18",
       "particulars": [
         "All ages",
         "presented by Live Nation"
       ],
-      "pick": null,
+      "pick": "PICK",
       "starts": "2027-06-18T16:30:00-04:00",
       "tickets": "https://www.axs.com/events/1705189/deftones-tickets",
       "title": "Deftones",
       "uid": "5858@nycmetal",
       "venue": "forest-hills-stadium",
       "verdict": "metal",
-      "why": []
+      "why": [
+        "near Deftones",
+        "Deftones set heavy, syncopated riffs under dreamlike singing; Knocked Loose open with breakdown hardcore."
+      ]
     },
     {
       "acts": [
@@ -55289,6 +55278,7 @@
       "venue": "citi-field",
       "verdict": "metal",
       "why": [
+        "near Mudvayne",
         "Slipknot's percussive, nine-man metal is tight and violent in bursts but built on repeating forms; Bring Me The Horizon and Acid Bath open."
       ]
     },
@@ -55525,17 +55515,20 @@
       "heading": null,
       "id": "show-citi-field-G5vVZ_pKQTKYP",
       "label": "HEAVY",
-      "liking": null,
+      "liking": "yes",
       "night": "Sunday, August 1",
       "particulars": [],
-      "pick": null,
+      "pick": "PICK",
       "starts": "2027-08-01T17:30:00-04:00",
       "tickets": "https://www.ticketmaster.com/fall-out-boy-twilight-of-the-queens-new-york-08-01-2027/event/1D006564DAFD3C25",
       "title": "Fall Out Boy: Twilight Of The Punks",
       "uid": "8102@nycmetal",
       "venue": "citi-field",
       "verdict": "heavy",
-      "why": []
+      "why": [
+        "near The Offspring",
+        "Arena pop-punk, with The Offspring's skate punk lower on the bill."
+      ]
     },
     {
       "acts": [],
@@ -55891,7 +55884,7 @@
       "venue": "le-poisson-rouge",
       "verdict": "metal",
       "why": [
-        "near Gorguts",
+        "near Cynic",
         "maudlin of the Well fold death metal into chamber music and jazz in long written-through pieces, with as much quiet as weight."
       ]
     },
@@ -56466,7 +56459,7 @@
       "url": "https://www.saintvitusbar.com/"
     },
     {
-      "ahead": "51 shows ahead",
+      "ahead": "50 shows ahead",
       "name": "Sony Hall",
       "neighborhood": "Times Square",
       "read": "read Dec 24, 6:43 PM",
