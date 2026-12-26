@@ -67,6 +67,7 @@ const weekday = (iso) => worded(iso, { weekday: "short" });
 const dayOfMonth = (iso) => worded(iso, { day: "numeric" });
 const day = (iso) => worded(iso, { weekday: "short", month: "short", day: "numeric" });
 const nightOf = (iso) => worded(iso, { weekday: "long", month: "long", day: "numeric" });
+const RELATIVE = ["Tonight", "Tomorrow"];
 const span = (first, last) => (first === last ? day(first) : `${day(first)} – ${day(last)}`);
 const tally = (count) => (count === 1 ? "1 show" : `${count} shows`);
 
@@ -195,18 +196,21 @@ const render = (data) => {
   const liked = (show) => !view.liking || data.likings[view.liking].includes(show.liking);
   // A browser can hold a copy of the document older than this script, in which a show has
   // no end: such a show stays listed.
-  const stillOn = data.shows.filter(
+  const anywhere = data.shows.filter(
     (show) =>
       (view.liking || data.scopes[view.scope].includes(show.verdict)) &&
-      (!view.venue || show.venue === view.venue) &&
       !(Date.parse(show.ends) < moment) &&
       liked(show) &&
       bills(show),
   );
-  const inView = stillOn.filter((show) => show.date >= view.date && show.date <= last);
+  const within = (show) => show.date >= view.date && show.date <= last;
+  const stillOn = anywhere.filter((show) => !view.venue || show.venue === view.venue);
+  const inView = stillOn.filter(within);
   const shown = inView.filter(carries);
   const listable = stillOn.filter(carries);
   const perNight = Map.groupBy(listable, (show) => show.date);
+  // A venue's count is what choosing it would list, so the venue chosen narrows no count.
+  const perVenue = Map.groupBy(anywhere.filter(within).filter(carries), (show) => show.venue);
   const later = view.act ? listable.filter((show) => show.date > last) : [];
   const counts = data.genres
     .map(({ slug }) => [slug, inView.filter((show) => show.genres.includes(slug)).length])
@@ -279,9 +283,18 @@ const render = (data) => {
   const heading = (show) => ("heading" in show ? show.heading : show.acts.length === 0 && show.title);
 
   const billing = (show) => [
-    heading(show) && h("h4", { class: "title" }, heading(show)),
+    heading(show) && h("h3", { class: "title" }, heading(show)),
     h("ul", { class: "bill" }, show.acts.map(act)),
   ];
+
+  const where = (show) =>
+    h(
+      "p",
+      { class: "where" },
+      h("a", { class: "venue", href: venues[show.venue].url }, venues[show.venue].name),
+      " ",
+      h("span", { class: "hood" }, venues[show.venue].neighborhood),
+    );
 
   const article = ({ show, opening, returns }) =>
     opening
@@ -289,10 +302,11 @@ const render = (data) => {
           "article",
           { id: show.id, class: `show show-again show-${show.verdict}` },
           doors(show),
+          h("div", { class: "what" }, h("h3", { class: "title" }, show.title)),
           h(
             "div",
-            { class: "what" },
-            h("h4", { class: "title" }, show.title),
+            { class: "details" },
+            where(show),
             h(
               "p",
               { class: "particulars" },
@@ -305,10 +319,11 @@ const render = (data) => {
           "article",
           { id: show.id, class: `show show-${show.verdict}` },
           doors(show),
+          h("div", { class: "what" }, billing(show), why(show)),
           h(
             "div",
-            { class: "what" },
-            billing(show),
+            { class: "details" },
+            where(show),
             h(
               "p",
               { class: "particulars" },
@@ -317,22 +332,24 @@ const render = (data) => {
                 h("span", {}, `and ${returns.length} more night${returns.length === 1 ? "" : "s"}, to ${returns.at(-1).night}`),
               tickets(show),
             ),
-            why(show),
           ),
         );
 
-  const house = ({ venue, rows }) =>
-    h(
+  const night = ({ date, name, houses }) => {
+    const rows = houses.flatMap((house) => house.rows);
+    return h(
       "section",
-      { class: "house" },
+      { id: `night-${date}`, class: "night" },
       h(
-        "h3",
-        { class: "where" },
-        h("a", { class: "venue", href: venues[venue].url }, venues[venue].name),
-        h("span", { class: "hood" }, venues[venue].neighborhood),
+        "h2",
+        { class: "night-date" },
+        RELATIVE[apart(date, now)] && h("span", { class: "relative" }, RELATIVE[apart(date, now)]),
+        h("time", { datetime: date }, name),
+        h("span", { class: "count" }, tally(rows.length)),
       ),
       rows.map(article),
     );
+  };
 
   follow(
     document.getElementById("search"),
@@ -409,36 +426,38 @@ const render = (data) => {
       counts.length > 0 && fold("genres", "GENRES", counts.length),
       fold("venues", "VENUES", data.venues.length),
     ),
-    counts.length > 0 &&
-      h(
-        "nav",
-        { id: "genres", class: "genres", "aria-label": "Genre" },
-        data.families
-          .map(({ family, name }) => [name, counts.filter(([slug]) => families[slug] === family)])
-          .filter(([_name, members]) => members.length > 0)
-          .map(([name, members]) =>
+  );
+
+  fill(
+    document.getElementById("genres"),
+    counts.length > 0 && [
+      h("h2", {}, "GENRES"),
+      ...data.families
+        .map(({ family, name }) => [name, counts.filter(([slug]) => families[slug] === family)])
+        .filter(([_name, members]) => members.length > 0)
+        .map(([name, members]) =>
+          h(
+            "div",
+            { class: "family" },
+            h("span", { class: "family-name" }, name),
             h(
               "div",
-              { class: "family" },
-              h("span", { class: "family-name" }, name),
-              h(
-                "div",
-                { class: "family-genres" },
-                members.map(([slug, count]) =>
-                  chip(
-                    `genre:${slug}`,
-                    view.genres.includes(slug),
-                    { genres: toggledGenres(slug) },
-                    genre(slug),
-                    " ",
-                    h("span", { class: "count" }, String(count)),
-                  ),
+              { class: "family-genres" },
+              members.map(([slug, count]) =>
+                chip(
+                  `genre:${slug}`,
+                  view.genres.includes(slug),
+                  { genres: toggledGenres(slug) },
+                  genre(slug),
+                  " ",
+                  h("span", { class: "count" }, String(count)),
                 ),
               ),
             ),
           ),
-        h("a", { class: "done", href: "#calendar" }, `See ${tally(shown.length)}`),
-      ),
+        ),
+      h("a", { class: "done", href: "#calendar" }, `See ${tally(shown.length)}`),
+    ],
   );
 
   fill(
@@ -482,7 +501,7 @@ const render = (data) => {
       h(
         "p",
         { class: "empty" },
-        "Nothing heavy on the books for these nights. ",
+        "No shows on these nights. ",
         applied.length > 0 &&
           link("clear-empty", { genres: [], venue: null, act: null }, {}, "Drop what it is narrowed to."),
         " ",
@@ -490,14 +509,7 @@ const render = (data) => {
         " ",
         view.liking && link("every", { liking: null }, {}, "See every show, picked or not."),
       ),
-    agenda(shown).map((night) =>
-      h(
-        "section",
-        { id: `night-${night.date}`, class: "night" },
-        h("h2", { class: "night-date" }, h("time", { datetime: night.date }, night.name)),
-        night.houses.map(house),
-      ),
-    ),
+    agenda(shown).map(night),
     later.length > 0 &&
       h(
         "p",
@@ -509,19 +521,21 @@ const render = (data) => {
 
   fill(
     document.getElementById("venue-list"),
-    data.venues.map((venue) =>
-      h(
+    data.venues.map((venue) => {
+      const count = (perVenue.get(venue.slug) || []).length;
+      return h(
         "li",
-        { id: `venue-${venue.slug}` },
+        { id: `venue-${venue.slug}`, class: count === 0 && "venue-none" },
         link(
           `venue:${venue.slug}`,
           { venue: view.venue === venue.slug ? null : venue.slug },
-          { "aria-current": view.venue === venue.slug && "true" },
-          venue.name,
+          { "aria-current": view.venue === venue.slug && "true", title: venue.read },
+          h("span", {}, venue.name),
+          " ",
+          h("span", { class: "count" }, String(count)),
         ),
-        h("span", { class: "meta" }, `${venue.ahead} · ${venue.read}`),
-      ),
-    ),
+      );
+    }),
   );
 };
 

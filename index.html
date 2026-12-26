@@ -3,24 +3,17 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="color-scheme" content="light dark" />
     <title>Calendar · NYC METAL</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <link
-      rel="preload"
-      as="font"
-      type="font/woff2"
-      crossorigin
-      href="assets/fonts/josefin-sans-latin.woff2"
-    />
-    <link
-      rel="preload"
-      as="font"
-      type="font/woff2"
-      crossorigin
-      href="assets/fonts/jost-latin.woff2"
-    />
+    <script>
+      try {
+        const theme = localStorage.getItem("theme");
+        if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
     <link rel="stylesheet" href="assets/app.css" />
+    <script defer src="assets/theme.js"></script>
     <script defer src="app.js"></script>
   </head>
   <body>
@@ -46,10 +39,13 @@
           />
         </form>
       </section>
-      <section id="venues" class="panel venues-panel">
-        <h2>VENUES</h2>
-        <nav aria-label="Venue"><ul class="venues" id="venue-list"></ul></nav>
-      </section>
+      <aside id="filters" class="filters">
+        <nav id="genres" class="genres" aria-label="Genre"></nav>
+        <section id="venues" class="venues-panel">
+          <h2>VENUES</h2>
+          <nav aria-label="Venue"><ul class="venues" id="venue-list"></ul></nav>
+        </section>
+      </aside>
       <main class="calendar" id="calendar" tabindex="-1">
         <div class="tally">
           <p class="total" id="total" role="status"></p>
@@ -67,6 +63,11 @@
         <span>
           Picks are one listener's taste: each bill is marked against a written profile, by a model or by hand.
         </span>
+        <div id="theme" class="theme" role="group" aria-label="Light or dark">
+          <button type="button" data-theme-choice="auto" aria-pressed="true">AUTO</button>
+          <button type="button" data-theme-choice="light" aria-pressed="false">LIGHT</button>
+          <button type="button" data-theme-choice="dark" aria-pressed="false">DARK</button>
+        </div>
       </footer>
     </div>
   </body>
