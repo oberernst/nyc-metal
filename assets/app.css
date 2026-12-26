@@ -140,7 +140,6 @@ a { color: inherit; }
 }
 .wordmark { margin: 0; font: 800 var(--size-mark)/1.2 var(--face); }
 .wordmark a { text-decoration: none; }
-.strap { margin: 0; color: var(--muted); font-size: var(--size-meta); }
 
 .flash-group { grid-area: flash; display: grid; gap: 8px; }
 .flash-group:empty { display: none; }
@@ -509,7 +508,6 @@ a { color: inherit; }
 }
 
 @media (max-width: 600px) {
-  .strap { display: none; }
   .scopes, .likings { flex-wrap: nowrap; }
   .scopes .chip, .likings .chip { flex: 1 1 auto; justify-content: center; padding: 0 6px; }
   .fold { padding: 0 8px; }

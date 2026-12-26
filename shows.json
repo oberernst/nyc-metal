@@ -473,6 +473,7 @@
       "particulars": [
         "$18.56",
         "21+",
+        "OFF SALE",
         "presented by ALPHAVILLE"
       ],
       "pick": null,
@@ -916,9 +917,7 @@
       "uid": "30009@nycmetal",
       "venue": "trans-pecos",
       "verdict": "metal",
-      "why": [
-        "Marked from the listing alone: Polybius is filed as death metal, on a mixed local bill."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -2429,8 +2428,7 @@
       "venue": "sony-hall",
       "verdict": "other",
       "why": [
-        "near Primus",
-        "lespecial play heavy, odd-cornered progressive funk-metal as a jam trio, tight and riff-led."
+        "near Primus"
       ]
     },
     {
@@ -3240,9 +3238,7 @@
       "uid": "28555@nycmetal",
       "venue": "saint-vitus",
       "verdict": "metal",
-      "why": [
-        "Marked from the listing alone: Boiled Angel is filed as death metal, on a New Year's Eve party with DJs and Pharmakon's noise around it."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -3379,50 +3375,6 @@
           "time": null
         },
         {
-          "filing": "weak",
-          "genres": [
-            "pop"
-          ],
-          "headliner": true,
-          "name": "SONofMIDI",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "10:00 PM",
-      "ends": "2027-01-01T02:00:00-05:00",
-      "genres": [
-        "pop"
-      ],
-      "heading": null,
-      "id": "show-berlin-15095343",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T22:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets/15095343",
-      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-      "uid": "15479@nycmetal",
-      "venue": "berlin",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
           "filing": "strong",
           "genres": [
             "dance"
@@ -3453,6 +3405,50 @@
       "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
       "uid": "15665@nycmetal",
       "venue": "bowery-electric",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
+          "headliner": true,
+          "name": "SONofMIDI",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2026-12-31",
+      "doors": "10:00 PM",
+      "ends": "2027-01-01T02:00:00-05:00",
+      "genres": [
+        "pop"
+      ],
+      "heading": null,
+      "id": "show-berlin-15095343",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Thursday, December 31",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2026-12-31T22:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets/15095343",
+      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+      "uid": "15479@nycmetal",
+      "venue": "berlin",
       "verdict": "other",
       "why": []
     },
@@ -5653,8 +5649,7 @@
       "venue": "union-pool",
       "verdict": "metal",
       "why": [
-        "near Krallice",
-        "Yellow Eyes play tangled, through-written black metal on two braided guitars, with quiet stretches between the storms."
+        "near Krallice"
       ]
     },
     {
@@ -6547,8 +6542,7 @@
       "venue": "irving-plaza",
       "verdict": "metal",
       "why": [
-        "near TesseracT",
-        "Marked by Entheos in support: syncopated technical death metal with a heavy groove; TesseracT headline with polymetric, mostly sung progressive metal."
+        "near TesseracT"
       ]
     },
     {
@@ -8234,8 +8228,7 @@
       "venue": "brooklyn-steel",
       "verdict": "heavy",
       "why": [
-        "near Portugal. The Man",
-        "Portugal. The Man play In the Mountain in the Cloud through: psychedelic indie pop with a rock band's weight."
+        "near Portugal. The Man"
       ]
     },
     {
@@ -10518,8 +10511,7 @@
       "venue": "saint-vitus",
       "verdict": "metal",
       "why": [
-        "near Cannibal Corpse",
-        "Obituary's death metal runs on groove and weight more than on intricacy; Outer Heaven and Tombstoner open."
+        "near Cannibal Corpse"
       ]
     },
     {
@@ -11009,8 +11001,7 @@
       "venue": "saint-vitus",
       "verdict": "metal",
       "why": [
-        "near Cannibal Corpse",
-        "Obituary's death metal runs on groove and weight more than on intricacy, here reaching back to their Xecutioner days."
+        "near Cannibal Corpse"
       ]
     },
     {
@@ -11861,8 +11852,7 @@
       "venue": "saint-vitus",
       "verdict": "metal",
       "why": [
-        "near Cannibal Corpse",
-        "Obituary's death metal runs on groove and weight more than on intricacy."
+        "near Cannibal Corpse"
       ]
     },
     {
@@ -12309,9 +12299,7 @@
       "uid": "16@nycmetal",
       "venue": "gold-sounds",
       "verdict": "metal",
-      "why": [
-        "Marked from the listing alone: Humiliate is filed as mathcore, on a hardcore and metalcore bill."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -17790,9 +17778,7 @@
       "uid": "11139@nycmetal",
       "venue": "iridium",
       "verdict": "possible",
-      "why": [
-        "A jazz big band playing Zappa and Beefheart: intricate, written-through arrangements with nothing extreme in them."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -20428,7 +20414,7 @@
         "country"
       ],
       "heading": null,
-      "id": "show-bowery-electric-15104403",
+      "id": "show-bowery-electric-14302844",
       "label": "OTHER",
       "liking": null,
       "night": "Saturday, January 30",
@@ -20437,9 +20423,9 @@
       ],
       "pick": null,
       "starts": "2027-01-30T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/15104403",
+      "tickets": "https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844",
       "title": "Bronwyn with The Wildmans",
-      "uid": "25559@nycmetal",
+      "uid": "10889@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other",
       "why": []
@@ -20472,7 +20458,7 @@
         "country"
       ],
       "heading": null,
-      "id": "show-bowery-electric-14302844",
+      "id": "show-bowery-electric-15104403",
       "label": "OTHER",
       "liking": null,
       "night": "Saturday, January 30",
@@ -20481,9 +20467,9 @@
       ],
       "pick": null,
       "starts": "2027-01-30T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844",
+      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/15104403",
       "title": "Bronwyn with The Wildmans",
-      "uid": "10889@nycmetal",
+      "uid": "25559@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other",
       "why": []
@@ -24103,9 +24089,7 @@
       "uid": "50169@nycmetal",
       "venue": "lucky-13-saloon",
       "verdict": "metal",
-      "why": [
-        "An underground extreme metal night marked by co-headliner Ametropia, filed as death metal, with Lunacy's deathgrind below; only the listing was marked, so how technical it gets is an open question."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -24395,9 +24379,7 @@
       "uid": "97@nycmetal",
       "venue": "saint-vitus",
       "verdict": "metal",
-      "why": [
-        "Portrayal of Guilt drag screamo through black metal, sludge and noise: harsh and bleak, in plain forms."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -26487,8 +26469,7 @@
       "venue": "lucky-13-saloon",
       "verdict": "metal",
       "why": [
-        "near Behold... the Arctopus",
-        "Marked by Fall of the Albatross, a New York instrumental band whose mathcore and progressive metal run on odd metres, sharp turns and through-written riffs played tightly."
+        "near Behold... the Arctopus"
       ]
     },
     {
@@ -27516,8 +27497,7 @@
       "venue": "saint-vitus",
       "verdict": "metal",
       "why": [
-        "near Cannibal Corpse",
-        "Dying Fetus pack technical riffs, slams and constant tempo changes into exact death metal, and Cryptopsy's chaos comes before them."
+        "near Cannibal Corpse"
       ]
     },
     {
@@ -27973,8 +27953,7 @@
       "venue": "saint-vitus",
       "verdict": "metal",
       "why": [
-        "near Pyrrhon",
-        "Knoll play dissonant deathgrind that lurches between blasts and noise, fast and exact."
+        "near Pyrrhon"
       ]
     },
     {
@@ -29041,8 +29020,7 @@
       "venue": "irving-plaza",
       "verdict": "metal",
       "why": [
-        "near The Dillinger Escape Plan",
-        "Marked by The Callous Daoboys in support: frantic mathcore that turns a corner every few bars, now with pop choruses in it; Boundaries headline with breakdown metalcore."
+        "near The Dillinger Escape Plan"
       ]
     },
     {
@@ -30850,8 +30828,7 @@
       "venue": "tv-eye",
       "verdict": "metal",
       "why": [
-        "near Converge",
-        "Chaotic metalcore full of panic chords and sudden turns, still built around breakdowns."
+        "near Converge"
       ]
     },
     {
@@ -32883,8 +32860,7 @@
       "venue": "brooklyn-paramount",
       "verdict": "metal",
       "why": [
-        "near Meshuggah",
-        "Meshuggah's long odd riff cycles against a steady four, with Testament's thrash and Blood Incantation's cosmic death metal before them."
+        "near Meshuggah"
       ]
     },
     {
@@ -33170,8 +33146,7 @@
       "venue": "le-poisson-rouge",
       "verdict": "metal",
       "why": [
-        "near Necrophagist",
-        "Beyond Creation play fluid, progressive technical death metal over a fretless bass, with Decrepit Birth in support."
+        "near Necrophagist"
       ]
     },
     {
@@ -33605,8 +33580,7 @@
       "venue": "warsaw",
       "verdict": "heavy",
       "why": [
-        "near Death from Above 1979",
-        "A bass-and-drums dance-punk duo."
+        "near Death from Above 1979"
       ]
     },
     {
@@ -40955,8 +40929,7 @@
       "venue": "irving-plaza",
       "verdict": "metal",
       "why": [
-        "near TesseracT",
-        "Haken play intricate progressive metal in odd metres, sung and tuneful, with Thank You Scientist's jazz-rock before them."
+        "near TesseracT"
       ]
     },
     {
@@ -41421,9 +41394,7 @@
       "uid": "1125@nycmetal",
       "venue": "irving-plaza",
       "verdict": "other",
-      "why": [
-        "Cornelius builds pop from interlocking rhythmic cells, played to the frame with its visuals: exact and puzzle-like, light and tuneful."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -41931,8 +41902,7 @@
       "venue": "warsaw",
       "verdict": "metal",
       "why": [
-        "near Cannibal Corpse",
-        "Marked by 200 Stab Wounds in support: blunt, groove-heavy death metal in the Cannibal Corpse line; Power Trip headline with crossover thrash and Nails bring grindcore."
+        "near Cannibal Corpse"
       ]
     },
     {
@@ -42075,8 +42045,7 @@
       "venue": "warsaw",
       "verdict": "metal",
       "why": [
-        "near Cannibal Corpse",
-        "Marked by 200 Stab Wounds in support: blunt, groove-heavy death metal in the Cannibal Corpse line; Power Trip headline with crossover thrash and Nails bring grindcore."
+        "near Cannibal Corpse"
       ]
     },
     {
@@ -43362,8 +43331,7 @@
       "venue": "gramercy-theatre",
       "verdict": "metal",
       "why": [
-        "near Nile",
-        "Nile's technical death metal is dense with riffs, blasting and tempo changes, and Coroner's intricate progressive thrash shares the bill."
+        "near Nile"
       ]
     },
     {
@@ -43871,8 +43839,7 @@
       "venue": "brooklyn-steel",
       "verdict": "metal",
       "why": [
-        "near Corrosion of Conformity",
-        "Blues-rooted stoner rock, with Corrosion of Conformity and Agnostic Front in support."
+        "near Corrosion of Conformity"
       ]
     },
     {
@@ -44349,9 +44316,7 @@
       "uid": "18376@nycmetal",
       "venue": "market-hotel",
       "verdict": "other",
-      "why": [
-        "Nero's Day at Disneyland make baroque breakcore: frantic, through-composed electronic music whose rhythms never sit still, in the line of Aphex Twin's fastest work."
-      ]
+      "why": []
     },
     {
       "acts": [
@@ -46678,8 +46643,7 @@
       "venue": "brooklyn-paramount",
       "verdict": "metal",
       "why": [
-        "near Poison the Well",
-        "Post-hardcore of the 2000s, screamed and sung."
+        "near Poison the Well"
       ]
     },
     {
@@ -52433,8 +52397,7 @@
       "venue": "le-poisson-rouge",
       "verdict": "other",
       "why": [
-        "near mouse on the keys",
-        "GoGo Penguin are a piano trio playing composed, electronica-shaped rhythm by hand: broken beats and odd cycles played exactly, built from repeating cells and tuneful."
+        "near mouse on the keys"
       ]
     },
     {
@@ -52584,9 +52547,7 @@
       "uid": "45763@nycmetal",
       "venue": "webster-hall",
       "verdict": "possible",
-      "why": [
-        "A chamber orchestra playing Aphex Twin, SOPHIE and Jlin on acoustic instruments: intricate composed rhythm, written through and played exactly, with nothing heavy in it."
-      ]
+      "why": []
     },
     {
       "acts": [],
@@ -54068,8 +54029,7 @@
       "venue": "terminal-5",
       "verdict": "metal",
       "why": [
-        "near Pelican",
-        "Hum's heavy, drifting space rock, with Pelican's instrumental post-metal in support."
+        "near Pelican"
       ]
     },
     {
@@ -55445,8 +55405,7 @@
       "venue": "madison-square-garden",
       "verdict": "metal",
       "why": [
-        "near Megadeth",
-        "Megadeth's thrash is fast, exact and full of riffs, sung and far from extreme, with Anthrax and Kerry King before them."
+        "near Megadeth"
       ]
     },
     {
@@ -55530,8 +55489,7 @@
       "venue": "forest-hills-stadium",
       "verdict": "metal",
       "why": [
-        "near Deftones",
-        "Deftones set heavy, syncopated riffs under dreamlike singing; Knocked Loose open with breakdown hardcore."
+        "near Deftones"
       ]
     },
     {
@@ -55636,8 +55594,7 @@
       "venue": "forest-hills-stadium",
       "verdict": "metal",
       "why": [
-        "near Deftones",
-        "Deftones set heavy, syncopated riffs under dreamlike singing; Knocked Loose open with breakdown hardcore."
+        "near Deftones"
       ]
     },
     {
@@ -56635,8 +56592,7 @@
       "venue": "citi-field",
       "verdict": "metal",
       "why": [
-        "near Mudvayne",
-        "Slipknot's percussive, nine-man metal is tight and violent in bursts but built on repeating forms; Bring Me The Horizon and Acid Bath open."
+        "near Mudvayne"
       ]
     },
     {
@@ -56883,8 +56839,7 @@
       "venue": "citi-field",
       "verdict": "heavy",
       "why": [
-        "near The Offspring",
-        "Arena pop-punk, with The Offspring's skate punk lower on the bill."
+        "near The Offspring"
       ]
     },
     {
@@ -57241,8 +57196,7 @@
       "venue": "le-poisson-rouge",
       "verdict": "metal",
       "why": [
-        "near Cynic",
-        "maudlin of the Well fold death metal into chamber music and jazz in long written-through pieces, with as much quiet as weight."
+        "near Cynic"
       ]
     },
     {
@@ -57563,7 +57517,7 @@
       "ahead": "30 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 5:18 PM",
+      "read": "read Dec 26, 6:51 PM",
       "slug": "alphaville",
       "url": "https://www.alphavillebk.com/"
     },
@@ -57571,7 +57525,7 @@
       "ahead": "96 shows ahead",
       "name": "Barclays Center",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 26, 5:18 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "barclays-center",
       "url": "https://www.barclayscenter.com/"
     },
@@ -57587,7 +57541,7 @@
       "ahead": "65 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "beacon-theatre",
       "url": "https://www.msg.com/beacon-theatre"
     },
@@ -57603,7 +57557,7 @@
       "ahead": "72 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "bowery-ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/"
     },
@@ -57619,7 +57573,7 @@
       "ahead": "57 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "brooklyn-bowl",
       "url": "https://www.brooklynbowl.com/brooklyn"
     },
@@ -57627,7 +57581,7 @@
       "ahead": "57 shows ahead",
       "name": "Brooklyn Paramount",
       "neighborhood": "Downtown Brooklyn",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "brooklyn-paramount",
       "url": "https://www.brooklynparamount.com/"
     },
@@ -57635,7 +57589,7 @@
       "ahead": "43 shows ahead",
       "name": "Brooklyn Steel",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "brooklyn-steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
@@ -57643,7 +57597,7 @@
       "ahead": "30 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "cassette",
       "url": "https://dice.fm/venue/cassette-922xo"
     },
@@ -57651,7 +57605,7 @@
       "ahead": "3 shows ahead",
       "name": "Citi Field",
       "neighborhood": "Flushing",
-      "read": "read Dec 26, 5:25 PM",
+      "read": "read Dec 26, 6:56 PM",
       "slug": "citi-field",
       "url": "https://www.mlb.com/mets/ballpark"
     },
@@ -57667,7 +57621,7 @@
       "ahead": "19 shows ahead",
       "name": "Elsewhere",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:53 PM",
       "slug": "elsewhere",
       "url": "https://www.elsewhere.club/"
     },
@@ -57675,7 +57629,7 @@
       "ahead": "9 shows ahead",
       "name": "Forest Hills Stadium",
       "neighborhood": "Forest Hills",
-      "read": "read Dec 26, 5:20 PM",
+      "read": "read Dec 26, 6:53 PM",
       "slug": "forest-hills-stadium",
       "url": "https://www.foresthillsstadium.com/"
     },
@@ -57683,7 +57637,7 @@
       "ahead": "13 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 5:20 PM",
+      "read": "read Dec 26, 6:53 PM",
       "slug": "gold-sounds",
       "url": "https://www.goldsounds.bar/"
     },
@@ -57691,7 +57645,7 @@
       "ahead": "73 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
-      "read": "read Dec 26, 5:20 PM",
+      "read": "read Dec 26, 6:53 PM",
       "slug": "gramercy-theatre",
       "url": "https://www.thegramercytheatre.com/"
     },
@@ -57699,7 +57653,7 @@
       "ahead": "1 show ahead",
       "name": "Hammerstein Ballroom",
       "neighborhood": "Midtown",
-      "read": "read Dec 26, 5:20 PM",
+      "read": "read Dec 26, 6:53 PM",
       "slug": "hammerstein-ballroom",
       "url": "https://www.themanhattancenter.com/"
     },
@@ -57707,7 +57661,7 @@
       "ahead": "64 shows ahead",
       "name": "Irving Plaza",
       "neighborhood": "Union Square",
-      "read": "read Dec 26, 5:20 PM",
+      "read": "read Dec 26, 6:53 PM",
       "slug": "irving-plaza",
       "url": "https://www.irvingplaza.com/"
     },
@@ -57715,7 +57669,7 @@
       "ahead": "3 shows ahead",
       "name": "Kings Theatre",
       "neighborhood": "Flatbush",
-      "read": "read Dec 26, 5:20 PM",
+      "read": "read Dec 26, 6:53 PM",
       "slug": "kings-theatre",
       "url": "https://www.kingstheatre.com/"
     },
@@ -57731,7 +57685,7 @@
       "ahead": "78 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 26, 5:20 PM",
+      "read": "read Dec 26, 6:53 PM",
       "slug": "le-poisson-rouge",
       "url": "https://lpr.com/"
     },
@@ -57739,7 +57693,7 @@
       "ahead": "22 shows ahead",
       "name": "Lucky 13 Saloon",
       "neighborhood": "Gowanus",
-      "read": "read Dec 26, 5:22 PM",
+      "read": "read Dec 26, 6:55 PM",
       "slug": "lucky-13-saloon",
       "url": "https://www.lucky13saloon.com/"
     },
@@ -57747,7 +57701,7 @@
       "ahead": "30 shows ahead",
       "name": "Madison Square Garden",
       "neighborhood": "Midtown",
-      "read": "read Dec 26, 5:21 PM",
+      "read": "read Dec 26, 6:54 PM",
       "slug": "madison-square-garden",
       "url": "https://www.msg.com/madison-square-garden"
     },
@@ -57755,7 +57709,7 @@
       "ahead": "3 shows ahead",
       "name": "Market Hotel",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 5:21 PM",
+      "read": "read Dec 26, 6:54 PM",
       "slug": "market-hotel",
       "url": "https://www.markethotel.org/"
     },
@@ -57763,7 +57717,7 @@
       "ahead": "91 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 26, 5:21 PM",
+      "read": "read Dec 26, 6:55 PM",
       "slug": "mercury-lounge",
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
@@ -57779,7 +57733,7 @@
       "ahead": "7 shows ahead",
       "name": "Palladium Times Square",
       "neighborhood": "Times Square",
-      "read": "read Dec 26, 5:21 PM",
+      "read": "read Dec 26, 6:55 PM",
       "slug": "palladium-times-square",
       "url": "https://www.palladiumtimessquare.com/"
     },
@@ -57787,7 +57741,7 @@
       "ahead": "5 shows ahead",
       "name": "Pioneer Works",
       "neighborhood": "Red Hook",
-      "read": "read Dec 26, 5:25 PM",
+      "read": "read Dec 26, 6:56 PM",
       "slug": "pioneer-works",
       "url": "https://pioneerworks.org/"
     },
@@ -57795,7 +57749,7 @@
       "ahead": "28 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
-      "read": "read Dec 26, 5:21 PM",
+      "read": "read Dec 26, 6:55 PM",
       "slug": "racket",
       "url": "https://www.racketnyc.com/"
     },
@@ -57803,7 +57757,7 @@
       "ahead": "1 show ahead",
       "name": "Rubulad",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 5:25 PM",
+      "read": "read Dec 26, 6:56 PM",
       "slug": "rubulad",
       "url": "https://www.songkick.com/venues/119067-rubulad"
     },
@@ -57811,7 +57765,7 @@
       "ahead": "30 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 5:21 PM",
+      "read": "read Dec 26, 6:55 PM",
       "slug": "saint-vitus",
       "url": "https://www.saintvitusbar.com/"
     },
@@ -57819,7 +57773,7 @@
       "ahead": "50 shows ahead",
       "name": "Sony Hall",
       "neighborhood": "Times Square",
-      "read": "read Dec 26, 5:22 PM",
+      "read": "read Dec 26, 6:55 PM",
       "slug": "sony-hall",
       "url": "https://www.sonyhall.com/"
     },
@@ -57827,7 +57781,7 @@
       "ahead": "20 shows ahead",
       "name": "Terminal 5",
       "neighborhood": "Hell's Kitchen",
-      "read": "read Dec 26, 5:22 PM",
+      "read": "read Dec 26, 6:55 PM",
       "slug": "terminal-5",
       "url": "https://www.bowerypresents.com/terminal-5"
     },
@@ -57843,7 +57797,7 @@
       "ahead": "11 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 5:22 PM",
+      "read": "read Dec 26, 6:55 PM",
       "slug": "the-broadway",
       "url": "https://www.thebroadway.nyc/"
     },
@@ -57851,7 +57805,7 @@
       "ahead": "3 shows ahead",
       "name": "The Brooklyn Monarch",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 26, 5:19 PM",
+      "read": "read Dec 26, 6:52 PM",
       "slug": "brooklyn-monarch",
       "url": "https://www.thebrooklynmonarch.com/"
     },
@@ -57859,7 +57813,7 @@
       "ahead": "3 shows ahead",
       "name": "The Gutter",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 26, 5:25 PM",
+      "read": "read Dec 26, 6:56 PM",
       "slug": "the-gutter",
       "url": "https://gutterbarbowl.com/williamsburg"
     },
@@ -57875,7 +57829,7 @@
       "ahead": "1 show ahead",
       "name": "The Meadows",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 26, 5:22 PM",
+      "read": "read Dec 26, 6:55 PM",
       "slug": "the-meadows",
       "url": "https://www.thebrooklynmonarch.com/venues"
     },
@@ -57883,7 +57837,7 @@
       "ahead": "14 shows ahead",
       "name": "Trans-Pecos",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 26, 5:22 PM",
+      "read": "read Dec 26, 6:55 PM",
       "slug": "trans-pecos",
       "url": "https://www.thetranspecos.com/"
     },
@@ -57891,7 +57845,7 @@
       "ahead": "33 shows ahead",
       "name": "TV Eye",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 26, 5:22 PM",
+      "read": "read Dec 26, 6:55 PM",
       "slug": "tv-eye",
       "url": "https://tveyenyc.com/"
     },
@@ -57899,7 +57853,7 @@
       "ahead": "5 shows ahead",
       "name": "Under the K Bridge Park",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 26, 5:25 PM",
+      "read": "read Dec 26, 6:56 PM",
       "slug": "under-the-k-bridge",
       "url": "https://underthekbridge.org/"
     },
@@ -57907,7 +57861,7 @@
       "ahead": "30 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 26, 5:25 PM",
+      "read": "read Dec 26, 6:56 PM",
       "slug": "union-pool",
       "url": "https://www.union-pool.com/"
     },
@@ -57915,7 +57869,7 @@
       "ahead": "34 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 26, 5:26 PM",
+      "read": "read Dec 26, 6:56 PM",
       "slug": "warsaw",
       "url": "https://www.warsawconcerts.com/"
     },
@@ -57923,7 +57877,7 @@
       "ahead": "51 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
-      "read": "read Dec 26, 5:26 PM",
+      "read": "read Dec 26, 6:56 PM",
       "slug": "webster-hall",
       "url": "https://www.websterhall.com/"
     }
