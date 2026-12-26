@@ -3015,39 +3015,6 @@
           "filing": "unfiled",
           "genres": [],
           "headliner": false,
-          "name": "NYE 2027",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "9:00 PM",
-      "ends": "2027-01-01T01:00:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-union-pool-6b162eed8a80c70001a45fb6",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "Free",
-        "presented by Union Pool"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T21:00:00-05:00",
-      "tickets": "https://dice.fm/event/5w396l-nye-2027-31st-dec-union-pool-new-york-tickets",
-      "title": "NYE 2027",
-      "uid": "11706@nycmetal",
-      "venue": "union-pool",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
           "name": "New Year's Eve: Time Travel",
           "note": "Not classified yet",
           "time": null
@@ -3148,6 +3115,39 @@
       "why": [
         "Marked from the listing alone: Boiled Angel is filed as death metal, on a New Year's Eve party with DJs and Pharmakon's noise around it."
       ]
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "NYE 2027",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-31",
+      "doors": "9:00 PM",
+      "ends": "2027-01-01T01:00:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-union-pool-6b162eed8a80c70001a45fb6",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Thursday, December 31",
+      "particulars": [
+        "Free",
+        "presented by Union Pool"
+      ],
+      "pick": null,
+      "starts": "2026-12-31T21:00:00-05:00",
+      "tickets": "https://dice.fm/event/5w396l-nye-2027-31st-dec-union-pool-new-york-tickets",
+      "title": "NYE 2027",
+      "uid": "11706@nycmetal",
+      "venue": "union-pool",
+      "verdict": "unknown",
+      "why": []
     },
     {
       "acts": [
@@ -4256,42 +4256,6 @@
     {
       "acts": [
         {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": true,
-          "name": "Toure",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2027-01-02",
-      "doors": "7:00 PM",
-      "ends": "2027-01-02T23:00:00-05:00",
-      "genres": [
-        "hip-hop"
-      ],
-      "heading": null,
-      "id": "show-gramercy-theatre-k7vGF_pp-CELa",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Saturday, January 2",
-      "particulars": [
-        "16+"
-      ],
-      "pick": null,
-      "starts": "2027-01-02T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/toure-hood-poetry-2-live-in-new-york-new-york-01-02-2027/event/00006565A13A77C9",
-      "title": "TOURE HOOD POETRY 2 LIVE IN CONCERT",
-      "uid": "1013@nycmetal",
-      "venue": "gramercy-theatre",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
           "filing": "unfiled",
           "genres": [],
           "headliner": false,
@@ -4340,6 +4304,42 @@
       "title": "Telescreens New Years Eve Residency Night 3 w/ 10xTantrum",
       "uid": "32733@nycmetal",
       "venue": "alphaville",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "hip-hop"
+          ],
+          "headliner": true,
+          "name": "Toure",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-01-02",
+      "doors": "7:00 PM",
+      "ends": "2027-01-02T23:00:00-05:00",
+      "genres": [
+        "hip-hop"
+      ],
+      "heading": null,
+      "id": "show-gramercy-theatre-k7vGF_pp-CELa",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Saturday, January 2",
+      "particulars": [
+        "16+"
+      ],
+      "pick": null,
+      "starts": "2027-01-02T19:00:00-05:00",
+      "tickets": "https://www.ticketmaster.com/toure-hood-poetry-2-live-in-new-york-new-york-01-02-2027/event/00006565A13A77C9",
+      "title": "TOURE HOOD POETRY 2 LIVE IN CONCERT",
+      "uid": "1013@nycmetal",
+      "venue": "gramercy-theatre",
       "verdict": "other",
       "why": []
     },
@@ -7570,6 +7570,72 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "ØWay in NYC",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "hip-hop"
+          ],
+          "headliner": true,
+          "name": "Southsidesilhouette",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "hip-hop"
+          ],
+          "headliner": false,
+          "name": "EA TJ",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "hip-hop"
+          ],
+          "headliner": false,
+          "name": "Percaso",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-09",
+      "doors": "7:00 PM",
+      "ends": "2027-01-09T23:00:00-05:00",
+      "genres": [
+        "hip-hop"
+      ],
+      "heading": null,
+      "id": "show-market-hotel-6b1d7917e45041000189e577",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Saturday, January 9",
+      "particulars": [
+        "$19.97",
+        "All ages",
+        "presented by Move Forward Music"
+      ],
+      "pick": null,
+      "starts": "2027-01-09T19:00:00-05:00",
+      "tickets": "https://dice.fm/event/992ln9-way-in-nyc-9th-jan-market-hotel-new-york-tickets",
+      "title": "ØWay in NYC",
+      "uid": "36915@nycmetal",
+      "venue": "market-hotel",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "pop",
@@ -7693,72 +7759,6 @@
       "title": "The Madelines | Takeover | Carmen Esperanza",
       "uid": "10699@nycmetal",
       "venue": "berlin",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "ØWay in NYC",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": true,
-          "name": "Southsidesilhouette",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "EA TJ",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "Percaso",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2027-01-09",
-      "doors": "7:00 PM",
-      "ends": "2027-01-09T23:00:00-05:00",
-      "genres": [
-        "hip-hop"
-      ],
-      "heading": null,
-      "id": "show-market-hotel-6b1d7917e45041000189e577",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Saturday, January 9",
-      "particulars": [
-        "$19.97",
-        "All ages",
-        "presented by Move Forward Music"
-      ],
-      "pick": null,
-      "starts": "2027-01-09T19:00:00-05:00",
-      "tickets": "https://dice.fm/event/992ln9-way-in-nyc-9th-jan-market-hotel-new-york-tickets",
-      "title": "ØWay in NYC",
-      "uid": "36915@nycmetal",
-      "venue": "market-hotel",
       "verdict": "other",
       "why": []
     },
@@ -8182,6 +8182,60 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "latin"
+          ],
+          "headliner": false,
+          "name": "Gio Sandz",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Marvelito",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "CASAMIENTO",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-09",
+      "doors": "11:00 PM",
+      "ends": "2027-01-10T03:00:00-05:00",
+      "genres": [
+        "latin"
+      ],
+      "heading": null,
+      "id": "show-elsewhere-6b1718d7891cfb000122a4a6",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Saturday, January 9",
+      "particulars": [
+        "$46.92",
+        "21+",
+        "presented by Elsewhere"
+      ],
+      "pick": null,
+      "starts": "2027-01-09T23:00:00-05:00",
+      "tickets": "https://dice.fm/event/nyva78-hellotones-el-hijo-de-pueblayork-gio-sandz-marvelito-casamiento-of-ambiente-central-9th-jan-elsewhere-brooklyn-new-york-tickets",
+      "title": "hellotones \"El Hijo de PueblaYork\" - Gio Sandz, Marvelito, *CASAMIENTO (Of Ambiente Central)",
+      "uid": "13290@nycmetal",
+      "venue": "elsewhere",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "unfiled",
           "genres": [],
           "headliner": true,
@@ -8251,60 +8305,6 @@
       "uid": "130@nycmetal",
       "venue": "brooklyn-monarch",
       "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "latin"
-          ],
-          "headliner": false,
-          "name": "Gio Sandz",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Marvelito",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "CASAMIENTO",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2027-01-09",
-      "doors": "11:00 PM",
-      "ends": "2027-01-10T03:00:00-05:00",
-      "genres": [
-        "latin"
-      ],
-      "heading": null,
-      "id": "show-elsewhere-6b1718d7891cfb000122a4a6",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Saturday, January 9",
-      "particulars": [
-        "$46.92",
-        "21+",
-        "presented by Elsewhere"
-      ],
-      "pick": null,
-      "starts": "2027-01-09T23:00:00-05:00",
-      "tickets": "https://dice.fm/event/nyva78-hellotones-el-hijo-de-pueblayork-gio-sandz-marvelito-casamiento-of-ambiente-central-9th-jan-elsewhere-brooklyn-new-york-tickets",
-      "title": "hellotones \"El Hijo de PueblaYork\" - Gio Sandz, Marvelito, *CASAMIENTO (Of Ambiente Central)",
-      "uid": "13290@nycmetal",
-      "venue": "elsewhere",
-      "verdict": "other",
       "why": []
     },
     {
@@ -11341,6 +11341,42 @@
         {
           "filing": "strong",
           "genres": [
+            "progressive-rock"
+          ],
+          "headliner": true,
+          "name": "deTournai",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-01-16",
+      "doors": "7:00 PM",
+      "ends": "2027-01-16T23:00:00-05:00",
+      "genres": [
+        "progressive-rock"
+      ],
+      "heading": null,
+      "id": "show-berlin-14439494",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Saturday, January 16",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-16T19:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/detournai-berlin-tickets/14439494",
+      "title": "deTournai",
+      "uid": "10701@nycmetal",
+      "venue": "berlin",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
             "hip-hop"
           ],
           "headliner": false,
@@ -11816,42 +11852,6 @@
     {
       "acts": [
         {
-          "filing": "strong",
-          "genres": [
-            "progressive-rock"
-          ],
-          "headliner": true,
-          "name": "deTournai",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2027-01-16",
-      "doors": "7:00 PM",
-      "ends": "2027-01-16T23:00:00-05:00",
-      "genres": [
-        "progressive-rock"
-      ],
-      "heading": null,
-      "id": "show-berlin-14439494",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Saturday, January 16",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2027-01-16T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/detournai-berlin-tickets/14439494",
-      "title": "deTournai",
-      "uid": "10701@nycmetal",
-      "venue": "berlin",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
           "filing": "weak",
           "genres": [
             "jazz"
@@ -12314,6 +12314,66 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "punk"
+          ],
+          "headliner": false,
+          "name": "no bones",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "noise"
+          ],
+          "headliner": false,
+          "name": "Wince",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
+          "headliner": false,
+          "name": "Theadoore",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-17",
+      "doors": "7:00 PM",
+      "ends": "2027-01-17T23:00:00-05:00",
+      "genres": [
+        "noise",
+        "punk",
+        "electronic"
+      ],
+      "heading": null,
+      "id": "show-alphaville-6b1c8ab466c35a00013569a7",
+      "label": "HEAVY",
+      "liking": null,
+      "night": "Sunday, January 17",
+      "particulars": [
+        "$13.06",
+        "21+",
+        "presented by ALPHAVILLE"
+      ],
+      "pick": null,
+      "starts": "2027-01-17T19:00:00-05:00",
+      "tickets": "https://dice.fm/event/78dagp-no-bones-wince-theadoore-17th-jan-alphaville-new-york-tickets",
+      "title": "no bones, Wince, Theadoore",
+      "uid": "47007@nycmetal",
+      "venue": "alphaville",
+      "verdict": "heavy",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "unfiled",
           "genres": [],
           "headliner": false,
@@ -12406,66 +12466,6 @@
       "uid": "1021@nycmetal",
       "venue": "gramercy-theatre",
       "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "punk"
-          ],
-          "headliner": false,
-          "name": "no bones",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "noise"
-          ],
-          "headliner": false,
-          "name": "Wince",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "electronic"
-          ],
-          "headliner": false,
-          "name": "Theadoore",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2027-01-17",
-      "doors": "7:00 PM",
-      "ends": "2027-01-17T23:00:00-05:00",
-      "genres": [
-        "noise",
-        "punk",
-        "electronic"
-      ],
-      "heading": null,
-      "id": "show-alphaville-6b1c8ab466c35a00013569a7",
-      "label": "HEAVY",
-      "liking": null,
-      "night": "Sunday, January 17",
-      "particulars": [
-        "$13.06",
-        "21+",
-        "presented by ALPHAVILLE"
-      ],
-      "pick": null,
-      "starts": "2027-01-17T19:00:00-05:00",
-      "tickets": "https://dice.fm/event/78dagp-no-bones-wince-theadoore-17th-jan-alphaville-new-york-tickets",
-      "title": "no bones, Wince, Theadoore",
-      "uid": "47007@nycmetal",
-      "venue": "alphaville",
-      "verdict": "heavy",
       "why": []
     },
     {
@@ -13759,40 +13759,6 @@
     {
       "acts": [
         {
-          "filing": "strong",
-          "genres": [
-            "metal"
-          ],
-          "headliner": true,
-          "name": "Claudio Sanchez",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2027-01-20",
-      "doors": "7:00 PM",
-      "ends": "2027-01-20T23:00:00-05:00",
-      "genres": [
-        "metal"
-      ],
-      "heading": null,
-      "id": "show-bowery-ballroom-k7vGF_9kS4zOB",
-      "label": "METAL",
-      "liking": null,
-      "night": "Wednesday, January 20",
-      "particulars": [],
-      "pick": null,
-      "starts": "2027-01-20T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/claudio-sanchez-the-very-first-shows-new-york-new-york-01-20-2027/event/00006571B357883A",
-      "title": "CLAUDIO SANCHEZ - The Very First Shows",
-      "uid": "839@nycmetal",
-      "venue": "bowery-ballroom",
-      "verdict": "metal",
-      "why": []
-    },
-    {
-      "acts": [
-        {
           "filing": "weak",
           "genres": [
             "indie-rock"
@@ -13852,6 +13818,40 @@
       "uid": "239@nycmetal",
       "venue": "the-broadway",
       "verdict": "heavy",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "metal"
+          ],
+          "headliner": true,
+          "name": "Claudio Sanchez",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-01-20",
+      "doors": "7:00 PM",
+      "ends": "2027-01-20T23:00:00-05:00",
+      "genres": [
+        "metal"
+      ],
+      "heading": null,
+      "id": "show-bowery-ballroom-k7vGF_9kS4zOB",
+      "label": "METAL",
+      "liking": null,
+      "night": "Wednesday, January 20",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-20T19:00:00-05:00",
+      "tickets": "https://www.ticketmaster.com/claudio-sanchez-the-very-first-shows-new-york-new-york-01-20-2027/event/00006571B357883A",
+      "title": "CLAUDIO SANCHEZ - The Very First Shows",
+      "uid": "839@nycmetal",
+      "venue": "bowery-ballroom",
+      "verdict": "metal",
       "why": []
     },
     {
@@ -15464,29 +15464,6 @@
       "why": []
     },
     {
-      "acts": [],
-      "date": "2027-01-23",
-      "doors": "7:00 PM",
-      "ends": "2027-01-23T23:00:00-05:00",
-      "genres": [],
-      "heading": "TIO LIVE",
-      "id": "show-gramercy-theatre-k7vGF_opYgbL2",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Saturday, January 23",
-      "particulars": [
-        "16+"
-      ],
-      "pick": null,
-      "starts": "2027-01-23T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/tio-live-new-york-new-york-01-23-2027/event/00006515B0D587CF",
-      "title": "TIO LIVE",
-      "uid": "1024@nycmetal",
-      "venue": "gramercy-theatre",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
       "acts": [
         {
           "filing": "weak",
@@ -15520,6 +15497,29 @@
       "uid": "5837@nycmetal",
       "venue": "racket",
       "verdict": "heavy",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-23",
+      "doors": "7:00 PM",
+      "ends": "2027-01-23T23:00:00-05:00",
+      "genres": [],
+      "heading": "TIO LIVE",
+      "id": "show-gramercy-theatre-k7vGF_opYgbL2",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Saturday, January 23",
+      "particulars": [
+        "16+"
+      ],
+      "pick": null,
+      "starts": "2027-01-23T19:00:00-05:00",
+      "tickets": "https://www.ticketmaster.com/tio-live-new-york-new-york-01-23-2027/event/00006515B0D587CF",
+      "title": "TIO LIVE",
+      "uid": "1024@nycmetal",
+      "venue": "gramercy-theatre",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -19810,6 +19810,46 @@
     {
       "acts": [
         {
+          "filing": "strong",
+          "genres": [
+            "folk",
+            "singer-songwriter",
+            "pop"
+          ],
+          "headliner": true,
+          "name": "Steve Forbert",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-01-30",
+      "doors": "7:30 PM",
+      "ends": "2027-01-30T23:30:00-05:00",
+      "genres": [
+        "folk",
+        "pop",
+        "singer-songwriter"
+      ],
+      "heading": null,
+      "id": "show-iridium-15083383",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Saturday, January 30",
+      "particulars": [
+        "All ages"
+      ],
+      "pick": null,
+      "starts": "2027-01-30T19:30:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/steve-forbert-iridium-tickets/15083383",
+      "title": "Steve Forbert",
+      "uid": "11142@nycmetal",
+      "venue": "iridium",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "unfiled",
           "genres": [],
           "headliner": true,
@@ -19861,46 +19901,6 @@
       "title": "SURPRISE HEADLINER",
       "uid": "8003@nycmetal",
       "venue": "tv-eye",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "folk",
-            "singer-songwriter",
-            "pop"
-          ],
-          "headliner": true,
-          "name": "Steve Forbert",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2027-01-30",
-      "doors": "7:30 PM",
-      "ends": "2027-01-30T23:30:00-05:00",
-      "genres": [
-        "folk",
-        "pop",
-        "singer-songwriter"
-      ],
-      "heading": null,
-      "id": "show-iridium-15083383",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Saturday, January 30",
-      "particulars": [
-        "All ages"
-      ],
-      "pick": null,
-      "starts": "2027-01-30T19:30:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/steve-forbert-iridium-tickets/15083383",
-      "title": "Steve Forbert",
-      "uid": "11142@nycmetal",
-      "venue": "iridium",
       "verdict": "other",
       "why": []
     },
@@ -21412,6 +21412,46 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "carmenesperanza EP release with Truman Flyer",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Pippy",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-02-04",
+      "doors": "7:00 PM",
+      "ends": "2027-02-04T23:00:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-trans-pecos-208026",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Thursday, February 4",
+      "particulars": [
+        "All ages"
+      ],
+      "pick": null,
+      "starts": "2027-02-04T19:00:00-05:00",
+      "tickets": "https://tickets.venuepilot.com/e/carmenesperanza-ep-release-with-truman-flyer-pippy-2027-02-04-trans-pecos-ridgewood-queens-49a7c1",
+      "title": "carmenesperanza EP release with Truman Flyer / Pippy /",
+      "uid": "48008@nycmetal",
+      "venue": "trans-pecos",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "folk",
@@ -21449,6 +21489,60 @@
       "uid": "5794@nycmetal",
       "venue": "webster-hall",
       "verdict": "heavy",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "shoegaze",
+            "post-punk",
+            "indie-rock",
+            "indie-pop",
+            "alternative"
+          ],
+          "headliner": true,
+          "name": "feeble little horse",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "indie-pop"
+          ],
+          "headliner": false,
+          "name": "Snuggle",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-02-04",
+      "doors": "7:00 PM",
+      "ends": "2027-02-04T23:00:00-05:00",
+      "genres": [
+        "alternative",
+        "indie-pop",
+        "indie-rock",
+        "post-punk",
+        "shoegaze"
+      ],
+      "heading": null,
+      "id": "show-brooklyn-steel-1457698",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Thursday, February 4",
+      "particulars": [
+        "16+"
+      ],
+      "pick": null,
+      "starts": "2027-02-04T19:00:00-05:00",
+      "tickets": "https://www.axs.com/events/1457698/feeble-little-horse-tickets",
+      "title": "feeble little horse",
+      "uid": "5873@nycmetal",
+      "venue": "brooklyn-steel",
+      "verdict": "other",
       "why": []
     },
     {
@@ -21516,100 +21610,6 @@
       "title": "Real Young & Lazy Horse",
       "uid": "849@nycmetal",
       "venue": "bowery-ballroom",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "carmenesperanza EP release with Truman Flyer",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Pippy",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2027-02-04",
-      "doors": "7:00 PM",
-      "ends": "2027-02-04T23:00:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-trans-pecos-208026",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Thursday, February 4",
-      "particulars": [
-        "All ages"
-      ],
-      "pick": null,
-      "starts": "2027-02-04T19:00:00-05:00",
-      "tickets": "https://tickets.venuepilot.com/e/carmenesperanza-ep-release-with-truman-flyer-pippy-2027-02-04-trans-pecos-ridgewood-queens-49a7c1",
-      "title": "carmenesperanza EP release with Truman Flyer / Pippy /",
-      "uid": "48008@nycmetal",
-      "venue": "trans-pecos",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "shoegaze",
-            "post-punk",
-            "indie-rock",
-            "indie-pop",
-            "alternative"
-          ],
-          "headliner": true,
-          "name": "feeble little horse",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "indie-pop"
-          ],
-          "headliner": false,
-          "name": "Snuggle",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2027-02-04",
-      "doors": "7:00 PM",
-      "ends": "2027-02-04T23:00:00-05:00",
-      "genres": [
-        "alternative",
-        "indie-pop",
-        "indie-rock",
-        "post-punk",
-        "shoegaze"
-      ],
-      "heading": null,
-      "id": "show-brooklyn-steel-1457698",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Thursday, February 4",
-      "particulars": [
-        "16+"
-      ],
-      "pick": null,
-      "starts": "2027-02-04T19:00:00-05:00",
-      "tickets": "https://www.axs.com/events/1457698/feeble-little-horse-tickets",
-      "title": "feeble little horse",
-      "uid": "5873@nycmetal",
-      "venue": "brooklyn-steel",
       "verdict": "other",
       "why": []
     },
@@ -22294,40 +22294,6 @@
         {
           "filing": "strong",
           "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "NICO SUAVE & THE MOTHERSHIP & ALL NIGHT BOOGIE BAND ft. Cotter Ellis on drums and Lara Cwass on guitar",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2027-02-05",
-      "doors": "8:00 PM",
-      "ends": "2027-02-06T00:00:00-05:00",
-      "genres": [
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-brooklyn-bowl-rZ7HnEZ1Af8VAf",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Friday, February 5",
-      "particulars": [],
-      "pick": null,
-      "starts": "2027-02-05T20:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/nico-suave-the-mothership-brooklyn-bowl-tickets/14434154",
-      "title": "NICO SUAVE & THE MOTHERSHIP (Plays Zeppelin) & ALL NIGHT BOOGIE BAND (Plays Allman Brothers) ft. Cotter Ellis on drums and Lara Cwass on guitar",
-      "uid": "923@nycmetal",
-      "venue": "brooklyn-bowl",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
             "hip-hop"
           ],
           "headliner": true,
@@ -22364,6 +22330,40 @@
       "tickets": "https://www.ticketmaster.com/nico-suave-the-mothership-all-night-brooklyn-new-york-02-05-2027/event/00006557DC6D11B6",
       "title": "Nico Suave & The Mothership & All Night Boogie Band: Plays Allman Bros",
       "uid": "922@nycmetal",
+      "venue": "brooklyn-bowl",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "rock"
+          ],
+          "headliner": false,
+          "name": "NICO SUAVE & THE MOTHERSHIP & ALL NIGHT BOOGIE BAND ft. Cotter Ellis on drums and Lara Cwass on guitar",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-02-05",
+      "doors": "8:00 PM",
+      "ends": "2027-02-06T00:00:00-05:00",
+      "genres": [
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-brooklyn-bowl-rZ7HnEZ1Af8VAf",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Friday, February 5",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-02-05T20:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/nico-suave-the-mothership-brooklyn-bowl-tickets/14434154",
+      "title": "NICO SUAVE & THE MOTHERSHIP (Plays Zeppelin) & ALL NIGHT BOOGIE BAND (Plays Allman Brothers) ft. Cotter Ellis on drums and Lara Cwass on guitar",
+      "uid": "923@nycmetal",
       "venue": "brooklyn-bowl",
       "verdict": "other",
       "why": []
@@ -23007,6 +23007,27 @@
       "why": []
     },
     {
+      "acts": [],
+      "date": "2027-02-06",
+      "doors": "8:00 PM",
+      "ends": "2027-02-07T00:00:00-05:00",
+      "genres": [],
+      "heading": "Jerry Seinfeld",
+      "id": "show-beacon-theatre-G5diZ_19bFASM",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Saturday, February 6",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-02-06T20:00:00-05:00",
+      "tickets": "https://www.ticketmaster.com/jerry-seinfeld-new-york-new-york-02-06-2027/event/3B0064A5D8205CF7",
+      "title": "Jerry Seinfeld",
+      "uid": "774@nycmetal",
+      "venue": "beacon-theatre",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -23048,27 +23069,6 @@
       "uid": "1318@nycmetal",
       "venue": "sony-hall",
       "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2027-02-06",
-      "doors": "8:00 PM",
-      "ends": "2027-02-07T00:00:00-05:00",
-      "genres": [],
-      "heading": "Jerry Seinfeld",
-      "id": "show-beacon-theatre-G5diZ_19bFASM",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Saturday, February 6",
-      "particulars": [],
-      "pick": null,
-      "starts": "2027-02-06T20:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/jerry-seinfeld-new-york-new-york-02-06-2027/event/3B0064A5D8205CF7",
-      "title": "Jerry Seinfeld",
-      "uid": "774@nycmetal",
-      "venue": "beacon-theatre",
-      "verdict": "unknown",
       "why": []
     },
     {
@@ -27553,6 +27553,27 @@
       "why": []
     },
     {
+      "acts": [],
+      "date": "2027-02-19",
+      "doors": "8:00 PM",
+      "ends": "2027-02-20T00:00:00-05:00",
+      "genres": [],
+      "heading": "Giggly Squad: The Gehls Gehl Tour",
+      "id": "show-madison-square-garden-G5diZ_4Zq0NKb",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Friday, February 19",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-02-19T20:00:00-05:00",
+      "tickets": "https://www.ticketmaster.com/giggly-squad-the-gehls-gehl-tour-new-york-new-york-02-19-2027/event/3B0065501D9234D8",
+      "title": "Giggly Squad: The Gehls Gehl Tour",
+      "uid": "1166@nycmetal",
+      "venue": "madison-square-garden",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -27584,27 +27605,6 @@
       "uid": "1283@nycmetal",
       "venue": "palladium-times-square",
       "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2027-02-19",
-      "doors": "8:00 PM",
-      "ends": "2027-02-20T00:00:00-05:00",
-      "genres": [],
-      "heading": "Giggly Squad: The Gehls Gehl Tour",
-      "id": "show-madison-square-garden-G5diZ_4Zq0NKb",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Friday, February 19",
-      "particulars": [],
-      "pick": null,
-      "starts": "2027-02-19T20:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/giggly-squad-the-gehls-gehl-tour-new-york-new-york-02-19-2027/event/3B0065501D9234D8",
-      "title": "Giggly Squad: The Gehls Gehl Tour",
-      "uid": "1166@nycmetal",
-      "venue": "madison-square-garden",
-      "verdict": "unknown",
       "why": []
     },
     {
@@ -28527,40 +28527,6 @@
         {
           "filing": "strong",
           "genres": [
-            "rock"
-          ],
-          "headliner": true,
-          "name": "Weird Phishes",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2027-02-20",
-      "doors": "8:00 PM",
-      "ends": "2027-02-21T00:00:00-05:00",
-      "genres": [
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-brooklyn-bowl-k7vGF_bNZ9nJz",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Saturday, February 20",
-      "particulars": [],
-      "pick": null,
-      "starts": "2027-02-20T20:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/weird-phishes-brooklyn-new-york-02-20-2027/event/00006588C05EA9B8",
-      "title": "Weird Phishes",
-      "uid": "22918@nycmetal",
-      "venue": "brooklyn-bowl",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
             "hip-hop"
           ],
           "headliner": true,
@@ -28589,6 +28555,40 @@
       "title": "jackzebra",
       "uid": "858@nycmetal",
       "venue": "bowery-ballroom",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "rock"
+          ],
+          "headliner": true,
+          "name": "Weird Phishes",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-02-20",
+      "doors": "8:00 PM",
+      "ends": "2027-02-21T00:00:00-05:00",
+      "genres": [
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-brooklyn-bowl-k7vGF_bNZ9nJz",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Saturday, February 20",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-02-20T20:00:00-05:00",
+      "tickets": "https://www.ticketmaster.com/weird-phishes-brooklyn-new-york-02-20-2027/event/00006588C05EA9B8",
+      "title": "Weird Phishes",
+      "uid": "22918@nycmetal",
+      "venue": "brooklyn-bowl",
       "verdict": "other",
       "why": []
     },
@@ -32686,6 +32686,40 @@
         {
           "filing": "strong",
           "genres": [
+            "pop"
+          ],
+          "headliner": true,
+          "name": "asiris",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-03-06",
+      "doors": "6:00 PM",
+      "ends": "2027-03-06T22:00:00-05:00",
+      "genres": [
+        "pop"
+      ],
+      "heading": null,
+      "id": "show-mercury-lounge-k7v1Ak4YZzZA2eGd5",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Saturday, March 6",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-03-06T18:00:00-05:00",
+      "tickets": "https://www.ticketmaster.com/asiris-the-summerside-final-lap-tour-new-york-new-york-03-06-2027/event/00006570038E1B2A",
+      "title": "asiris: The Summerside Final Lap Tour",
+      "uid": "1257@nycmetal",
+      "venue": "mercury-lounge",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
             "hip-hop"
           ],
           "headliner": true,
@@ -32714,40 +32748,6 @@
       "title": "Käärijä - Eurodisko World Tour",
       "uid": "1111@nycmetal",
       "venue": "irving-plaza",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "pop"
-          ],
-          "headliner": true,
-          "name": "asiris",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2027-03-06",
-      "doors": "6:00 PM",
-      "ends": "2027-03-06T22:00:00-05:00",
-      "genres": [
-        "pop"
-      ],
-      "heading": null,
-      "id": "show-mercury-lounge-k7v1Ak4YZzZA2eGd5",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Saturday, March 6",
-      "particulars": [],
-      "pick": null,
-      "starts": "2027-03-06T18:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/asiris-the-summerside-final-lap-tour-new-york-new-york-03-06-2027/event/00006570038E1B2A",
-      "title": "asiris: The Summerside Final Lap Tour",
-      "uid": "1257@nycmetal",
-      "venue": "mercury-lounge",
       "verdict": "other",
       "why": []
     },
@@ -39677,6 +39677,44 @@
         {
           "filing": "strong",
           "genres": [
+            "pop",
+            "hip-hop"
+          ],
+          "headliner": true,
+          "name": "brakence",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-03-26",
+      "doors": "7:00 PM",
+      "ends": "2027-03-26T23:00:00-04:00",
+      "genres": [
+        "hip-hop",
+        "pop"
+      ],
+      "heading": null,
+      "id": "show-terminal-5-1670787",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Friday, March 26",
+      "particulars": [
+        "16+"
+      ],
+      "pick": null,
+      "starts": "2027-03-26T19:00:00-04:00",
+      "tickets": "https://www.axs.com/events/1670787/brakence-tickets",
+      "title": "brakence",
+      "uid": "5921@nycmetal",
+      "venue": "terminal-5",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
             "alternative",
             "folk",
             "indie-rock"
@@ -39711,44 +39749,6 @@
       "title": "Darlingside",
       "uid": "8084@nycmetal",
       "venue": "le-poisson-rouge",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "pop",
-            "hip-hop"
-          ],
-          "headliner": true,
-          "name": "brakence",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2027-03-26",
-      "doors": "7:00 PM",
-      "ends": "2027-03-26T23:00:00-04:00",
-      "genres": [
-        "hip-hop",
-        "pop"
-      ],
-      "heading": null,
-      "id": "show-terminal-5-1670787",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Friday, March 26",
-      "particulars": [
-        "16+"
-      ],
-      "pick": null,
-      "starts": "2027-03-26T19:00:00-04:00",
-      "tickets": "https://www.axs.com/events/1670787/brakence-tickets",
-      "title": "brakence",
-      "uid": "5921@nycmetal",
-      "venue": "terminal-5",
       "verdict": "other",
       "why": []
     },
@@ -42163,6 +42163,44 @@
         {
           "filing": "strong",
           "genres": [
+            "dance",
+            "electronic"
+          ],
+          "headliner": true,
+          "name": "Charlotte Adigéry & Bolis Pupul",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-04-03",
+      "doors": "7:00 PM",
+      "ends": "2027-04-03T23:00:00-04:00",
+      "genres": [
+        "dance",
+        "electronic"
+      ],
+      "heading": null,
+      "id": "show-warsaw-k7vGF_4MDbN5t",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Saturday, April 3",
+      "particulars": [
+        "All ages"
+      ],
+      "pick": null,
+      "starts": "2027-04-03T19:00:00-04:00",
+      "tickets": "https://www.ticketmaster.com/charlotte-adigery-bolis-pupul-mainland-madinina-brooklyn-new-york-04-03-2027/event/0000655DFB6232E9",
+      "title": "Charlotte Adigéry & Bolis Pupul - Mainland Madinina",
+      "uid": "1363@nycmetal",
+      "venue": "warsaw",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
             "emo",
             "screamo",
             "post-hardcore"
@@ -42228,44 +42266,6 @@
       "uid": "1284@nycmetal",
       "venue": "palladium-times-square",
       "verdict": "heavy",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "dance",
-            "electronic"
-          ],
-          "headliner": true,
-          "name": "Charlotte Adigéry & Bolis Pupul",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2027-04-03",
-      "doors": "7:00 PM",
-      "ends": "2027-04-03T23:00:00-04:00",
-      "genres": [
-        "dance",
-        "electronic"
-      ],
-      "heading": null,
-      "id": "show-warsaw-k7vGF_4MDbN5t",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Saturday, April 3",
-      "particulars": [
-        "All ages"
-      ],
-      "pick": null,
-      "starts": "2027-04-03T19:00:00-04:00",
-      "tickets": "https://www.ticketmaster.com/charlotte-adigery-bolis-pupul-mainland-madinina-brooklyn-new-york-04-03-2027/event/0000655DFB6232E9",
-      "title": "Charlotte Adigéry & Bolis Pupul - Mainland Madinina",
-      "uid": "1363@nycmetal",
-      "venue": "warsaw",
-      "verdict": "other",
       "why": []
     },
     {
@@ -43701,6 +43701,38 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "The Wildwoods",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-04-07",
+      "doors": "7:00 PM",
+      "ends": "2027-04-07T23:00:00-04:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-racket-1734567",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Wednesday, April 7",
+      "particulars": [
+        "18+"
+      ],
+      "pick": null,
+      "starts": "2027-04-07T19:00:00-04:00",
+      "tickets": "https://www.axs.com/events/1734567/the-wildwoods-tickets",
+      "title": "The Wildwoods",
+      "uid": "17315@nycmetal",
+      "venue": "racket",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "rock",
@@ -43757,38 +43789,6 @@
       "uid": "1365@nycmetal",
       "venue": "warsaw",
       "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "The Wildwoods",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2027-04-07",
-      "doors": "7:00 PM",
-      "ends": "2027-04-07T23:00:00-04:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-racket-1734567",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Wednesday, April 7",
-      "particulars": [
-        "18+"
-      ],
-      "pick": null,
-      "starts": "2027-04-07T19:00:00-04:00",
-      "tickets": "https://www.axs.com/events/1734567/the-wildwoods-tickets",
-      "title": "The Wildwoods",
-      "uid": "17315@nycmetal",
-      "venue": "racket",
-      "verdict": "unknown",
       "why": []
     },
     {
@@ -46090,6 +46090,38 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "deca joins",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-04-16",
+      "doors": "7:00 PM",
+      "ends": "2027-04-16T23:00:00-04:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-brooklyn-steel-1669971",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Friday, April 16",
+      "particulars": [
+        "16+"
+      ],
+      "pick": null,
+      "starts": "2027-04-16T19:00:00-04:00",
+      "tickets": "https://www.axs.com/events/1669971/deca-joins-tickets",
+      "title": "deca joins",
+      "uid": "5902@nycmetal",
+      "venue": "brooklyn-steel",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "rock",
@@ -46220,38 +46252,6 @@
       "title": "Shapel Lacey Live",
       "uid": "1066@nycmetal",
       "venue": "gramercy-theatre",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "deca joins",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2027-04-16",
-      "doors": "7:00 PM",
-      "ends": "2027-04-16T23:00:00-04:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-brooklyn-steel-1669971",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Friday, April 16",
-      "particulars": [
-        "16+"
-      ],
-      "pick": null,
-      "starts": "2027-04-16T19:00:00-04:00",
-      "tickets": "https://www.axs.com/events/1669971/deca-joins-tickets",
-      "title": "deca joins",
-      "uid": "5902@nycmetal",
-      "venue": "brooklyn-steel",
       "verdict": "unknown",
       "why": []
     },
@@ -46829,40 +46829,6 @@
         {
           "filing": "strong",
           "genres": [
-            "pop"
-          ],
-          "headliner": true,
-          "name": "Tori Kelly",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2027-04-18",
-      "doors": "7:00 PM",
-      "ends": "2027-04-18T23:00:00-04:00",
-      "genres": [
-        "pop"
-      ],
-      "heading": null,
-      "id": "show-brooklyn-paramount-k7vGF_pHudE5k",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Sunday, April 18",
-      "particulars": [],
-      "pick": null,
-      "starts": "2027-04-18T19:00:00-04:00",
-      "tickets": "https://www.ticketmaster.com/tori-kelly-god-must-really-love-brooklyn-new-york-04-18-2027/event/0000656F0D0E72C6",
-      "title": "TORI KELLY - GOD MUST REALLY LOVE ME WORLD TOUR",
-      "uid": "987@nycmetal",
-      "venue": "brooklyn-paramount",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
             "psychedelic-rock",
             "garage-rock",
             "rock",
@@ -46897,6 +46863,40 @@
       "title": "The Growlers - City Club Live 10th Anniversary Tour",
       "uid": "1135@nycmetal",
       "venue": "irving-plaza",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "pop"
+          ],
+          "headliner": true,
+          "name": "Tori Kelly",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-04-18",
+      "doors": "7:00 PM",
+      "ends": "2027-04-18T23:00:00-04:00",
+      "genres": [
+        "pop"
+      ],
+      "heading": null,
+      "id": "show-brooklyn-paramount-k7vGF_pHudE5k",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Sunday, April 18",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-04-18T19:00:00-04:00",
+      "tickets": "https://www.ticketmaster.com/tori-kelly-god-must-really-love-brooklyn-new-york-04-18-2027/event/0000656F0D0E72C6",
+      "title": "TORI KELLY - GOD MUST REALLY LOVE ME WORLD TOUR",
+      "uid": "987@nycmetal",
+      "venue": "brooklyn-paramount",
       "verdict": "other",
       "why": []
     },
@@ -49184,58 +49184,6 @@
         {
           "filing": "strong",
           "genres": [
-            "rock",
-            "alternative",
-            "indie-rock",
-            "indie-pop"
-          ],
-          "headliner": true,
-          "name": "The Wombats",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative",
-            "indie-rock",
-            "indie-pop"
-          ],
-          "headliner": false,
-          "name": "The Lathums",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2027-04-29",
-      "doors": "7:00 PM",
-      "ends": "2027-04-29T23:00:00-04:00",
-      "genres": [
-        "alternative",
-        "indie-pop",
-        "indie-rock",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-brooklyn-paramount-k7v1Ak48JaZAC6G22",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Thursday, April 29",
-      "particulars": [],
-      "pick": null,
-      "starts": "2027-04-29T19:00:00-04:00",
-      "tickets": "https://www.ticketmaster.com/the-wombats-a-guide-to-love-brooklyn-new-york-04-29-2027/event/00006550989D6BEE",
-      "title": "THE WOMBATS - A Guide to Love Loss And Desperation 20th Anniversary",
-      "uid": "993@nycmetal",
-      "venue": "brooklyn-paramount",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
             "punk",
             "hard-rock",
             "hardcore",
@@ -49294,6 +49242,58 @@
       "uid": "1374@nycmetal",
       "venue": "warsaw",
       "verdict": "heavy",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "rock",
+            "alternative",
+            "indie-rock",
+            "indie-pop"
+          ],
+          "headliner": true,
+          "name": "The Wombats",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "alternative",
+            "indie-rock",
+            "indie-pop"
+          ],
+          "headliner": false,
+          "name": "The Lathums",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-04-29",
+      "doors": "7:00 PM",
+      "ends": "2027-04-29T23:00:00-04:00",
+      "genres": [
+        "alternative",
+        "indie-pop",
+        "indie-rock",
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-brooklyn-paramount-k7v1Ak48JaZAC6G22",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Thursday, April 29",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-04-29T19:00:00-04:00",
+      "tickets": "https://www.ticketmaster.com/the-wombats-a-guide-to-love-brooklyn-new-york-04-29-2027/event/00006550989D6BEE",
+      "title": "THE WOMBATS - A Guide to Love Loss And Desperation 20th Anniversary",
+      "uid": "993@nycmetal",
+      "venue": "brooklyn-paramount",
+      "verdict": "other",
       "why": []
     },
     {
@@ -49560,6 +49560,54 @@
         {
           "filing": "strong",
           "genres": [
+            "rock",
+            "post-rock",
+            "alternative",
+            "indie-rock",
+            "art-rock",
+            "indie-pop",
+            "dream-pop"
+          ],
+          "headliner": true,
+          "name": "elbow",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-04-30",
+      "doors": "7:00 PM",
+      "ends": "2027-04-30T23:00:00-04:00",
+      "genres": [
+        "alternative",
+        "art-rock",
+        "dream-pop",
+        "indie-pop",
+        "indie-rock",
+        "post-rock",
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-terminal-5-1724049",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Friday, April 30",
+      "particulars": [
+        "16+"
+      ],
+      "pick": null,
+      "starts": "2027-04-30T19:00:00-04:00",
+      "tickets": "https://www.axs.com/events/1724049/elbow-asleep-in-the-back-25th-anniversary-tour-tickets",
+      "title": "elbow - Asleep In The Back 25th Anniversary Tour",
+      "uid": "5923@nycmetal",
+      "venue": "terminal-5",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
             "dance",
             "funk"
           ],
@@ -49656,54 +49704,6 @@
       "uid": "1071@nycmetal",
       "venue": "gramercy-theatre",
       "verdict": "heavy",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rock",
-            "post-rock",
-            "alternative",
-            "indie-rock",
-            "art-rock",
-            "indie-pop",
-            "dream-pop"
-          ],
-          "headliner": true,
-          "name": "elbow",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2027-04-30",
-      "doors": "7:00 PM",
-      "ends": "2027-04-30T23:00:00-04:00",
-      "genres": [
-        "alternative",
-        "art-rock",
-        "dream-pop",
-        "indie-pop",
-        "indie-rock",
-        "post-rock",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-terminal-5-1724049",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Friday, April 30",
-      "particulars": [
-        "16+"
-      ],
-      "pick": null,
-      "starts": "2027-04-30T19:00:00-04:00",
-      "tickets": "https://www.axs.com/events/1724049/elbow-asleep-in-the-back-25th-anniversary-tour-tickets",
-      "title": "elbow - Asleep In The Back 25th Anniversary Tour",
-      "uid": "5923@nycmetal",
-      "venue": "terminal-5",
-      "verdict": "other",
       "why": []
     },
     {
@@ -52374,43 +52374,6 @@
     {
       "acts": [
         {
-          "filing": "weak",
-          "genres": [
-            "grindcore"
-          ],
-          "headliner": true,
-          "name": "Knives",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2027-05-20",
-      "doors": "7:00 PM",
-      "ends": "2027-05-20T23:00:00-04:00",
-      "genres": [
-        "grindcore"
-      ],
-      "heading": null,
-      "id": "show-trans-pecos-194084",
-      "label": "METAL?",
-      "liking": null,
-      "night": "Thursday, May 20",
-      "particulars": [
-        "All ages",
-        "presented by BMB Live x Trans-Pecos"
-      ],
-      "pick": null,
-      "starts": "2027-05-20T19:00:00-04:00",
-      "tickets": "https://tickets.venuepilot.com/e/7pm-knives-bmb-2027-05-20-trans-pecos-ridgewood-queens-8cd018",
-      "title": "Knives",
-      "uid": "7984@nycmetal",
-      "venue": "trans-pecos",
-      "verdict": "possible",
-      "why": []
-    },
-    {
-      "acts": [
-        {
           "filing": "strong",
           "genres": [
             "alternative",
@@ -52458,6 +52421,43 @@
       "title": "almost a.m. | Juniper",
       "uid": "10903@nycmetal",
       "venue": "bowery-electric",
+      "verdict": "possible",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "grindcore"
+          ],
+          "headliner": true,
+          "name": "Knives",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-05-20",
+      "doors": "7:00 PM",
+      "ends": "2027-05-20T23:00:00-04:00",
+      "genres": [
+        "grindcore"
+      ],
+      "heading": null,
+      "id": "show-trans-pecos-194084",
+      "label": "METAL?",
+      "liking": null,
+      "night": "Thursday, May 20",
+      "particulars": [
+        "All ages",
+        "presented by BMB Live x Trans-Pecos"
+      ],
+      "pick": null,
+      "starts": "2027-05-20T19:00:00-04:00",
+      "tickets": "https://tickets.venuepilot.com/e/7pm-knives-bmb-2027-05-20-trans-pecos-ridgewood-queens-8cd018",
+      "title": "Knives",
+      "uid": "7984@nycmetal",
+      "venue": "trans-pecos",
       "verdict": "possible",
       "why": []
     },
@@ -56231,9 +56231,17 @@
       "ahead": "30 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 1:37 AM",
+      "read": "read Dec 26, 2:01 AM",
       "slug": "alphaville",
       "url": "https://www.alphavillebk.com/"
+    },
+    {
+      "ahead": "96 shows ahead",
+      "name": "Barclays Center",
+      "neighborhood": "Prospect Heights",
+      "read": "read Dec 26, 2:02 AM",
+      "slug": "barclays-center",
+      "url": "https://www.barclayscenter.com/"
     },
     {
       "ahead": "0 shows ahead",
@@ -56244,18 +56252,10 @@
       "url": "https://www.barfreda.com/"
     },
     {
-      "ahead": "96 shows ahead",
-      "name": "Barclays Center",
-      "neighborhood": "Prospect Heights",
-      "read": "read Dec 26, 1:37 AM",
-      "slug": "barclays-center",
-      "url": "https://www.barclayscenter.com/"
-    },
-    {
       "ahead": "65 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 26, 1:38 AM",
+      "read": "read Dec 26, 2:02 AM",
       "slug": "beacon-theatre",
       "url": "https://www.msg.com/beacon-theatre"
     },
@@ -56271,7 +56271,7 @@
       "ahead": "72 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 26, 1:38 AM",
+      "read": "read Dec 26, 2:02 AM",
       "slug": "bowery-ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/"
     },
@@ -56287,7 +56287,7 @@
       "ahead": "57 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 26, 1:38 AM",
+      "read": "read Dec 26, 2:02 AM",
       "slug": "brooklyn-bowl",
       "url": "https://www.brooklynbowl.com/brooklyn"
     },
@@ -56295,7 +56295,7 @@
       "ahead": "57 shows ahead",
       "name": "Brooklyn Paramount",
       "neighborhood": "Downtown Brooklyn",
-      "read": "read Dec 26, 1:38 AM",
+      "read": "read Dec 26, 2:02 AM",
       "slug": "brooklyn-paramount",
       "url": "https://www.brooklynparamount.com/"
     },
@@ -56303,7 +56303,7 @@
       "ahead": "43 shows ahead",
       "name": "Brooklyn Steel",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 26, 1:38 AM",
+      "read": "read Dec 26, 2:02 AM",
       "slug": "brooklyn-steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
@@ -56311,7 +56311,7 @@
       "ahead": "30 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 26, 1:38 AM",
+      "read": "read Dec 26, 2:02 AM",
       "slug": "cassette",
       "url": "https://dice.fm/venue/cassette-922xo"
     },
@@ -56319,7 +56319,7 @@
       "ahead": "3 shows ahead",
       "name": "Citi Field",
       "neighborhood": "Flushing",
-      "read": "read Dec 26, 1:41 AM",
+      "read": "read Dec 26, 2:06 AM",
       "slug": "citi-field",
       "url": "https://www.mlb.com/mets/ballpark"
     },
@@ -56335,7 +56335,7 @@
       "ahead": "19 shows ahead",
       "name": "Elsewhere",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 1:38 AM",
+      "read": "read Dec 26, 2:03 AM",
       "slug": "elsewhere",
       "url": "https://www.elsewhere.club/"
     },
@@ -56343,7 +56343,7 @@
       "ahead": "9 shows ahead",
       "name": "Forest Hills Stadium",
       "neighborhood": "Forest Hills",
-      "read": "read Dec 26, 1:39 AM",
+      "read": "read Dec 26, 2:03 AM",
       "slug": "forest-hills-stadium",
       "url": "https://www.foresthillsstadium.com/"
     },
@@ -56351,7 +56351,7 @@
       "ahead": "13 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 1:39 AM",
+      "read": "read Dec 26, 2:03 AM",
       "slug": "gold-sounds",
       "url": "https://www.goldsounds.bar/"
     },
@@ -56359,7 +56359,7 @@
       "ahead": "73 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
-      "read": "read Dec 26, 1:39 AM",
+      "read": "read Dec 26, 2:03 AM",
       "slug": "gramercy-theatre",
       "url": "https://www.thegramercytheatre.com/"
     },
@@ -56367,7 +56367,7 @@
       "ahead": "1 show ahead",
       "name": "Hammerstein Ballroom",
       "neighborhood": "Midtown",
-      "read": "read Dec 26, 1:39 AM",
+      "read": "read Dec 26, 2:04 AM",
       "slug": "hammerstein-ballroom",
       "url": "https://www.themanhattancenter.com/"
     },
@@ -56375,7 +56375,7 @@
       "ahead": "64 shows ahead",
       "name": "Irving Plaza",
       "neighborhood": "Union Square",
-      "read": "read Dec 26, 1:39 AM",
+      "read": "read Dec 26, 2:04 AM",
       "slug": "irving-plaza",
       "url": "https://www.irvingplaza.com/"
     },
@@ -56383,7 +56383,7 @@
       "ahead": "3 shows ahead",
       "name": "Kings Theatre",
       "neighborhood": "Flatbush",
-      "read": "read Dec 26, 1:39 AM",
+      "read": "read Dec 26, 2:04 AM",
       "slug": "kings-theatre",
       "url": "https://www.kingstheatre.com/"
     },
@@ -56399,7 +56399,7 @@
       "ahead": "78 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 26, 1:39 AM",
+      "read": "read Dec 26, 2:04 AM",
       "slug": "le-poisson-rouge",
       "url": "https://lpr.com/"
     },
@@ -56407,7 +56407,7 @@
       "ahead": "1 show ahead",
       "name": "Lucky 13 Saloon",
       "neighborhood": "Gowanus",
-      "read": "read Dec 26, 1:41 AM",
+      "read": "read Dec 26, 2:06 AM",
       "slug": "lucky-13-saloon",
       "url": "https://www.lucky13saloon.com/"
     },
@@ -56415,7 +56415,7 @@
       "ahead": "30 shows ahead",
       "name": "Madison Square Garden",
       "neighborhood": "Midtown",
-      "read": "read Dec 26, 1:40 AM",
+      "read": "read Dec 26, 2:05 AM",
       "slug": "madison-square-garden",
       "url": "https://www.msg.com/madison-square-garden"
     },
@@ -56423,7 +56423,7 @@
       "ahead": "3 shows ahead",
       "name": "Market Hotel",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 1:40 AM",
+      "read": "read Dec 26, 2:05 AM",
       "slug": "market-hotel",
       "url": "https://www.markethotel.org/"
     },
@@ -56431,7 +56431,7 @@
       "ahead": "91 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 26, 1:40 AM",
+      "read": "read Dec 26, 2:05 AM",
       "slug": "mercury-lounge",
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
@@ -56447,7 +56447,7 @@
       "ahead": "7 shows ahead",
       "name": "Palladium Times Square",
       "neighborhood": "Times Square",
-      "read": "read Dec 26, 1:40 AM",
+      "read": "read Dec 26, 2:05 AM",
       "slug": "palladium-times-square",
       "url": "https://www.palladiumtimessquare.com/"
     },
@@ -56455,7 +56455,7 @@
       "ahead": "5 shows ahead",
       "name": "Pioneer Works",
       "neighborhood": "Red Hook",
-      "read": "read Dec 26, 1:41 AM",
+      "read": "read Dec 26, 2:06 AM",
       "slug": "pioneer-works",
       "url": "https://pioneerworks.org/"
     },
@@ -56463,7 +56463,7 @@
       "ahead": "28 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
-      "read": "read Dec 26, 1:40 AM",
+      "read": "read Dec 26, 2:05 AM",
       "slug": "racket",
       "url": "https://www.racketnyc.com/"
     },
@@ -56471,7 +56471,7 @@
       "ahead": "1 show ahead",
       "name": "Rubulad",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 1:41 AM",
+      "read": "read Dec 26, 2:06 AM",
       "slug": "rubulad",
       "url": "https://www.songkick.com/venues/119067-rubulad"
     },
@@ -56479,7 +56479,7 @@
       "ahead": "30 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 1:40 AM",
+      "read": "read Dec 26, 2:05 AM",
       "slug": "saint-vitus",
       "url": "https://www.saintvitusbar.com/"
     },
@@ -56487,23 +56487,15 @@
       "ahead": "50 shows ahead",
       "name": "Sony Hall",
       "neighborhood": "Times Square",
-      "read": "read Dec 26, 1:41 AM",
+      "read": "read Dec 26, 2:05 AM",
       "slug": "sony-hall",
       "url": "https://www.sonyhall.com/"
-    },
-    {
-      "ahead": "33 shows ahead",
-      "name": "TV Eye",
-      "neighborhood": "Ridgewood",
-      "read": "read Dec 26, 1:41 AM",
-      "slug": "tv-eye",
-      "url": "https://tveyenyc.com/"
     },
     {
       "ahead": "20 shows ahead",
       "name": "Terminal 5",
       "neighborhood": "Hell's Kitchen",
-      "read": "read Dec 26, 1:41 AM",
+      "read": "read Dec 26, 2:06 AM",
       "slug": "terminal-5",
       "url": "https://www.bowerypresents.com/terminal-5"
     },
@@ -56519,7 +56511,7 @@
       "ahead": "10 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 1:41 AM",
+      "read": "read Dec 26, 2:06 AM",
       "slug": "the-broadway",
       "url": "https://www.thebroadway.nyc/"
     },
@@ -56527,7 +56519,7 @@
       "ahead": "3 shows ahead",
       "name": "The Brooklyn Monarch",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 26, 1:38 AM",
+      "read": "read Dec 26, 2:02 AM",
       "slug": "brooklyn-monarch",
       "url": "https://www.thebrooklynmonarch.com/"
     },
@@ -56535,7 +56527,7 @@
       "ahead": "3 shows ahead",
       "name": "The Gutter",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 26, 1:41 AM",
+      "read": "read Dec 26, 2:06 AM",
       "slug": "the-gutter",
       "url": "https://gutterbarbowl.com/williamsburg"
     },
@@ -56551,7 +56543,7 @@
       "ahead": "1 show ahead",
       "name": "The Meadows",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 26, 1:41 AM",
+      "read": "read Dec 26, 2:06 AM",
       "slug": "the-meadows",
       "url": "https://www.thebrooklynmonarch.com/venues"
     },
@@ -56559,15 +56551,23 @@
       "ahead": "14 shows ahead",
       "name": "Trans-Pecos",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 26, 1:41 AM",
+      "read": "read Dec 26, 2:06 AM",
       "slug": "trans-pecos",
       "url": "https://www.thetranspecos.com/"
+    },
+    {
+      "ahead": "33 shows ahead",
+      "name": "TV Eye",
+      "neighborhood": "Ridgewood",
+      "read": "read Dec 26, 2:06 AM",
+      "slug": "tv-eye",
+      "url": "https://tveyenyc.com/"
     },
     {
       "ahead": "5 shows ahead",
       "name": "Under the K Bridge Park",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 26, 1:41 AM",
+      "read": "read Dec 26, 2:06 AM",
       "slug": "under-the-k-bridge",
       "url": "https://underthekbridge.org/"
     },
@@ -56575,7 +56575,7 @@
       "ahead": "30 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 26, 1:41 AM",
+      "read": "read Dec 26, 2:06 AM",
       "slug": "union-pool",
       "url": "https://www.union-pool.com/"
     },
@@ -56583,7 +56583,7 @@
       "ahead": "34 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 26, 1:42 AM",
+      "read": "read Dec 26, 2:06 AM",
       "slug": "warsaw",
       "url": "https://www.warsawconcerts.com/"
     },
@@ -56591,7 +56591,7 @@
       "ahead": "51 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
-      "read": "read Dec 26, 1:42 AM",
+      "read": "read Dec 26, 2:06 AM",
       "slug": "webster-hall",
       "url": "https://www.websterhall.com/"
     }
