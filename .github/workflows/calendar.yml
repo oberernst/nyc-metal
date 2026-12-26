@@ -107,7 +107,7 @@ jobs:
         run: |
           git add priv/repo/catalogue.sql
           git diff --cached --quiet || git commit --quiet -m "Catalogue as of $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-          git push --quiet
+          git push --quiet || (git pull --rebase --quiet && git push --quiet)
 
       - name: Publish the calendar
         run: mix nyc_metal.publish
