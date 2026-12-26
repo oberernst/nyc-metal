@@ -418,7 +418,9 @@
       "label": "UNKNOWN",
       "liking": null,
       "night": "Saturday, December 26",
-      "particulars": [],
+      "particulars": [
+        "OFF SALE"
+      ],
       "pick": null,
       "starts": "2026-12-26T18:00:00-05:00",
       "tickets": "https://www.ticketmaster.com/brooklyn-nets-v-new-orleans-pelicans-brooklyn-new-york-12-26-2026/event/3000650AC2CE518C",
@@ -537,6 +539,52 @@
       "uid": "1297@nycmetal",
       "venue": "sony-hall",
       "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "hardcore"
+          ],
+          "headliner": true,
+          "name": "S.A.C",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Po-K-Soda",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-26",
+      "doors": "8:00 PM",
+      "ends": "2026-12-27T00:00:00-05:00",
+      "genres": [
+        "hardcore",
+        "punk"
+      ],
+      "heading": "Punk Rock & Latin Grooves Night",
+      "id": "show-lucky-13-saloon-flyer:49b7b4ef7ca5:0",
+      "label": "HEAVY",
+      "liking": null,
+      "night": "Saturday, December 26",
+      "particulars": [
+        "$15",
+        "presented by Lucky 13 Saloon"
+      ],
+      "pick": null,
+      "starts": "2026-12-26T20:00:00-05:00",
+      "tickets": "https://www.lucky13saloon.com/events",
+      "title": "Punk Rock & Latin Grooves Night",
+      "uid": "50154@nycmetal",
+      "venue": "lucky-13-saloon",
+      "verdict": "heavy",
       "why": []
     },
     {
@@ -676,7 +724,7 @@
       "liking": null,
       "night": "Saturday, December 26",
       "particulars": [
-        "$40.20",
+        "$42.11",
         "21+",
         "presented by Elsewhere"
       ],
@@ -723,6 +771,76 @@
       "uid": "908@nycmetal",
       "venue": "brooklyn-bowl",
       "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Nexus Canvas",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "InesDeCastro",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Cerberus+1",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "metal"
+          ],
+          "headliner": false,
+          "name": "Gravespitter",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "By Rote",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-27",
+      "doors": "7:00 PM",
+      "ends": "2026-12-27T23:00:00-05:00",
+      "genres": [
+        "metal"
+      ],
+      "heading": "Birthday of the Unconquered Sun",
+      "id": "show-lucky-13-saloon-flyer:9a30bbe14164:0",
+      "label": "METAL?",
+      "liking": null,
+      "night": "Sunday, December 27",
+      "particulars": [
+        "Free Admission",
+        "21+",
+        "presented by post paradigm inc."
+      ],
+      "pick": null,
+      "starts": "2026-12-27T19:00:00-05:00",
+      "tickets": "https://www.lucky13saloon.com/events",
+      "title": "Birthday of the Unconquered Sun",
+      "uid": "50155@nycmetal",
+      "venue": "lucky-13-saloon",
+      "verdict": "possible",
       "why": []
     },
     {
@@ -3227,47 +3345,27 @@
       "why": []
     },
     {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "dance"
-          ],
-          "headliner": true,
-          "name": "DJ",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
+      "acts": [],
       "date": "2026-12-31",
       "doors": "10:00 PM",
       "ends": "2027-01-01T02:00:00-05:00",
-      "genres": [
-        "dance"
-      ],
-      "heading": null,
-      "id": "show-bowery-electric-15095043",
-      "label": "OTHER",
+      "genres": [],
+      "heading": "New Fears Eve",
+      "id": "show-lucky-13-saloon-flyer:ecc25add8339:0",
+      "label": "UNKNOWN",
       "liking": null,
       "night": "Thursday, December 31",
       "particulars": [
-        "21+"
+        "$30 cover",
+        "presented by New Fear City"
       ],
       "pick": null,
       "starts": "2026-12-31T22:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-bowery-palace-tickets/15095043",
-      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-      "uid": "15665@nycmetal",
-      "venue": "bowery-electric",
-      "verdict": "other",
+      "tickets": "https://newfearcity.bigcartel.com/product/new-fear-city-presents-new-fears-eve",
+      "title": "New Fears Eve",
+      "uid": "50156@nycmetal",
+      "venue": "lucky-13-saloon",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -3311,6 +3409,50 @@
       "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
       "uid": "15479@nycmetal",
       "venue": "berlin",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "dance"
+          ],
+          "headliner": true,
+          "name": "DJ",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2026-12-31",
+      "doors": "10:00 PM",
+      "ends": "2027-01-01T02:00:00-05:00",
+      "genres": [
+        "dance"
+      ],
+      "heading": null,
+      "id": "show-bowery-electric-15095043",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Thursday, December 31",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2026-12-31T22:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-bowery-palace-tickets/15095043",
+      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+      "uid": "15665@nycmetal",
+      "venue": "bowery-electric",
       "verdict": "other",
       "why": []
     },
@@ -4470,6 +4612,126 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "sludge-metal"
+          ],
+          "headliner": true,
+          "name": "Bullhead",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Dirtybutt",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "punk"
+          ],
+          "headliner": false,
+          "name": "Earl from Yonder",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "hip-hop"
+          ],
+          "headliner": false,
+          "name": "Subi Against the World",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Muda!",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Fray Luka's Grave",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Helly",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "hip-hop"
+          ],
+          "headliner": false,
+          "name": "Pink Tacos",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "hip-hop"
+          ],
+          "headliner": false,
+          "name": "Morskamo",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Saemurai",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-02",
+      "doors": "8:00 PM",
+      "ends": "2027-01-03T00:00:00-05:00",
+      "genres": [
+        "sludge-metal",
+        "punk",
+        "hip-hop"
+      ],
+      "heading": "Flesh Rage!",
+      "id": "show-lucky-13-saloon-flyer:8a0589c85b65:0",
+      "label": "METAL?",
+      "liking": null,
+      "night": "Saturday, January 2",
+      "particulars": [
+        "Early bird $10 / General admission $15 / Day of show $20 after 10 PM",
+        "21+",
+        "presented by bullhead and venomposse"
+      ],
+      "pick": null,
+      "starts": "2027-01-02T20:00:00-05:00",
+      "tickets": "https://www.lucky13saloon.com/events",
+      "title": "Flesh Rage!",
+      "uid": "50157@nycmetal",
+      "venue": "lucky-13-saloon",
+      "verdict": "possible",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "dance",
@@ -5199,6 +5461,54 @@
       "why": []
     },
     {
+      "acts": [],
+      "date": "2027-01-04",
+      "doors": "7:30 PM",
+      "ends": "2027-01-04T23:30:00-05:00",
+      "genres": [],
+      "heading": "Drag King Bingo",
+      "id": "show-lucky-13-saloon-flyer:893d40734386:0",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Monday, January 4",
+      "particulars": [
+        "Free admission / $5 per board",
+        "presented by Kraven Strange"
+      ],
+      "pick": null,
+      "starts": "2027-01-04T19:30:00-05:00",
+      "tickets": "https://www.lucky13saloon.com/events",
+      "title": "Drag King Bingo",
+      "uid": "50153@nycmetal",
+      "venue": "lucky-13-saloon",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-04",
+      "doors": "7:30 PM",
+      "ends": "2027-01-04T23:30:00-05:00",
+      "genres": [],
+      "heading": "Drag King Bingo: A Bad-Ass Open Set",
+      "id": "show-lucky-13-saloon-flyer:cedc4cd20d87:0",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Monday, January 4",
+      "particulars": [
+        "Free admission, $5 per board",
+        "presented by Kraven Strange"
+      ],
+      "pick": null,
+      "starts": "2027-01-04T19:30:00-05:00",
+      "tickets": "https://www.lucky13saloon.com/events",
+      "title": "Drag King Bingo: A Bad-Ass Open Set",
+      "uid": "50158@nycmetal",
+      "venue": "lucky-13-saloon",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [
         {
           "filing": "unfiled",
@@ -5729,6 +6039,67 @@
       "uid": "8000@nycmetal",
       "venue": "tv-eye",
       "verdict": "heavy",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Burn Babylon",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Take Care of my bones",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "UNSEE",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "metal"
+          ],
+          "headliner": false,
+          "name": "Cometa Negra",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-07",
+      "doors": "6:00 PM",
+      "ends": "2027-01-07T22:00:00-05:00",
+      "genres": [
+        "metal"
+      ],
+      "heading": null,
+      "id": "show-lucky-13-saloon-flyer:91969edfbf2e:0",
+      "label": "METAL?",
+      "liking": null,
+      "night": "Thursday, January 7",
+      "particulars": [
+        "$15",
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-07T18:00:00-05:00",
+      "tickets": "https://www.lucky13saloon.com/events",
+      "title": "Burn Babylon, Take Care of my bones, UNSEE, Cometa Negra",
+      "uid": "50159@nycmetal",
+      "venue": "lucky-13-saloon",
+      "verdict": "possible",
       "why": []
     },
     {
@@ -6697,6 +7068,78 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Last Respects",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "metal",
+            "metalcore",
+            "deathcore"
+          ],
+          "headliner": false,
+          "name": "May They Rest",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
+          "headliner": false,
+          "name": "Cyderian Son",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "stoner-metal"
+          ],
+          "headliner": false,
+          "name": "The Universe",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-08",
+      "doors": "7:00 PM",
+      "ends": "2027-01-08T23:00:00-05:00",
+      "genres": [
+        "deathcore",
+        "metal",
+        "metalcore",
+        "stoner-metal",
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-lucky-13-saloon-flyer:016b89b210b7:0",
+      "label": "METAL",
+      "liking": null,
+      "night": "Friday, January 8",
+      "particulars": [
+        "$12 adv / $15 dos",
+        "21+",
+        "presented by Silkpunk"
+      ],
+      "pick": null,
+      "starts": "2027-01-08T19:00:00-05:00",
+      "tickets": "https://www.lucky13saloon.com/events",
+      "title": "Last Respects, May They Rest, Cyderian Son, The Universe",
+      "uid": "50160@nycmetal",
+      "venue": "lucky-13-saloon",
+      "verdict": "metal",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "weak",
           "genres": [
             "alternative"
@@ -7505,6 +7948,87 @@
       "uid": "1015@nycmetal",
       "venue": "gramercy-theatre",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "crossover-thrash",
+            "hardcore",
+            "thrash-metal"
+          ],
+          "headliner": false,
+          "name": "Non Residents",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "hardcore"
+          ],
+          "headliner": false,
+          "name": "Beast from the East",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "metal",
+            "hardcore"
+          ],
+          "headliner": false,
+          "name": "Iron Grip",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Weird Goo",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "metal"
+          ],
+          "headliner": false,
+          "name": "Cocaine Mitch",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-09",
+      "doors": "7:00 PM",
+      "ends": "2027-01-09T23:00:00-05:00",
+      "genres": [
+        "crossover-thrash",
+        "metal",
+        "thrash-metal",
+        "hardcore"
+      ],
+      "heading": null,
+      "id": "show-lucky-13-saloon-flyer:36f5f0484d53:0",
+      "label": "METAL",
+      "liking": null,
+      "night": "Saturday, January 9",
+      "particulars": [
+        "15 Bucks",
+        "21+ with I.D."
+      ],
+      "pick": null,
+      "starts": "2027-01-09T19:00:00-05:00",
+      "tickets": "https://www.eventbrite.com/e/jan-9-2027-lucky-13-presents-tickets-2006899485385?aff=oddtdtcreator&keep_tld=true",
+      "title": "Non Residents, Beast from the East, Iron Grip, Weird Goo, Cocaine Mitch",
+      "uid": "50161@nycmetal",
+      "venue": "lucky-13-saloon",
+      "verdict": "metal",
       "why": []
     },
     {
@@ -9787,6 +10311,27 @@
       "why": []
     },
     {
+      "acts": [],
+      "date": "2027-01-13",
+      "doors": "TBA",
+      "ends": "2027-01-14T00:00:00-05:00",
+      "genres": [],
+      "heading": "B-Side Burlesque",
+      "id": "show-lucky-13-saloon-flyer:6f0bae567aa2:0",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Wednesday, January 13",
+      "particulars": [],
+      "pick": null,
+      "starts": null,
+      "tickets": "https://www.eventbrite.com/e/b-side-burlesque-tickets-2006682532473?aff=oddtdtcreator",
+      "title": "B-Side Burlesque",
+      "uid": "50162@nycmetal",
+      "venue": "lucky-13-saloon",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -10119,6 +10664,62 @@
       "uid": "45069@nycmetal",
       "venue": "cassette",
       "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "metal"
+          ],
+          "headliner": false,
+          "name": "Boarzoy",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
+          "headliner": false,
+          "name": "PPLCTRL",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "alternative"
+          ],
+          "headliner": false,
+          "name": "Bomb Valley",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-14",
+      "doors": "8:00 PM",
+      "ends": "2027-01-15T00:00:00-05:00",
+      "genres": [
+        "metal",
+        "alternative",
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-the-broadway-6b2da0127bec3c40348cc938",
+      "label": "METAL?",
+      "liking": null,
+      "night": "Thursday, January 14",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-14T20:00:00-05:00",
+      "tickets": "https://www.thebroadway.nyc/showcalendar/boarzoy-w-pplctrl-bomb-valley",
+      "title": "Boarzoy w/ PPLCTRL + Bomb Valley",
+      "uid": "49120@nycmetal",
+      "venue": "the-broadway",
+      "verdict": "possible",
       "why": []
     },
     {
@@ -11456,6 +12057,48 @@
       "uid": "10255@nycmetal",
       "venue": "trans-pecos",
       "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Fistful of Steel",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Free Thinkers Are Dangerous",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-16",
+      "doors": "7:00 PM",
+      "ends": "2027-01-16T23:00:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-lucky-13-saloon-flyer:87d0f0480846:0",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Saturday, January 16",
+      "particulars": [
+        "$15 adv / $20 day of show",
+        "21+",
+        "presented by Revolution Booking"
+      ],
+      "pick": null,
+      "starts": "2027-01-16T19:00:00-05:00",
+      "tickets": "https://www.eventbrite.com/e/revolution-booking-presents-soad-and-ratm-tributes-at-lucky13-saloon-tickets-2006226118326",
+      "title": "Fistful of Steel, Free Thinkers Are Dangerous",
+      "uid": "50163@nycmetal",
+      "venue": "lucky-13-saloon",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -13066,6 +13709,31 @@
       "uid": "8057@nycmetal",
       "venue": "le-poisson-rouge",
       "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [],
+      "date": "2027-01-18",
+      "doors": "7:00 PM",
+      "ends": "2027-01-18T23:00:00-05:00",
+      "genres": [
+        "heavy-metal"
+      ],
+      "heading": "Heavy Metal Drink N Draw!",
+      "id": "show-lucky-13-saloon-flyer:58da5907bf0a:0",
+      "label": "METAL",
+      "liking": null,
+      "night": "Monday, January 18",
+      "particulars": [
+        "$10"
+      ],
+      "pick": null,
+      "starts": "2027-01-18T19:00:00-05:00",
+      "tickets": "https://www.lucky13saloon.com/events",
+      "title": "Heavy Metal Drink N Draw!",
+      "uid": "50164@nycmetal",
+      "venue": "lucky-13-saloon",
+      "verdict": "metal",
       "why": []
     },
     {
@@ -15956,6 +16624,89 @@
     {
       "acts": [
         {
+          "filing": "strong",
+          "genres": [
+            "punk",
+            "noise"
+          ],
+          "headliner": false,
+          "name": "RBNX",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "hardcore"
+          ],
+          "headliner": false,
+          "name": "Raw Nerve",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "punk",
+            "hardcore"
+          ],
+          "headliner": false,
+          "name": "Demencia Alkoholika",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
+          "headliner": false,
+          "name": "Jacuzzi Fire",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "metal"
+          ],
+          "headliner": false,
+          "name": "But, Pyrite",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-23",
+      "doors": "8:00 PM",
+      "ends": "2027-01-24T00:00:00-05:00",
+      "genres": [
+        "metal",
+        "hardcore",
+        "noise",
+        "punk",
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-lucky-13-saloon-flyer:34a82eff4c60:0",
+      "label": "METAL?",
+      "liking": null,
+      "night": "Saturday, January 23",
+      "particulars": [
+        "$15",
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-23T20:00:00-05:00",
+      "tickets": "https://www.lucky13saloon.com/events",
+      "title": "RBNX, Raw Nerve, Demencia Alkoholika, Jacuzzi Fire, But, Pyrite",
+      "uid": "50166@nycmetal",
+      "venue": "lucky-13-saloon",
+      "verdict": "possible",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "weak",
           "genres": [
             "electronic"
@@ -18622,6 +19373,60 @@
           "filing": "unfiled",
           "genres": [],
           "headliner": true,
+          "name": "Sabbath Rising",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Voice Within",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
+          "headliner": false,
+          "name": "Blue Rumor",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-29",
+      "doors": "7:00 PM",
+      "ends": "2027-01-29T23:00:00-05:00",
+      "genres": [
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-lucky-13-saloon-flyer:20f5dae6784f:0",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Friday, January 29",
+      "particulars": [
+        "$15 adv / $20 door",
+        "21+",
+        "presented by Lucky 13"
+      ],
+      "pick": null,
+      "starts": "2027-01-29T19:00:00-05:00",
+      "tickets": "https://www.lucky13saloon.com/events",
+      "title": "Sabbath Rising, Voice Within, Blue Rumor",
+      "uid": "50167@nycmetal",
+      "venue": "lucky-13-saloon",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
           "name": "Song Dongye",
           "note": "Not classified yet",
           "time": null
@@ -20656,6 +21461,65 @@
       "uid": "10890@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "metal"
+          ],
+          "headliner": true,
+          "name": "Barbarian Law",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
+          "headliner": false,
+          "name": "Table Dave & The Chairs",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
+          "headliner": false,
+          "name": "Flatliner",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-31",
+      "doors": "7:30 PM",
+      "ends": "2027-01-31T23:30:00-05:00",
+      "genres": [
+        "metal",
+        "electronic",
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-lucky-13-saloon-flyer:e7d3846669e7:0",
+      "label": "METAL?",
+      "liking": null,
+      "night": "Sunday, January 31",
+      "particulars": [
+        "$15 entry",
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-31T19:30:00-05:00",
+      "tickets": "https://www.lucky13saloon.com/events",
+      "title": "Barbarian Law, Table Dave & The Chairs, Flatliner",
+      "uid": "50168@nycmetal",
+      "venue": "lucky-13-saloon",
+      "verdict": "possible",
       "why": []
     },
     {
@@ -23156,6 +24020,96 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
+          "headliner": true,
+          "name": "Morder",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "metal",
+            "death-metal"
+          ],
+          "headliner": true,
+          "name": "Ametropia",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Zhaka",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Parutne",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "death-metal",
+            "hardcore",
+            "deathgrind"
+          ],
+          "headliner": false,
+          "name": "Lunacy",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Heretic Cult",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-02-06",
+      "doors": "8:30 PM",
+      "ends": "2027-02-07T00:30:00-05:00",
+      "genres": [
+        "death-metal",
+        "deathgrind",
+        "metal",
+        "hardcore",
+        "rock"
+      ],
+      "heading": "Blood vs Blasphemy",
+      "id": "show-lucky-13-saloon-flyer:ec9cf7ae6f3a:0",
+      "label": "METAL",
+      "liking": "maybe",
+      "night": "Saturday, February 6",
+      "particulars": [
+        "ADV $20 | DOS $25",
+        "presented by HH's Rockstar Lifestyle"
+      ],
+      "pick": "MAYBE",
+      "starts": "2027-02-06T20:30:00-05:00",
+      "tickets": "https://www.lucky13saloon.com/events",
+      "title": "Blood vs Blasphemy",
+      "uid": "50169@nycmetal",
+      "venue": "lucky-13-saloon",
+      "verdict": "metal",
+      "why": [
+        "An underground extreme metal night marked by co-headliner Ametropia, filed as death metal, with Lunacy's deathgrind below; only the listing was marked, so how technical it gets is an open question."
+      ]
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "rock"
@@ -25456,6 +26410,90 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "progressive-metal",
+            "death-metal"
+          ],
+          "headliner": true,
+          "name": "Nami",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "metal",
+            "mathcore"
+          ],
+          "headliner": false,
+          "name": "Fall of the Albatross",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "metal",
+            "metalcore"
+          ],
+          "headliner": false,
+          "name": "Prsyte",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Zaki Ali",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "metal"
+          ],
+          "headliner": false,
+          "name": "Patterns of Decay",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-02-13",
+      "doors": "6:00 PM",
+      "ends": "2027-02-13T22:00:00-05:00",
+      "genres": [
+        "death-metal",
+        "mathcore",
+        "metal",
+        "metalcore",
+        "progressive-metal"
+      ],
+      "heading": null,
+      "id": "show-lucky-13-saloon-flyer:f388ccac8f3c:0",
+      "label": "METAL",
+      "liking": "yes",
+      "night": "Saturday, February 13",
+      "particulars": [
+        "$20 ($15 pre-sale)"
+      ],
+      "pick": "PICK",
+      "starts": "2027-02-13T18:00:00-05:00",
+      "tickets": "https://www.lucky13saloon.com/events",
+      "title": "Nami, Fall of the Albatross, Prsyte, Zaki Ali, Patterns of Decay",
+      "uid": "50170@nycmetal",
+      "venue": "lucky-13-saloon",
+      "verdict": "metal",
+      "why": [
+        "near Behold... the Arctopus",
+        "Marked by Fall of the Albatross, a New York instrumental band whose mathcore and progressive metal run on odd metres, sharp turns and through-written riffs played tightly."
+      ]
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "metal"
@@ -27526,6 +28564,67 @@
       "uid": "5916@nycmetal",
       "venue": "terminal-5",
       "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Blink-180 Who?!",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Paper Lanterns",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "hardcore"
+          ],
+          "headliner": false,
+          "name": "Guerrilla Radio",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Brody Baby",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-02-19",
+      "doors": "7:30 PM",
+      "ends": "2027-02-19T23:30:00-05:00",
+      "genres": [
+        "hardcore"
+      ],
+      "heading": null,
+      "id": "show-lucky-13-saloon-flyer:61447b1e148b:0",
+      "label": "HEAVY",
+      "liking": null,
+      "night": "Friday, February 19",
+      "particulars": [
+        "$15",
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-02-19T19:30:00-05:00",
+      "tickets": "https://www.lucky13saloon.com/events",
+      "title": "Blink-180 Who?!, Paper Lanterns, Guerrilla Radio, Brody Baby",
+      "uid": "50165@nycmetal",
+      "venue": "lucky-13-saloon",
+      "verdict": "heavy",
       "why": []
     },
     {
@@ -30355,6 +31454,56 @@
           "filing": "unfiled",
           "genres": [],
           "headliner": true,
+          "name": "The Mushroom People",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "shoegaze",
+            "alternative",
+            "dream-pop"
+          ],
+          "headliner": true,
+          "name": "blackpony",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-02-26",
+      "doors": "9:00 PM",
+      "ends": "2027-02-27T01:00:00-05:00",
+      "genres": [
+        "nu-metal",
+        "alternative",
+        "dream-pop",
+        "shoegaze"
+      ],
+      "heading": "Nu Metal Tribute",
+      "id": "show-lucky-13-saloon-flyer:5491f3042cb9:0",
+      "label": "METAL",
+      "liking": null,
+      "night": "Friday, February 26",
+      "particulars": [
+        "$16 early bird / $19 pre sale",
+        "presented by Ismada Productions"
+      ],
+      "pick": null,
+      "starts": "2027-02-26T21:00:00-05:00",
+      "tickets": "https://www.lucky13saloon.com/events",
+      "title": "Nu Metal Tribute",
+      "uid": "50171@nycmetal",
+      "venue": "lucky-13-saloon",
+      "verdict": "metal",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
           "name": "Westend",
           "note": "Not classified yet",
           "time": null
@@ -32538,6 +33687,79 @@
       "uid": "1110@nycmetal",
       "venue": "irving-plaza",
       "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "folk",
+            "indie-rock"
+          ],
+          "headliner": true,
+          "name": "Neighborhood Ghost",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "dark-ambient"
+          ],
+          "headliner": false,
+          "name": "Unmade",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "punk",
+            "hardcore"
+          ],
+          "headliner": false,
+          "name": "Not Gorgeous",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
+          "headliner": false,
+          "name": "Standoffish",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-03-05",
+      "doors": "7:30 PM",
+      "ends": "2027-03-05T23:30:00-05:00",
+      "genres": [
+        "hardcore",
+        "punk",
+        "dark-ambient",
+        "electronic",
+        "folk",
+        "indie-rock"
+      ],
+      "heading": null,
+      "id": "show-lucky-13-saloon-flyer:27c607aa038f:0",
+      "label": "HEAVY",
+      "liking": null,
+      "night": "Friday, March 5",
+      "particulars": [
+        "$15"
+      ],
+      "pick": null,
+      "starts": "2027-03-05T19:30:00-05:00",
+      "tickets": "https://www.lucky13saloon.com/events",
+      "title": "Neighborhood Ghost Record Release Show",
+      "uid": "50172@nycmetal",
+      "venue": "lucky-13-saloon",
+      "verdict": "heavy",
       "why": []
     },
     {
@@ -37525,6 +38747,103 @@
       "uid": "5890@nycmetal",
       "venue": "brooklyn-steel",
       "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "hardcore"
+          ],
+          "headliner": true,
+          "name": "F.A.C.A",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "hardcore"
+          ],
+          "headliner": false,
+          "name": "Rule of Thumb",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
+          "headliner": false,
+          "name": "Leave",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "punk"
+          ],
+          "headliner": false,
+          "name": "Groundless",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Stranding",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "metal"
+          ],
+          "headliner": false,
+          "name": "Killing Connor",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "11 Lives Spent",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-03-20",
+      "doors": "4:00 PM",
+      "ends": "2027-03-20T20:00:00-04:00",
+      "genres": [
+        "metal",
+        "hardcore",
+        "punk",
+        "pop"
+      ],
+      "heading": "Spring Fever Tour 2027",
+      "id": "show-lucky-13-saloon-flyer:576f94d40ce2:0",
+      "label": "METAL?",
+      "liking": null,
+      "night": "Saturday, March 20",
+      "particulars": [
+        "$15 adv / $20 dos",
+        "21+",
+        "presented by Lucky 13 Saloon"
+      ],
+      "pick": null,
+      "starts": "2027-03-20T16:00:00-04:00",
+      "tickets": "https://www.lucky13saloon.com/events",
+      "title": "Spring Fever Tour 2027",
+      "uid": "50173@nycmetal",
+      "venue": "lucky-13-saloon",
+      "verdict": "possible",
       "why": []
     },
     {
@@ -44839,7 +46158,10 @@
       "label": "OTHER",
       "liking": null,
       "night": "Saturday, April 10",
-      "particulars": [],
+      "particulars": [
+        "$10 adv / $15 door",
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-04-10T23:00:00-04:00",
       "tickets": "https://www.songkick.com/concerts/43553392-drmagdn-at-lucky-13-saloon",
@@ -56241,7 +57563,7 @@
       "ahead": "30 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 10:22 AM",
+      "read": "read Dec 26, 5:18 PM",
       "slug": "alphaville",
       "url": "https://www.alphavillebk.com/"
     },
@@ -56249,7 +57571,7 @@
       "ahead": "96 shows ahead",
       "name": "Barclays Center",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 26, 10:22 AM",
+      "read": "read Dec 26, 5:18 PM",
       "slug": "barclays-center",
       "url": "https://www.barclayscenter.com/"
     },
@@ -56265,7 +57587,7 @@
       "ahead": "65 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 26, 10:22 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "beacon-theatre",
       "url": "https://www.msg.com/beacon-theatre"
     },
@@ -56281,7 +57603,7 @@
       "ahead": "72 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 26, 10:22 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "bowery-ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/"
     },
@@ -56297,7 +57619,7 @@
       "ahead": "57 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 26, 10:22 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "brooklyn-bowl",
       "url": "https://www.brooklynbowl.com/brooklyn"
     },
@@ -56305,7 +57627,7 @@
       "ahead": "57 shows ahead",
       "name": "Brooklyn Paramount",
       "neighborhood": "Downtown Brooklyn",
-      "read": "read Dec 26, 10:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "brooklyn-paramount",
       "url": "https://www.brooklynparamount.com/"
     },
@@ -56313,7 +57635,7 @@
       "ahead": "43 shows ahead",
       "name": "Brooklyn Steel",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 26, 10:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "brooklyn-steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
@@ -56321,7 +57643,7 @@
       "ahead": "30 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 26, 10:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "cassette",
       "url": "https://dice.fm/venue/cassette-922xo"
     },
@@ -56329,7 +57651,7 @@
       "ahead": "3 shows ahead",
       "name": "Citi Field",
       "neighborhood": "Flushing",
-      "read": "read Dec 26, 10:26 AM",
+      "read": "read Dec 26, 5:25 PM",
       "slug": "citi-field",
       "url": "https://www.mlb.com/mets/ballpark"
     },
@@ -56345,7 +57667,7 @@
       "ahead": "19 shows ahead",
       "name": "Elsewhere",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 10:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "elsewhere",
       "url": "https://www.elsewhere.club/"
     },
@@ -56353,7 +57675,7 @@
       "ahead": "9 shows ahead",
       "name": "Forest Hills Stadium",
       "neighborhood": "Forest Hills",
-      "read": "read Dec 26, 10:24 AM",
+      "read": "read Dec 26, 5:20 PM",
       "slug": "forest-hills-stadium",
       "url": "https://www.foresthillsstadium.com/"
     },
@@ -56361,7 +57683,7 @@
       "ahead": "13 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 10:24 AM",
+      "read": "read Dec 26, 5:20 PM",
       "slug": "gold-sounds",
       "url": "https://www.goldsounds.bar/"
     },
@@ -56369,7 +57691,7 @@
       "ahead": "73 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
-      "read": "read Dec 26, 10:24 AM",
+      "read": "read Dec 26, 5:20 PM",
       "slug": "gramercy-theatre",
       "url": "https://www.thegramercytheatre.com/"
     },
@@ -56377,7 +57699,7 @@
       "ahead": "1 show ahead",
       "name": "Hammerstein Ballroom",
       "neighborhood": "Midtown",
-      "read": "read Dec 26, 10:24 AM",
+      "read": "read Dec 26, 5:20 PM",
       "slug": "hammerstein-ballroom",
       "url": "https://www.themanhattancenter.com/"
     },
@@ -56385,7 +57707,7 @@
       "ahead": "64 shows ahead",
       "name": "Irving Plaza",
       "neighborhood": "Union Square",
-      "read": "read Dec 26, 10:24 AM",
+      "read": "read Dec 26, 5:20 PM",
       "slug": "irving-plaza",
       "url": "https://www.irvingplaza.com/"
     },
@@ -56393,7 +57715,7 @@
       "ahead": "3 shows ahead",
       "name": "Kings Theatre",
       "neighborhood": "Flatbush",
-      "read": "read Dec 26, 10:24 AM",
+      "read": "read Dec 26, 5:20 PM",
       "slug": "kings-theatre",
       "url": "https://www.kingstheatre.com/"
     },
@@ -56409,15 +57731,15 @@
       "ahead": "78 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 26, 10:24 AM",
+      "read": "read Dec 26, 5:20 PM",
       "slug": "le-poisson-rouge",
       "url": "https://lpr.com/"
     },
     {
-      "ahead": "1 show ahead",
+      "ahead": "22 shows ahead",
       "name": "Lucky 13 Saloon",
       "neighborhood": "Gowanus",
-      "read": "read Dec 26, 10:26 AM",
+      "read": "read Dec 26, 5:22 PM",
       "slug": "lucky-13-saloon",
       "url": "https://www.lucky13saloon.com/"
     },
@@ -56425,7 +57747,7 @@
       "ahead": "30 shows ahead",
       "name": "Madison Square Garden",
       "neighborhood": "Midtown",
-      "read": "read Dec 26, 10:25 AM",
+      "read": "read Dec 26, 5:21 PM",
       "slug": "madison-square-garden",
       "url": "https://www.msg.com/madison-square-garden"
     },
@@ -56433,7 +57755,7 @@
       "ahead": "3 shows ahead",
       "name": "Market Hotel",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 10:25 AM",
+      "read": "read Dec 26, 5:21 PM",
       "slug": "market-hotel",
       "url": "https://www.markethotel.org/"
     },
@@ -56441,7 +57763,7 @@
       "ahead": "91 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 26, 10:25 AM",
+      "read": "read Dec 26, 5:21 PM",
       "slug": "mercury-lounge",
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
@@ -56457,7 +57779,7 @@
       "ahead": "7 shows ahead",
       "name": "Palladium Times Square",
       "neighborhood": "Times Square",
-      "read": "read Dec 26, 10:25 AM",
+      "read": "read Dec 26, 5:21 PM",
       "slug": "palladium-times-square",
       "url": "https://www.palladiumtimessquare.com/"
     },
@@ -56465,7 +57787,7 @@
       "ahead": "5 shows ahead",
       "name": "Pioneer Works",
       "neighborhood": "Red Hook",
-      "read": "read Dec 26, 10:26 AM",
+      "read": "read Dec 26, 5:25 PM",
       "slug": "pioneer-works",
       "url": "https://pioneerworks.org/"
     },
@@ -56473,7 +57795,7 @@
       "ahead": "28 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
-      "read": "read Dec 26, 10:25 AM",
+      "read": "read Dec 26, 5:21 PM",
       "slug": "racket",
       "url": "https://www.racketnyc.com/"
     },
@@ -56481,7 +57803,7 @@
       "ahead": "1 show ahead",
       "name": "Rubulad",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 10:26 AM",
+      "read": "read Dec 26, 5:25 PM",
       "slug": "rubulad",
       "url": "https://www.songkick.com/venues/119067-rubulad"
     },
@@ -56489,7 +57811,7 @@
       "ahead": "30 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 10:25 AM",
+      "read": "read Dec 26, 5:21 PM",
       "slug": "saint-vitus",
       "url": "https://www.saintvitusbar.com/"
     },
@@ -56497,7 +57819,7 @@
       "ahead": "50 shows ahead",
       "name": "Sony Hall",
       "neighborhood": "Times Square",
-      "read": "read Dec 26, 10:26 AM",
+      "read": "read Dec 26, 5:22 PM",
       "slug": "sony-hall",
       "url": "https://www.sonyhall.com/"
     },
@@ -56505,7 +57827,7 @@
       "ahead": "20 shows ahead",
       "name": "Terminal 5",
       "neighborhood": "Hell's Kitchen",
-      "read": "read Dec 26, 10:26 AM",
+      "read": "read Dec 26, 5:22 PM",
       "slug": "terminal-5",
       "url": "https://www.bowerypresents.com/terminal-5"
     },
@@ -56518,10 +57840,10 @@
       "url": "https://www.theboweryelectric.com/"
     },
     {
-      "ahead": "10 shows ahead",
+      "ahead": "11 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
-      "read": "read Dec 26, 10:26 AM",
+      "read": "read Dec 26, 5:22 PM",
       "slug": "the-broadway",
       "url": "https://www.thebroadway.nyc/"
     },
@@ -56529,7 +57851,7 @@
       "ahead": "3 shows ahead",
       "name": "The Brooklyn Monarch",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 26, 10:23 AM",
+      "read": "read Dec 26, 5:19 PM",
       "slug": "brooklyn-monarch",
       "url": "https://www.thebrooklynmonarch.com/"
     },
@@ -56537,7 +57859,7 @@
       "ahead": "3 shows ahead",
       "name": "The Gutter",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 26, 10:26 AM",
+      "read": "read Dec 26, 5:25 PM",
       "slug": "the-gutter",
       "url": "https://gutterbarbowl.com/williamsburg"
     },
@@ -56553,7 +57875,7 @@
       "ahead": "1 show ahead",
       "name": "The Meadows",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 26, 10:26 AM",
+      "read": "read Dec 26, 5:22 PM",
       "slug": "the-meadows",
       "url": "https://www.thebrooklynmonarch.com/venues"
     },
@@ -56561,7 +57883,7 @@
       "ahead": "14 shows ahead",
       "name": "Trans-Pecos",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 26, 10:26 AM",
+      "read": "read Dec 26, 5:22 PM",
       "slug": "trans-pecos",
       "url": "https://www.thetranspecos.com/"
     },
@@ -56569,7 +57891,7 @@
       "ahead": "33 shows ahead",
       "name": "TV Eye",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 26, 10:26 AM",
+      "read": "read Dec 26, 5:22 PM",
       "slug": "tv-eye",
       "url": "https://tveyenyc.com/"
     },
@@ -56577,7 +57899,7 @@
       "ahead": "5 shows ahead",
       "name": "Under the K Bridge Park",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 26, 10:26 AM",
+      "read": "read Dec 26, 5:25 PM",
       "slug": "under-the-k-bridge",
       "url": "https://underthekbridge.org/"
     },
@@ -56585,7 +57907,7 @@
       "ahead": "30 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 26, 10:26 AM",
+      "read": "read Dec 26, 5:25 PM",
       "slug": "union-pool",
       "url": "https://www.union-pool.com/"
     },
@@ -56593,7 +57915,7 @@
       "ahead": "34 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 26, 10:26 AM",
+      "read": "read Dec 26, 5:26 PM",
       "slug": "warsaw",
       "url": "https://www.warsawconcerts.com/"
     },
@@ -56601,7 +57923,7 @@
       "ahead": "51 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
-      "read": "read Dec 26, 10:27 AM",
+      "read": "read Dec 26, 5:26 PM",
       "slug": "webster-hall",
       "url": "https://www.websterhall.com/"
     }
