@@ -1,0 +1,114 @@
+name: Calendar
+
+on:
+  schedule:
+    - cron: "17 3-23/6 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: calendar
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: app
+
+jobs:
+  calendar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+
+    env:
+      MIX_ENV: dev
+      NYC_METAL_CRON: "off"
+      NYC_METAL_SITE_DIR: ${{ github.workspace }}/site
+      LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
+
+    steps:
+      - name: Check out the application and its catalogue
+        uses: actions/checkout@v5
+        with:
+          repository: oberernst/nyc_metal
+          ssh-key: ${{ secrets.APP_DEPLOY_KEY }}
+          path: app
+
+      - name: Check out the site
+        uses: actions/checkout@v5
+        with:
+          ssh-key: ${{ secrets.SITE_DEPLOY_KEY }}
+          path: site
+
+      - name: Install Erlang and Elixir
+        uses: erlef/setup-beam@v1
+        with:
+          version-file: app/.tool-versions
+          version-type: strict
+
+      - name: Keep the dependencies and the build between runs
+        uses: actions/cache@v4
+        with:
+          path: |
+            app/deps
+            app/_build
+          key: mix-${{ runner.os }}-${{ hashFiles('app/.tool-versions', 'app/mix.lock') }}
+
+      - name: Sign the commits
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Build
+        run: |
+          mix deps.get
+          mix compile
+
+      - name: Make an empty database
+        run: |
+          mix ecto.create --quiet
+          mix ecto.migrate --quiet
+
+      - name: Load the catalogue
+        run: mix nyc_metal.snapshot --load
+
+      - name: Crawl the venues
+        run: mix nyc_metal.crawl
+
+      - name: Look up the acts nobody has filed
+        run: mix nyc_metal.classify --auto
+
+      - name: Install Claude Code, the judge
+        if: env.CLAUDE_CODE_OAUTH_TOKEN != ''
+        run: npm install --global @anthropic-ai/claude-code
+
+      - name: Have the unread bills judged
+        run: mix nyc_metal.taste --auto
+
+      - name: Save the catalogue
+        run: mix nyc_metal.snapshot --save
+
+      - name: Commit the catalogue
+        run: |
+          git add priv/repo/catalogue.sql
+          git diff --cached --quiet || git commit --quiet -m "Catalogue as of $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push --quiet
+
+      - name: Publish the calendar
+        run: mix nyc_metal.publish
