@@ -2410,50 +2410,6 @@
           "time": null
         },
         {
-          "filing": "weak",
-          "genres": [
-            "pop"
-          ],
-          "headliner": true,
-          "name": "SONofMIDI",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "10:00 PM",
-      "ends": "2027-01-01T02:00:00-05:00",
-      "genres": [
-        "pop"
-      ],
-      "heading": null,
-      "id": "show-berlin-15095343",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T22:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets/15095343",
-      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-      "uid": "15479@nycmetal",
-      "venue": "berlin",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
           "filing": "strong",
           "genres": [
             "dance"
@@ -2484,6 +2440,50 @@
       "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
       "uid": "15665@nycmetal",
       "venue": "bowery-electric",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
+          "headliner": true,
+          "name": "SONofMIDI",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2026-12-31",
+      "doors": "10:00 PM",
+      "ends": "2027-01-01T02:00:00-05:00",
+      "genres": [
+        "pop"
+      ],
+      "heading": null,
+      "id": "show-berlin-15095343",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Thursday, December 31",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2026-12-31T22:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets/15095343",
+      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+      "uid": "15479@nycmetal",
+      "venue": "berlin",
       "verdict": "other",
       "why": []
     },
@@ -13170,7 +13170,7 @@
       "liking": null,
       "night": "Monday, January 18",
       "particulars": [
-        "$40-$65",
+        "$25-$65",
         "18+"
       ],
       "pick": null,
@@ -19420,6 +19420,62 @@
       "title": "Hans Williams",
       "uid": "846@nycmetal",
       "venue": "bowery-ballroom",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "reggae"
+          ],
+          "headliner": true,
+          "name": "Reggaelar People",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
+          "headliner": false,
+          "name": "Wiped Out",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "ska"
+          ],
+          "headliner": false,
+          "name": "Be Decent",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-01-29",
+      "doors": "9:00 PM",
+      "ends": "2027-01-30T01:00:00-05:00",
+      "genres": [
+        "reggae",
+        "rock",
+        "ska"
+      ],
+      "heading": null,
+      "id": "show-mercury-lounge-k7vGF__L9DQE6",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Friday, January 29",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-29T21:00:00-05:00",
+      "tickets": "https://www.ticketmaster.com/reggaelar-people-wiped-out-be-decent-new-york-new-york-01-29-2027/event/00006597D7EDA9C7",
+      "title": "Reggaelar People, Wiped Out, Be Decent",
+      "uid": "55804@nycmetal",
+      "venue": "mercury-lounge",
       "verdict": "other",
       "why": []
     },
@@ -58031,7 +58087,7 @@
       "ahead": "30 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 4:24 AM",
+      "read": "read Dec 29, 10:23 AM",
       "slug": "alphaville",
       "url": "https://www.alphavillebk.com/"
     },
@@ -58039,7 +58095,7 @@
       "ahead": "96 shows ahead",
       "name": "Barclays Center",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 29, 4:24 AM",
+      "read": "read Dec 29, 10:23 AM",
       "slug": "barclays-center",
       "url": "https://www.barclayscenter.com/"
     },
@@ -58055,7 +58111,7 @@
       "ahead": "65 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 29, 4:24 AM",
+      "read": "read Dec 29, 10:23 AM",
       "slug": "beacon-theatre",
       "url": "https://www.msg.com/beacon-theatre"
     },
@@ -58071,7 +58127,7 @@
       "ahead": "72 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 29, 4:24 AM",
+      "read": "read Dec 29, 10:23 AM",
       "slug": "bowery-ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/"
     },
@@ -58087,7 +58143,7 @@
       "ahead": "58 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 29, 4:25 AM",
+      "read": "read Dec 29, 10:24 AM",
       "slug": "brooklyn-bowl",
       "url": "https://www.brooklynbowl.com/brooklyn"
     },
@@ -58095,7 +58151,7 @@
       "ahead": "55 shows ahead",
       "name": "Brooklyn Paramount",
       "neighborhood": "Downtown Brooklyn",
-      "read": "read Dec 29, 4:25 AM",
+      "read": "read Dec 29, 10:24 AM",
       "slug": "brooklyn-paramount",
       "url": "https://www.brooklynparamount.com/"
     },
@@ -58103,7 +58159,7 @@
       "ahead": "43 shows ahead",
       "name": "Brooklyn Steel",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 29, 4:25 AM",
+      "read": "read Dec 29, 10:24 AM",
       "slug": "brooklyn-steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
@@ -58111,7 +58167,7 @@
       "ahead": "32 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 29, 4:25 AM",
+      "read": "read Dec 29, 10:24 AM",
       "slug": "cassette",
       "url": "https://dice.fm/venue/cassette-922xo"
     },
@@ -58119,7 +58175,7 @@
       "ahead": "3 shows ahead",
       "name": "Citi Field",
       "neighborhood": "Flushing",
-      "read": "read Dec 29, 4:29 AM",
+      "read": "read Dec 29, 10:27 AM",
       "slug": "citi-field",
       "url": "https://www.mlb.com/mets/ballpark"
     },
@@ -58135,7 +58191,7 @@
       "ahead": "18 shows ahead",
       "name": "Elsewhere",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 4:25 AM",
+      "read": "read Dec 29, 10:24 AM",
       "slug": "elsewhere",
       "url": "https://www.elsewhere.club/"
     },
@@ -58143,7 +58199,7 @@
       "ahead": "9 shows ahead",
       "name": "Forest Hills Stadium",
       "neighborhood": "Forest Hills",
-      "read": "read Dec 29, 4:26 AM",
+      "read": "read Dec 29, 10:25 AM",
       "slug": "forest-hills-stadium",
       "url": "https://www.foresthillsstadium.com/"
     },
@@ -58151,7 +58207,7 @@
       "ahead": "14 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 4:26 AM",
+      "read": "read Dec 29, 10:25 AM",
       "slug": "gold-sounds",
       "url": "https://www.goldsounds.bar/"
     },
@@ -58159,7 +58215,7 @@
       "ahead": "73 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
-      "read": "read Dec 29, 4:26 AM",
+      "read": "read Dec 29, 10:25 AM",
       "slug": "gramercy-theatre",
       "url": "https://www.thegramercytheatre.com/"
     },
@@ -58167,7 +58223,7 @@
       "ahead": "1 show ahead",
       "name": "Hammerstein Ballroom",
       "neighborhood": "Midtown",
-      "read": "read Dec 29, 4:26 AM",
+      "read": "read Dec 29, 10:25 AM",
       "slug": "hammerstein-ballroom",
       "url": "https://www.themanhattancenter.com/"
     },
@@ -58175,7 +58231,7 @@
       "ahead": "64 shows ahead",
       "name": "Irving Plaza",
       "neighborhood": "Union Square",
-      "read": "read Dec 29, 4:26 AM",
+      "read": "read Dec 29, 10:25 AM",
       "slug": "irving-plaza",
       "url": "https://www.irvingplaza.com/"
     },
@@ -58183,7 +58239,7 @@
       "ahead": "3 shows ahead",
       "name": "Kings Theatre",
       "neighborhood": "Flatbush",
-      "read": "read Dec 29, 4:26 AM",
+      "read": "read Dec 29, 10:25 AM",
       "slug": "kings-theatre",
       "url": "https://www.kingstheatre.com/"
     },
@@ -58199,7 +58255,7 @@
       "ahead": "78 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 29, 4:26 AM",
+      "read": "read Dec 29, 10:25 AM",
       "slug": "le-poisson-rouge",
       "url": "https://lpr.com/"
     },
@@ -58207,7 +58263,7 @@
       "ahead": "24 shows ahead",
       "name": "Lucky 13 Saloon",
       "neighborhood": "Gowanus",
-      "read": "read Dec 29, 4:28 AM",
+      "read": "read Dec 29, 10:27 AM",
       "slug": "lucky-13-saloon",
       "url": "https://www.lucky13saloon.com/"
     },
@@ -58215,7 +58271,7 @@
       "ahead": "29 shows ahead",
       "name": "Madison Square Garden",
       "neighborhood": "Midtown",
-      "read": "read Dec 29, 4:27 AM",
+      "read": "read Dec 29, 10:26 AM",
       "slug": "madison-square-garden",
       "url": "https://www.msg.com/madison-square-garden"
     },
@@ -58223,15 +58279,15 @@
       "ahead": "3 shows ahead",
       "name": "Market Hotel",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 4:27 AM",
+      "read": "read Dec 29, 10:26 AM",
       "slug": "market-hotel",
       "url": "https://www.markethotel.org/"
     },
     {
-      "ahead": "90 shows ahead",
+      "ahead": "91 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 29, 4:27 AM",
+      "read": "read Dec 29, 10:26 AM",
       "slug": "mercury-lounge",
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
@@ -58247,7 +58303,7 @@
       "ahead": "8 shows ahead",
       "name": "Palladium Times Square",
       "neighborhood": "Times Square",
-      "read": "read Dec 29, 4:27 AM",
+      "read": "read Dec 29, 10:26 AM",
       "slug": "palladium-times-square",
       "url": "https://www.palladiumtimessquare.com/"
     },
@@ -58255,7 +58311,7 @@
       "ahead": "5 shows ahead",
       "name": "Pioneer Works",
       "neighborhood": "Red Hook",
-      "read": "read Dec 29, 4:28 AM",
+      "read": "read Dec 29, 10:27 AM",
       "slug": "pioneer-works",
       "url": "https://pioneerworks.org/"
     },
@@ -58263,7 +58319,7 @@
       "ahead": "28 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
-      "read": "read Dec 29, 4:27 AM",
+      "read": "read Dec 29, 10:26 AM",
       "slug": "racket",
       "url": "https://www.racketnyc.com/"
     },
@@ -58271,7 +58327,7 @@
       "ahead": "1 show ahead",
       "name": "Rubulad",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 4:29 AM",
+      "read": "read Dec 29, 10:27 AM",
       "slug": "rubulad",
       "url": "https://www.songkick.com/venues/119067-rubulad"
     },
@@ -58279,7 +58335,7 @@
       "ahead": "30 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 4:27 AM",
+      "read": "read Dec 29, 10:26 AM",
       "slug": "saint-vitus",
       "url": "https://www.saintvitusbar.com/"
     },
@@ -58287,7 +58343,7 @@
       "ahead": "47 shows ahead",
       "name": "Sony Hall",
       "neighborhood": "Times Square",
-      "read": "read Dec 29, 4:28 AM",
+      "read": "read Dec 29, 10:27 AM",
       "slug": "sony-hall",
       "url": "https://www.sonyhall.com/"
     },
@@ -58295,7 +58351,7 @@
       "ahead": "20 shows ahead",
       "name": "Terminal 5",
       "neighborhood": "Hell's Kitchen",
-      "read": "read Dec 29, 4:28 AM",
+      "read": "read Dec 29, 10:27 AM",
       "slug": "terminal-5",
       "url": "https://www.bowerypresents.com/terminal-5"
     },
@@ -58311,7 +58367,7 @@
       "ahead": "12 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 4:28 AM",
+      "read": "read Dec 29, 10:27 AM",
       "slug": "the-broadway",
       "url": "https://www.thebroadway.nyc/"
     },
@@ -58319,7 +58375,7 @@
       "ahead": "3 shows ahead",
       "name": "The Brooklyn Monarch",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 29, 4:25 AM",
+      "read": "read Dec 29, 10:24 AM",
       "slug": "brooklyn-monarch",
       "url": "https://www.thebrooklynmonarch.com/"
     },
@@ -58327,7 +58383,7 @@
       "ahead": "3 shows ahead",
       "name": "The Gutter",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 29, 4:28 AM",
+      "read": "read Dec 29, 10:27 AM",
       "slug": "the-gutter",
       "url": "https://gutterbarbowl.com/williamsburg"
     },
@@ -58343,7 +58399,7 @@
       "ahead": "1 show ahead",
       "name": "The Meadows",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 29, 4:28 AM",
+      "read": "read Dec 29, 10:27 AM",
       "slug": "the-meadows",
       "url": "https://www.thebrooklynmonarch.com/venues"
     },
@@ -58351,7 +58407,7 @@
       "ahead": "14 shows ahead",
       "name": "Trans-Pecos",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 29, 4:28 AM",
+      "read": "read Dec 29, 10:27 AM",
       "slug": "trans-pecos",
       "url": "https://www.thetranspecos.com/"
     },
@@ -58359,7 +58415,7 @@
       "ahead": "41 shows ahead",
       "name": "TV Eye",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 29, 4:28 AM",
+      "read": "read Dec 29, 10:27 AM",
       "slug": "tv-eye",
       "url": "https://tveyenyc.com/"
     },
@@ -58367,7 +58423,7 @@
       "ahead": "5 shows ahead",
       "name": "Under the K Bridge Park",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 29, 4:29 AM",
+      "read": "read Dec 29, 10:27 AM",
       "slug": "under-the-k-bridge",
       "url": "https://underthekbridge.org/"
     },
@@ -58375,7 +58431,7 @@
       "ahead": "31 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 29, 4:29 AM",
+      "read": "read Dec 29, 10:27 AM",
       "slug": "union-pool",
       "url": "https://www.union-pool.com/"
     },
@@ -58383,7 +58439,7 @@
       "ahead": "34 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 29, 4:29 AM",
+      "read": "read Dec 29, 10:28 AM",
       "slug": "warsaw",
       "url": "https://www.warsawconcerts.com/"
     },
@@ -58391,7 +58447,7 @@
       "ahead": "51 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
-      "read": "read Dec 29, 4:29 AM",
+      "read": "read Dec 29, 10:28 AM",
       "slug": "webster-hall",
       "url": "https://www.websterhall.com/"
     }
