@@ -652,6 +652,64 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Bookie",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
+          "headliner": false,
+          "name": "Different Plants",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Buyer is God",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Slam Your Doors in Golden Silence",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-29",
+      "doors": "8:00 PM",
+      "ends": "2026-12-30T00:00:00-05:00",
+      "genres": [
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-the-broadway-6b2db4e3b4cf66604f4bc520",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Tuesday, December 29",
+      "particulars": [],
+      "pick": null,
+      "starts": "2026-12-29T20:00:00-05:00",
+      "tickets": "https://www.thebroadway.nyc/showcalendar/bookie-different-plants-buyer-is-god-slam-your-doors-in-golden-silence",
+      "title": "Bookie, Different Plants, Buyer is God, Slam Your Doors in Golden Silence",
+      "uid": "56773@nycmetal",
+      "venue": "the-broadway",
+      "verdict": "other",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2026-12-29",
       "doors": "8:30 PM",
@@ -1345,6 +1403,7 @@
       "night": "Wednesday, December 30",
       "particulars": [
         "21+",
+        "OFF SALE",
         "presented by Elsewhere"
       ],
       "pick": null,
@@ -1771,6 +1830,7 @@
       "particulars": [
         "Free",
         "21+",
+        "SOLD OUT",
         "presented by Gold Sounds"
       ],
       "pick": null,
@@ -2410,50 +2470,6 @@
           "time": null
         },
         {
-          "filing": "strong",
-          "genres": [
-            "dance"
-          ],
-          "headliner": true,
-          "name": "DJ",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "10:00 PM",
-      "ends": "2027-01-01T02:00:00-05:00",
-      "genres": [
-        "dance"
-      ],
-      "heading": null,
-      "id": "show-bowery-electric-15095043",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T22:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-bowery-palace-tickets/15095043",
-      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-      "uid": "15665@nycmetal",
-      "venue": "bowery-electric",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
           "filing": "weak",
           "genres": [
             "pop"
@@ -2484,6 +2500,50 @@
       "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
       "uid": "15479@nycmetal",
       "venue": "berlin",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "dance"
+          ],
+          "headliner": true,
+          "name": "DJ",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2026-12-31",
+      "doors": "10:00 PM",
+      "ends": "2027-01-01T02:00:00-05:00",
+      "genres": [
+        "dance"
+      ],
+      "heading": null,
+      "id": "show-bowery-electric-15095043",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Thursday, December 31",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2026-12-31T22:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-bowery-palace-tickets/15095043",
+      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+      "uid": "15665@nycmetal",
+      "venue": "bowery-electric",
       "verdict": "other",
       "why": []
     },
@@ -4310,12 +4370,23 @@
           "name": "Space Age Dream Boy",
           "note": "Name-only match: a band of this name plays these genres",
           "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "emo"
+          ],
+          "headliner": false,
+          "name": "Your Majesty",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
         }
       ],
       "date": "2027-01-03",
       "doors": "5:00 PM",
       "ends": "2027-01-03T21:00:00-05:00",
       "genres": [
+        "emo",
         "pop",
         "rock"
       ],
@@ -7612,13 +7683,26 @@
           "name": "Cab Ellis",
           "note": "Name-only match: a band of this name plays these genres",
           "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "alternative",
+            "indie-rock"
+          ],
+          "headliner": false,
+          "name": "Veronica Everheart",
+          "note": "Matched to a band from the New York area",
+          "time": null
         }
       ],
       "date": "2027-01-09",
       "doors": "8:00 PM",
       "ends": "2027-01-10T00:00:00-05:00",
       "genres": [
-        "hip-hop"
+        "alternative",
+        "hip-hop",
+        "indie-rock"
       ],
       "heading": null,
       "id": "show-bowery-ballroom-k7vGF_pCiAMD-",
@@ -10156,6 +10240,111 @@
       "uid": "47743@nycmetal",
       "venue": "mercury-lounge",
       "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "metalcore",
+            "emo",
+            "post-hardcore"
+          ],
+          "headliner": false,
+          "name": "Until the Day Breathes",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "pop",
+            "emo"
+          ],
+          "headliner": false,
+          "name": "Thank You Agamemnon",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "alternative"
+          ],
+          "headliner": false,
+          "name": "yoshi douglas",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "indie-rock",
+            "shoegaze"
+          ],
+          "headliner": false,
+          "name": "The Sigh",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
+          "headliner": false,
+          "name": "Latinacroft",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "DJ T b2b espurr",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "electronic"
+          ],
+          "headliner": true,
+          "name": "Purity Filter",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-01-14",
+      "doors": "9:00 PM",
+      "ends": "2027-01-15T01:00:00-05:00",
+      "genres": [
+        "metalcore",
+        "post-hardcore",
+        "alternative",
+        "electronic",
+        "emo",
+        "indie-rock",
+        "pop",
+        "shoegaze"
+      ],
+      "heading": null,
+      "id": "show-trans-pecos-210605",
+      "label": "METAL",
+      "liking": null,
+      "night": "Thursday, January 14",
+      "particulars": [
+        "All ages"
+      ],
+      "pick": null,
+      "starts": "2027-01-14T21:00:00-05:00",
+      "tickets": "https://tickets.venuepilot.com/e/9pm-2am-2027-01-14-trans-pecos-ridgewood-queens-fdc41c",
+      "title": "Until The Day Breathes / Thank You, Agamemnon / Yoshi Douglas / The Sigh / Latinacroft / DJ T b2b espurr / Purity Filter",
+      "uid": "56833@nycmetal",
+      "venue": "trans-pecos",
+      "verdict": "metal",
       "why": []
     },
     {
@@ -19628,6 +19817,42 @@
     {
       "acts": [
         {
+          "filing": "strong",
+          "genres": [
+            "electronic"
+          ],
+          "headliner": false,
+          "name": "Blksmiith",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-01-29",
+      "doors": "11:00 PM",
+      "ends": "2027-01-30T03:00:00-05:00",
+      "genres": [
+        "electronic"
+      ],
+      "heading": null,
+      "id": "show-trans-pecos-195830",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Friday, January 29",
+      "particulars": [
+        "All ages"
+      ],
+      "pick": null,
+      "starts": "2027-01-29T23:00:00-05:00",
+      "tickets": "https://dice.fm/event/mxwd6w-minty-boi-presents-blksmiith-dj-set-in-new-york-29th-jan-trans-pecos-new-york-city-tickets?pid=4e50b69e&_branch_match_id=1537888717650737924&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1XcxtkxMMTBPM0hMNLAvyEyxNUk1NUgys0xVqytKTUstKsrMS49PKsovL04tsnXOKMrPTQUAKBTxR0gAAAA%3D&lng=en-US",
+      "title": "Minty Boi Presents: Blksmiith (DJ Set)",
+      "uid": "56836@nycmetal",
+      "venue": "trans-pecos",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "weak",
           "genres": [
             "rock"
@@ -20250,7 +20475,7 @@
         "country"
       ],
       "heading": null,
-      "id": "show-bowery-electric-14302844",
+      "id": "show-bowery-electric-15104403",
       "label": "OTHER",
       "liking": null,
       "night": "Saturday, January 30",
@@ -20259,9 +20484,9 @@
       ],
       "pick": null,
       "starts": "2027-01-30T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844",
+      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/15104403",
       "title": "Bronwyn with The Wildmans",
-      "uid": "10889@nycmetal",
+      "uid": "25559@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other",
       "why": []
@@ -20294,7 +20519,7 @@
         "country"
       ],
       "heading": null,
-      "id": "show-bowery-electric-15104403",
+      "id": "show-bowery-electric-14302844",
       "label": "OTHER",
       "liking": null,
       "night": "Saturday, January 30",
@@ -20303,9 +20528,9 @@
       ],
       "pick": null,
       "starts": "2027-01-30T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/15104403",
+      "tickets": "https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844",
       "title": "Bronwyn with The Wildmans",
-      "uid": "25559@nycmetal",
+      "uid": "10889@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other",
       "why": []
@@ -27309,9 +27534,7 @@
       "label": "UNKNOWN",
       "liking": null,
       "night": "Sunday, February 14",
-      "particulars": [
-        "OFF SALE"
-      ],
+      "particulars": [],
       "pick": null,
       "starts": "2027-02-14T20:00:00-05:00",
       "tickets": "https://www.ticketmaster.com/liang-haiyuan-stand-up-comedy-special-new-york-city-new-york-02-14-2027/event/0000659628531538",
@@ -58087,7 +58310,7 @@
       "ahead": "30 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 10:23 AM",
+      "read": "read Dec 29, 4:22 PM",
       "slug": "alphaville",
       "url": "https://www.alphavillebk.com/"
     },
@@ -58095,7 +58318,7 @@
       "ahead": "96 shows ahead",
       "name": "Barclays Center",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 29, 10:23 AM",
+      "read": "read Dec 29, 4:23 PM",
       "slug": "barclays-center",
       "url": "https://www.barclayscenter.com/"
     },
@@ -58111,7 +58334,7 @@
       "ahead": "65 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 29, 10:23 AM",
+      "read": "read Dec 29, 4:23 PM",
       "slug": "beacon-theatre",
       "url": "https://www.msg.com/beacon-theatre"
     },
@@ -58127,7 +58350,7 @@
       "ahead": "72 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 29, 10:23 AM",
+      "read": "read Dec 29, 4:23 PM",
       "slug": "bowery-ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/"
     },
@@ -58143,7 +58366,7 @@
       "ahead": "58 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 29, 10:24 AM",
+      "read": "read Dec 29, 4:23 PM",
       "slug": "brooklyn-bowl",
       "url": "https://www.brooklynbowl.com/brooklyn"
     },
@@ -58151,7 +58374,7 @@
       "ahead": "55 shows ahead",
       "name": "Brooklyn Paramount",
       "neighborhood": "Downtown Brooklyn",
-      "read": "read Dec 29, 10:24 AM",
+      "read": "read Dec 29, 4:23 PM",
       "slug": "brooklyn-paramount",
       "url": "https://www.brooklynparamount.com/"
     },
@@ -58159,7 +58382,7 @@
       "ahead": "43 shows ahead",
       "name": "Brooklyn Steel",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 29, 10:24 AM",
+      "read": "read Dec 29, 4:23 PM",
       "slug": "brooklyn-steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
@@ -58167,7 +58390,7 @@
       "ahead": "32 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 29, 10:24 AM",
+      "read": "read Dec 29, 4:23 PM",
       "slug": "cassette",
       "url": "https://dice.fm/venue/cassette-922xo"
     },
@@ -58175,7 +58398,7 @@
       "ahead": "3 shows ahead",
       "name": "Citi Field",
       "neighborhood": "Flushing",
-      "read": "read Dec 29, 10:27 AM",
+      "read": "read Dec 29, 4:27 PM",
       "slug": "citi-field",
       "url": "https://www.mlb.com/mets/ballpark"
     },
@@ -58191,7 +58414,7 @@
       "ahead": "18 shows ahead",
       "name": "Elsewhere",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 10:24 AM",
+      "read": "read Dec 29, 4:24 PM",
       "slug": "elsewhere",
       "url": "https://www.elsewhere.club/"
     },
@@ -58199,7 +58422,7 @@
       "ahead": "9 shows ahead",
       "name": "Forest Hills Stadium",
       "neighborhood": "Forest Hills",
-      "read": "read Dec 29, 10:25 AM",
+      "read": "read Dec 29, 4:24 PM",
       "slug": "forest-hills-stadium",
       "url": "https://www.foresthillsstadium.com/"
     },
@@ -58207,7 +58430,7 @@
       "ahead": "14 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 10:25 AM",
+      "read": "read Dec 29, 4:24 PM",
       "slug": "gold-sounds",
       "url": "https://www.goldsounds.bar/"
     },
@@ -58215,7 +58438,7 @@
       "ahead": "73 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
-      "read": "read Dec 29, 10:25 AM",
+      "read": "read Dec 29, 4:25 PM",
       "slug": "gramercy-theatre",
       "url": "https://www.thegramercytheatre.com/"
     },
@@ -58223,7 +58446,7 @@
       "ahead": "1 show ahead",
       "name": "Hammerstein Ballroom",
       "neighborhood": "Midtown",
-      "read": "read Dec 29, 10:25 AM",
+      "read": "read Dec 29, 4:25 PM",
       "slug": "hammerstein-ballroom",
       "url": "https://www.themanhattancenter.com/"
     },
@@ -58231,7 +58454,7 @@
       "ahead": "64 shows ahead",
       "name": "Irving Plaza",
       "neighborhood": "Union Square",
-      "read": "read Dec 29, 10:25 AM",
+      "read": "read Dec 29, 4:25 PM",
       "slug": "irving-plaza",
       "url": "https://www.irvingplaza.com/"
     },
@@ -58239,7 +58462,7 @@
       "ahead": "3 shows ahead",
       "name": "Kings Theatre",
       "neighborhood": "Flatbush",
-      "read": "read Dec 29, 10:25 AM",
+      "read": "read Dec 29, 4:25 PM",
       "slug": "kings-theatre",
       "url": "https://www.kingstheatre.com/"
     },
@@ -58255,7 +58478,7 @@
       "ahead": "78 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 29, 10:25 AM",
+      "read": "read Dec 29, 4:25 PM",
       "slug": "le-poisson-rouge",
       "url": "https://lpr.com/"
     },
@@ -58263,7 +58486,7 @@
       "ahead": "24 shows ahead",
       "name": "Lucky 13 Saloon",
       "neighborhood": "Gowanus",
-      "read": "read Dec 29, 10:27 AM",
+      "read": "read Dec 29, 4:27 PM",
       "slug": "lucky-13-saloon",
       "url": "https://www.lucky13saloon.com/"
     },
@@ -58271,7 +58494,7 @@
       "ahead": "29 shows ahead",
       "name": "Madison Square Garden",
       "neighborhood": "Midtown",
-      "read": "read Dec 29, 10:26 AM",
+      "read": "read Dec 29, 4:26 PM",
       "slug": "madison-square-garden",
       "url": "https://www.msg.com/madison-square-garden"
     },
@@ -58279,7 +58502,7 @@
       "ahead": "3 shows ahead",
       "name": "Market Hotel",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 10:26 AM",
+      "read": "read Dec 29, 4:26 PM",
       "slug": "market-hotel",
       "url": "https://www.markethotel.org/"
     },
@@ -58287,7 +58510,7 @@
       "ahead": "91 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 29, 10:26 AM",
+      "read": "read Dec 29, 4:26 PM",
       "slug": "mercury-lounge",
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
@@ -58303,7 +58526,7 @@
       "ahead": "8 shows ahead",
       "name": "Palladium Times Square",
       "neighborhood": "Times Square",
-      "read": "read Dec 29, 10:26 AM",
+      "read": "read Dec 29, 4:26 PM",
       "slug": "palladium-times-square",
       "url": "https://www.palladiumtimessquare.com/"
     },
@@ -58311,7 +58534,7 @@
       "ahead": "5 shows ahead",
       "name": "Pioneer Works",
       "neighborhood": "Red Hook",
-      "read": "read Dec 29, 10:27 AM",
+      "read": "read Dec 29, 4:27 PM",
       "slug": "pioneer-works",
       "url": "https://pioneerworks.org/"
     },
@@ -58319,7 +58542,7 @@
       "ahead": "28 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
-      "read": "read Dec 29, 10:26 AM",
+      "read": "read Dec 29, 4:26 PM",
       "slug": "racket",
       "url": "https://www.racketnyc.com/"
     },
@@ -58327,7 +58550,7 @@
       "ahead": "1 show ahead",
       "name": "Rubulad",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 10:27 AM",
+      "read": "read Dec 29, 4:27 PM",
       "slug": "rubulad",
       "url": "https://www.songkick.com/venues/119067-rubulad"
     },
@@ -58335,7 +58558,7 @@
       "ahead": "30 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 10:26 AM",
+      "read": "read Dec 29, 4:26 PM",
       "slug": "saint-vitus",
       "url": "https://www.saintvitusbar.com/"
     },
@@ -58343,7 +58566,7 @@
       "ahead": "47 shows ahead",
       "name": "Sony Hall",
       "neighborhood": "Times Square",
-      "read": "read Dec 29, 10:27 AM",
+      "read": "read Dec 29, 4:27 PM",
       "slug": "sony-hall",
       "url": "https://www.sonyhall.com/"
     },
@@ -58351,7 +58574,7 @@
       "ahead": "20 shows ahead",
       "name": "Terminal 5",
       "neighborhood": "Hell's Kitchen",
-      "read": "read Dec 29, 10:27 AM",
+      "read": "read Dec 29, 4:27 PM",
       "slug": "terminal-5",
       "url": "https://www.bowerypresents.com/terminal-5"
     },
@@ -58364,10 +58587,10 @@
       "url": "https://www.theboweryelectric.com/"
     },
     {
-      "ahead": "12 shows ahead",
+      "ahead": "13 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 10:27 AM",
+      "read": "read Dec 29, 4:27 PM",
       "slug": "the-broadway",
       "url": "https://www.thebroadway.nyc/"
     },
@@ -58375,7 +58598,7 @@
       "ahead": "3 shows ahead",
       "name": "The Brooklyn Monarch",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 29, 10:24 AM",
+      "read": "read Dec 29, 4:23 PM",
       "slug": "brooklyn-monarch",
       "url": "https://www.thebrooklynmonarch.com/"
     },
@@ -58383,7 +58606,7 @@
       "ahead": "3 shows ahead",
       "name": "The Gutter",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 29, 10:27 AM",
+      "read": "read Dec 29, 4:27 PM",
       "slug": "the-gutter",
       "url": "https://gutterbarbowl.com/williamsburg"
     },
@@ -58399,15 +58622,15 @@
       "ahead": "1 show ahead",
       "name": "The Meadows",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 29, 10:27 AM",
+      "read": "read Dec 29, 4:27 PM",
       "slug": "the-meadows",
       "url": "https://www.thebrooklynmonarch.com/venues"
     },
     {
-      "ahead": "14 shows ahead",
+      "ahead": "16 shows ahead",
       "name": "Trans-Pecos",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 29, 10:27 AM",
+      "read": "read Dec 29, 4:27 PM",
       "slug": "trans-pecos",
       "url": "https://www.thetranspecos.com/"
     },
@@ -58415,7 +58638,7 @@
       "ahead": "41 shows ahead",
       "name": "TV Eye",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 29, 10:27 AM",
+      "read": "read Dec 29, 4:27 PM",
       "slug": "tv-eye",
       "url": "https://tveyenyc.com/"
     },
@@ -58423,7 +58646,7 @@
       "ahead": "5 shows ahead",
       "name": "Under the K Bridge Park",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 29, 10:27 AM",
+      "read": "read Dec 29, 4:27 PM",
       "slug": "under-the-k-bridge",
       "url": "https://underthekbridge.org/"
     },
@@ -58431,7 +58654,7 @@
       "ahead": "31 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 29, 10:27 AM",
+      "read": "read Dec 29, 4:27 PM",
       "slug": "union-pool",
       "url": "https://www.union-pool.com/"
     },
@@ -58439,7 +58662,7 @@
       "ahead": "34 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 29, 10:28 AM",
+      "read": "read Dec 29, 4:28 PM",
       "slug": "warsaw",
       "url": "https://www.warsawconcerts.com/"
     },
@@ -58447,7 +58670,7 @@
       "ahead": "51 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
-      "read": "read Dec 29, 10:28 AM",
+      "read": "read Dec 29, 4:28 PM",
       "slug": "webster-hall",
       "url": "https://www.websterhall.com/"
     }
