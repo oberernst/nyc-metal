@@ -2181,50 +2181,6 @@
           "time": null
         },
         {
-          "filing": "weak",
-          "genres": [
-            "pop"
-          ],
-          "headliner": true,
-          "name": "SONofMIDI",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "10:00 PM",
-      "ends": "2027-01-01T02:00:00-05:00",
-      "genres": [
-        "pop"
-      ],
-      "heading": null,
-      "id": "show-berlin-15095343",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T22:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets/15095343",
-      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-      "uid": "15479@nycmetal",
-      "venue": "berlin",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
           "filing": "strong",
           "genres": [
             "dance"
@@ -2255,6 +2211,50 @@
       "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
       "uid": "15665@nycmetal",
       "venue": "bowery-electric",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
+          "headliner": true,
+          "name": "SONofMIDI",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2026-12-31",
+      "doors": "10:00 PM",
+      "ends": "2027-01-01T02:00:00-05:00",
+      "genres": [
+        "pop"
+      ],
+      "heading": null,
+      "id": "show-berlin-15095343",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Thursday, December 31",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2026-12-31T22:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets/15095343",
+      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
+      "uid": "15479@nycmetal",
+      "venue": "berlin",
       "verdict": "other",
       "why": []
     },
@@ -5580,10 +5580,12 @@
         {
           "filing": "weak",
           "genres": [
-            "electronic"
+            "new-wave",
+            "alternative",
+            "rock"
           ],
           "headliner": false,
-          "name": "TBA",
+          "name": "Film",
           "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
@@ -5593,11 +5595,12 @@
       "ends": "2027-01-07T22:00:00-05:00",
       "genres": [
         "alternative",
-        "electronic",
         "emo",
         "indie-rock",
+        "new-wave",
         "pop-punk",
-        "post-rock"
+        "post-rock",
+        "rock"
       ],
       "heading": null,
       "id": "show-saint-vitus-6b2951130fafa9000149518c",
@@ -5611,8 +5614,8 @@
       ],
       "pick": null,
       "starts": "2027-01-07T18:00:00-05:00",
-      "tickets": "https://dice.fm/event/x9e2y3-emo-revival-twiabp-oso-oso-acoustic-tba-7th-jan-saint-vitus-new-york-city-tickets",
-      "title": "Emo Revival: TWIABP, Oso Oso Acoustic, TBA",
+      "tickets": "https://dice.fm/event/x9e2y3-emo-revival-twiabp-oso-oso-acoustic-film-7th-jan-saint-vitus-new-york-city-tickets",
+      "title": "Emo Revival: TWIABP, Oso Oso Acoustic, Film",
       "uid": "47854@nycmetal",
       "venue": "saint-vitus",
       "verdict": "other",
@@ -6953,24 +6956,61 @@
       "why": []
     },
     {
-      "acts": [],
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "dance",
+            "electronic"
+          ],
+          "headliner": true,
+          "name": "Tank Sinatra",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "dance",
+            "electronic"
+          ],
+          "headliner": false,
+          "name": "DJ Jonathan Peters",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "comedy"
+          ],
+          "headliner": false,
+          "name": "Mark Normand",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
       "date": "2027-01-08",
       "doors": "8:00 PM",
       "ends": "2027-01-09T00:00:00-05:00",
-      "genres": [],
-      "heading": "Tank Sinatra Presents: Influencers In The Wild IRL with special guests",
+      "genres": [
+        "comedy",
+        "dance",
+        "electronic"
+      ],
+      "heading": "Influencers In The Wild IRL with Jonathan Peters & special guests",
       "id": "show-brooklyn-bowl-k7vGF_bLQGD6G",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "liking": null,
       "night": "Friday, January 8",
       "particulars": [],
       "pick": null,
       "starts": "2027-01-08T20:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/tank-sinatra-presents-influencers-in-the-brooklyn-new-york-01-08-2027/event/00006587DA33B1CC",
-      "title": "Tank Sinatra Presents: Influencers In The Wild IRL with special guests",
+      "tickets": "https://www.ticketmaster.com/influencers-in-the-wild-irl-with-brooklyn-new-york-01-08-2027/event/00006587DA33B1CC",
+      "title": "Influencers In The Wild IRL with Jonathan Peters & special guests",
       "uid": "17937@nycmetal",
       "venue": "brooklyn-bowl",
-      "verdict": "unknown",
+      "verdict": "other",
       "why": []
     },
     {
@@ -8425,6 +8465,67 @@
       "uid": "130@nycmetal",
       "venue": "brooklyn-monarch",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
+          "headliner": false,
+          "name": "ICU",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "hip-hop"
+          ],
+          "headliner": false,
+          "name": "Soul Purpose",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Headcheck",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "+ B.A.D.G.E.",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-10",
+      "doors": "10:30 AM",
+      "ends": "2027-01-10T14:30:00-05:00",
+      "genres": [
+        "hip-hop",
+        "pop"
+      ],
+      "heading": null,
+      "id": "show-the-broadway-6b35219afd60f96fab772c92",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Sunday, January 10",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-10T10:30:00-05:00",
+      "tickets": "https://www.thebroadway.nyc/showcalendar/icu-w-soul-purpose-headcheck-badge",
+      "title": "ICU w/ Soul Purpose, Headcheck, + B.A.D.G.E.",
+      "uid": "59879@nycmetal",
+      "venue": "the-broadway",
+      "verdict": "other",
       "why": []
     },
     {
@@ -20733,6 +20834,110 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "GASSED",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "punk",
+            "hardcore"
+          ],
+          "headliner": false,
+          "name": "God's Favorite",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "punk",
+            "hardcore"
+          ],
+          "headliner": false,
+          "name": "School Drugs",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "No Weapon",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "punk",
+            "noise",
+            "hardcore",
+            "drone"
+          ],
+          "headliner": false,
+          "name": "Pillowbiter",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "hardcore"
+          ],
+          "headliner": false,
+          "name": "Majunche",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "hardcore",
+            "hip-hop"
+          ],
+          "headliner": false,
+          "name": "Grip",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-29",
+      "doors": "6:00 PM",
+      "ends": "2027-01-29T22:00:00-05:00",
+      "genres": [
+        "hardcore",
+        "noise",
+        "punk",
+        "drone",
+        "hip-hop"
+      ],
+      "heading": null,
+      "id": "show-gold-sounds-6b3529c846b152000102043e",
+      "label": "HEAVY",
+      "liking": null,
+      "night": "Friday, January 29",
+      "particulars": [
+        "$12.69",
+        "21+",
+        "presented by Gold Sounds"
+      ],
+      "pick": null,
+      "starts": "2027-01-29T18:00:00-05:00",
+      "tickets": "https://dice.fm/event/2owygo-gassed-mental-vinyl-release-show-gods-favorite-school-drugs-no-weapon-pillowbiter-majunche-grip-29th-jan-gold-sounds-new-york-tickets",
+      "title": "GASSED (“MENTAL” VINYL RELEASE SHOW) // GOD’S FAVORITE // SCHOOL DRUGS // NO WEAPON // PILLOWBITER // MAJUNCHE // GRIP",
+      "uid": "59399@nycmetal",
+      "venue": "gold-sounds",
+      "verdict": "heavy",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "weak",
           "genres": [
             "metal"
@@ -22172,7 +22377,7 @@
         "country"
       ],
       "heading": null,
-      "id": "show-bowery-electric-15104403",
+      "id": "show-bowery-electric-14302844",
       "label": "OTHER",
       "liking": null,
       "night": "Saturday, January 30",
@@ -22181,9 +22386,9 @@
       ],
       "pick": null,
       "starts": "2027-01-30T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/15104403",
+      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/14302844",
       "title": "Bronwyn with The Wildmans",
-      "uid": "25559@nycmetal",
+      "uid": "10889@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other",
       "why": []
@@ -22216,7 +22421,7 @@
         "country"
       ],
       "heading": null,
-      "id": "show-bowery-electric-14302844",
+      "id": "show-bowery-electric-15104403",
       "label": "OTHER",
       "liking": null,
       "night": "Saturday, January 30",
@@ -22225,9 +22430,9 @@
       ],
       "pick": null,
       "starts": "2027-01-30T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/14302844",
+      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/15104403",
       "title": "Bronwyn with The Wildmans",
-      "uid": "10889@nycmetal",
+      "uid": "25559@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other",
       "why": []
@@ -23537,7 +23742,7 @@
             "rnb"
           ],
           "headliner": false,
-          "name": "Slow Jamz - Covers For Lovers",
+          "name": "Covers 4 Lovers - 2000s R&B Jazz Night",
           "note": "Filed under this genre by the ticket seller",
           "time": null
         }
@@ -23558,8 +23763,8 @@
       ],
       "pick": null,
       "starts": "2027-01-31T21:30:00-05:00",
-      "tickets": "https://www.ticketmaster.com/slow-jamz-covers-for-lovers-new-york-new-york-01-31-2027/event/00006583CFE8FC5B",
-      "title": "Slow Jamz - Covers For Lovers",
+      "tickets": "https://www.ticketmaster.com/covers-4-lovers-2000s-rb-jazz-new-york-new-york-01-31-2027/event/00006583CFE8FC5B",
+      "title": "Covers 4 Lovers - 2000s R&B Jazz Night",
       "uid": "1315@nycmetal",
       "venue": "sony-hall",
       "verdict": "other",
@@ -61133,7 +61338,7 @@
       "ahead": "30 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
-      "read": "read Dec 30, 10:23 AM",
+      "read": "read Dec 30, 4:23 PM",
       "slug": "alphaville",
       "url": "https://www.alphavillebk.com/"
     },
@@ -61141,7 +61346,7 @@
       "ahead": "96 shows ahead",
       "name": "Barclays Center",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 30, 10:23 AM",
+      "read": "read Dec 30, 4:24 PM",
       "slug": "barclays-center",
       "url": "https://www.barclayscenter.com/"
     },
@@ -61157,7 +61362,7 @@
       "ahead": "65 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 30, 10:23 AM",
+      "read": "read Dec 30, 4:24 PM",
       "slug": "beacon-theatre",
       "url": "https://www.msg.com/beacon-theatre"
     },
@@ -61173,7 +61378,7 @@
       "ahead": "71 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 30, 10:23 AM",
+      "read": "read Dec 30, 4:24 PM",
       "slug": "bowery-ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/"
     },
@@ -61189,7 +61394,7 @@
       "ahead": "58 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 30, 10:23 AM",
+      "read": "read Dec 30, 4:24 PM",
       "slug": "brooklyn-bowl",
       "url": "https://www.brooklynbowl.com/brooklyn"
     },
@@ -61197,7 +61402,7 @@
       "ahead": "55 shows ahead",
       "name": "Brooklyn Paramount",
       "neighborhood": "Downtown Brooklyn",
-      "read": "read Dec 30, 10:24 AM",
+      "read": "read Dec 30, 4:24 PM",
       "slug": "brooklyn-paramount",
       "url": "https://www.brooklynparamount.com/"
     },
@@ -61205,7 +61410,7 @@
       "ahead": "43 shows ahead",
       "name": "Brooklyn Steel",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 30, 10:24 AM",
+      "read": "read Dec 30, 4:24 PM",
       "slug": "brooklyn-steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
@@ -61213,7 +61418,7 @@
       "ahead": "31 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 30, 10:24 AM",
+      "read": "read Dec 30, 4:24 PM",
       "slug": "cassette",
       "url": "https://dice.fm/venue/cassette-922xo"
     },
@@ -61221,7 +61426,7 @@
       "ahead": "3 shows ahead",
       "name": "Citi Field",
       "neighborhood": "Flushing",
-      "read": "read Dec 30, 10:27 AM",
+      "read": "read Dec 30, 4:27 PM",
       "slug": "citi-field",
       "url": "https://www.mlb.com/mets/ballpark"
     },
@@ -61237,7 +61442,7 @@
       "ahead": "18 shows ahead",
       "name": "Elsewhere",
       "neighborhood": "Bushwick",
-      "read": "read Dec 30, 10:24 AM",
+      "read": "read Dec 30, 4:24 PM",
       "slug": "elsewhere",
       "url": "https://www.elsewhere.club/"
     },
@@ -61245,15 +61450,15 @@
       "ahead": "9 shows ahead",
       "name": "Forest Hills Stadium",
       "neighborhood": "Forest Hills",
-      "read": "read Dec 30, 10:25 AM",
+      "read": "read Dec 30, 4:25 PM",
       "slug": "forest-hills-stadium",
       "url": "https://www.foresthillsstadium.com/"
     },
     {
-      "ahead": "14 shows ahead",
+      "ahead": "15 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
-      "read": "read Dec 30, 10:25 AM",
+      "read": "read Dec 30, 4:25 PM",
       "slug": "gold-sounds",
       "url": "https://www.goldsounds.bar/"
     },
@@ -61261,7 +61466,7 @@
       "ahead": "73 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
-      "read": "read Dec 30, 10:25 AM",
+      "read": "read Dec 30, 4:25 PM",
       "slug": "gramercy-theatre",
       "url": "https://www.thegramercytheatre.com/"
     },
@@ -61269,7 +61474,7 @@
       "ahead": "1 show ahead",
       "name": "Hammerstein Ballroom",
       "neighborhood": "Midtown",
-      "read": "read Dec 30, 10:25 AM",
+      "read": "read Dec 30, 4:25 PM",
       "slug": "hammerstein-ballroom",
       "url": "https://www.themanhattancenter.com/"
     },
@@ -61277,7 +61482,7 @@
       "ahead": "64 shows ahead",
       "name": "Irving Plaza",
       "neighborhood": "Union Square",
-      "read": "read Dec 30, 10:25 AM",
+      "read": "read Dec 30, 4:25 PM",
       "slug": "irving-plaza",
       "url": "https://www.irvingplaza.com/"
     },
@@ -61285,7 +61490,7 @@
       "ahead": "3 shows ahead",
       "name": "Kings Theatre",
       "neighborhood": "Flatbush",
-      "read": "read Dec 30, 10:25 AM",
+      "read": "read Dec 30, 4:25 PM",
       "slug": "kings-theatre",
       "url": "https://www.kingstheatre.com/"
     },
@@ -61301,7 +61506,7 @@
       "ahead": "78 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 30, 10:25 AM",
+      "read": "read Dec 30, 4:25 PM",
       "slug": "le-poisson-rouge",
       "url": "https://lpr.com/"
     },
@@ -61309,7 +61514,7 @@
       "ahead": "24 shows ahead",
       "name": "Lucky 13 Saloon",
       "neighborhood": "Gowanus",
-      "read": "read Dec 30, 10:27 AM",
+      "read": "read Dec 30, 4:27 PM",
       "slug": "lucky-13-saloon",
       "url": "https://www.lucky13saloon.com/"
     },
@@ -61317,7 +61522,7 @@
       "ahead": "29 shows ahead",
       "name": "Madison Square Garden",
       "neighborhood": "Midtown",
-      "read": "read Dec 30, 10:26 AM",
+      "read": "read Dec 30, 4:26 PM",
       "slug": "madison-square-garden",
       "url": "https://www.msg.com/madison-square-garden"
     },
@@ -61325,7 +61530,7 @@
       "ahead": "3 shows ahead",
       "name": "Market Hotel",
       "neighborhood": "Bushwick",
-      "read": "read Dec 30, 10:26 AM",
+      "read": "read Dec 30, 4:26 PM",
       "slug": "market-hotel",
       "url": "https://www.markethotel.org/"
     },
@@ -61333,7 +61538,7 @@
       "ahead": "91 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 30, 10:26 AM",
+      "read": "read Dec 30, 4:26 PM",
       "slug": "mercury-lounge",
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
@@ -61349,7 +61554,7 @@
       "ahead": "8 shows ahead",
       "name": "Palladium Times Square",
       "neighborhood": "Times Square",
-      "read": "read Dec 30, 10:26 AM",
+      "read": "read Dec 30, 4:26 PM",
       "slug": "palladium-times-square",
       "url": "https://www.palladiumtimessquare.com/"
     },
@@ -61357,7 +61562,7 @@
       "ahead": "5 shows ahead",
       "name": "Pioneer Works",
       "neighborhood": "Red Hook",
-      "read": "read Dec 30, 10:27 AM",
+      "read": "read Dec 30, 4:27 PM",
       "slug": "pioneer-works",
       "url": "https://pioneerworks.org/"
     },
@@ -61365,7 +61570,7 @@
       "ahead": "28 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
-      "read": "read Dec 30, 10:26 AM",
+      "read": "read Dec 30, 4:26 PM",
       "slug": "racket",
       "url": "https://www.racketnyc.com/"
     },
@@ -61373,7 +61578,7 @@
       "ahead": "1 show ahead",
       "name": "Rubulad",
       "neighborhood": "Bushwick",
-      "read": "read Dec 30, 10:27 AM",
+      "read": "read Dec 30, 4:27 PM",
       "slug": "rubulad",
       "url": "https://www.songkick.com/venues/119067-rubulad"
     },
@@ -61381,7 +61586,7 @@
       "ahead": "30 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
-      "read": "read Dec 30, 10:26 AM",
+      "read": "read Dec 30, 4:26 PM",
       "slug": "saint-vitus",
       "url": "https://www.saintvitusbar.com/"
     },
@@ -61389,7 +61594,7 @@
       "ahead": "47 shows ahead",
       "name": "Sony Hall",
       "neighborhood": "Times Square",
-      "read": "read Dec 30, 10:27 AM",
+      "read": "read Dec 30, 4:27 PM",
       "slug": "sony-hall",
       "url": "https://www.sonyhall.com/"
     },
@@ -61397,7 +61602,7 @@
       "ahead": "20 shows ahead",
       "name": "Terminal 5",
       "neighborhood": "Hell's Kitchen",
-      "read": "read Dec 30, 10:27 AM",
+      "read": "read Dec 30, 4:27 PM",
       "slug": "terminal-5",
       "url": "https://www.bowerypresents.com/terminal-5"
     },
@@ -61410,10 +61615,10 @@
       "url": "https://www.theboweryelectric.com/"
     },
     {
-      "ahead": "12 shows ahead",
+      "ahead": "13 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
-      "read": "read Dec 30, 10:27 AM",
+      "read": "read Dec 30, 4:27 PM",
       "slug": "the-broadway",
       "url": "https://www.thebroadway.nyc/"
     },
@@ -61421,7 +61626,7 @@
       "ahead": "3 shows ahead",
       "name": "The Brooklyn Monarch",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 30, 10:23 AM",
+      "read": "read Dec 30, 4:24 PM",
       "slug": "brooklyn-monarch",
       "url": "https://www.thebrooklynmonarch.com/"
     },
@@ -61429,7 +61634,7 @@
       "ahead": "4 shows ahead",
       "name": "The Gutter",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 30, 10:27 AM",
+      "read": "read Dec 30, 4:27 PM",
       "slug": "the-gutter",
       "url": "https://gutterbarbowl.com/williamsburg"
     },
@@ -61445,7 +61650,7 @@
       "ahead": "1 show ahead",
       "name": "The Meadows",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 30, 10:27 AM",
+      "read": "read Dec 30, 4:27 PM",
       "slug": "the-meadows",
       "url": "https://www.thebrooklynmonarch.com/venues"
     },
@@ -61453,7 +61658,7 @@
       "ahead": "16 shows ahead",
       "name": "Trans-Pecos",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 30, 10:27 AM",
+      "read": "read Dec 30, 4:27 PM",
       "slug": "trans-pecos",
       "url": "https://www.thetranspecos.com/"
     },
@@ -61461,7 +61666,7 @@
       "ahead": "40 shows ahead",
       "name": "TV Eye",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 30, 10:27 AM",
+      "read": "read Dec 30, 4:27 PM",
       "slug": "tv-eye",
       "url": "https://tveyenyc.com/"
     },
@@ -61469,7 +61674,7 @@
       "ahead": "5 shows ahead",
       "name": "Under the K Bridge Park",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 30, 10:27 AM",
+      "read": "read Dec 30, 4:27 PM",
       "slug": "under-the-k-bridge",
       "url": "https://underthekbridge.org/"
     },
@@ -61477,7 +61682,7 @@
       "ahead": "31 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 30, 10:27 AM",
+      "read": "read Dec 30, 4:27 PM",
       "slug": "union-pool",
       "url": "https://www.union-pool.com/"
     },
@@ -61485,7 +61690,7 @@
       "ahead": "34 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 30, 10:28 AM",
+      "read": "read Dec 30, 4:28 PM",
       "slug": "warsaw",
       "url": "https://www.warsawconcerts.com/"
     },
@@ -61493,7 +61698,7 @@
       "ahead": "51 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
-      "read": "read Dec 30, 10:28 AM",
+      "read": "read Dec 30, 4:28 PM",
       "slug": "webster-hall",
       "url": "https://www.websterhall.com/"
     }
