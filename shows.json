@@ -60,6 +60,10 @@
     },
     {
       "family": "metal",
+      "slug": "funeral-doom"
+    },
+    {
+      "family": "metal",
       "slug": "glam-metal"
     },
     {
@@ -410,345 +414,6 @@
     {
       "acts": [
         {
-          "filing": "weak",
-          "genres": [
-            "garage-rock",
-            "punk"
-          ],
-          "headliner": true,
-          "name": "Absolutely Not",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "indie-rock"
-          ],
-          "headliner": false,
-          "name": "Second Adolescence",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-29",
-      "doors": "6:00 PM",
-      "ends": "2026-12-29T22:00:00-05:00",
-      "genres": [
-        "punk",
-        "garage-rock",
-        "indie-rock"
-      ],
-      "heading": null,
-      "id": "show-berlin-15084483",
-      "label": "HEAVY",
-      "liking": null,
-      "night": "Tuesday, December 29",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2026-12-29T18:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/absolutely-not-second-adolescence-berlin-tickets/15084483",
-      "title": "Absolutely Not | Second Adolescence",
-      "uid": "10695@nycmetal",
-      "venue": "berlin",
-      "verdict": "heavy",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "techno"
-          ],
-          "headliner": false,
-          "name": "Free Range",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Jodi & Al Menne",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "H. Pruz",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Red PK",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "pop",
-            "math-rock"
-          ],
-          "headliner": false,
-          "name": "Cameron Wisch",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-29",
-      "doors": "7:00 PM",
-      "ends": "2026-12-29T23:00:00-05:00",
-      "genres": [
-        "math-rock",
-        "pop",
-        "rock",
-        "techno"
-      ],
-      "heading": null,
-      "id": "show-cassette-6b170099ef956c0001a6646b",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Tuesday, December 29",
-      "particulars": [
-        "$20.10",
-        "21+",
-        "OFF SALE",
-        "presented by Cassette"
-      ],
-      "pick": null,
-      "starts": "2026-12-29T19:00:00-05:00",
-      "tickets": "https://dice.fm/event/69dpb7-free-range-jodi-al-menne-h-pruz-red-pk-cameron-wisch-29th-dec-cassette-new-york-city-tickets",
-      "title": "FREE RANGE, JODI & AL MENNE, H. PRUZ, RED PK, CAMERON WISCH",
-      "uid": "13329@nycmetal",
-      "venue": "cassette",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "dance",
-            "electronic"
-          ],
-          "headliner": true,
-          "name": "Marc Rebillet",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-29",
-      "doors": "7:00 PM",
-      "ends": "2026-12-29T23:00:00-05:00",
-      "genres": [
-        "dance",
-        "electronic"
-      ],
-      "heading": null,
-      "id": "show-bowery-ballroom-k7vGF_3EEnh4f",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Tuesday, December 29",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "pick": null,
-      "starts": "2026-12-29T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/marc-rebillet-new-york-new-york-12-29-2026/event/00006529E7A9B554",
-      "title": "Marc Rebillet",
-      "uid": "832@nycmetal",
-      "venue": "bowery-ballroom",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "metal"
-          ],
-          "headliner": true,
-          "name": "NY GRIM",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "pop"
-          ],
-          "headliner": false,
-          "name": "Outernational!",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Olive & John",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-29",
-      "doors": "7:00 PM",
-      "ends": "2026-12-29T23:00:00-05:00",
-      "genres": [
-        "metal",
-        "pop"
-      ],
-      "heading": null,
-      "id": "show-bowery-electric-15092163",
-      "label": "METAL?",
-      "liking": null,
-      "night": "Tuesday, December 29",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2026-12-29T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/ny-grim-outernational-bowery-palace-tickets/15092163",
-      "title": "NY Grim | Outernational | Olive & John",
-      "uid": "10879@nycmetal",
-      "venue": "bowery-electric",
-      "verdict": "possible",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Bookie",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Different Plants",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Buyer is God",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Slam Your Doors in Golden Silence",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-29",
-      "doors": "8:00 PM",
-      "ends": "2026-12-30T00:00:00-05:00",
-      "genres": [
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-the-broadway-6b2db4e3b4cf66604f4bc520",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Tuesday, December 29",
-      "particulars": [],
-      "pick": null,
-      "starts": "2026-12-29T20:00:00-05:00",
-      "tickets": "https://www.thebroadway.nyc/showcalendar/bookie-different-plants-buyer-is-god-slam-your-doors-in-golden-silence",
-      "title": "Bookie, Different Plants, Buyer is God, Slam Your Doors in Golden Silence",
-      "uid": "56773@nycmetal",
-      "venue": "the-broadway",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2026-12-29",
-      "doors": "8:30 PM",
-      "ends": "2026-12-30T00:30:00-05:00",
-      "genres": [],
-      "heading": "Wild Card Comedy Free Every Tuesday",
-      "id": "show-alphaville-6b0cf60c85e57b00014e9d3a",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Tuesday, December 29",
-      "particulars": [
-        "Free",
-        "21+",
-        "OFF SALE",
-        "presented by ALPHAVILLE"
-      ],
-      "pick": null,
-      "starts": "2026-12-29T20:30:00-05:00",
-      "tickets": "https://dice.fm/event/qnx3gp-wild-card-comedy-free-every-tuesday-29th-dec-alphaville-new-york-tickets",
-      "title": "Wild Card Comedy Free Every Tuesday",
-      "uid": "20280@nycmetal",
-      "venue": "alphaville",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "punk"
-          ],
-          "headliner": true,
-          "name": "Anna Copa Cabanna",
-          "note": "Classified by hand",
-          "time": null
-        }
-      ],
-      "date": "2026-12-29",
-      "doors": "9:00 PM",
-      "ends": "2026-12-30T01:00:00-05:00",
-      "genres": [
-        "punk"
-      ],
-      "heading": null,
-      "id": "show-tv-eye-43536882",
-      "label": "HEAVY",
-      "liking": null,
-      "night": "Tuesday, December 29",
-      "particulars": [],
-      "pick": null,
-      "starts": "2026-12-29T21:00:00-05:00",
-      "tickets": "https://www.songkick.com/concerts/43536882-anna-copa-cabanna-at-tv-eye",
-      "title": "Anna Copa Cabanna",
-      "uid": "7996@nycmetal",
-      "venue": "tv-eye",
-      "verdict": "heavy",
-      "why": []
-    },
-    {
-      "acts": [
-        {
           "filing": "strong",
           "genres": [
             "rock"
@@ -893,7 +558,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Wednesday, December 30",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2026-12-30T18:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/more-eaze-maximilian-gordon-zachary-night-club-101-tickets/14438414",
@@ -901,6 +568,38 @@
       "uid": "11377@nycmetal",
       "venue": "night-club-101",
       "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "High and Scared Fundraiser",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-30",
+      "doors": "7:00 PM",
+      "ends": "2026-12-30T23:00:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-night-club-101-15116853",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Wednesday, December 30",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2026-12-30T19:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/high-and-scared-fundraiser-night-club-101-tickets/15116853",
+      "title": "High and Scared Fundraiser",
+      "uid": "58873@nycmetal",
+      "venue": "night-club-101",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -1750,6 +1449,38 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "No Cover After Dark: NYE Edition",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2026-12-31",
+      "doors": "8:00 PM",
+      "ends": "2027-01-01T00:00:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-night-club-101-15128293",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Thursday, December 31",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2026-12-31T20:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/no-cover-after-dark-nye-night-club-101-tickets/15128293",
+      "title": "No Cover After Dark: NYE Edition",
+      "uid": "58875@nycmetal",
+      "venue": "night-club-101",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "weak",
           "genres": [
             "rock"
@@ -2113,6 +1844,7 @@
       "liking": null,
       "night": "Thursday, December 31",
       "particulars": [
+        "21+",
         "SOLD OUT"
       ],
       "pick": null,
@@ -3166,6 +2898,46 @@
     {
       "acts": [
         {
+          "filing": "strong",
+          "genres": [
+            "rock",
+            "psychedelic-rock",
+            "progressive-rock"
+          ],
+          "headliner": true,
+          "name": "The Reality Check Experiment",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-01-02",
+      "doors": "3:00 PM",
+      "ends": "2027-01-02T19:00:00-05:00",
+      "genres": [
+        "progressive-rock",
+        "psychedelic-rock",
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-bowery-electric-15145963",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Saturday, January 2",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-02T15:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/the-reality-check-experiment-phish-bowery-palace-tickets/15145963",
+      "title": "The Reality Check Experiment: Phish Pre Party",
+      "uid": "58220@nycmetal",
+      "venue": "bowery-electric",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "weak",
           "genres": [
             "alternative"
@@ -3262,7 +3034,9 @@
       "label": "METAL",
       "liking": null,
       "night": "Saturday, January 2",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-01-02T18:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/seamstress-heavensouls-gwen-night-club-101-tickets/14352514",
@@ -3486,13 +3260,24 @@
           "name": "Six Cents",
           "note": "Name-only match: a band of this name plays these genres",
           "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "noise"
+          ],
+          "headliner": false,
+          "name": "Hollow Tree",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
         }
       ],
       "date": "2027-01-02",
       "doors": "7:00 PM",
       "ends": "2027-01-02T23:00:00-05:00",
       "genres": [
-        "nu-metal"
+        "nu-metal",
+        "noise"
       ],
       "heading": null,
       "id": "show-berlin-15103643",
@@ -3500,12 +3285,13 @@
       "liking": null,
       "night": "Saturday, January 2",
       "particulars": [
-        "21+"
+        "21+",
+        "SOLD OUT"
       ],
       "pick": null,
       "starts": "2027-01-02T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/six-cents-berlin-tickets/15103643",
-      "title": "Six Cents",
+      "tickets": "https://www.ticketweb.com/event/six-cents-hollow-tree-berlin-tickets/15103643",
+      "title": "Six Cents | Hollow Tree",
       "uid": "25272@nycmetal",
       "venue": "berlin",
       "verdict": "possible",
@@ -4034,37 +3820,27 @@
           "name": "Supertall",
           "note": "Not classified yet",
           "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "pop"
-          ],
-          "headliner": false,
-          "name": "samxemma",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
         }
       ],
       "date": "2027-01-02",
       "doors": "10:00 PM",
       "ends": "2027-01-03T02:00:00-05:00",
-      "genres": [
-        "pop"
-      ],
+      "genres": [],
       "heading": null,
       "id": "show-night-club-101-15094853",
-      "label": "OTHER",
+      "label": "UNKNOWN",
       "liking": null,
       "night": "Saturday, January 2",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-01-02T22:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/supertall-samxemma-night-club-101-tickets/15094853",
-      "title": "Supertall, samxemma",
+      "tickets": "https://www.ticketweb.com/event/supertall-night-club-101-tickets/15094853",
+      "title": "Supertall",
       "uid": "16171@nycmetal",
       "venue": "night-club-101",
-      "verdict": "other",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -4499,6 +4275,64 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "indie-rock",
+            "rock",
+            "electronic"
+          ],
+          "headliner": false,
+          "name": "Dead Disco",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
+          "headliner": true,
+          "name": "Ziarra",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "B Monea'",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-03",
+      "doors": "7:00 PM",
+      "ends": "2027-01-03T23:00:00-05:00",
+      "genres": [
+        "electronic",
+        "indie-rock",
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-bowery-electric-15117653",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Sunday, January 3",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-03T19:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/dead-disco-bowery-palace-tickets/15117653",
+      "title": "Dead Disco",
+      "uid": "58222@nycmetal",
+      "venue": "bowery-electric",
+      "verdict": "other",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-01-03",
       "doors": "7:00 PM",
@@ -4579,6 +4413,70 @@
       "title": "Torso",
       "uid": "7999@nycmetal",
       "venue": "tv-eye",
+      "verdict": "heavy",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "noise",
+            "folk",
+            "shoegaze",
+            "emo"
+          ],
+          "headliner": true,
+          "name": "Arklight",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "punk"
+          ],
+          "headliner": false,
+          "name": "Deep Fake",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "progressive-rock"
+          ],
+          "headliner": false,
+          "name": "Lather!",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-01-03",
+      "doors": "9:00 PM",
+      "ends": "2027-01-04T01:00:00-05:00",
+      "genres": [
+        "noise",
+        "punk",
+        "emo",
+        "folk",
+        "progressive-rock",
+        "shoegaze"
+      ],
+      "heading": null,
+      "id": "show-berlin-15131593",
+      "label": "HEAVY",
+      "liking": null,
+      "night": "Sunday, January 3",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-03T21:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/arklight-deep-fake-berlin-tickets/15131593",
+      "title": "Arklight | Deep Fake | Lather!",
+      "uid": "58104@nycmetal",
+      "venue": "berlin",
       "verdict": "heavy",
       "why": []
     },
@@ -4717,6 +4615,52 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "thrash-metal",
+            "metal"
+          ],
+          "headliner": false,
+          "name": "Code Red",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Cabaret Burlesque",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-04",
+      "doors": "8:00 PM",
+      "ends": "2027-01-05T00:00:00-05:00",
+      "genres": [
+        "metal",
+        "thrash-metal"
+      ],
+      "heading": null,
+      "id": "show-berlin-15137873",
+      "label": "METAL?",
+      "liking": null,
+      "night": "Monday, January 4",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-04T20:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/the-cabaret-burlesque-presents-code-berlin-tickets/15137873",
+      "title": "The Cabaret Burlesque presents: Code Red",
+      "uid": "58105@nycmetal",
+      "venue": "berlin",
+      "verdict": "possible",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "unfiled",
           "genres": [],
           "headliner": false,
@@ -4782,6 +4726,70 @@
       "title": "Rev. Vince Anderson & The Love Choir!",
       "uid": "258@nycmetal",
       "venue": "union-pool",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "alternative"
+          ],
+          "headliner": true,
+          "name": "Guerrilla Gardener",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "electronic",
+            "new-wave",
+            "experimental",
+            "post-punk"
+          ],
+          "headliner": false,
+          "name": "Miss Fish",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "hip-hop"
+          ],
+          "headliner": false,
+          "name": "Chasm",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-05",
+      "doors": "6:00 PM",
+      "ends": "2027-01-05T22:00:00-05:00",
+      "genres": [
+        "alternative",
+        "electronic",
+        "experimental",
+        "hip-hop",
+        "new-wave",
+        "post-punk"
+      ],
+      "heading": null,
+      "id": "show-berlin-15151713",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Tuesday, January 5",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-05T18:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/guerrilla-gardener-miss-fish-berlin-tickets/15151713",
+      "title": "Guerrilla Gardener | Miss Fish | Chasm",
+      "uid": "58106@nycmetal",
+      "venue": "berlin",
       "verdict": "other",
       "why": []
     },
@@ -4889,12 +4897,13 @@
       "doors": "7:00 PM",
       "ends": "2027-01-05T23:00:00-05:00",
       "genres": [
+        "punk",
         "alternative",
         "rock"
       ],
       "heading": null,
       "id": "show-bowery-electric-15104113",
-      "label": "OTHER",
+      "label": "HEAVY",
       "liking": null,
       "night": "Tuesday, January 5",
       "particulars": [
@@ -4906,7 +4915,7 @@
       "title": "The Realm of Possibility",
       "uid": "25547@nycmetal",
       "venue": "bowery-electric",
-      "verdict": "other",
+      "verdict": "heavy",
       "why": []
     },
     {
@@ -4926,11 +4935,12 @@
       "doors": "7:00 PM",
       "ends": "2027-01-05T23:00:00-05:00",
       "genres": [
+        "punk",
         "rock"
       ],
       "heading": null,
       "id": "show-bowery-electric-15104163",
-      "label": "OTHER",
+      "label": "HEAVY",
       "liking": null,
       "night": "Tuesday, January 5",
       "particulars": [
@@ -4942,7 +4952,7 @@
       "title": "The Realm of Possibility (Residency Pass)",
       "uid": "25548@nycmetal",
       "venue": "bowery-electric",
-      "verdict": "other",
+      "verdict": "heavy",
       "why": []
     },
     {
@@ -5068,6 +5078,46 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "The Streetlamp",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Zollo",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-06",
+      "doors": "7:00 PM",
+      "ends": "2027-01-06T23:00:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-bowery-electric-15131653",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Wednesday, January 6",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-06T19:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/the-streetlamp-zollo-bowery-palace-tickets/15131653",
+      "title": "The Streetlamp | Zollo",
+      "uid": "58225@nycmetal",
+      "venue": "bowery-electric",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-01-06",
       "doors": "7:30 PM",
@@ -5170,6 +5220,79 @@
       "uid": "46433@nycmetal",
       "venue": "gold-sounds",
       "verdict": "heavy",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "MUSIC! with 1-800-girlfriend",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "hip-hop"
+          ],
+          "headliner": true,
+          "name": "Marlowe",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Henry's Turn",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "soul",
+            "pop"
+          ],
+          "headliner": false,
+          "name": "Veronica",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Miss Woman The Woman",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-06",
+      "doors": "9:30 PM",
+      "ends": "2027-01-07T01:30:00-05:00",
+      "genres": [
+        "hip-hop",
+        "pop",
+        "soul"
+      ],
+      "heading": null,
+      "id": "show-night-club-101-15136453",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Wednesday, January 6",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-06T21:30:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/music-with-1-800-girlfriend-night-club-101-tickets/15136453",
+      "title": "MUSIC! with 1-800-girlfriend",
+      "uid": "58879@nycmetal",
+      "venue": "night-club-101",
+      "verdict": "other",
       "why": []
     },
     {
@@ -5622,7 +5745,9 @@
       "label": "METAL?",
       "liking": null,
       "night": "Thursday, January 7",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-01-07T18:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/german-suplex-instrument-sects-vangas-night-club-101-tickets/15094913",
@@ -5813,6 +5938,60 @@
       "why": [
         "near TesseracT"
       ]
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "pop"
+          ],
+          "headliner": true,
+          "name": "Tyler Miller",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Lindsay Jordan",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
+          "headliner": false,
+          "name": "Jeremy Elliot",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-07",
+      "doors": "7:00 PM",
+      "ends": "2027-01-07T23:00:00-05:00",
+      "genres": [
+        "pop"
+      ],
+      "heading": null,
+      "id": "show-bowery-electric-15131723",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Thursday, January 7",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-07T19:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/tyler-miller-lindsay-jordan-bowery-palace-tickets/15131723",
+      "title": "Tyler Miller | Lindsay Jordan | Jeremy Elliot",
+      "uid": "58226@nycmetal",
+      "venue": "bowery-electric",
+      "verdict": "other",
+      "why": []
     },
     {
       "acts": [],
@@ -6059,6 +6238,54 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "The Unthinkable",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Tough Darling",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Clone",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-07",
+      "doors": "9:00 PM",
+      "ends": "2027-01-08T01:00:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-berlin-15118923",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Thursday, January 7",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-07T21:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/the-unthinkable-tough-darling-berlin-tickets/15118923",
+      "title": "The Unthinkable | Tough Darling | Clone",
+      "uid": "58109@nycmetal",
+      "venue": "berlin",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "rnb"
@@ -6190,19 +6417,19 @@
           "genres": [
             "electronic"
           ],
-          "headliner": false,
+          "headliner": true,
           "name": "ADMIN",
           "note": "Name-only match: a band of this name plays these genres",
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
-            "punk"
+            "pop"
           ],
-          "headliner": true,
+          "headliner": false,
           "name": "Namesake",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Filed under this genre by the ticket seller",
           "time": null
         },
         {
@@ -6220,23 +6447,25 @@
       "doors": "7:00 PM",
       "ends": "2027-01-08T23:00:00-05:00",
       "genres": [
-        "punk",
         "electronic",
+        "pop",
         "rock"
       ],
       "heading": null,
       "id": "show-night-club-101-15089133",
-      "label": "HEAVY",
+      "label": "OTHER",
       "liking": null,
       "night": "Friday, January 8",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-01-08T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/-namesake-admin-whenwolves-night-club-101-tickets/15089133",
+      "tickets": "https://www.ticketweb.com/event/admin-namesake-whenwolves-night-club-101-tickets/15089133",
       "title": "ADMIN, Namesake, Whenwolves",
       "uid": "11380@nycmetal",
       "venue": "night-club-101",
-      "verdict": "heavy",
+      "verdict": "other",
       "why": []
     },
     {
@@ -6791,31 +7020,37 @@
     {
       "acts": [
         {
-          "filing": "unfiled",
-          "genres": [],
+          "filing": "strong",
+          "genres": [
+            "latin"
+          ],
           "headliner": true,
           "name": "Corazón Cumbiambero",
-          "note": "Not classified yet",
+          "note": "Filed under this genre by the ticket seller",
           "time": null
         }
       ],
       "date": "2027-01-08",
       "doors": "9:30 PM",
       "ends": "2027-01-09T01:30:00-05:00",
-      "genres": [],
+      "genres": [
+        "latin"
+      ],
       "heading": null,
       "id": "show-night-club-101-15088113",
-      "label": "UNKNOWN",
+      "label": "OTHER",
       "liking": null,
       "night": "Friday, January 8",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-01-08T21:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/corazn-cumbiambero-night-club-101-tickets/15088113",
       "title": "Corazón Cumbiambero",
       "uid": "11381@nycmetal",
       "venue": "night-club-101",
-      "verdict": "unknown",
+      "verdict": "other",
       "why": []
     },
     {
@@ -6919,6 +7154,58 @@
       "uid": "18558@nycmetal",
       "venue": "le-poisson-rouge",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "indie-pop"
+          ],
+          "headliner": true,
+          "name": "Softee",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "indie-rock",
+            "alternative"
+          ],
+          "headliner": false,
+          "name": "Fishlord",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-09",
+      "doors": "5:00 PM",
+      "ends": "2027-01-09T21:00:00-05:00",
+      "genres": [
+        "nu-metal",
+        "hardcore",
+        "punk",
+        "alternative",
+        "indie-pop",
+        "indie-rock"
+      ],
+      "heading": null,
+      "id": "show-bowery-electric-15126493",
+      "label": "METAL",
+      "liking": null,
+      "night": "Saturday, January 9",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-09T17:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/softee-fishlord-bowery-palace-tickets/15126493",
+      "title": "Softee | Fishlord",
+      "uid": "58229@nycmetal",
+      "venue": "bowery-electric",
+      "verdict": "metal",
       "why": []
     },
     {
@@ -7051,6 +7338,64 @@
       "uid": "86@nycmetal",
       "venue": "saint-vitus",
       "verdict": "metal",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "alternative"
+          ],
+          "headliner": true,
+          "name": "The Madelines",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "pop"
+          ],
+          "headliner": false,
+          "name": "Takeover",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
+          "headliner": false,
+          "name": "Carmen Esperanza",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-09",
+      "doors": "6:00 PM",
+      "ends": "2027-01-09T22:00:00-05:00",
+      "genres": [
+        "alternative",
+        "pop",
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-berlin-14455174",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Saturday, January 9",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-09T18:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/the-madelines-takeover-berlin-tickets/14455174",
+      "title": "The Madelines | Takeover | Carmen Esperanza",
+      "uid": "10699@nycmetal",
+      "venue": "berlin",
+      "verdict": "other",
       "why": []
     },
     {
@@ -7485,64 +7830,6 @@
       "why": [
         "near Portugal. The Man"
       ]
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative"
-          ],
-          "headliner": true,
-          "name": "The Madelines",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "pop"
-          ],
-          "headliner": false,
-          "name": "Takeover",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Carmen Esperanza",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2027-01-09",
-      "doors": "7:00 PM",
-      "ends": "2027-01-09T23:00:00-05:00",
-      "genres": [
-        "alternative",
-        "pop",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-berlin-14455174",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Saturday, January 9",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2027-01-09T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/the-madelines-takeover-berlin-tickets/14455174",
-      "title": "The Madelines | Takeover | Carmen Esperanza",
-      "uid": "10699@nycmetal",
-      "venue": "berlin",
-      "verdict": "other",
-      "why": []
     },
     {
       "acts": [],
@@ -8298,13 +8585,11 @@
           "time": null
         },
         {
-          "filing": "weak",
-          "genres": [
-            "country"
-          ],
+          "filing": "unfiled",
+          "genres": [],
           "headliner": false,
-          "name": "Cancion Franklin",
-          "note": "Name-only match: a band of this name plays these genres",
+          "name": "Joe Redding",
+          "note": "Not classified yet",
           "time": null
         },
         {
@@ -8322,8 +8607,7 @@
       "doors": "6:00 PM",
       "ends": "2027-01-10T22:00:00-05:00",
       "genres": [
-        "alternative",
-        "country"
+        "alternative"
       ],
       "heading": null,
       "id": "show-bowery-electric-14449394",
@@ -8335,8 +8619,8 @@
       ],
       "pick": null,
       "starts": "2027-01-10T18:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/cheerful-giver-cancion-franklin-bowery-palace-tickets/14449394",
-      "title": "Cheerful Giver | Cancion Franklin | Between Dog & Wolf",
+      "tickets": "https://www.ticketweb.com/event/cheerful-giver-joe-redding-bowery-palace-tickets/14449394",
+      "title": "Cheerful Giver | Joe Redding | Between Dog & Wolf",
       "uid": "10884@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other",
@@ -8719,6 +9003,42 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "pop"
+          ],
+          "headliner": true,
+          "name": "Valentine",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-10",
+      "doors": "9:00 PM",
+      "ends": "2027-01-11T01:00:00-05:00",
+      "genres": [
+        "pop"
+      ],
+      "heading": null,
+      "id": "show-berlin-15145923",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Sunday, January 10",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-10T21:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/valentine-berlin-tickets/15145923",
+      "title": "Valentine",
+      "uid": "58112@nycmetal",
+      "venue": "berlin",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "unfiled",
           "genres": [],
           "headliner": false,
@@ -8899,6 +9219,42 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "emo",
+            "hardcore"
+          ],
+          "headliner": true,
+          "name": "Jaded",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-11",
+      "doors": "7:00 PM",
+      "ends": "2027-01-11T23:00:00-05:00",
+      "genres": [
+        "hardcore",
+        "emo"
+      ],
+      "heading": null,
+      "id": "show-night-club-101-15139693",
+      "label": "HEAVY",
+      "liking": null,
+      "night": "Monday, January 11",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-11T19:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/hey-wanna-get-jaded-night-club-101-tickets/15139693",
+      "title": "Hey Wanna Get Jaded",
+      "uid": "58885@nycmetal",
+      "venue": "night-club-101",
+      "verdict": "heavy",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-01-11",
       "doors": "7:30 PM",
@@ -8921,6 +9277,52 @@
       "uid": "47416@nycmetal",
       "venue": "cassette",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "thrash-metal",
+            "metal"
+          ],
+          "headliner": false,
+          "name": "Code Red",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Cabaret Burlesque",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-11",
+      "doors": "8:00 PM",
+      "ends": "2027-01-12T00:00:00-05:00",
+      "genres": [
+        "metal",
+        "thrash-metal"
+      ],
+      "heading": null,
+      "id": "show-berlin-15137833",
+      "label": "METAL?",
+      "liking": null,
+      "night": "Monday, January 11",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-11T20:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/the-cabaret-burlesque-presents-code-berlin-tickets/15137833",
+      "title": "The Cabaret Burlesque presents: Code Red",
+      "uid": "58113@nycmetal",
+      "venue": "berlin",
+      "verdict": "possible",
       "why": []
     },
     {
@@ -9037,6 +9439,63 @@
       "title": "Bright Eyes performing Wide Awake and Digital Ash",
       "uid": "954@nycmetal",
       "venue": "brooklyn-paramount",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "alternative"
+          ],
+          "headliner": true,
+          "name": "Baby Fool",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "singer-songwriter"
+          ],
+          "headliner": false,
+          "name": "Ashley Armstrong",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "alternative"
+          ],
+          "headliner": false,
+          "name": "Morgan Cole Brown",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-01-12",
+      "doors": "6:00 PM",
+      "ends": "2027-01-12T22:00:00-05:00",
+      "genres": [
+        "alternative",
+        "singer-songwriter"
+      ],
+      "heading": null,
+      "id": "show-berlin-15131623",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Tuesday, January 12",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-12T18:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/baby-fools-big-stupid-show-berlin-tickets/15131623",
+      "title": "Baby Fool’s Big Stupid Show with Ashley Armstrong and Morgan Cole Brown",
+      "uid": "58114@nycmetal",
+      "venue": "berlin",
       "verdict": "other",
       "why": []
     },
@@ -9222,11 +9681,12 @@
       "doors": "7:00 PM",
       "ends": "2027-01-12T23:00:00-05:00",
       "genres": [
+        "punk",
         "rock"
       ],
       "heading": null,
       "id": "show-bowery-electric-15104123",
-      "label": "OTHER",
+      "label": "HEAVY",
       "liking": null,
       "night": "Tuesday, January 12",
       "particulars": [
@@ -9238,7 +9698,7 @@
       "title": "The Realm of Possibility",
       "uid": "25553@nycmetal",
       "venue": "bowery-electric",
-      "verdict": "other",
+      "verdict": "heavy",
       "why": []
     },
     {
@@ -9613,6 +10073,46 @@
           "filing": "unfiled",
           "genres": [],
           "headliner": false,
+          "name": "What To Do About Aila",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Aila Oldenburg",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-13",
+      "doors": "7:00 PM",
+      "ends": "2027-01-13T23:00:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-berlin-15137903",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Wednesday, January 13",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-13T19:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/what-to-do-about-aila-berlin-tickets/15137903",
+      "title": "What To Do About Aila",
+      "uid": "58115@nycmetal",
+      "venue": "berlin",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
           "name": "Docking",
           "note": "Not classified yet",
           "time": null
@@ -9698,6 +10198,36 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "MUSIC! with Motion Ward",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-13",
+      "doors": "9:30 PM",
+      "ends": "2027-01-14T01:30:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-night-club-101-15097223",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Wednesday, January 13",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-13T21:30:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/music-with-motion-ward-night-club-101-tickets/15097223",
+      "title": "MUSIC! with Motion Ward",
+      "uid": "58886@nycmetal",
+      "venue": "night-club-101",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-01-13",
       "doors": "TBA",
@@ -9762,6 +10292,69 @@
       "uid": "955@nycmetal",
       "venue": "brooklyn-paramount",
       "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "666toska",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "sludge-metal"
+          ],
+          "headliner": false,
+          "name": "Augurs",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "alternative"
+          ],
+          "headliner": false,
+          "name": "Concussa",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Amélie Swann",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-14",
+      "doors": "6:00 PM",
+      "ends": "2027-01-14T22:00:00-05:00",
+      "genres": [
+        "sludge-metal",
+        "alternative"
+      ],
+      "heading": null,
+      "id": "show-berlin-15127443",
+      "label": "METAL?",
+      "liking": null,
+      "night": "Thursday, January 14",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-14T18:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/666toska-augurs-concussa-berlin-tickets/15127443",
+      "title": "666toska | Augurs | Concussa | Amélie Swann",
+      "uid": "58116@nycmetal",
+      "venue": "berlin",
+      "verdict": "possible",
       "why": []
     },
     {
@@ -10063,6 +10656,39 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "The Song of Hiawatha",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-14",
+      "doors": "7:00 PM",
+      "ends": "2027-01-14T23:00:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-bowery-electric-15118903",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Thursday, January 14",
+      "particulars": [
+        "21+",
+        "OFF SALE"
+      ],
+      "pick": null,
+      "starts": "2027-01-14T19:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/the-song-of-hiawatha-film-bowery-palace-tickets/15118903",
+      "title": "The Song of Hiawatha Film Premiere (Early)",
+      "uid": "58233@nycmetal",
+      "venue": "bowery-electric",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "weak",
           "genres": [
             "alternative"
@@ -10176,6 +10802,66 @@
       "uid": "49120@nycmetal",
       "venue": "the-broadway",
       "verdict": "possible",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "punk"
+          ],
+          "headliner": true,
+          "name": "Dr. Now",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "soul"
+          ],
+          "headliner": false,
+          "name": "Lovervoid",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "alternative",
+            "folk"
+          ],
+          "headliner": false,
+          "name": "Arizona Young",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-01-14",
+      "doors": "9:00 PM",
+      "ends": "2027-01-15T01:00:00-05:00",
+      "genres": [
+        "punk",
+        "alternative",
+        "folk",
+        "soul"
+      ],
+      "heading": null,
+      "id": "show-berlin-15138933",
+      "label": "HEAVY",
+      "liking": null,
+      "night": "Thursday, January 14",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-14T21:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/dr-now-lovervoid-berlin-tickets/15138933",
+      "title": "Dr. Now | Lovervoid | Arizona Young",
+      "uid": "58117@nycmetal",
+      "venue": "berlin",
+      "verdict": "heavy",
       "why": []
     },
     {
@@ -10381,6 +11067,39 @@
       "uid": "26110@nycmetal",
       "venue": "night-club-101",
       "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "The Song of Hiawatha",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-14",
+      "doors": "10:00 PM",
+      "ends": "2027-01-15T02:00:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-bowery-electric-15118913",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Thursday, January 14",
+      "particulars": [
+        "21+",
+        "OFF SALE"
+      ],
+      "pick": null,
+      "starts": "2027-01-14T22:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/the-song-of-hiawatha-film-bowery-palace-tickets/15118913",
+      "title": "The Song of Hiawatha Film Premiere (Late)",
+      "uid": "58234@nycmetal",
+      "venue": "bowery-electric",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -11784,6 +12503,79 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Oboy!",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "indie-rock"
+          ],
+          "headliner": false,
+          "name": "Nostranders",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
+          "headliner": false,
+          "name": "Paulie Boy Blues",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "rock",
+            "punk",
+            "pop",
+            "pop-punk",
+            "emo"
+          ],
+          "headliner": false,
+          "name": "No Jersey",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-16",
+      "doors": "7:00 PM",
+      "ends": "2027-01-16T23:00:00-05:00",
+      "genres": [
+        "punk",
+        "emo",
+        "indie-rock",
+        "pop",
+        "pop-punk",
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-bowery-electric-15139983",
+      "label": "HEAVY",
+      "liking": null,
+      "night": "Saturday, January 16",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-16T19:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/oboy-nostranders-paulie-bowery-palace-tickets/15139983",
+      "title": "Oboy! | Nostranders | Paulie Boy Blues | No Jersey",
+      "uid": "58236@nycmetal",
+      "venue": "bowery-electric",
+      "verdict": "heavy",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "weak",
           "genres": [
             "metal",
@@ -12402,6 +13194,77 @@
         {
           "filing": "weak",
           "genres": [
+            "indie-pop"
+          ],
+          "headliner": true,
+          "name": "STARLET",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Lola Sinclaw",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Mykola",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "singer-songwriter"
+          ],
+          "headliner": false,
+          "name": "Allie",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Haus of Cannolis",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-17",
+      "doors": "3:00 PM",
+      "ends": "2027-01-17T19:00:00-05:00",
+      "genres": [
+        "indie-pop",
+        "singer-songwriter"
+      ],
+      "heading": null,
+      "id": "show-berlin-15117413",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Sunday, January 17",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-17T15:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/starlet-before-dark-berlin-tickets/15117413",
+      "title": "STARLET Before Dark",
+      "uid": "58119@nycmetal",
+      "venue": "berlin",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
             "singer-songwriter"
           ],
           "headliner": true,
@@ -12518,6 +13381,68 @@
       "title": "Sunday Styles",
       "uid": "10702@nycmetal",
       "venue": "berlin",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "alternative"
+          ],
+          "headliner": true,
+          "name": "Boston Flowers",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "alternative"
+          ],
+          "headliner": false,
+          "name": "Firetog & Co",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Angelica Gianna",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Dylan Taganas & the Suitepaler",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-17",
+      "doors": "7:00 PM",
+      "ends": "2027-01-17T23:00:00-05:00",
+      "genres": [
+        "alternative"
+      ],
+      "heading": null,
+      "id": "show-bowery-electric-15125073",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Sunday, January 17",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-17T19:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/boston-flowers-firetog-bowery-palace-tickets/15125073",
+      "title": "Boston Flowers | Firetog & Co. | Angelica Gianna | Dylan Taganas & the Suitepaler",
+      "uid": "58237@nycmetal",
+      "venue": "bowery-electric",
       "verdict": "other",
       "why": []
     },
@@ -13559,6 +14484,52 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "thrash-metal",
+            "metal"
+          ],
+          "headliner": false,
+          "name": "Code Red",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Cabaret Burlesque",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-18",
+      "doors": "8:00 PM",
+      "ends": "2027-01-19T00:00:00-05:00",
+      "genres": [
+        "metal",
+        "thrash-metal"
+      ],
+      "heading": null,
+      "id": "show-berlin-15137853",
+      "label": "METAL?",
+      "liking": null,
+      "night": "Monday, January 18",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-18T20:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/the-cabaret-burlesque-presents-code-berlin-tickets/15137853",
+      "title": "The Cabaret Burlesque presents: Code Red",
+      "uid": "58121@nycmetal",
+      "venue": "berlin",
+      "verdict": "possible",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "unfiled",
           "genres": [],
           "headliner": false,
@@ -13979,12 +14950,13 @@
       "doors": "7:00 PM",
       "ends": "2027-01-19T23:00:00-05:00",
       "genres": [
+        "punk",
         "hip-hop",
         "rock"
       ],
       "heading": null,
       "id": "show-bowery-electric-15104143",
-      "label": "OTHER",
+      "label": "HEAVY",
       "liking": null,
       "night": "Tuesday, January 19",
       "particulars": [
@@ -13996,7 +14968,7 @@
       "title": "The Realm of Possibility",
       "uid": "25555@nycmetal",
       "venue": "bowery-electric",
-      "verdict": "other",
+      "verdict": "heavy",
       "why": []
     },
     {
@@ -14089,6 +15061,62 @@
       "title": "Conjunto Amalia, Dennis Hernández Afrocuban Jazz Quintet",
       "uid": "47751@nycmetal",
       "venue": "mercury-lounge",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "singer-songwriter"
+          ],
+          "headliner": true,
+          "name": "JM Ross",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Gracie Lou Hyland",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "singer-songwriter",
+            "indie-pop"
+          ],
+          "headliner": false,
+          "name": "Emily Jeanne Brown",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-01-20",
+      "doors": "6:00 PM",
+      "ends": "2027-01-20T22:00:00-05:00",
+      "genres": [
+        "indie-pop",
+        "singer-songwriter"
+      ],
+      "heading": null,
+      "id": "show-berlin-15131283",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Wednesday, January 20",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-20T18:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/winter-sessions-with-jm-ross-berlin-tickets/15131283",
+      "title": "Winter Sessions with JM Ross, Gracie Lou Hyland, and Emily Jeanne Brown",
+      "uid": "58123@nycmetal",
+      "venue": "berlin",
       "verdict": "other",
       "why": []
     },
@@ -14354,6 +15382,72 @@
       "title": "Stolen Car (Debut Show) • Zoe Pete Ford • Josh Halper",
       "uid": "54016@nycmetal",
       "venue": "union-pool",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "MUSIC! WITH SPOONERISM",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "synthpop"
+          ],
+          "headliner": true,
+          "name": "Tommy",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "hip-hop",
+            "electronic"
+          ],
+          "headliner": false,
+          "name": "Lapgan",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "indie-pop"
+          ],
+          "headliner": false,
+          "name": "Blue Mena",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-01-20",
+      "doors": "8:00 PM",
+      "ends": "2027-01-21T00:00:00-05:00",
+      "genres": [
+        "electronic",
+        "hip-hop",
+        "indie-pop",
+        "synthpop"
+      ],
+      "heading": null,
+      "id": "show-night-club-101-15115703",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Wednesday, January 20",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-20T20:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/music-with-spoonerism-night-club-101-tickets/15115703",
+      "title": "MUSIC! WITH SPOONERISM",
+      "uid": "58891@nycmetal",
+      "venue": "night-club-101",
       "verdict": "other",
       "why": []
     },
@@ -15021,6 +16115,36 @@
       "uid": "8059@nycmetal",
       "venue": "le-poisson-rouge",
       "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Beyond The Basement II",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-22",
+      "doors": "7:00 PM",
+      "ends": "2027-01-22T23:00:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-night-club-101-15135933",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Friday, January 22",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-22T19:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/beyond-the-basement-ii-night-club-101-tickets/15135933",
+      "title": "Beyond The Basement II",
+      "uid": "58892@nycmetal",
+      "venue": "night-club-101",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -15897,6 +17021,76 @@
       "uid": "19802@nycmetal",
       "venue": "saint-vitus",
       "verdict": "metal",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "pop-punk",
+            "emo"
+          ],
+          "headliner": false,
+          "name": "Carpool",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "indie-rock"
+          ],
+          "headliner": false,
+          "name": "The Big Easy",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "alternative"
+          ],
+          "headliner": false,
+          "name": "ssa lin",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Beverly Marsh",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-23",
+      "doors": "6:30 PM",
+      "ends": "2027-01-23T22:30:00-05:00",
+      "genres": [
+        "alternative",
+        "emo",
+        "indie-rock",
+        "pop-punk"
+      ],
+      "heading": null,
+      "id": "show-alphaville-6b172414891cfb00018256f7",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Saturday, January 23",
+      "particulars": [
+        "$13.06",
+        "21+",
+        "presented by ALPHAVILLE"
+      ],
+      "pick": null,
+      "starts": "2027-01-23T18:30:00-05:00",
+      "tickets": "https://dice.fm/event/pgyl58-carpool-the-big-easy-ssa-lin-beverly-marsh-23rd-jan-alphaville-new-york-tickets",
+      "title": "Carpool, The Big Easy, ssa lin, Beverly Marsh",
+      "uid": "57938@nycmetal",
+      "venue": "alphaville",
+      "verdict": "other",
       "why": []
     },
     {
@@ -16818,6 +18012,38 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Sonic Palettes",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-23",
+      "doors": "10:00 PM",
+      "ends": "2027-01-24T02:00:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-night-club-101-15149133",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Saturday, January 23",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-23T22:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/sonic-palettes-night-club-101-tickets/15149133",
+      "title": "Sonic Palettes",
+      "uid": "58893@nycmetal",
+      "venue": "night-club-101",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "weak",
           "genres": [
             "dance",
@@ -17100,6 +18326,59 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
+          "headliner": true,
+          "name": "Jaden Deep",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "alternative"
+          ],
+          "headliner": false,
+          "name": "D.A. Crimson",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Houndsteeth",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-24",
+      "doors": "6:30 PM",
+      "ends": "2027-01-24T22:30:00-05:00",
+      "genres": [
+        "alternative",
+        "electronic"
+      ],
+      "heading": null,
+      "id": "show-night-club-101-15125593",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Sunday, January 24",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-24T18:30:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/jaden-deep-da-crimson-houndsteeth-night-club-101-tickets/15125593",
+      "title": "Jaden Deep, D.A. Crimson, Houndsteeth",
+      "uid": "58894@nycmetal",
+      "venue": "night-club-101",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "pop"
@@ -17129,6 +18408,75 @@
       "uid": "842@nycmetal",
       "venue": "bowery-ballroom",
       "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "rock"
+          ],
+          "headliner": true,
+          "name": "Allapartus",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "alternative"
+          ],
+          "headliner": false,
+          "name": "Burn Over District",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "rock"
+          ],
+          "headliner": false,
+          "name": "Cloe Givelin",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "grunge"
+          ],
+          "headliner": false,
+          "name": "GrandmaDrinks",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-01-24",
+      "doors": "7:00 PM",
+      "ends": "2027-01-24T23:00:00-05:00",
+      "genres": [
+        "punk",
+        "alternative",
+        "grunge",
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-bowery-electric-15117533",
+      "label": "HEAVY",
+      "liking": null,
+      "night": "Sunday, January 24",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-24T19:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/allapartus-burn-over-district-bowery-palace-tickets/15117533",
+      "title": "Allapartus | Burn Over District | Cloe Givelin | GrandmaDrinks",
+      "uid": "58241@nycmetal",
+      "venue": "bowery-electric",
+      "verdict": "heavy",
       "why": []
     },
     {
@@ -17735,6 +19083,52 @@
         {
           "filing": "weak",
           "genres": [
+            "thrash-metal",
+            "metal"
+          ],
+          "headliner": false,
+          "name": "Code Red",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Cabaret Burlesque",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-25",
+      "doors": "8:00 PM",
+      "ends": "2027-01-26T00:00:00-05:00",
+      "genres": [
+        "metal",
+        "thrash-metal"
+      ],
+      "heading": null,
+      "id": "show-berlin-15137803",
+      "label": "METAL?",
+      "liking": null,
+      "night": "Monday, January 25",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-25T20:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/the-cabaret-burlesque-presents-code-berlin-tickets/15137803",
+      "title": "The Cabaret Burlesque presents: Code Red",
+      "uid": "58124@nycmetal",
+      "venue": "berlin",
+      "verdict": "possible",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
             "blues"
           ],
           "headliner": false,
@@ -17840,6 +19234,81 @@
       "uid": "5839@nycmetal",
       "venue": "racket",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "alternative"
+          ],
+          "headliner": false,
+          "name": "January Jam",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "metal"
+          ],
+          "headliner": true,
+          "name": "The Limiting Factor",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "BESO",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Ava Sassman",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "alternative",
+            "indie-rock"
+          ],
+          "headliner": false,
+          "name": "Sylvia Dieken",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-01-26",
+      "doors": "6:00 PM",
+      "ends": "2027-01-26T22:00:00-05:00",
+      "genres": [
+        "metal",
+        "alternative",
+        "indie-rock"
+      ],
+      "heading": null,
+      "id": "show-berlin-15127413",
+      "label": "METAL?",
+      "liking": null,
+      "night": "Tuesday, January 26",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-26T18:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/january-jam-berlin-tickets/15127413",
+      "title": "January Jam",
+      "uid": "58125@nycmetal",
+      "venue": "berlin",
+      "verdict": "possible",
       "why": []
     },
     {
@@ -17992,12 +19461,13 @@
       "doors": "7:00 PM",
       "ends": "2027-01-26T23:00:00-05:00",
       "genres": [
+        "punk",
         "alternative",
         "rock"
       ],
       "heading": null,
       "id": "show-bowery-electric-15104133",
-      "label": "OTHER",
+      "label": "HEAVY",
       "liking": null,
       "night": "Tuesday, January 26",
       "particulars": [
@@ -18009,7 +19479,7 @@
       "title": "The Realm of Possibility",
       "uid": "25558@nycmetal",
       "venue": "bowery-electric",
-      "verdict": "other",
+      "verdict": "heavy",
       "why": []
     },
     {
@@ -18270,6 +19740,42 @@
       "title": "Stony Kill, Kai Weinkauf, Steph Amoroso",
       "uid": "41703@nycmetal",
       "venue": "mercury-lounge",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Francesca Cinelli",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-27",
+      "doors": "6:00 PM",
+      "ends": "2027-01-27T22:00:00-05:00",
+      "genres": [
+        "jazz"
+      ],
+      "heading": null,
+      "id": "show-berlin-15131603",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Wednesday, January 27",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-27T18:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/francesca-cinelli-berlin-tickets/15131603",
+      "title": "Francesca Cinelli",
+      "uid": "58127@nycmetal",
+      "venue": "berlin",
       "verdict": "other",
       "why": []
     },
@@ -18931,6 +20437,51 @@
         {
           "filing": "strong",
           "genres": [
+            "punk"
+          ],
+          "headliner": true,
+          "name": "D Generation",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "The Minarets",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-28",
+      "doors": "8:00 PM",
+      "ends": "2027-01-29T00:00:00-05:00",
+      "genres": [
+        "punk"
+      ],
+      "heading": null,
+      "id": "show-bowery-electric-15117273",
+      "label": "HEAVY",
+      "liking": null,
+      "night": "Thursday, January 28",
+      "particulars": [
+        "21+",
+        "SOLD OUT"
+      ],
+      "pick": null,
+      "starts": "2027-01-28T20:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/d-generation-with-special-guests-bowery-palace-tickets/15117273",
+      "title": "D Generation with special guests The Minarets",
+      "uid": "58243@nycmetal",
+      "venue": "bowery-electric",
+      "verdict": "heavy",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
             "alternative",
             "indie-rock",
             "folk"
@@ -19018,6 +20569,63 @@
       "uid": "47261@nycmetal",
       "venue": "brooklyn-bowl",
       "verdict": "heavy",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Annie Trezza",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "rock",
+            "country"
+          ],
+          "headliner": false,
+          "name": "Leo Lovechild",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "indie-rock"
+          ],
+          "headliner": false,
+          "name": "Nora Conlon",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-28",
+      "doors": "9:00 PM",
+      "ends": "2027-01-29T01:00:00-05:00",
+      "genres": [
+        "country",
+        "indie-rock",
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-berlin-15145943",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Thursday, January 28",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-28T21:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/annie-trezza-leo-lovechild-berlin-tickets/15145943",
+      "title": "Annie Trezza | Leo Lovechild | Nora Conlon",
+      "uid": "58130@nycmetal",
+      "venue": "berlin",
+      "verdict": "other",
       "why": []
     },
     {
@@ -19125,6 +20733,42 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "metal"
+          ],
+          "headliner": true,
+          "name": "NY Grim",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-29",
+      "doors": "6:00 PM",
+      "ends": "2027-01-29T22:00:00-05:00",
+      "genres": [
+        "metal"
+      ],
+      "heading": null,
+      "id": "show-berlin-15126553",
+      "label": "METAL?",
+      "liking": null,
+      "night": "Friday, January 29",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-29T18:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/ny-grim-berlin-tickets/15126553",
+      "title": "NY Grim",
+      "uid": "58131@nycmetal",
+      "venue": "berlin",
+      "verdict": "possible",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "unfiled",
           "genres": [],
           "headliner": true,
@@ -19152,6 +20796,44 @@
       "title": "ALEOproduction: The David Bowie Engagement",
       "uid": "44308@nycmetal",
       "venue": "le-poisson-rouge",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "I Miss You + Dirty Laundry Screening & Conversation",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Dirty Laundry Screening & Conversation",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-29",
+      "doors": "6:30 PM",
+      "ends": "2027-01-29T22:30:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-night-club-101-15128343",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Friday, January 29",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-29T18:30:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/i-miss-you-dirty-night-club-101-tickets/15128343",
+      "title": "I Miss You + Dirty Laundry Screening & Conversation",
+      "uid": "58897@nycmetal",
+      "venue": "night-club-101",
       "verdict": "unknown",
       "why": []
     },
@@ -20490,7 +22172,7 @@
         "country"
       ],
       "heading": null,
-      "id": "show-bowery-electric-14302844",
+      "id": "show-bowery-electric-15104403",
       "label": "OTHER",
       "liking": null,
       "night": "Saturday, January 30",
@@ -20499,9 +22181,9 @@
       ],
       "pick": null,
       "starts": "2027-01-30T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/bronwyn-bowery-palace-tickets/14302844",
+      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/15104403",
       "title": "Bronwyn with The Wildmans",
-      "uid": "10889@nycmetal",
+      "uid": "25559@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other",
       "why": []
@@ -20534,7 +22216,7 @@
         "country"
       ],
       "heading": null,
-      "id": "show-bowery-electric-15104403",
+      "id": "show-bowery-electric-14302844",
       "label": "OTHER",
       "liking": null,
       "night": "Saturday, January 30",
@@ -20543,9 +22225,9 @@
       ],
       "pick": null,
       "starts": "2027-01-30T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/15104403",
+      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/14302844",
       "title": "Bronwyn with The Wildmans",
-      "uid": "25559@nycmetal",
+      "uid": "10889@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other",
       "why": []
@@ -20682,6 +22364,86 @@
       "uid": "5841@nycmetal",
       "venue": "racket",
       "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "rock",
+            "grindcore",
+            "death-metal"
+          ],
+          "headliner": true,
+          "name": "Punkest",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "post-punk",
+            "indie-rock"
+          ],
+          "headliner": false,
+          "name": "Primate House",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "rock",
+            "punk",
+            "noise-rock"
+          ],
+          "headliner": false,
+          "name": "Flag Day",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "punk",
+            "rock",
+            "pop-punk"
+          ],
+          "headliner": false,
+          "name": "Help Wanted",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-30",
+      "doors": "7:00 PM",
+      "ends": "2027-01-30T23:00:00-05:00",
+      "genres": [
+        "death-metal",
+        "grindcore",
+        "noise-rock",
+        "punk",
+        "indie-rock",
+        "pop-punk",
+        "post-punk",
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-berlin-15118933",
+      "label": "METAL?",
+      "liking": null,
+      "night": "Saturday, January 30",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-01-30T19:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/punkest-primate-house-berlin-tickets/15118933",
+      "title": "Punkest | Primate House | Flag Day | Help Wanted",
+      "uid": "58132@nycmetal",
+      "venue": "berlin",
+      "verdict": "possible",
       "why": []
     },
     {
@@ -20977,6 +22739,42 @@
       "uid": "5913@nycmetal",
       "venue": "terminal-5",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "dance",
+            "funk"
+          ],
+          "headliner": true,
+          "name": "Midnight Magic",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-01-30",
+      "doors": "10:00 PM",
+      "ends": "2027-01-31T02:00:00-05:00",
+      "genres": [
+        "dance",
+        "funk"
+      ],
+      "heading": null,
+      "id": "show-night-club-101-15139613",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Saturday, January 30",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-01-30T22:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/midnight-magic-night-club-101-tickets/15139613",
+      "title": "Midnight Magic",
+      "uid": "58899@nycmetal",
+      "venue": "night-club-101",
+      "verdict": "other",
       "why": []
     },
     {
@@ -21888,6 +23686,52 @@
         {
           "filing": "weak",
           "genres": [
+            "thrash-metal",
+            "metal"
+          ],
+          "headliner": false,
+          "name": "Code Red",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Cabaret Burlesque",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-02-01",
+      "doors": "8:00 PM",
+      "ends": "2027-02-02T00:00:00-05:00",
+      "genres": [
+        "metal",
+        "thrash-metal"
+      ],
+      "heading": null,
+      "id": "show-berlin-15137823",
+      "label": "METAL?",
+      "liking": null,
+      "night": "Monday, February 1",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-02-01T20:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/the-cabaret-burlesque-presents-code-berlin-tickets/15137823",
+      "title": "The Cabaret Burlesque presents: Code Red",
+      "uid": "58135@nycmetal",
+      "venue": "berlin",
+      "verdict": "possible",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
             "blues"
           ],
           "headliner": false,
@@ -22068,6 +23912,16 @@
           "headliner": true,
           "name": "Capyac",
           "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
+          "headliner": false,
+          "name": "Brandon Markell Holmes",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -22313,6 +24167,74 @@
       "title": "Dead Bowl: Half Step",
       "uid": "921@nycmetal",
       "venue": "brooklyn-bowl",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "singer-songwriter"
+          ],
+          "headliner": false,
+          "name": "Roisín Gowen",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "rnb",
+            "soul"
+          ],
+          "headliner": false,
+          "name": "Róisín McKeown",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Roisin Gowen",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "alternative"
+          ],
+          "headliner": false,
+          "name": "Roisin McKeown",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-02-03",
+      "doors": "9:00 PM",
+      "ends": "2027-02-04T01:00:00-05:00",
+      "genres": [
+        "alternative",
+        "rnb",
+        "singer-songwriter",
+        "soul"
+      ],
+      "heading": null,
+      "id": "show-berlin-15145953",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Wednesday, February 3",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-02-03T21:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/roisn-gowen-risn-mckeown-berlin-tickets/15145953",
+      "title": "Roisín Gowen | Róisín McKeown",
+      "uid": "58137@nycmetal",
+      "venue": "berlin",
       "verdict": "other",
       "why": []
     },
@@ -22797,6 +24719,67 @@
     {
       "acts": [
         {
+          "filing": "weak",
+          "genres": [
+            "alternative",
+            "punk",
+            "rock"
+          ],
+          "headliner": true,
+          "name": "Ricanstruction",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "pop"
+          ],
+          "headliner": false,
+          "name": "Outernational!",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
+          "headliner": false,
+          "name": "The Unbrok3n",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-02-05",
+      "doors": "6:00 PM",
+      "ends": "2027-02-05T22:00:00-05:00",
+      "genres": [
+        "punk",
+        "alternative",
+        "pop",
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-bowery-electric-15092203",
+      "label": "HEAVY",
+      "liking": null,
+      "night": "Friday, February 5",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-02-05T18:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/ricanstruction-outernational-the-bowery-palace-tickets/15092203",
+      "title": "Ricanstruction | Outernational | The Unbrok3n",
+      "uid": "10892@nycmetal",
+      "venue": "bowery-electric",
+      "verdict": "heavy",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "electronic",
@@ -23024,67 +25007,6 @@
       "uid": "5874@nycmetal",
       "venue": "brooklyn-steel",
       "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "alternative",
-            "punk",
-            "rock"
-          ],
-          "headliner": true,
-          "name": "Ricanstruction",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "pop"
-          ],
-          "headliner": false,
-          "name": "Outernational!",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "The Unbrok3n",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2027-02-05",
-      "doors": "7:00 PM",
-      "ends": "2027-02-05T23:00:00-05:00",
-      "genres": [
-        "punk",
-        "alternative",
-        "pop",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-bowery-electric-15092203",
-      "label": "HEAVY",
-      "liking": null,
-      "night": "Friday, February 5",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2027-02-05T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/ricanstruction-outernational-the-bowery-palace-tickets/15092203",
-      "title": "Ricanstruction | Outernational | The Unbrok3n",
-      "uid": "10892@nycmetal",
-      "venue": "bowery-electric",
-      "verdict": "heavy",
       "why": []
     },
     {
@@ -23679,6 +25601,55 @@
       "uid": "699@nycmetal",
       "venue": "barclays-center",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "doom-metal",
+            "funeral-doom"
+          ],
+          "headliner": true,
+          "name": "Drown",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "rock"
+          ],
+          "headliner": false,
+          "name": "Say It Ain't So",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-02-06",
+      "doors": "6:00 PM",
+      "ends": "2027-02-06T22:00:00-05:00",
+      "genres": [
+        "doom-metal",
+        "funeral-doom",
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-bowery-electric-15146023",
+      "label": "METAL?",
+      "liking": null,
+      "night": "Saturday, February 6",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-02-06T18:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/drown-smashing-pumpkins-tribute-with-bowery-palace-tickets/15146023",
+      "title": "Drown: Smashing Pumpkins Tribute with Say It Ain't So: A Tribute to Weezer",
+      "uid": "58250@nycmetal",
+      "venue": "bowery-electric",
+      "verdict": "possible",
       "why": []
     },
     {
@@ -24860,6 +26831,52 @@
         {
           "filing": "weak",
           "genres": [
+            "thrash-metal",
+            "metal"
+          ],
+          "headliner": false,
+          "name": "Code Red",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Cabaret Burlesque",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-02-08",
+      "doors": "8:00 PM",
+      "ends": "2027-02-09T00:00:00-05:00",
+      "genres": [
+        "metal",
+        "thrash-metal"
+      ],
+      "heading": null,
+      "id": "show-berlin-15137863",
+      "label": "METAL?",
+      "liking": null,
+      "night": "Monday, February 8",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-02-08T20:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/the-cabaret-burlesque-presents-code-berlin-tickets/15137863",
+      "title": "The Cabaret Burlesque presents: Code Red",
+      "uid": "58138@nycmetal",
+      "venue": "berlin",
+      "verdict": "possible",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
             "blues"
           ],
           "headliner": false,
@@ -25247,6 +27264,38 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "New Yacht City",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-02-10",
+      "doors": "6:00 PM",
+      "ends": "2027-02-10T22:00:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-bowery-electric-15118953",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Wednesday, February 10",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-02-10T18:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/new-yacht-city-bowery-palace-tickets/15118953",
+      "title": "New Yacht City",
+      "uid": "58253@nycmetal",
+      "venue": "bowery-electric",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "electronic"
@@ -25255,13 +27304,25 @@
           "name": "Capyac",
           "note": "Matched to a band from the New York area",
           "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "synthpop",
+            "electronic"
+          ],
+          "headliner": false,
+          "name": "Ryal",
+          "note": "Matched to a band from the New York area",
+          "time": null
         }
       ],
       "date": "2027-02-10",
       "doors": "6:30 PM",
       "ends": "2027-02-10T22:30:00-05:00",
       "genres": [
-        "electronic"
+        "electronic",
+        "synthpop"
       ],
       "heading": null,
       "id": "show-night-club-101-14312324",
@@ -25605,6 +27666,50 @@
       "uid": "31280@nycmetal",
       "venue": "webster-hall",
       "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "SarahKay",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "alternative"
+          ],
+          "headliner": false,
+          "name": "genias",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-02-11",
+      "doors": "6:00 PM",
+      "ends": "2027-02-11T22:00:00-05:00",
+      "genres": [
+        "alternative"
+      ],
+      "heading": null,
+      "id": "show-berlin-15118963",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Thursday, February 11",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-02-11T18:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/sarahkay-genias-berlin-tickets/15118963",
+      "title": "SarahKay | genias",
+      "uid": "58139@nycmetal",
+      "venue": "berlin",
+      "verdict": "other",
       "why": []
     },
     {
@@ -26969,6 +29074,38 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Damon Fletcher",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-02-13",
+      "doors": "7:00 PM",
+      "ends": "2027-02-13T23:00:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-bowery-electric-15137913",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Saturday, February 13",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-02-13T19:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/damon-fletcher-bowery-palace-tickets/15137913",
+      "title": "Damon Fletcher",
+      "uid": "58255@nycmetal",
+      "venue": "bowery-electric",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "dance",
@@ -27745,6 +29882,52 @@
         {
           "filing": "weak",
           "genres": [
+            "thrash-metal",
+            "metal"
+          ],
+          "headliner": false,
+          "name": "Code Red",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Cabaret Burlesque",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-02-15",
+      "doors": "8:00 PM",
+      "ends": "2027-02-16T00:00:00-05:00",
+      "genres": [
+        "metal",
+        "thrash-metal"
+      ],
+      "heading": null,
+      "id": "show-berlin-15137843",
+      "label": "METAL?",
+      "liking": null,
+      "night": "Monday, February 15",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-02-15T20:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/the-cabaret-burlesque-presents-code-berlin-tickets/15137843",
+      "title": "The Cabaret Burlesque presents: Code Red",
+      "uid": "58140@nycmetal",
+      "venue": "berlin",
+      "verdict": "possible",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
             "blues"
           ],
           "headliner": false,
@@ -28184,6 +30367,16 @@
           "headliner": true,
           "name": "Capyac",
           "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "electronic"
+          ],
+          "headliner": false,
+          "name": "Brothertiger",
+          "note": "Name-only match: a band of this name plays these genres",
           "time": null
         }
       ],
@@ -29540,6 +31733,42 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "punk"
+          ],
+          "headliner": true,
+          "name": "Crazy & The Brains",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-02-20",
+      "doors": "6:30 PM",
+      "ends": "2027-02-20T22:30:00-05:00",
+      "genres": [
+        "punk"
+      ],
+      "heading": null,
+      "id": "show-berlin-15145913",
+      "label": "HEAVY",
+      "liking": null,
+      "night": "Saturday, February 20",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-02-20T18:30:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/crazy-the-brains-berlin-tickets/15145913",
+      "title": "Crazy & The Brains",
+      "uid": "58141@nycmetal",
+      "venue": "berlin",
+      "verdict": "heavy",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-02-20",
       "doors": "7:00 PM",
@@ -30304,6 +32533,46 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Hopeless Romantic Concert",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Ale Zander",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-02-21",
+      "doors": "7:00 PM",
+      "ends": "2027-02-21T23:00:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-bowery-electric-15131683",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Sunday, February 21",
+      "particulars": [
+        "18+"
+      ],
+      "pick": null,
+      "starts": "2027-02-21T19:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/ale-zander-presents-hopeless-romantic-bowery-palace-tickets/15131683",
+      "title": "Ale Zander presents: Hopeless Romantic Concert",
+      "uid": "58258@nycmetal",
+      "venue": "bowery-electric",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "electronic"
@@ -30493,6 +32762,52 @@
       "uid": "859@nycmetal",
       "venue": "bowery-ballroom",
       "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "thrash-metal",
+            "metal"
+          ],
+          "headliner": false,
+          "name": "Code Red",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Cabaret Burlesque",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-02-22",
+      "doors": "8:00 PM",
+      "ends": "2027-02-23T00:00:00-05:00",
+      "genres": [
+        "metal",
+        "thrash-metal"
+      ],
+      "heading": null,
+      "id": "show-berlin-15137813",
+      "label": "METAL?",
+      "liking": null,
+      "night": "Monday, February 22",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-02-22T20:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/the-cabaret-burlesque-presents-code-berlin-tickets/15137813",
+      "title": "The Cabaret Burlesque presents: Code Red",
+      "uid": "58142@nycmetal",
+      "venue": "berlin",
+      "verdict": "possible",
       "why": []
     },
     {
@@ -32614,6 +34929,42 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "rock"
+          ],
+          "headliner": true,
+          "name": "Echoes Through Time",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-02-27",
+      "doors": "7:30 PM",
+      "ends": "2027-02-27T23:30:00-05:00",
+      "genres": [
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-bowery-electric-15146033",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Saturday, February 27",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-02-27T19:30:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/echoes-through-time-pink-floyd-bowery-palace-tickets/15146033",
+      "title": "Echoes Through Time: Pink Floyd Tribute",
+      "uid": "58259@nycmetal",
+      "venue": "bowery-electric",
+      "verdict": "other",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-02-27",
       "doors": "7:30 PM",
@@ -32660,7 +35011,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Saturday, February 27",
-      "particulars": [],
+      "particulars": [
+        "All ages"
+      ],
       "pick": null,
       "starts": "2027-02-27T19:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/roomful-of-blues-iridium-tickets/15064173",
@@ -33728,7 +36081,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Thursday, March 4",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-03-04T18:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/devvy-dub-night-club-101-tickets/14372454",
@@ -33796,13 +36151,13 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "blues"
           ],
           "headliner": true,
           "name": "Katie Henry",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -33817,7 +36172,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Thursday, March 4",
-      "particulars": [],
+      "particulars": [
+        "All ages"
+      ],
       "pick": null,
       "starts": "2027-03-04T19:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/katie-henry-iridium-tickets/15064183",
@@ -34085,6 +36442,42 @@
         {
           "filing": "strong",
           "genres": [
+            "electronic",
+            "soul"
+          ],
+          "headliner": true,
+          "name": "Dawuna",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-03-05",
+      "doors": "6:30 PM",
+      "ends": "2027-03-05T22:30:00-05:00",
+      "genres": [
+        "electronic",
+        "soul"
+      ],
+      "heading": null,
+      "id": "show-night-club-101-15106123",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Friday, March 5",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-03-05T18:30:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/dawuna-night-club-101-tickets/15106123",
+      "title": "Dawuna",
+      "uid": "58908@nycmetal",
+      "venue": "night-club-101",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
             "alternative",
             "indie-rock"
           ],
@@ -34216,6 +36609,36 @@
       "uid": "1110@nycmetal",
       "venue": "irving-plaza",
       "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "David Pannozzo",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-03-05",
+      "doors": "7:30 PM",
+      "ends": "2027-03-05T23:30:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-iridium-15131323",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Friday, March 5",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-03-05T19:30:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/david-pannozzo-trio-featuring-steve-iridium-tickets/15131323",
+      "title": "David Pannozzo Trio featuring Steve Farrone & Étienne Stadwijk",
+      "uid": "58595@nycmetal",
+      "venue": "iridium",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -41060,6 +43483,123 @@
     {
       "acts": [
         {
+          "filing": "strong",
+          "genres": [
+            "pop",
+            "singer-songwriter",
+            "blues",
+            "rock",
+            "americana",
+            "psychedelic-rock"
+          ],
+          "headliner": true,
+          "name": "Debra Devi",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "punk",
+            "rock"
+          ],
+          "headliner": false,
+          "name": "FaithNYC",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
+          "headliner": false,
+          "name": "Jill Fiore",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-03-25",
+      "doors": "6:00 PM",
+      "ends": "2027-03-25T22:00:00-04:00",
+      "genres": [
+        "punk",
+        "americana",
+        "blues",
+        "pop",
+        "psychedelic-rock",
+        "rock",
+        "singer-songwriter"
+      ],
+      "heading": null,
+      "id": "show-berlin-15137933",
+      "label": "HEAVY",
+      "liking": null,
+      "night": "Thursday, March 25",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-03-25T18:00:00-04:00",
+      "tickets": "https://www.ticketweb.com/event/debra-devi-faith-nyc-berlin-tickets/15137933",
+      "title": "Debra Devi | Faith NYC | Jill Fiore",
+      "uid": "58146@nycmetal",
+      "venue": "berlin",
+      "verdict": "heavy",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
+          "headliner": true,
+          "name": "Midamerican Elevator",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "singer-songwriter",
+            "indie-rock"
+          ],
+          "headliner": false,
+          "name": "Daphne Eckman",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-03-25",
+      "doors": "6:00 PM",
+      "ends": "2027-03-25T22:00:00-04:00",
+      "genres": [
+        "indie-rock",
+        "rock",
+        "singer-songwriter"
+      ],
+      "heading": null,
+      "id": "show-bowery-electric-15118973",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Thursday, March 25",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-03-25T18:00:00-04:00",
+      "tickets": "https://www.ticketweb.com/event/midamerican-elevator-daphne-eckman-bowery-palace-tickets/15118973",
+      "title": "Midamerican Elevator | Daphne Eckman",
+      "uid": "58262@nycmetal",
+      "venue": "bowery-electric",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "weak",
           "genres": [
             "alternative",
@@ -43834,6 +46374,42 @@
         {
           "filing": "strong",
           "genres": [
+            "jazz",
+            "soul"
+          ],
+          "headliner": true,
+          "name": "Lindsey Webster",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-04-02",
+      "doors": "7:30 PM",
+      "ends": "2027-04-02T23:30:00-04:00",
+      "genres": [
+        "jazz",
+        "soul"
+      ],
+      "heading": null,
+      "id": "show-iridium-15131293",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Friday, April 2",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-04-02T19:30:00-04:00",
+      "tickets": "https://www.ticketweb.com/event/lindsey-webster-iridium-tickets/15131293",
+      "title": "Lindsey Webster",
+      "uid": "58599@nycmetal",
+      "venue": "iridium",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
             "rock",
             "blues",
             "soul"
@@ -46082,6 +48658,90 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "The Impossible Fusion Tour",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Quube",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Chad Wackerman",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Jimmy Haslip",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "jazz",
+            "rock"
+          ],
+          "headliner": false,
+          "name": "Alex Machacek",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Steve Hunt",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-04-08",
+      "doors": "7:30 PM",
+      "ends": "2027-04-08T23:30:00-04:00",
+      "genres": [
+        "jazz",
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-iridium-15131303",
+      "label": "OTHER",
+      "liking": "yes",
+      "night": "Thursday, April 8",
+      "particulars": [],
+      "pick": "PICK",
+      "starts": "2027-04-08T19:30:00-04:00",
+      "tickets": "https://www.ticketweb.com/event/the-impossible-fusion-tour-iridium-tickets/15131303",
+      "title": "The Impossible Fusion Tour",
+      "uid": "58600@nycmetal",
+      "venue": "iridium",
+      "verdict": "other",
+      "why": [
+        "near Mahavishnu Orchestra"
+      ]
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "rock",
@@ -46334,6 +48994,90 @@
       "venue": "beacon-theatre",
       "verdict": "unknown",
       "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "The Impossible Fusion Tour",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Quube",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Chad Wackerman",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Jimmy Haslip",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "jazz",
+            "rock"
+          ],
+          "headliner": false,
+          "name": "Alex Machacek",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "jazz"
+          ],
+          "headliner": false,
+          "name": "Steve Hunt",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-04-09",
+      "doors": "7:30 PM",
+      "ends": "2027-04-09T23:30:00-04:00",
+      "genres": [
+        "jazz",
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-iridium-15131313",
+      "label": "OTHER",
+      "liking": "yes",
+      "night": "Friday, April 9",
+      "particulars": [],
+      "pick": "PICK",
+      "starts": "2027-04-09T19:30:00-04:00",
+      "tickets": "https://www.ticketweb.com/event/the-impossible-fusion-tour-iridium-tickets/15131313",
+      "title": "The Impossible Fusion Tour",
+      "uid": "58601@nycmetal",
+      "venue": "iridium",
+      "verdict": "other",
+      "why": [
+        "near Mahavishnu Orchestra"
+      ]
     },
     {
       "acts": [
@@ -47039,6 +49783,40 @@
       "uid": "878@nycmetal",
       "venue": "bowery-ballroom",
       "verdict": "heavy",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "blues"
+          ],
+          "headliner": true,
+          "name": "Greg Koch",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-04-12",
+      "doors": "7:30 PM",
+      "ends": "2027-04-12T23:30:00-04:00",
+      "genres": [
+        "blues"
+      ],
+      "heading": null,
+      "id": "show-iridium-15130943",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Monday, April 12",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-04-12T19:30:00-04:00",
+      "tickets": "https://www.ticketweb.com/event/greg-koch-the-koch-iridium-tickets/15130943",
+      "title": "Greg Koch & The Koch Marshall Trio",
+      "uid": "58602@nycmetal",
+      "venue": "iridium",
+      "verdict": "other",
       "why": []
     },
     {
@@ -50004,6 +52782,42 @@
       "uid": "18802@nycmetal",
       "venue": "warsaw",
       "verdict": "possible",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "jazz"
+          ],
+          "headliner": true,
+          "name": "Four80east",
+          "note": "Filed under this genre by the ticket seller",
+          "time": null
+        }
+      ],
+      "date": "2027-04-23",
+      "doors": "7:30 PM",
+      "ends": "2027-04-23T23:30:00-04:00",
+      "genres": [
+        "jazz"
+      ],
+      "heading": null,
+      "id": "show-iridium-15131373",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Friday, April 23",
+      "particulars": [
+        "All ages"
+      ],
+      "pick": null,
+      "starts": "2027-04-23T19:30:00-04:00",
+      "tickets": "https://www.ticketweb.com/event/four80east-iridium-tickets/15131373",
+      "title": "Four80east",
+      "uid": "58603@nycmetal",
+      "venue": "iridium",
+      "verdict": "other",
       "why": []
     },
     {
@@ -58319,7 +61133,7 @@
       "ahead": "30 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 10:25 PM",
+      "read": "read Dec 30, 4:23 AM",
       "slug": "alphaville",
       "url": "https://www.alphavillebk.com/"
     },
@@ -58327,7 +61141,7 @@
       "ahead": "96 shows ahead",
       "name": "Barclays Center",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 29, 10:26 PM",
+      "read": "read Dec 30, 4:24 AM",
       "slug": "barclays-center",
       "url": "https://www.barclayscenter.com/"
     },
@@ -58343,23 +61157,23 @@
       "ahead": "65 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 29, 10:26 PM",
+      "read": "read Dec 30, 4:24 AM",
       "slug": "beacon-theatre",
       "url": "https://www.msg.com/beacon-theatre"
     },
     {
-      "ahead": "21 shows ahead",
+      "ahead": "47 shows ahead",
       "name": "Berlin",
       "neighborhood": "East Village",
-      "read": "read Dec 15, 4:00 AM",
+      "read": "read Dec 30, 4:24 AM",
       "slug": "berlin",
       "url": "https://berlin.nyc/"
     },
     {
-      "ahead": "72 shows ahead",
+      "ahead": "71 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 29, 10:26 PM",
+      "read": "read Dec 30, 4:25 AM",
       "slug": "bowery-ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/"
     },
@@ -58375,7 +61189,7 @@
       "ahead": "58 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 29, 10:26 PM",
+      "read": "read Dec 30, 4:26 AM",
       "slug": "brooklyn-bowl",
       "url": "https://www.brooklynbowl.com/brooklyn"
     },
@@ -58383,7 +61197,7 @@
       "ahead": "55 shows ahead",
       "name": "Brooklyn Paramount",
       "neighborhood": "Downtown Brooklyn",
-      "read": "read Dec 29, 10:26 PM",
+      "read": "read Dec 30, 4:26 AM",
       "slug": "brooklyn-paramount",
       "url": "https://www.brooklynparamount.com/"
     },
@@ -58391,15 +61205,15 @@
       "ahead": "43 shows ahead",
       "name": "Brooklyn Steel",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 29, 10:26 PM",
+      "read": "read Dec 30, 4:26 AM",
       "slug": "brooklyn-steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
     {
-      "ahead": "32 shows ahead",
+      "ahead": "31 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 29, 10:26 PM",
+      "read": "read Dec 30, 4:26 AM",
       "slug": "cassette",
       "url": "https://dice.fm/venue/cassette-922xo"
     },
@@ -58407,7 +61221,7 @@
       "ahead": "3 shows ahead",
       "name": "Citi Field",
       "neighborhood": "Flushing",
-      "read": "read Dec 29, 10:30 PM",
+      "read": "read Dec 30, 4:30 AM",
       "slug": "citi-field",
       "url": "https://www.mlb.com/mets/ballpark"
     },
@@ -58415,7 +61229,7 @@
       "ahead": "2 shows ahead",
       "name": "Drom",
       "neighborhood": "East Village",
-      "read": "read Dec 15, 4:01 AM",
+      "read": "read Dec 30, 4:26 AM",
       "slug": "drom",
       "url": "https://dromnyc.com/"
     },
@@ -58423,7 +61237,7 @@
       "ahead": "18 shows ahead",
       "name": "Elsewhere",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 10:27 PM",
+      "read": "read Dec 30, 4:26 AM",
       "slug": "elsewhere",
       "url": "https://www.elsewhere.club/"
     },
@@ -58431,7 +61245,7 @@
       "ahead": "9 shows ahead",
       "name": "Forest Hills Stadium",
       "neighborhood": "Forest Hills",
-      "read": "read Dec 29, 10:27 PM",
+      "read": "read Dec 30, 4:27 AM",
       "slug": "forest-hills-stadium",
       "url": "https://www.foresthillsstadium.com/"
     },
@@ -58439,7 +61253,7 @@
       "ahead": "14 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 10:27 PM",
+      "read": "read Dec 30, 4:27 AM",
       "slug": "gold-sounds",
       "url": "https://www.goldsounds.bar/"
     },
@@ -58447,7 +61261,7 @@
       "ahead": "73 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
-      "read": "read Dec 29, 10:27 PM",
+      "read": "read Dec 30, 4:27 AM",
       "slug": "gramercy-theatre",
       "url": "https://www.thegramercytheatre.com/"
     },
@@ -58455,7 +61269,7 @@
       "ahead": "1 show ahead",
       "name": "Hammerstein Ballroom",
       "neighborhood": "Midtown",
-      "read": "read Dec 29, 10:27 PM",
+      "read": "read Dec 30, 4:27 AM",
       "slug": "hammerstein-ballroom",
       "url": "https://www.themanhattancenter.com/"
     },
@@ -58463,7 +61277,7 @@
       "ahead": "64 shows ahead",
       "name": "Irving Plaza",
       "neighborhood": "Union Square",
-      "read": "read Dec 29, 10:27 PM",
+      "read": "read Dec 30, 4:27 AM",
       "slug": "irving-plaza",
       "url": "https://www.irvingplaza.com/"
     },
@@ -58471,7 +61285,7 @@
       "ahead": "3 shows ahead",
       "name": "Kings Theatre",
       "neighborhood": "Flatbush",
-      "read": "read Dec 29, 10:27 PM",
+      "read": "read Dec 30, 4:28 AM",
       "slug": "kings-theatre",
       "url": "https://www.kingstheatre.com/"
     },
@@ -58487,7 +61301,7 @@
       "ahead": "78 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 29, 10:27 PM",
+      "read": "read Dec 30, 4:28 AM",
       "slug": "le-poisson-rouge",
       "url": "https://lpr.com/"
     },
@@ -58495,7 +61309,7 @@
       "ahead": "24 shows ahead",
       "name": "Lucky 13 Saloon",
       "neighborhood": "Gowanus",
-      "read": "read Dec 29, 10:29 PM",
+      "read": "read Dec 30, 4:30 AM",
       "slug": "lucky-13-saloon",
       "url": "https://www.lucky13saloon.com/"
     },
@@ -58503,7 +61317,7 @@
       "ahead": "29 shows ahead",
       "name": "Madison Square Garden",
       "neighborhood": "Midtown",
-      "read": "read Dec 29, 10:28 PM",
+      "read": "read Dec 30, 4:28 AM",
       "slug": "madison-square-garden",
       "url": "https://www.msg.com/madison-square-garden"
     },
@@ -58511,7 +61325,7 @@
       "ahead": "3 shows ahead",
       "name": "Market Hotel",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 10:28 PM",
+      "read": "read Dec 30, 4:29 AM",
       "slug": "market-hotel",
       "url": "https://www.markethotel.org/"
     },
@@ -58519,15 +61333,15 @@
       "ahead": "91 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 29, 10:28 PM",
+      "read": "read Dec 30, 4:29 AM",
       "slug": "mercury-lounge",
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
     {
-      "ahead": "33 shows ahead",
+      "ahead": "45 shows ahead",
       "name": "Night Club 101",
       "neighborhood": "East Village",
-      "read": "read Dec 15, 4:02 AM",
+      "read": "read Dec 30, 4:29 AM",
       "slug": "night-club-101",
       "url": "https://www.nightclub101.com/"
     },
@@ -58535,7 +61349,7 @@
       "ahead": "8 shows ahead",
       "name": "Palladium Times Square",
       "neighborhood": "Times Square",
-      "read": "read Dec 29, 10:28 PM",
+      "read": "read Dec 30, 4:29 AM",
       "slug": "palladium-times-square",
       "url": "https://www.palladiumtimessquare.com/"
     },
@@ -58543,7 +61357,7 @@
       "ahead": "5 shows ahead",
       "name": "Pioneer Works",
       "neighborhood": "Red Hook",
-      "read": "read Dec 29, 10:29 PM",
+      "read": "read Dec 30, 4:30 AM",
       "slug": "pioneer-works",
       "url": "https://pioneerworks.org/"
     },
@@ -58551,7 +61365,7 @@
       "ahead": "28 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
-      "read": "read Dec 29, 10:28 PM",
+      "read": "read Dec 30, 4:29 AM",
       "slug": "racket",
       "url": "https://www.racketnyc.com/"
     },
@@ -58559,7 +61373,7 @@
       "ahead": "1 show ahead",
       "name": "Rubulad",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 10:30 PM",
+      "read": "read Dec 30, 4:30 AM",
       "slug": "rubulad",
       "url": "https://www.songkick.com/venues/119067-rubulad"
     },
@@ -58567,7 +61381,7 @@
       "ahead": "30 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 10:28 PM",
+      "read": "read Dec 30, 4:29 AM",
       "slug": "saint-vitus",
       "url": "https://www.saintvitusbar.com/"
     },
@@ -58575,7 +61389,7 @@
       "ahead": "47 shows ahead",
       "name": "Sony Hall",
       "neighborhood": "Times Square",
-      "read": "read Dec 29, 10:29 PM",
+      "read": "read Dec 30, 4:30 AM",
       "slug": "sony-hall",
       "url": "https://www.sonyhall.com/"
     },
@@ -58583,23 +61397,23 @@
       "ahead": "20 shows ahead",
       "name": "Terminal 5",
       "neighborhood": "Hell's Kitchen",
-      "read": "read Dec 29, 10:29 PM",
+      "read": "read Dec 30, 4:30 AM",
       "slug": "terminal-5",
       "url": "https://www.bowerypresents.com/terminal-5"
     },
     {
-      "ahead": "36 shows ahead",
+      "ahead": "52 shows ahead",
       "name": "The Bowery Electric",
       "neighborhood": "East Village",
-      "read": "read Dec 15, 4:00 AM",
+      "read": "read Dec 30, 4:25 AM",
       "slug": "bowery-electric",
       "url": "https://www.theboweryelectric.com/"
     },
     {
-      "ahead": "13 shows ahead",
+      "ahead": "12 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
-      "read": "read Dec 29, 10:29 PM",
+      "read": "read Dec 30, 4:30 AM",
       "slug": "the-broadway",
       "url": "https://www.thebroadway.nyc/"
     },
@@ -58607,7 +61421,7 @@
       "ahead": "3 shows ahead",
       "name": "The Brooklyn Monarch",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 29, 10:26 PM",
+      "read": "read Dec 30, 4:26 AM",
       "slug": "brooklyn-monarch",
       "url": "https://www.thebrooklynmonarch.com/"
     },
@@ -58615,15 +61429,15 @@
       "ahead": "4 shows ahead",
       "name": "The Gutter",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 29, 10:29 PM",
+      "read": "read Dec 30, 4:30 AM",
       "slug": "the-gutter",
       "url": "https://gutterbarbowl.com/williamsburg"
     },
     {
-      "ahead": "23 shows ahead",
+      "ahead": "29 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 15, 4:01 AM",
+      "read": "read Dec 30, 4:27 AM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -58631,7 +61445,7 @@
       "ahead": "1 show ahead",
       "name": "The Meadows",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 29, 10:29 PM",
+      "read": "read Dec 30, 4:30 AM",
       "slug": "the-meadows",
       "url": "https://www.thebrooklynmonarch.com/venues"
     },
@@ -58639,15 +61453,15 @@
       "ahead": "16 shows ahead",
       "name": "Trans-Pecos",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 29, 10:29 PM",
+      "read": "read Dec 30, 4:30 AM",
       "slug": "trans-pecos",
       "url": "https://www.thetranspecos.com/"
     },
     {
-      "ahead": "41 shows ahead",
+      "ahead": "40 shows ahead",
       "name": "TV Eye",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 29, 10:29 PM",
+      "read": "read Dec 30, 4:30 AM",
       "slug": "tv-eye",
       "url": "https://tveyenyc.com/"
     },
@@ -58655,7 +61469,7 @@
       "ahead": "5 shows ahead",
       "name": "Under the K Bridge Park",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 29, 10:30 PM",
+      "read": "read Dec 30, 4:30 AM",
       "slug": "under-the-k-bridge",
       "url": "https://underthekbridge.org/"
     },
@@ -58663,7 +61477,7 @@
       "ahead": "31 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 29, 10:30 PM",
+      "read": "read Dec 30, 4:30 AM",
       "slug": "union-pool",
       "url": "https://www.union-pool.com/"
     },
@@ -58671,7 +61485,7 @@
       "ahead": "34 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 29, 10:30 PM",
+      "read": "read Dec 30, 4:31 AM",
       "slug": "warsaw",
       "url": "https://www.warsawconcerts.com/"
     },
@@ -58679,7 +61493,7 @@
       "ahead": "51 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
-      "read": "read Dec 29, 10:30 PM",
+      "read": "read Dec 30, 4:31 AM",
       "slug": "webster-hall",
       "url": "https://www.websterhall.com/"
     }
