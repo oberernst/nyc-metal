@@ -412,805 +412,6 @@
   },
   "shows": [
     {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rock"
-          ],
-          "headliner": true,
-          "name": "DJR",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "rock",
-            "emo",
-            "alternative"
-          ],
-          "headliner": false,
-          "name": "Circle Drive",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "pop-punk",
-            "rock",
-            "alternative"
-          ],
-          "headliner": false,
-          "name": "2/14",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "6:00 PM",
-      "ends": "2026-12-30T22:00:00-05:00",
-      "genres": [
-        "alternative",
-        "emo",
-        "pop-punk",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-mercury-lounge-k7vGF_9KdqwCO",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T18:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/djr-new-york-new-york-12-30-2026/event/00006574C37723A0",
-      "title": "DJR",
-      "uid": "1222@nycmetal",
-      "venue": "mercury-lounge",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "pop"
-          ],
-          "headliner": true,
-          "name": "Freeda Lou",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Amelia Saul",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "6:00 PM",
-      "ends": "2026-12-30T22:00:00-05:00",
-      "genres": [
-        "pop"
-      ],
-      "heading": null,
-      "id": "show-berlin-15054853",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T18:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/freeda-lou-amelia-saul-berlin-tickets/15054853",
-      "title": "Freeda Lou | Amelia Saul",
-      "uid": "10696@nycmetal",
-      "venue": "berlin",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "ambient",
-            "experimental"
-          ],
-          "headliner": true,
-          "name": "More Eaze",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Maximilian Gordon",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Zachary Mezzo",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "6:30 PM",
-      "ends": "2026-12-30T22:30:00-05:00",
-      "genres": [
-        "ambient",
-        "experimental"
-      ],
-      "heading": null,
-      "id": "show-night-club-101-14438414",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T18:30:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/more-eaze-maximilian-gordon-zachary-night-club-101-tickets/14438414",
-      "title": "More Eaze, Maximilian Gordon, Zachary Mezzo",
-      "uid": "11377@nycmetal",
-      "venue": "night-club-101",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "High and Scared Fundraiser",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "7:00 PM",
-      "ends": "2026-12-30T23:00:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-night-club-101-15116853",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/high-and-scared-fundraiser-night-club-101-tickets/15116853",
-      "title": "High and Scared Fundraiser",
-      "uid": "58873@nycmetal",
-      "venue": "night-club-101",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rnb"
-          ],
-          "headliner": true,
-          "name": "Mary J. Blige",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "French Montana",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "Natalie Nunn",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "Max B",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "rnb"
-          ],
-          "headliner": false,
-          "name": "Zeddy Will",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "reggae"
-          ],
-          "headliner": false,
-          "name": "Beenie Man",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "reggae"
-          ],
-          "headliner": false,
-          "name": "Serani",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "reggae"
-          ],
-          "headliner": false,
-          "name": "Rupee",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "rnb"
-          ],
-          "headliner": false,
-          "name": "Honey Bxby",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "Bay Swag",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "reggae"
-          ],
-          "headliner": false,
-          "name": "HoodCelebrityy",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "Nems",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "DreamDoll",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "Fergie Baby",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "2Rare",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "NTG",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "7:00 PM",
-      "ends": "2026-12-30T23:00:00-05:00",
-      "genres": [
-        "hip-hop",
-        "reggae",
-        "rnb"
-      ],
-      "heading": "Hot 97 Winter Fest",
-      "id": "show-barclays-center-1AdZZ_fGkU0rgtY",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "All ages",
-        "OFF SALE"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/hot-97-winter-fest-brooklyn-new-york-12-30-2026/event/3000654DA47B5A70",
-      "title": "Hot 97 Winter Fest",
-      "uid": "680@nycmetal",
-      "venue": "barclays-center",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "dance",
-            "electronic"
-          ],
-          "headliner": true,
-          "name": "Marc Rebillet",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "7:00 PM",
-      "ends": "2026-12-30T23:00:00-05:00",
-      "genres": [
-        "dance",
-        "electronic"
-      ],
-      "heading": null,
-      "id": "show-bowery-ballroom-k7vGF_3EIf5OF",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T19:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/marc-rebillet-new-york-new-york-12-30-2026/event/00006529E850B808",
-      "title": "Marc Rebillet",
-      "uid": "833@nycmetal",
-      "venue": "bowery-ballroom",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "industrial"
-          ],
-          "headliner": true,
-          "name": "Militia",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "dance"
-          ],
-          "headliner": false,
-          "name": "Genitalia",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "7:30 PM",
-      "ends": "2026-12-30T23:30:00-05:00",
-      "genres": [
-        "industrial",
-        "dance"
-      ],
-      "heading": null,
-      "id": "show-tv-eye-43557649",
-      "label": "HEAVY",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [],
-      "pick": null,
-      "starts": "2026-12-30T19:30:00-05:00",
-      "tickets": "https://www.songkick.com/concerts/43557649-militia-at-tv-eye",
-      "title": "Militia",
-      "uid": "7997@nycmetal",
-      "venue": "tv-eye",
-      "verdict": "heavy",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rock",
-            "alternative",
-            "progressive-rock",
-            "jazz",
-            "funk",
-            "psychedelic-rock"
-          ],
-          "headliner": true,
-          "name": "Phish",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "7:30 PM",
-      "ends": "2026-12-30T23:30:00-05:00",
-      "genres": [
-        "alternative",
-        "funk",
-        "jazz",
-        "progressive-rock",
-        "psychedelic-rock",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-madison-square-garden-G5diZ_KV3gvWH",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T19:30:00-05:00",
-      "tickets": "https://www.ticketmaster.com/phish-new-york-new-york-12-30-2026/event/3B00653D12D41F7C",
-      "title": "Phish",
-      "uid": "1157@nycmetal",
-      "venue": "madison-square-garden",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "The Third Arrangement",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "gospel"
-          ],
-          "headliner": false,
-          "name": "Brother Brandon",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "pop"
-          ],
-          "headliner": false,
-          "name": "Stefanie Carapezza",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "7:30 PM",
-      "ends": "2026-12-30T23:30:00-05:00",
-      "genres": [
-        "gospel",
-        "pop",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-gold-sounds-6b22252e279ec80001b92029",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "$15",
-        "21+",
-        "presented by Gold Sounds"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T19:30:00-05:00",
-      "tickets": "https://dice.fm/event/dlk6xq-the-third-arrangement-brother-brandon-stefanie-carapezza-30th-dec-gold-sounds-new-york-tickets",
-      "title": "The Third Arrangement // Brother Brandon // Stefanie Carapezza",
-      "uid": "47463@nycmetal",
-      "venue": "gold-sounds",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2026-12-30",
-      "doors": "8:00 PM",
-      "ends": "2026-12-31T00:00:00-05:00",
-      "genres": [],
-      "heading": "Express Entry - Ripe - Not a Concert Ticket",
-      "id": "show-brooklyn-bowl-k7vGF_oROn20m",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [],
-      "pick": null,
-      "starts": "2026-12-30T20:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/express-entry-ripe-not-a-concert-brooklyn-new-york-12-30-2026/event/0000651BE0A8F92E",
-      "title": "Express Entry - Ripe - Not a Concert Ticket",
-      "uid": "910@nycmetal",
-      "venue": "brooklyn-bowl",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "heavy-metal"
-          ],
-          "headliner": true,
-          "name": "Ripe",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "8:00 PM",
-      "ends": "2026-12-31T00:00:00-05:00",
-      "genres": [
-        "heavy-metal"
-      ],
-      "heading": null,
-      "id": "show-brooklyn-bowl-k7vGF_oRLhTK3",
-      "label": "METAL",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [],
-      "pick": null,
-      "starts": "2026-12-30T20:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/ripe-brooklyn-new-york-12-30-2026/event/0000651BDF6FF4D2",
-      "title": "Ripe",
-      "uid": "909@nycmetal",
-      "venue": "brooklyn-bowl",
-      "verdict": "metal",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "pop",
-            "electronic"
-          ],
-          "headliner": true,
-          "name": "Dylan Brady",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "electronic",
-            "experimental"
-          ],
-          "headliner": false,
-          "name": "Nick León",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "pop"
-          ],
-          "headliner": false,
-          "name": "monica.com",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "10:30 PM",
-      "ends": "2026-12-31T02:30:00-05:00",
-      "genres": [
-        "electronic",
-        "experimental",
-        "pop"
-      ],
-      "heading": null,
-      "id": "show-elsewhere-6afe08071ffc5300017f7d74",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "21+",
-        "OFF SALE",
-        "presented by Elsewhere"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T22:30:00-05:00",
-      "tickets": "https://dice.fm/event/kxp9wo-dylan-brady-nick-len-monicacom-30th-dec-elsewhere-brooklyn-new-york-tickets",
-      "title": "Dylan Brady, Nick León, monica.com",
-      "uid": "167@nycmetal",
-      "venue": "elsewhere",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "A Phish After-Party",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "jazz"
-          ],
-          "headliner": true,
-          "name": "Billy Martin",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "rock"
-          ],
-          "headliner": true,
-          "name": "Scott Metzger",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "rock",
-            "jazz",
-            "experimental"
-          ],
-          "headliner": true,
-          "name": "Nels Cline",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "11:30 PM",
-      "ends": "2026-12-31T03:30:00-05:00",
-      "genres": [
-        "experimental",
-        "jazz",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-le-poisson-rouge-72240",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "$45-$125",
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2026-12-30T23:30:00-05:00",
-      "tickets": "https://lpr.com/lpr_events/phish26nyc/",
-      "title": "A Phish After-Party",
-      "uid": "8050@nycmetal",
-      "venue": "le-poisson-rouge",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rock",
-            "experimental",
-            "progressive-rock"
-          ],
-          "headliner": true,
-          "name": "lespecial",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-30",
-      "doors": "11:59 PM",
-      "ends": "2026-12-31T03:59:00-05:00",
-      "genres": [
-        "experimental",
-        "progressive-rock",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-sony-hall-k7vGF_fLUzWPq",
-      "label": "OTHER",
-      "liking": "maybe",
-      "night": "Wednesday, December 30",
-      "particulars": [
-        "All ages"
-      ],
-      "pick": "MAYBE",
-      "starts": "2026-12-30T23:59:00-05:00",
-      "tickets": "https://www.ticketmaster.com/lespecial-a-phish-afterparty-new-york-new-york-12-30-2026/event/00006547F6E3D95D",
-      "title": "lespecial - A Phish After-Party",
-      "uid": "1300@nycmetal",
-      "venue": "sony-hall",
-      "verdict": "other",
-      "why": [
-        "near Primus"
-      ]
-    },
-    {
       "acts": [],
       "date": "2026-12-31",
       "doors": "5:30 PM",
@@ -7704,76 +6905,6 @@
     {
       "acts": [
         {
-          "filing": "strong",
-          "genres": [
-            "electronic",
-            "alternative",
-            "experimental"
-          ],
-          "headliner": true,
-          "name": "Otay:onii",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "punk",
-            "hardcore",
-            "grindcore",
-            "powerviolence",
-            "metal"
-          ],
-          "headliner": false,
-          "name": "The HIRS Collective",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "grindcore",
-            "sludge-metal",
-            "metal"
-          ],
-          "headliner": false,
-          "name": "Fed Ash",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2027-01-09",
-      "doors": "7:00 PM",
-      "ends": "2027-01-09T23:00:00-05:00",
-      "genres": [
-        "grindcore",
-        "metal",
-        "sludge-metal",
-        "hardcore",
-        "powerviolence",
-        "punk",
-        "alternative",
-        "electronic",
-        "experimental"
-      ],
-      "heading": null,
-      "id": "show-tv-eye-43532075",
-      "label": "METAL",
-      "liking": null,
-      "night": "Saturday, January 9",
-      "particulars": [],
-      "pick": null,
-      "starts": "2027-01-09T19:00:00-05:00",
-      "tickets": "https://www.songkick.com/concerts/43532075-otayonii-at-tv-eye",
-      "title": "Otay:onii",
-      "uid": "13888@nycmetal",
-      "venue": "tv-eye",
-      "verdict": "metal",
-      "why": []
-    },
-    {
-      "acts": [
-        {
           "filing": "unfiled",
           "genres": [],
           "headliner": false,
@@ -7994,6 +7125,86 @@
       "venue": "the-broadway",
       "verdict": "heavy",
       "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "electronic",
+            "alternative",
+            "experimental"
+          ],
+          "headliner": true,
+          "name": "Otay:onii",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "punk",
+            "hardcore",
+            "grindcore",
+            "powerviolence",
+            "metal"
+          ],
+          "headliner": false,
+          "name": "The HIRS Collective",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "grindcore",
+            "sludge-metal",
+            "metal"
+          ],
+          "headliner": false,
+          "name": "Fed Ash",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Hirs",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-09",
+      "doors": "7:30 PM",
+      "ends": "2027-01-09T23:30:00-05:00",
+      "genres": [
+        "grindcore",
+        "metal",
+        "sludge-metal",
+        "hardcore",
+        "powerviolence",
+        "punk",
+        "alternative",
+        "electronic",
+        "experimental"
+      ],
+      "heading": null,
+      "id": "show-tv-eye-43532075",
+      "label": "METAL",
+      "liking": "maybe",
+      "night": "Saturday, January 9",
+      "particulars": [],
+      "pick": "MAYBE",
+      "starts": "2027-01-09T19:30:00-05:00",
+      "tickets": "https://www.songkick.com/concerts/43532075-otayonii-at-tv-eye",
+      "title": "Otay:onii",
+      "uid": "13888@nycmetal",
+      "venue": "tv-eye",
+      "verdict": "metal",
+      "why": [
+        "near Agoraphobic Nosebleed"
+      ]
     },
     {
       "acts": [],
@@ -14244,7 +13455,7 @@
       "liking": null,
       "night": "Sunday, January 17",
       "particulars": [
-        "$15.76",
+        "$26.27",
         "21+",
         "presented by Saint Vitus"
       ],
@@ -14602,7 +13813,8 @@
       "liking": null,
       "night": "Monday, January 18",
       "particulars": [
-        "16+"
+        "16+",
+        "CANCELLED"
       ],
       "pick": null,
       "starts": "2027-01-18T19:00:00-05:00",
@@ -61062,6 +60274,27 @@
       "why": []
     },
     {
+      "acts": [],
+      "date": "2027-09-11",
+      "doors": "1:00 PM",
+      "ends": "2027-09-11T17:00:00-04:00",
+      "genres": [],
+      "heading": "New York Liberty v. Washington Mystics: Pre-Game Pass (Watch Warm-Ups)",
+      "id": "show-barclays-center-16dZZ_bPyG7Do4p",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Saturday, September 11",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-09-11T13:00:00-04:00",
+      "tickets": "https://www.ticketmaster.com/new-york-liberty-v-washington-mystics-brooklyn-new-york-09-11-2027/event/3000658979ED1556",
+      "title": "New York Liberty v. Washington Mystics: Pre-Game Pass (Watch Warm-Ups)",
+      "uid": "61058@nycmetal",
+      "venue": "barclays-center",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
       "acts": [
         {
           "filing": "strong",
@@ -61631,7 +60864,7 @@
       "ahead": "30 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
-      "read": "read Dec 30, 10:25 PM",
+      "read": "read Dec 31, 4:23 AM",
       "slug": "alphaville",
       "url": "https://www.alphavillebk.com/"
     },
@@ -61639,7 +60872,7 @@
       "ahead": "96 shows ahead",
       "name": "Barclays Center",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 30, 10:26 PM",
+      "read": "read Dec 31, 4:24 AM",
       "slug": "barclays-center",
       "url": "https://www.barclayscenter.com/"
     },
@@ -61655,12 +60888,12 @@
       "ahead": "65 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 30, 10:26 PM",
+      "read": "read Dec 31, 4:24 AM",
       "slug": "beacon-theatre",
       "url": "https://www.msg.com/beacon-theatre"
     },
     {
-      "ahead": "47 shows ahead",
+      "ahead": "46 shows ahead",
       "name": "Berlin",
       "neighborhood": "East Village",
       "read": "read Dec 30, 4:24 AM",
@@ -61668,10 +60901,10 @@
       "url": "https://berlin.nyc/"
     },
     {
-      "ahead": "71 shows ahead",
+      "ahead": "70 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 30, 10:26 PM",
+      "read": "read Dec 31, 4:24 AM",
       "slug": "bowery-ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/"
     },
@@ -61684,10 +60917,10 @@
       "url": "https://bronxlandia.nyc/"
     },
     {
-      "ahead": "58 shows ahead",
+      "ahead": "56 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 30, 10:26 PM",
+      "read": "read Dec 31, 4:24 AM",
       "slug": "brooklyn-bowl",
       "url": "https://www.brooklynbowl.com/brooklyn"
     },
@@ -61695,7 +60928,7 @@
       "ahead": "55 shows ahead",
       "name": "Brooklyn Paramount",
       "neighborhood": "Downtown Brooklyn",
-      "read": "read Dec 30, 10:26 PM",
+      "read": "read Dec 31, 4:24 AM",
       "slug": "brooklyn-paramount",
       "url": "https://www.brooklynparamount.com/"
     },
@@ -61703,7 +60936,7 @@
       "ahead": "43 shows ahead",
       "name": "Brooklyn Steel",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 30, 10:26 PM",
+      "read": "read Dec 31, 4:24 AM",
       "slug": "brooklyn-steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
@@ -61711,7 +60944,7 @@
       "ahead": "34 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 30, 10:26 PM",
+      "read": "read Dec 31, 4:24 AM",
       "slug": "cassette",
       "url": "https://dice.fm/venue/cassette-922xo"
     },
@@ -61719,7 +60952,7 @@
       "ahead": "3 shows ahead",
       "name": "Citi Field",
       "neighborhood": "Flushing",
-      "read": "read Dec 30, 10:30 PM",
+      "read": "read Dec 31, 4:28 AM",
       "slug": "citi-field",
       "url": "https://www.mlb.com/mets/ballpark"
     },
@@ -61732,10 +60965,10 @@
       "url": "https://dromnyc.com/"
     },
     {
-      "ahead": "18 shows ahead",
+      "ahead": "17 shows ahead",
       "name": "Elsewhere",
       "neighborhood": "Bushwick",
-      "read": "read Dec 30, 10:27 PM",
+      "read": "read Dec 31, 4:25 AM",
       "slug": "elsewhere",
       "url": "https://www.elsewhere.club/"
     },
@@ -61743,15 +60976,15 @@
       "ahead": "9 shows ahead",
       "name": "Forest Hills Stadium",
       "neighborhood": "Forest Hills",
-      "read": "read Dec 30, 10:27 PM",
+      "read": "read Dec 31, 4:25 AM",
       "slug": "forest-hills-stadium",
       "url": "https://www.foresthillsstadium.com/"
     },
     {
-      "ahead": "15 shows ahead",
+      "ahead": "14 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
-      "read": "read Dec 30, 10:27 PM",
+      "read": "read Dec 31, 4:25 AM",
       "slug": "gold-sounds",
       "url": "https://www.goldsounds.bar/"
     },
@@ -61759,7 +60992,7 @@
       "ahead": "73 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
-      "read": "read Dec 30, 10:27 PM",
+      "read": "read Dec 31, 4:26 AM",
       "slug": "gramercy-theatre",
       "url": "https://www.thegramercytheatre.com/"
     },
@@ -61767,7 +61000,7 @@
       "ahead": "1 show ahead",
       "name": "Hammerstein Ballroom",
       "neighborhood": "Midtown",
-      "read": "read Dec 30, 10:27 PM",
+      "read": "read Dec 31, 4:26 AM",
       "slug": "hammerstein-ballroom",
       "url": "https://www.themanhattancenter.com/"
     },
@@ -61775,7 +61008,7 @@
       "ahead": "64 shows ahead",
       "name": "Irving Plaza",
       "neighborhood": "Union Square",
-      "read": "read Dec 30, 10:27 PM",
+      "read": "read Dec 31, 4:26 AM",
       "slug": "irving-plaza",
       "url": "https://www.irvingplaza.com/"
     },
@@ -61783,7 +61016,7 @@
       "ahead": "3 shows ahead",
       "name": "Kings Theatre",
       "neighborhood": "Flatbush",
-      "read": "read Dec 30, 10:27 PM",
+      "read": "read Dec 31, 4:26 AM",
       "slug": "kings-theatre",
       "url": "https://www.kingstheatre.com/"
     },
@@ -61796,10 +61029,10 @@
       "url": "https://knockdown.center/"
     },
     {
-      "ahead": "78 shows ahead",
+      "ahead": "77 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 30, 10:27 PM",
+      "read": "read Dec 31, 4:26 AM",
       "slug": "le-poisson-rouge",
       "url": "https://lpr.com/"
     },
@@ -61807,15 +61040,15 @@
       "ahead": "26 shows ahead",
       "name": "Lucky 13 Saloon",
       "neighborhood": "Gowanus",
-      "read": "read Dec 30, 10:29 PM",
+      "read": "read Dec 31, 4:28 AM",
       "slug": "lucky-13-saloon",
       "url": "https://www.lucky13saloon.com/"
     },
     {
-      "ahead": "29 shows ahead",
+      "ahead": "28 shows ahead",
       "name": "Madison Square Garden",
       "neighborhood": "Midtown",
-      "read": "read Dec 30, 10:28 PM",
+      "read": "read Dec 31, 4:27 AM",
       "slug": "madison-square-garden",
       "url": "https://www.msg.com/madison-square-garden"
     },
@@ -61823,20 +61056,20 @@
       "ahead": "3 shows ahead",
       "name": "Market Hotel",
       "neighborhood": "Bushwick",
-      "read": "read Dec 30, 10:28 PM",
+      "read": "read Dec 31, 4:27 AM",
       "slug": "market-hotel",
       "url": "https://www.markethotel.org/"
     },
     {
-      "ahead": "91 shows ahead",
+      "ahead": "90 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 30, 10:28 PM",
+      "read": "read Dec 31, 4:27 AM",
       "slug": "mercury-lounge",
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
     {
-      "ahead": "45 shows ahead",
+      "ahead": "43 shows ahead",
       "name": "Night Club 101",
       "neighborhood": "East Village",
       "read": "read Dec 30, 4:29 AM",
@@ -61847,7 +61080,7 @@
       "ahead": "8 shows ahead",
       "name": "Palladium Times Square",
       "neighborhood": "Times Square",
-      "read": "read Dec 30, 10:28 PM",
+      "read": "read Dec 31, 4:27 AM",
       "slug": "palladium-times-square",
       "url": "https://www.palladiumtimessquare.com/"
     },
@@ -61855,7 +61088,7 @@
       "ahead": "5 shows ahead",
       "name": "Pioneer Works",
       "neighborhood": "Red Hook",
-      "read": "read Dec 30, 10:30 PM",
+      "read": "read Dec 31, 4:28 AM",
       "slug": "pioneer-works",
       "url": "https://pioneerworks.org/"
     },
@@ -61863,7 +61096,7 @@
       "ahead": "28 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
-      "read": "read Dec 30, 10:28 PM",
+      "read": "read Dec 31, 4:27 AM",
       "slug": "racket",
       "url": "https://www.racketnyc.com/"
     },
@@ -61871,7 +61104,7 @@
       "ahead": "1 show ahead",
       "name": "Rubulad",
       "neighborhood": "Bushwick",
-      "read": "read Dec 30, 10:30 PM",
+      "read": "read Dec 31, 4:28 AM",
       "slug": "rubulad",
       "url": "https://www.songkick.com/venues/119067-rubulad"
     },
@@ -61879,15 +61112,15 @@
       "ahead": "30 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
-      "read": "read Dec 30, 10:29 PM",
+      "read": "read Dec 31, 4:27 AM",
       "slug": "saint-vitus",
       "url": "https://www.saintvitusbar.com/"
     },
     {
-      "ahead": "47 shows ahead",
+      "ahead": "46 shows ahead",
       "name": "Sony Hall",
       "neighborhood": "Times Square",
-      "read": "read Dec 30, 10:29 PM",
+      "read": "read Dec 31, 4:28 AM",
       "slug": "sony-hall",
       "url": "https://www.sonyhall.com/"
     },
@@ -61895,7 +61128,7 @@
       "ahead": "20 shows ahead",
       "name": "Terminal 5",
       "neighborhood": "Hell's Kitchen",
-      "read": "read Dec 30, 10:29 PM",
+      "read": "read Dec 31, 4:28 AM",
       "slug": "terminal-5",
       "url": "https://www.bowerypresents.com/terminal-5"
     },
@@ -61911,7 +61144,7 @@
       "ahead": "13 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
-      "read": "read Dec 30, 10:29 PM",
+      "read": "read Dec 31, 4:28 AM",
       "slug": "the-broadway",
       "url": "https://www.thebroadway.nyc/"
     },
@@ -61919,7 +61152,7 @@
       "ahead": "3 shows ahead",
       "name": "The Brooklyn Monarch",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 30, 10:26 PM",
+      "read": "read Dec 31, 4:24 AM",
       "slug": "brooklyn-monarch",
       "url": "https://www.thebrooklynmonarch.com/"
     },
@@ -61927,7 +61160,7 @@
       "ahead": "4 shows ahead",
       "name": "The Gutter",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 30, 10:30 PM",
+      "read": "read Dec 31, 4:28 AM",
       "slug": "the-gutter",
       "url": "https://gutterbarbowl.com/williamsburg"
     },
@@ -61943,7 +61176,7 @@
       "ahead": "1 show ahead",
       "name": "The Meadows",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 30, 10:29 PM",
+      "read": "read Dec 31, 4:28 AM",
       "slug": "the-meadows",
       "url": "https://www.thebrooklynmonarch.com/venues"
     },
@@ -61951,15 +61184,15 @@
       "ahead": "16 shows ahead",
       "name": "Trans-Pecos",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 30, 10:29 PM",
+      "read": "read Dec 31, 4:28 AM",
       "slug": "trans-pecos",
       "url": "https://www.thetranspecos.com/"
     },
     {
-      "ahead": "40 shows ahead",
+      "ahead": "39 shows ahead",
       "name": "TV Eye",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 30, 10:29 PM",
+      "read": "read Dec 31, 4:28 AM",
       "slug": "tv-eye",
       "url": "https://tveyenyc.com/"
     },
@@ -61967,7 +61200,7 @@
       "ahead": "5 shows ahead",
       "name": "Under the K Bridge Park",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 30, 10:30 PM",
+      "read": "read Dec 31, 4:28 AM",
       "slug": "under-the-k-bridge",
       "url": "https://underthekbridge.org/"
     },
@@ -61975,7 +61208,7 @@
       "ahead": "31 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 30, 10:30 PM",
+      "read": "read Dec 31, 4:28 AM",
       "slug": "union-pool",
       "url": "https://www.union-pool.com/"
     },
@@ -61983,7 +61216,7 @@
       "ahead": "34 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 30, 10:30 PM",
+      "read": "read Dec 31, 4:29 AM",
       "slug": "warsaw",
       "url": "https://www.warsawconcerts.com/"
     },
@@ -61991,7 +61224,7 @@
       "ahead": "51 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
-      "read": "read Dec 30, 10:31 PM",
+      "read": "read Dec 31, 4:29 AM",
       "slug": "webster-hall",
       "url": "https://www.websterhall.com/"
     }
