@@ -413,1353 +413,6 @@
   "shows": [
     {
       "acts": [],
-      "date": "2026-12-31",
-      "doors": "5:30 PM",
-      "ends": "2026-12-31T21:30:00-05:00",
-      "genres": [],
-      "heading": "ZARNA GARG: MILLION DOLLAR EXCUSES",
-      "id": "show-beacon-theatre-G5diZ_FXaFxuO",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T17:30:00-05:00",
-      "tickets": "https://www.ticketmaster.com/zarna-garg-million-dollar-excuses-new-york-new-york-12-31-2026/event/3B00648F89222360",
-      "title": "ZARNA GARG: MILLION DOLLAR EXCUSES",
-      "uid": "764@nycmetal",
-      "venue": "beacon-theatre",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "NEW YEAR'S EVE AT CASSETTE",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "DJ PRESKOOL",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "7:30 PM",
-      "ends": "2026-12-31T23:30:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-cassette-6b19ac595573b70001f41b58",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "Free",
-        "21+",
-        "presented by Cassette"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T19:30:00-05:00",
-      "tickets": "https://dice.fm/event/8veyg5-new-years-eve-at-cassette-31st-dec-cassette-new-york-city-tickets",
-      "title": "NEW YEAR'S EVE AT CASSETTE",
-      "uid": "24336@nycmetal",
-      "venue": "cassette",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rock",
-            "alternative",
-            "progressive-rock",
-            "jazz",
-            "funk",
-            "psychedelic-rock"
-          ],
-          "headliner": true,
-          "name": "Phish",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "7:30 PM",
-      "ends": "2026-12-31T23:30:00-05:00",
-      "genres": [
-        "alternative",
-        "funk",
-        "jazz",
-        "progressive-rock",
-        "psychedelic-rock",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-madison-square-garden-G5diZ_KV3MvXa",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T19:30:00-05:00",
-      "tickets": "https://www.ticketmaster.com/phish-new-york-new-york-12-31-2026/event/3B00653D12DC1F89",
-      "title": "Phish",
-      "uid": "1158@nycmetal",
-      "venue": "madison-square-garden",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2026-12-31",
-      "doors": "8:00 PM",
-      "ends": "2027-01-01T00:00:00-05:00",
-      "genres": [],
-      "heading": "Express Entry - Ripe - Not a Concert Ticket",
-      "id": "show-brooklyn-bowl-k7vGF_oR-uLlw",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [],
-      "pick": null,
-      "starts": "2026-12-31T20:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/express-entry-ripe-not-a-concert-brooklyn-new-york-12-31-2026/event/0000651BE135FAF2",
-      "title": "Express Entry - Ripe - Not a Concert Ticket",
-      "uid": "911@nycmetal",
-      "venue": "brooklyn-bowl",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "punk",
-            "goth-rock",
-            "noise"
-          ],
-          "headliner": true,
-          "name": "Genre is death",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative",
-            "pop"
-          ],
-          "headliner": false,
-          "name": "Abby Jeanne",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "punk"
-          ],
-          "headliner": false,
-          "name": "Anna Copa Cabanna",
-          "note": "Classified by hand",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative",
-            "garage-rock",
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Wolfmanhattan Project",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Bloodshot Bill",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "punk"
-          ],
-          "headliner": false,
-          "name": "Mala Vista",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Stones",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Jonathan Toubin",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "8:00 PM",
-      "ends": "2027-01-01T00:00:00-05:00",
-      "genres": [
-        "noise",
-        "punk",
-        "alternative",
-        "garage-rock",
-        "goth-rock",
-        "pop",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-tv-eye-43540854",
-      "label": "HEAVY",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [],
-      "pick": null,
-      "starts": "2026-12-31T20:00:00-05:00",
-      "tickets": "https://www.songkick.com/concerts/43540854-genre-is-death-at-tv-eye",
-      "title": "Genre is death",
-      "uid": "7998@nycmetal",
-      "venue": "tv-eye",
-      "verdict": "heavy",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "No Cover After Dark: NYE Edition",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "8:00 PM",
-      "ends": "2027-01-01T00:00:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-night-club-101-15128293",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T20:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/no-cover-after-dark-nye-night-club-101-tickets/15128293",
-      "title": "No Cover After Dark: NYE Edition",
-      "uid": "58875@nycmetal",
-      "venue": "night-club-101",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Doolittle",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Nowhere",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative",
-            "math-rock",
-            "indie-rock"
-          ],
-          "headliner": false,
-          "name": "little slicer",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "DJ Joshua",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "8:00 PM",
-      "ends": "2027-01-01T00:00:00-05:00",
-      "genres": [
-        "alternative",
-        "hip-hop",
-        "indie-rock",
-        "math-rock",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-gold-sounds-6b2300f1d7063600012c0e44",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "Free",
-        "21+",
-        "SOLD OUT",
-        "presented by Gold Sounds"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T20:00:00-05:00",
-      "tickets": "https://dice.fm/event/8vexa7-nye-show-free-doolittle-nowhere-little-slicer-dj-joshua-31st-dec-gold-sounds-new-york-tickets",
-      "title": "NYE show FREE! Doolittle // Nowhere // Little Slicer // DJ Joshua",
-      "uid": "47464@nycmetal",
-      "venue": "gold-sounds",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "heavy-metal"
-          ],
-          "headliner": true,
-          "name": "Ripe",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "8:00 PM",
-      "ends": "2027-01-01T00:00:00-05:00",
-      "genres": [
-        "heavy-metal"
-      ],
-      "heading": null,
-      "id": "show-brooklyn-bowl-k7vGF_oRLxR4q",
-      "label": "METAL",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [],
-      "pick": null,
-      "starts": "2026-12-31T20:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/ripe-brooklyn-new-york-12-31-2026/event/0000651BDF8AF55D",
-      "title": "Ripe",
-      "uid": "912@nycmetal",
-      "venue": "brooklyn-bowl",
-      "verdict": "metal",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "New Year’s Eve 2026",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "8:00 PM",
-      "ends": "2027-01-01T00:00:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-le-poisson-rouge-72567",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "$29.99-$2,249.99",
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T20:00:00-05:00",
-      "tickets": "https://lpr.com/lpr_events/nye27nyc/",
-      "title": "Rose Gold Presents: New Year’s Eve 2026",
-      "uid": "39510@nycmetal",
-      "venue": "le-poisson-rouge",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rock",
-            "indie-rock",
-            "pop",
-            "indie-pop",
-            "garage-rock"
-          ],
-          "headliner": true,
-          "name": "Strange Neighbors",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "rock",
-            "indie-pop"
-          ],
-          "headliner": false,
-          "name": "Les Sans Culottes",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "8:00 PM",
-      "ends": "2027-01-01T00:00:00-05:00",
-      "genres": [
-        "garage-rock",
-        "indie-pop",
-        "indie-rock",
-        "pop",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-rubulad-43563320",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [],
-      "pick": null,
-      "starts": "2026-12-31T20:00:00-05:00",
-      "tickets": "https://www.songkick.com/concerts/43563320-strange-neighbors-at-rubulad",
-      "title": "Strange Neighbors",
-      "uid": "19969@nycmetal",
-      "venue": "rubulad",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Telescreens New Years Eve Residency Night 1",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "alternative",
-            "punk",
-            "rock",
-            "indie-rock",
-            "indie-pop"
-          ],
-          "headliner": false,
-          "name": "Persona 749",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Torture and the Desert Spiders",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "The Telescreens",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "8:00 PM",
-      "ends": "2027-01-01T00:00:00-05:00",
-      "genres": [
-        "punk",
-        "alternative",
-        "indie-pop",
-        "indie-rock",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-alphaville-6b073a6914cafa0001b6c9ff",
-      "label": "HEAVY",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "$20.42",
-        "21+",
-        "OFF SALE",
-        "presented by ALPHAVILLE"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T20:00:00-05:00",
-      "tickets": "https://dice.fm/event/bvl2vk-telescreens-new-years-eve-residency-night-1-w-persona-749-torture-and-the-desert-spiders-31st-dec-alphaville-new-york-tickets",
-      "title": "Telescreens New Years Eve Residency Night 1 w/ Persona 749, Torture and the Desert Spiders",
-      "uid": "24284@nycmetal",
-      "venue": "alphaville",
-      "verdict": "heavy",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "The DJ Amsal Experience",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "world"
-          ],
-          "headliner": false,
-          "name": "Dr. Srimix",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "DJ Anupya",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "electronic"
-          ],
-          "headliner": false,
-          "name": "Sidd Kel",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "8:00 PM",
-      "ends": "2027-01-01T00:00:00-05:00",
-      "genres": [
-        "electronic",
-        "world"
-      ],
-      "heading": null,
-      "id": "show-racket-1680083",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T20:00:00-05:00",
-      "tickets": "https://www.axs.com/events/1680083/the-dj-amsal-experience-tickets",
-      "title": "The DJ Amsal Experience",
-      "uid": "5832@nycmetal",
-      "venue": "racket",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "BEEN CATCHER",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "ILMHAY",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "James Ivy DJ",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "9:00 PM",
-      "ends": "2027-01-01T01:00:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-night-club-101-15079433",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "21+",
-        "SOLD OUT"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T21:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/been-catcher-ilmhay-james-ivy-night-club-101-tickets/15079433",
-      "title": "BEEN CATCHER, ILMHAY, James Ivy DJ",
-      "uid": "11378@nycmetal",
-      "venue": "night-club-101",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "dance",
-            "electronic",
-            "house"
-          ],
-          "headliner": true,
-          "name": "Ian Asher",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "AXELA",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "9:00 PM",
-      "ends": "2027-01-01T01:00:00-05:00",
-      "genres": [
-        "dance",
-        "electronic",
-        "house"
-      ],
-      "heading": null,
-      "id": "show-terminal-5-1645177",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T21:00:00-05:00",
-      "tickets": "https://www.axs.com/events/1645177/ian-asher-tickets",
-      "title": "Ian Asher",
-      "uid": "5909@nycmetal",
-      "venue": "terminal-5",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "dance",
-            "electronic"
-          ],
-          "headliner": true,
-          "name": "Marc Rebillet",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "9:00 PM",
-      "ends": "2027-01-01T01:00:00-05:00",
-      "genres": [
-        "dance",
-        "electronic"
-      ],
-      "heading": null,
-      "id": "show-bowery-ballroom-k7vGF_3EIY50z",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [],
-      "pick": null,
-      "starts": "2026-12-31T21:00:00-05:00",
-      "tickets": "https://www.ticketmaster.com/marc-rebillet-new-york-new-york-12-31-2026/event/00006529E8C0B938",
-      "title": "Marc Rebillet",
-      "uid": "834@nycmetal",
-      "venue": "bowery-ballroom",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "New Year's Eve: Time Travel",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "techno"
-          ],
-          "headliner": false,
-          "name": "Andi",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "80's Baby",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Ohaileigh",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "metal",
-            "death-metal"
-          ],
-          "headliner": false,
-          "name": "Boiled Angel",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "noise"
-          ],
-          "headliner": false,
-          "name": "Pharmakon",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "electronic"
-          ],
-          "headliner": false,
-          "name": "Anarchy 99",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Hatechild",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "9:00 PM",
-      "ends": "2027-01-01T01:00:00-05:00",
-      "genres": [
-        "death-metal",
-        "metal",
-        "nu-metal",
-        "noise",
-        "electronic",
-        "techno"
-      ],
-      "heading": null,
-      "id": "show-saint-vitus-6b1adc432c81f4000188fc3b",
-      "label": "METAL",
-      "liking": "maybe",
-      "night": "Thursday, December 31",
-      "particulars": [
-        "21+",
-        "SOLD OUT",
-        "presented by Saint Vitus"
-      ],
-      "pick": "MAYBE",
-      "starts": "2026-12-31T21:00:00-05:00",
-      "tickets": "https://dice.fm/event/vv3ryv-new-years-eve-time-travel-31st-dec-saint-vitus-new-york-city-tickets",
-      "title": "New Year's Eve: Time Travel",
-      "uid": "28555@nycmetal",
-      "venue": "saint-vitus",
-      "verdict": "metal",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "NYE 2027",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "9:00 PM",
-      "ends": "2027-01-01T01:00:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-union-pool-6b162eed8a80c70001a45fb6",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "Free",
-        "presented by Union Pool"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T21:00:00-05:00",
-      "tickets": "https://dice.fm/event/5w396l-nye-2027-31st-dec-union-pool-new-york-tickets",
-      "title": "NYE 2027",
-      "uid": "11706@nycmetal",
-      "venue": "union-pool",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "Club 90s: Heated Rivalry Night New Year's Eve",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "9:30 PM",
-      "ends": "2027-01-01T01:30:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-webster-hall-1704391",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "18+",
-        "CANCELLED",
-        "presented by Club 90s"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T21:30:00-05:00",
-      "tickets": "https://www.axs.com/events/1704391/club-90s-heated-rivalry-night-new-years-eve-tickets",
-      "title": "Club 90s: Heated Rivalry Night New Year's Eve",
-      "uid": "5786@nycmetal",
-      "venue": "webster-hall",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rock"
-          ],
-          "headliner": true,
-          "name": "The Red Party",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "9:30 PM",
-      "ends": "2027-01-01T01:30:00-05:00",
-      "genres": [
-        "rock"
-      ],
-      "heading": "FOREVER YOUNG: The Annual New Year's Eve New Year Celebration",
-      "id": "show-mercury-lounge-k7vGF_9dXbo2V",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [],
-      "pick": null,
-      "starts": "2026-12-31T21:30:00-05:00",
-      "tickets": "https://www.ticketmaster.com/forever-young-the-annual-new-years-new-york-new-york-12-31-2026/event/00006570FE6113F4",
-      "title": "FOREVER YOUNG: The Annual New Year's Eve New Year Celebration",
-      "uid": "1223@nycmetal",
-      "venue": "mercury-lounge",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [],
-      "date": "2026-12-31",
-      "doors": "10:00 PM",
-      "ends": "2027-01-01T02:00:00-05:00",
-      "genres": [],
-      "heading": "New Fears Eve",
-      "id": "show-lucky-13-saloon-flyer:ecc25add8339:0",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "$30 cover",
-        "presented by New Fear City"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T22:00:00-05:00",
-      "tickets": "https://newfearcity.bigcartel.com/product/new-fear-city-presents-new-fears-eve",
-      "title": "New Fears Eve",
-      "uid": "50156@nycmetal",
-      "venue": "lucky-13-saloon",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "pop"
-          ],
-          "headliner": true,
-          "name": "SONofMIDI",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "10:00 PM",
-      "ends": "2027-01-01T02:00:00-05:00",
-      "genres": [
-        "pop"
-      ],
-      "heading": null,
-      "id": "show-berlin-15095343",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T22:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-berlin-tickets/15095343",
-      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-      "uid": "15479@nycmetal",
-      "venue": "berlin",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "dance"
-          ],
-          "headliner": true,
-          "name": "DJ",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "10:00 PM",
-      "ends": "2027-01-01T02:00:00-05:00",
-      "genres": [
-        "dance"
-      ],
-      "heading": null,
-      "id": "show-bowery-electric-15095043",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T22:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/new-years-eve-party-2027-bowery-palace-tickets/15095043",
-      "title": "NEW YEAR'S EVE PARTY 2027 with 2-HOURS OPEN BAR and Midnight Toast",
-      "uid": "15665@nycmetal",
-      "venue": "bowery-electric",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "reggae"
-          ],
-          "headliner": true,
-          "name": "Reggae Fest",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "10:00 PM",
-      "ends": "2027-01-01T02:00:00-05:00",
-      "genres": [
-        "reggae"
-      ],
-      "heading": null,
-      "id": "show-brooklyn-paramount-k7vGF_95Ft6LP",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T22:00:00-05:00",
-      "tickets": "https://www.universe.com/events/reggae-fest-new-years-eve-all-black-affair-at-bk-paramount-tickets-850BPG",
-      "title": "NYE: Reggae Fest",
-      "uid": "952@nycmetal",
-      "venue": "brooklyn-paramount",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "electronic"
-          ],
-          "headliner": true,
-          "name": "William Black",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "SPORTMODE",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "echod",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "10:00 PM",
-      "ends": "2027-01-01T02:00:00-05:00",
-      "genres": [
-        "electronic"
-      ],
-      "heading": null,
-      "id": "show-brooklyn-steel-1610753",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T22:00:00-05:00",
-      "tickets": "https://www.axs.com/events/1610753/william-black-new-years-eve-tickets",
-      "title": "William Black New Year's Eve",
-      "uid": "5868@nycmetal",
-      "venue": "brooklyn-steel",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "dance"
-          ],
-          "headliner": true,
-          "name": "San Pacho",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Ben Miller",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "electronic"
-          ],
-          "headliner": false,
-          "name": "MARTA",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "folk",
-            "alternative"
-          ],
-          "headliner": false,
-          "name": "SORAYA",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "indie-rock",
-            "rock",
-            "alternative"
-          ],
-          "headliner": false,
-          "name": "Glass Halo",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "ZIGGGY",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "pop-punk"
-          ],
-          "headliner": false,
-          "name": "Valencia",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "KAÏ",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "electronic"
-          ],
-          "headliner": false,
-          "name": "CatLadyHi",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Camila Wolfe",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Jeny Michelle",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "10:30 PM",
-      "ends": "2027-01-01T02:30:00-05:00",
-      "genres": [
-        "alternative",
-        "dance",
-        "electronic",
-        "folk",
-        "indie-rock",
-        "pop-punk",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-elsewhere-6ac3eb856c20d30001932c50",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "21+",
-        "SOLD OUT",
-        "presented by Elsewhere"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T22:30:00-05:00",
-      "tickets": "https://dice.fm/event/wwnx7g-elsewhere-new-years-eve-san-pacho-ben-miller-marta-soraya-glass-halo-b2b-zigggy-more-31st-dec-elsewhere-brooklyn-new-york-tickets",
-      "title": "Elsewhere New Year's Eve: San Pacho, Ben Miller, MARTA, Soraya, Glass Halo b2b ZIGGGY + more",
-      "uid": "168@nycmetal",
-      "venue": "elsewhere",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "NYE 2K26",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "11:00 PM",
-      "ends": "2027-01-01T03:00:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-trans-pecos-167926",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [
-        "18+"
-      ],
-      "pick": null,
-      "starts": "2026-12-31T23:00:00-05:00",
-      "tickets": "https://tickets.venuepilot.com/e/helltekk-2026-12-31-trans-pecos-ridgewood-queens-8568b0",
-      "title": "HELLTEKK PRESENTS NYE 2K26",
-      "uid": "7979@nycmetal",
-      "venue": "trans-pecos",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "NEW YEARS EVE with ALL NIGHT THING",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2026-12-31",
-      "doors": "TBA",
-      "ends": "2027-01-01T00:00:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-the-broadway-6b2aee64f791f9283787e0f0",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Thursday, December 31",
-      "particulars": [],
-      "pick": null,
-      "starts": null,
-      "tickets": "https://www.thebroadway.nyc/showcalendar/new-years-eve-with-all-night-thing",
-      "title": "NEW YEARS EVE with ALL NIGHT THING",
-      "uid": "47955@nycmetal",
-      "venue": "the-broadway",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [],
       "date": "2027-01-01",
       "doors": "4:30 PM",
       "ends": "2027-01-01T20:30:00-05:00",
@@ -21902,7 +20555,7 @@
         "country"
       ],
       "heading": null,
-      "id": "show-bowery-electric-15104403",
+      "id": "show-bowery-electric-14302844",
       "label": "OTHER",
       "liking": null,
       "night": "Saturday, January 30",
@@ -21911,9 +20564,9 @@
       ],
       "pick": null,
       "starts": "2027-01-30T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/15104403",
+      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/14302844",
       "title": "Bronwyn with The Wildmans",
-      "uid": "25559@nycmetal",
+      "uid": "10889@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other",
       "why": []
@@ -21946,7 +20599,7 @@
         "country"
       ],
       "heading": null,
-      "id": "show-bowery-electric-14302844",
+      "id": "show-bowery-electric-15104403",
       "label": "OTHER",
       "liking": null,
       "night": "Saturday, January 30",
@@ -21955,9 +20608,9 @@
       ],
       "pick": null,
       "starts": "2027-01-30T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/14302844",
+      "tickets": "https://www.ticketweb.com/event/bronwyn-with-the-wildmans-bowery-palace-tickets/15104403",
       "title": "Bronwyn with The Wildmans",
-      "uid": "10889@nycmetal",
+      "uid": "25559@nycmetal",
       "venue": "bowery-electric",
       "verdict": "other",
       "why": []
@@ -60978,10 +59631,10 @@
   ],
   "venues": [
     {
-      "ahead": "31 shows ahead",
+      "ahead": "30 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
-      "read": "read Dec 31, 10:27 PM",
+      "read": "read Jan 1, 4:24 AM",
       "slug": "alphaville",
       "url": "https://www.alphavillebk.com/"
     },
@@ -60989,7 +59642,7 @@
       "ahead": "96 shows ahead",
       "name": "Barclays Center",
       "neighborhood": "Prospect Heights",
-      "read": "read Dec 31, 10:27 PM",
+      "read": "read Jan 1, 4:24 AM",
       "slug": "barclays-center",
       "url": "https://www.barclayscenter.com/"
     },
@@ -61002,15 +59655,15 @@
       "url": "https://www.barfreda.com/"
     },
     {
-      "ahead": "65 shows ahead",
+      "ahead": "64 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
-      "read": "read Dec 31, 10:27 PM",
+      "read": "read Jan 1, 4:24 AM",
       "slug": "beacon-theatre",
       "url": "https://www.msg.com/beacon-theatre"
     },
     {
-      "ahead": "46 shows ahead",
+      "ahead": "45 shows ahead",
       "name": "Berlin",
       "neighborhood": "East Village",
       "read": "read Dec 30, 4:24 AM",
@@ -61018,10 +59671,10 @@
       "url": "https://berlin.nyc/"
     },
     {
-      "ahead": "70 shows ahead",
+      "ahead": "69 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 31, 10:27 PM",
+      "read": "read Jan 1, 4:24 AM",
       "slug": "bowery-ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/"
     },
@@ -61034,34 +59687,34 @@
       "url": "https://bronxlandia.nyc/"
     },
     {
-      "ahead": "56 shows ahead",
+      "ahead": "54 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 31, 10:28 PM",
+      "read": "read Jan 1, 4:25 AM",
       "slug": "brooklyn-bowl",
       "url": "https://www.brooklynbowl.com/brooklyn"
     },
     {
-      "ahead": "55 shows ahead",
+      "ahead": "54 shows ahead",
       "name": "Brooklyn Paramount",
       "neighborhood": "Downtown Brooklyn",
-      "read": "read Dec 31, 10:28 PM",
+      "read": "read Jan 1, 4:25 AM",
       "slug": "brooklyn-paramount",
       "url": "https://www.brooklynparamount.com/"
     },
     {
-      "ahead": "43 shows ahead",
+      "ahead": "42 shows ahead",
       "name": "Brooklyn Steel",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 31, 10:28 PM",
+      "read": "read Jan 1, 4:25 AM",
       "slug": "brooklyn-steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
     {
-      "ahead": "34 shows ahead",
+      "ahead": "33 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 31, 10:28 PM",
+      "read": "read Jan 1, 4:25 AM",
       "slug": "cassette",
       "url": "https://dice.fm/venue/cassette-922xo"
     },
@@ -61069,7 +59722,7 @@
       "ahead": "3 shows ahead",
       "name": "Citi Field",
       "neighborhood": "Flushing",
-      "read": "read Dec 31, 10:31 PM",
+      "read": "read Jan 1, 4:28 AM",
       "slug": "citi-field",
       "url": "https://www.mlb.com/mets/ballpark"
     },
@@ -61082,10 +59735,10 @@
       "url": "https://dromnyc.com/"
     },
     {
-      "ahead": "17 shows ahead",
+      "ahead": "16 shows ahead",
       "name": "Elsewhere",
       "neighborhood": "Bushwick",
-      "read": "read Dec 31, 10:28 PM",
+      "read": "read Jan 1, 4:25 AM",
       "slug": "elsewhere",
       "url": "https://www.elsewhere.club/"
     },
@@ -61093,15 +59746,15 @@
       "ahead": "9 shows ahead",
       "name": "Forest Hills Stadium",
       "neighborhood": "Forest Hills",
-      "read": "read Dec 31, 10:29 PM",
+      "read": "read Jan 1, 4:26 AM",
       "slug": "forest-hills-stadium",
       "url": "https://www.foresthillsstadium.com/"
     },
     {
-      "ahead": "14 shows ahead",
+      "ahead": "13 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
-      "read": "read Dec 31, 10:29 PM",
+      "read": "read Jan 1, 4:26 AM",
       "slug": "gold-sounds",
       "url": "https://www.goldsounds.bar/"
     },
@@ -61109,7 +59762,7 @@
       "ahead": "73 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
-      "read": "read Dec 31, 10:29 PM",
+      "read": "read Jan 1, 4:26 AM",
       "slug": "gramercy-theatre",
       "url": "https://www.thegramercytheatre.com/"
     },
@@ -61117,7 +59770,7 @@
       "ahead": "1 show ahead",
       "name": "Hammerstein Ballroom",
       "neighborhood": "Midtown",
-      "read": "read Dec 31, 10:29 PM",
+      "read": "read Jan 1, 4:26 AM",
       "slug": "hammerstein-ballroom",
       "url": "https://www.themanhattancenter.com/"
     },
@@ -61125,7 +59778,7 @@
       "ahead": "64 shows ahead",
       "name": "Irving Plaza",
       "neighborhood": "Union Square",
-      "read": "read Dec 31, 10:29 PM",
+      "read": "read Jan 1, 4:26 AM",
       "slug": "irving-plaza",
       "url": "https://www.irvingplaza.com/"
     },
@@ -61133,7 +59786,7 @@
       "ahead": "3 shows ahead",
       "name": "Kings Theatre",
       "neighborhood": "Flatbush",
-      "read": "read Dec 31, 10:29 PM",
+      "read": "read Jan 1, 4:26 AM",
       "slug": "kings-theatre",
       "url": "https://www.kingstheatre.com/"
     },
@@ -61146,26 +59799,26 @@
       "url": "https://knockdown.center/"
     },
     {
-      "ahead": "77 shows ahead",
+      "ahead": "76 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Dec 31, 10:29 PM",
+      "read": "read Jan 1, 4:26 AM",
       "slug": "le-poisson-rouge",
       "url": "https://lpr.com/"
     },
     {
-      "ahead": "26 shows ahead",
+      "ahead": "25 shows ahead",
       "name": "Lucky 13 Saloon",
       "neighborhood": "Gowanus",
-      "read": "read Dec 31, 10:31 PM",
+      "read": "read Jan 1, 4:28 AM",
       "slug": "lucky-13-saloon",
       "url": "https://www.lucky13saloon.com/"
     },
     {
-      "ahead": "28 shows ahead",
+      "ahead": "27 shows ahead",
       "name": "Madison Square Garden",
       "neighborhood": "Midtown",
-      "read": "read Dec 31, 10:30 PM",
+      "read": "read Jan 1, 4:27 AM",
       "slug": "madison-square-garden",
       "url": "https://www.msg.com/madison-square-garden"
     },
@@ -61173,20 +59826,20 @@
       "ahead": "3 shows ahead",
       "name": "Market Hotel",
       "neighborhood": "Bushwick",
-      "read": "read Dec 31, 10:30 PM",
+      "read": "read Jan 1, 4:27 AM",
       "slug": "market-hotel",
       "url": "https://www.markethotel.org/"
     },
     {
-      "ahead": "90 shows ahead",
+      "ahead": "89 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
-      "read": "read Dec 31, 10:30 PM",
+      "read": "read Jan 1, 4:27 AM",
       "slug": "mercury-lounge",
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
     {
-      "ahead": "43 shows ahead",
+      "ahead": "41 shows ahead",
       "name": "Night Club 101",
       "neighborhood": "East Village",
       "read": "read Dec 30, 4:29 AM",
@@ -61197,7 +59850,7 @@
       "ahead": "8 shows ahead",
       "name": "Palladium Times Square",
       "neighborhood": "Times Square",
-      "read": "read Dec 31, 10:30 PM",
+      "read": "read Jan 1, 4:27 AM",
       "slug": "palladium-times-square",
       "url": "https://www.palladiumtimessquare.com/"
     },
@@ -61205,20 +59858,20 @@
       "ahead": "5 shows ahead",
       "name": "Pioneer Works",
       "neighborhood": "Red Hook",
-      "read": "read Dec 31, 10:31 PM",
+      "read": "read Jan 1, 4:28 AM",
       "slug": "pioneer-works",
       "url": "https://pioneerworks.org/"
     },
     {
-      "ahead": "28 shows ahead",
+      "ahead": "27 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
-      "read": "read Dec 31, 10:30 PM",
+      "read": "read Jan 1, 4:27 AM",
       "slug": "racket",
       "url": "https://www.racketnyc.com/"
     },
     {
-      "ahead": "1 show ahead",
+      "ahead": "0 shows ahead",
       "name": "Rubulad",
       "neighborhood": "Bushwick",
       "read": "read Dec 31, 10:31 PM",
@@ -61226,10 +59879,10 @@
       "url": "https://www.songkick.com/venues/119067-rubulad"
     },
     {
-      "ahead": "30 shows ahead",
+      "ahead": "29 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
-      "read": "read Dec 31, 10:30 PM",
+      "read": "read Jan 1, 4:27 AM",
       "slug": "saint-vitus",
       "url": "https://www.saintvitusbar.com/"
     },
@@ -61237,20 +59890,20 @@
       "ahead": "46 shows ahead",
       "name": "Sony Hall",
       "neighborhood": "Times Square",
-      "read": "read Dec 31, 10:31 PM",
+      "read": "read Jan 1, 4:28 AM",
       "slug": "sony-hall",
       "url": "https://www.sonyhall.com/"
     },
     {
-      "ahead": "20 shows ahead",
+      "ahead": "19 shows ahead",
       "name": "Terminal 5",
       "neighborhood": "Hell's Kitchen",
-      "read": "read Dec 31, 10:31 PM",
+      "read": "read Jan 1, 4:28 AM",
       "slug": "terminal-5",
       "url": "https://www.bowerypresents.com/terminal-5"
     },
     {
-      "ahead": "52 shows ahead",
+      "ahead": "51 shows ahead",
       "name": "The Bowery Electric",
       "neighborhood": "East Village",
       "read": "read Dec 30, 4:25 AM",
@@ -61258,10 +59911,10 @@
       "url": "https://www.theboweryelectric.com/"
     },
     {
-      "ahead": "13 shows ahead",
+      "ahead": "12 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
-      "read": "read Dec 31, 10:31 PM",
+      "read": "read Jan 1, 4:28 AM",
       "slug": "the-broadway",
       "url": "https://www.thebroadway.nyc/"
     },
@@ -61269,7 +59922,7 @@
       "ahead": "3 shows ahead",
       "name": "The Brooklyn Monarch",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 31, 10:28 PM",
+      "read": "read Jan 1, 4:25 AM",
       "slug": "brooklyn-monarch",
       "url": "https://www.thebrooklynmonarch.com/"
     },
@@ -61277,7 +59930,7 @@
       "ahead": "4 shows ahead",
       "name": "The Gutter",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 31, 10:31 PM",
+      "read": "read Jan 1, 4:28 AM",
       "slug": "the-gutter",
       "url": "https://gutterbarbowl.com/williamsburg"
     },
@@ -61293,23 +59946,23 @@
       "ahead": "1 show ahead",
       "name": "The Meadows",
       "neighborhood": "East Williamsburg",
-      "read": "read Dec 31, 10:31 PM",
+      "read": "read Jan 1, 4:28 AM",
       "slug": "the-meadows",
       "url": "https://www.thebrooklynmonarch.com/venues"
     },
     {
-      "ahead": "16 shows ahead",
+      "ahead": "15 shows ahead",
       "name": "Trans-Pecos",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 31, 10:31 PM",
+      "read": "read Jan 1, 4:28 AM",
       "slug": "trans-pecos",
       "url": "https://www.thetranspecos.com/"
     },
     {
-      "ahead": "39 shows ahead",
+      "ahead": "38 shows ahead",
       "name": "TV Eye",
       "neighborhood": "Ridgewood",
-      "read": "read Dec 31, 10:31 PM",
+      "read": "read Jan 1, 4:28 AM",
       "slug": "tv-eye",
       "url": "https://tveyenyc.com/"
     },
@@ -61317,15 +59970,15 @@
       "ahead": "5 shows ahead",
       "name": "Under the K Bridge Park",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 31, 10:31 PM",
+      "read": "read Jan 1, 4:28 AM",
       "slug": "under-the-k-bridge",
       "url": "https://underthekbridge.org/"
     },
     {
-      "ahead": "31 shows ahead",
+      "ahead": "30 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
-      "read": "read Dec 31, 10:31 PM",
+      "read": "read Jan 1, 4:28 AM",
       "slug": "union-pool",
       "url": "https://www.union-pool.com/"
     },
@@ -61333,15 +59986,15 @@
       "ahead": "34 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
-      "read": "read Dec 31, 10:32 PM",
+      "read": "read Jan 1, 4:29 AM",
       "slug": "warsaw",
       "url": "https://www.warsawconcerts.com/"
     },
     {
-      "ahead": "51 shows ahead",
+      "ahead": "50 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
-      "read": "read Dec 31, 10:32 PM",
+      "read": "read Jan 1, 4:29 AM",
       "slug": "webster-hall",
       "url": "https://www.websterhall.com/"
     }
