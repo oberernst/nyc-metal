@@ -5457,6 +5457,63 @@
       "why": []
     },
     {
+      "acts": [
+        {
+          "filing": "weak",
+          "genres": [
+            "rock"
+          ],
+          "headliner": false,
+          "name": "Doolittle",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "dressup",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "indie-rock"
+          ],
+          "headliner": false,
+          "name": "Perren",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        }
+      ],
+      "date": "2027-01-09",
+      "doors": "7:00 PM",
+      "ends": "2027-01-09T23:00:00-05:00",
+      "genres": [
+        "indie-rock",
+        "rock"
+      ],
+      "heading": null,
+      "id": "show-cassette-6b3812af3ebd3a0001f8a0e6",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Saturday, January 9",
+      "particulars": [
+        "$18.04",
+        "21+",
+        "presented by Cassette"
+      ],
+      "pick": null,
+      "starts": "2027-01-09T19:00:00-05:00",
+      "tickets": "https://dice.fm/event/78dwvp-doolittle-dressup-perren-9th-jan-cassette-new-york-city-tickets",
+      "title": "DOOLITTLE, DRESSUP, PERREN",
+      "uid": "61493@nycmetal",
+      "venue": "cassette",
+      "verdict": "other",
+      "why": []
+    },
+    {
       "acts": [],
       "date": "2027-01-09",
       "doors": "7:00 PM",
@@ -18183,6 +18240,70 @@
         {
           "filing": "strong",
           "genres": [
+            "pop",
+            "dream-pop"
+          ],
+          "headliner": false,
+          "name": "Lev Snowe",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Mina Walker",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Paris Archives",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Blums",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-27",
+      "doors": "7:00 PM",
+      "ends": "2027-01-27T23:00:00-05:00",
+      "genres": [
+        "dream-pop",
+        "pop"
+      ],
+      "heading": null,
+      "id": "show-cassette-6b38138d7c55440001cecd92",
+      "label": "OTHER",
+      "liking": null,
+      "night": "Wednesday, January 27",
+      "particulars": [
+        "$18.04",
+        "21+",
+        "presented by Cassette"
+      ],
+      "pick": null,
+      "starts": "2027-01-27T19:00:00-05:00",
+      "tickets": "https://dice.fm/event/nyv5g9-lev-snowe-mina-walker-paris-archives-blums-27th-jan-cassette-new-york-city-tickets",
+      "title": "LEV SNOWE, MINA WALKER, PARIS ARCHIVES, BLUMS",
+      "uid": "61514@nycmetal",
+      "venue": "cassette",
+      "verdict": "other",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
             "alternative",
             "indie-rock"
           ],
@@ -20381,6 +20502,48 @@
       "uid": "94@nycmetal",
       "venue": "saint-vitus",
       "verdict": "metal",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Motherdisco: The 5th Anniversary",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Music by Emil Cohen",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-30",
+      "doors": "6:00 PM",
+      "ends": "2027-01-30T22:00:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-brooklyn-steel-1751808",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Saturday, January 30",
+      "particulars": [
+        "21+",
+        "COMING SOON",
+        "presented by Motherdisco Inc."
+      ],
+      "pick": null,
+      "starts": "2027-01-30T18:00:00-05:00",
+      "tickets": "https://www.axs.com/events/1751808/motherdisco-the-5th-anniversary-tickets",
+      "title": "Motherdisco: The 5th Anniversary",
+      "uid": "61448@nycmetal",
+      "venue": "brooklyn-steel",
+      "verdict": "unknown",
       "why": []
     },
     {
@@ -40446,6 +40609,107 @@
         {
           "filing": "strong",
           "genres": [
+            "powerviolence",
+            "punk"
+          ],
+          "headliner": false,
+          "name": "Lack of Interest",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "punk",
+            "hardcore",
+            "powerviolence"
+          ],
+          "headliner": false,
+          "name": "Peace Test",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "weak",
+          "genres": [
+            "punk"
+          ],
+          "headliner": false,
+          "name": "Mercy Mission",
+          "note": "Name-only match: a band of this name plays these genres",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "punk",
+            "hardcore"
+          ],
+          "headliner": false,
+          "name": "God's Favorite",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "strong",
+          "genres": [
+            "punk",
+            "powerviolence"
+          ],
+          "headliner": false,
+          "name": "Death Certificate",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "GASSED",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "\\---------------",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-03-20",
+      "doors": "6:00 PM",
+      "ends": "2027-03-20T22:00:00-04:00",
+      "genres": [
+        "hardcore",
+        "powerviolence",
+        "punk"
+      ],
+      "heading": null,
+      "id": "show-gold-sounds-6b3531267c55440001436e89",
+      "label": "HEAVY",
+      "liking": null,
+      "night": "Saturday, March 20",
+      "particulars": [
+        "$35.77",
+        "21+",
+        "presented by Gold Sounds"
+      ],
+      "pick": null,
+      "starts": "2027-03-20T18:00:00-04:00",
+      "tickets": "https://dice.fm/event/dlkmqq-lack-of-interest-peace-test-mercy-mission-gods-favorite-death-certificate-gassed-20th-mar-gold-sounds-new-york-tickets",
+      "title": "LACK OF INTEREST // PEACE TEST // MERCY MISSION // GOD’S FAVORITE // DEATH CERTIFICATE // GASSED",
+      "uid": "61554@nycmetal",
+      "venue": "gold-sounds",
+      "verdict": "heavy",
+      "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
             "pop"
           ],
           "headliner": true,
@@ -48084,6 +48348,52 @@
       "venue": "barclays-center",
       "verdict": "unknown",
       "why": []
+    },
+    {
+      "acts": [
+        {
+          "filing": "strong",
+          "genres": [
+            "metalcore",
+            "death-metal",
+            "grindcore",
+            "deathcore"
+          ],
+          "headliner": false,
+          "name": "Carnifex",
+          "note": "Matched to a band from the New York area",
+          "time": null
+        }
+      ],
+      "date": "2027-04-11",
+      "doors": "6:00 PM",
+      "ends": "2027-04-11T22:00:00-04:00",
+      "genres": [
+        "death-metal",
+        "deathcore",
+        "grindcore",
+        "metalcore"
+      ],
+      "heading": null,
+      "id": "show-saint-vitus-6b2184c3616f380001e6515e",
+      "label": "METAL",
+      "liking": "maybe",
+      "night": "Sunday, April 11",
+      "particulars": [
+        "$39.40",
+        "21+",
+        "presented by Saint Vitus"
+      ],
+      "pick": "MAYBE",
+      "starts": "2027-04-11T18:00:00-04:00",
+      "tickets": "https://dice.fm/event/aavybd-carnifex-11th-apr-saint-vitus-new-york-city-tickets",
+      "title": "Carnifex",
+      "uid": "61956@nycmetal",
+      "venue": "saint-vitus",
+      "verdict": "metal",
+      "why": [
+        "near The Black Dahlia Murder"
+      ]
     },
     {
       "acts": [
@@ -59634,7 +59944,7 @@
       "ahead": "30 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
-      "read": "read Jan 1, 10:23 AM",
+      "read": "read Jan 1, 4:22 PM",
       "slug": "alphaville",
       "url": "https://www.alphavillebk.com/"
     },
@@ -59642,7 +59952,7 @@
       "ahead": "96 shows ahead",
       "name": "Barclays Center",
       "neighborhood": "Prospect Heights",
-      "read": "read Jan 1, 10:23 AM",
+      "read": "read Jan 1, 4:23 PM",
       "slug": "barclays-center",
       "url": "https://www.barclayscenter.com/"
     },
@@ -59658,7 +59968,7 @@
       "ahead": "64 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
-      "read": "read Jan 1, 10:23 AM",
+      "read": "read Jan 1, 4:23 PM",
       "slug": "beacon-theatre",
       "url": "https://www.msg.com/beacon-theatre"
     },
@@ -59674,7 +59984,7 @@
       "ahead": "69 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
-      "read": "read Jan 1, 10:23 AM",
+      "read": "read Jan 1, 4:23 PM",
       "slug": "bowery-ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/"
     },
@@ -59690,7 +60000,7 @@
       "ahead": "54 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
-      "read": "read Jan 1, 10:23 AM",
+      "read": "read Jan 1, 4:23 PM",
       "slug": "brooklyn-bowl",
       "url": "https://www.brooklynbowl.com/brooklyn"
     },
@@ -59698,23 +60008,23 @@
       "ahead": "54 shows ahead",
       "name": "Brooklyn Paramount",
       "neighborhood": "Downtown Brooklyn",
-      "read": "read Jan 1, 10:24 AM",
+      "read": "read Jan 1, 4:23 PM",
       "slug": "brooklyn-paramount",
       "url": "https://www.brooklynparamount.com/"
     },
     {
-      "ahead": "42 shows ahead",
+      "ahead": "43 shows ahead",
       "name": "Brooklyn Steel",
       "neighborhood": "East Williamsburg",
-      "read": "read Jan 1, 10:24 AM",
+      "read": "read Jan 1, 4:23 PM",
       "slug": "brooklyn-steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
     {
-      "ahead": "33 shows ahead",
+      "ahead": "35 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
-      "read": "read Jan 1, 10:24 AM",
+      "read": "read Jan 1, 4:23 PM",
       "slug": "cassette",
       "url": "https://dice.fm/venue/cassette-922xo"
     },
@@ -59722,7 +60032,7 @@
       "ahead": "3 shows ahead",
       "name": "Citi Field",
       "neighborhood": "Flushing",
-      "read": "read Jan 1, 10:27 AM",
+      "read": "read Jan 1, 4:27 PM",
       "slug": "citi-field",
       "url": "https://www.mlb.com/mets/ballpark"
     },
@@ -59738,7 +60048,7 @@
       "ahead": "16 shows ahead",
       "name": "Elsewhere",
       "neighborhood": "Bushwick",
-      "read": "read Jan 1, 10:24 AM",
+      "read": "read Jan 1, 4:24 PM",
       "slug": "elsewhere",
       "url": "https://www.elsewhere.club/"
     },
@@ -59746,15 +60056,15 @@
       "ahead": "9 shows ahead",
       "name": "Forest Hills Stadium",
       "neighborhood": "Forest Hills",
-      "read": "read Jan 1, 10:25 AM",
+      "read": "read Jan 1, 4:24 PM",
       "slug": "forest-hills-stadium",
       "url": "https://www.foresthillsstadium.com/"
     },
     {
-      "ahead": "13 shows ahead",
+      "ahead": "14 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
-      "read": "read Jan 1, 10:25 AM",
+      "read": "read Jan 1, 4:24 PM",
       "slug": "gold-sounds",
       "url": "https://www.goldsounds.bar/"
     },
@@ -59762,7 +60072,7 @@
       "ahead": "73 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
-      "read": "read Jan 1, 10:25 AM",
+      "read": "read Jan 1, 4:25 PM",
       "slug": "gramercy-theatre",
       "url": "https://www.thegramercytheatre.com/"
     },
@@ -59770,7 +60080,7 @@
       "ahead": "1 show ahead",
       "name": "Hammerstein Ballroom",
       "neighborhood": "Midtown",
-      "read": "read Jan 1, 10:25 AM",
+      "read": "read Jan 1, 4:25 PM",
       "slug": "hammerstein-ballroom",
       "url": "https://www.themanhattancenter.com/"
     },
@@ -59778,7 +60088,7 @@
       "ahead": "64 shows ahead",
       "name": "Irving Plaza",
       "neighborhood": "Union Square",
-      "read": "read Jan 1, 10:25 AM",
+      "read": "read Jan 1, 4:25 PM",
       "slug": "irving-plaza",
       "url": "https://www.irvingplaza.com/"
     },
@@ -59786,7 +60096,7 @@
       "ahead": "3 shows ahead",
       "name": "Kings Theatre",
       "neighborhood": "Flatbush",
-      "read": "read Jan 1, 10:25 AM",
+      "read": "read Jan 1, 4:25 PM",
       "slug": "kings-theatre",
       "url": "https://www.kingstheatre.com/"
     },
@@ -59802,7 +60112,7 @@
       "ahead": "76 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Jan 1, 10:25 AM",
+      "read": "read Jan 1, 4:25 PM",
       "slug": "le-poisson-rouge",
       "url": "https://lpr.com/"
     },
@@ -59810,7 +60120,7 @@
       "ahead": "25 shows ahead",
       "name": "Lucky 13 Saloon",
       "neighborhood": "Gowanus",
-      "read": "read Jan 1, 10:27 AM",
+      "read": "read Jan 1, 4:27 PM",
       "slug": "lucky-13-saloon",
       "url": "https://www.lucky13saloon.com/"
     },
@@ -59818,7 +60128,7 @@
       "ahead": "27 shows ahead",
       "name": "Madison Square Garden",
       "neighborhood": "Midtown",
-      "read": "read Jan 1, 10:26 AM",
+      "read": "read Jan 1, 4:26 PM",
       "slug": "madison-square-garden",
       "url": "https://www.msg.com/madison-square-garden"
     },
@@ -59826,7 +60136,7 @@
       "ahead": "3 shows ahead",
       "name": "Market Hotel",
       "neighborhood": "Bushwick",
-      "read": "read Jan 1, 10:26 AM",
+      "read": "read Jan 1, 4:26 PM",
       "slug": "market-hotel",
       "url": "https://www.markethotel.org/"
     },
@@ -59834,7 +60144,7 @@
       "ahead": "89 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
-      "read": "read Jan 1, 10:26 AM",
+      "read": "read Jan 1, 4:26 PM",
       "slug": "mercury-lounge",
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
@@ -59850,7 +60160,7 @@
       "ahead": "8 shows ahead",
       "name": "Palladium Times Square",
       "neighborhood": "Times Square",
-      "read": "read Jan 1, 10:26 AM",
+      "read": "read Jan 1, 4:26 PM",
       "slug": "palladium-times-square",
       "url": "https://www.palladiumtimessquare.com/"
     },
@@ -59858,7 +60168,7 @@
       "ahead": "5 shows ahead",
       "name": "Pioneer Works",
       "neighborhood": "Red Hook",
-      "read": "read Jan 1, 10:27 AM",
+      "read": "read Jan 1, 4:27 PM",
       "slug": "pioneer-works",
       "url": "https://pioneerworks.org/"
     },
@@ -59866,7 +60176,7 @@
       "ahead": "27 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
-      "read": "read Jan 1, 10:26 AM",
+      "read": "read Jan 1, 4:26 PM",
       "slug": "racket",
       "url": "https://www.racketnyc.com/"
     },
@@ -59879,10 +60189,10 @@
       "url": "https://www.songkick.com/venues/119067-rubulad"
     },
     {
-      "ahead": "29 shows ahead",
+      "ahead": "30 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
-      "read": "read Jan 1, 10:26 AM",
+      "read": "read Jan 1, 4:26 PM",
       "slug": "saint-vitus",
       "url": "https://www.saintvitusbar.com/"
     },
@@ -59890,7 +60200,7 @@
       "ahead": "46 shows ahead",
       "name": "Sony Hall",
       "neighborhood": "Times Square",
-      "read": "read Jan 1, 10:27 AM",
+      "read": "read Jan 1, 4:27 PM",
       "slug": "sony-hall",
       "url": "https://www.sonyhall.com/"
     },
@@ -59898,7 +60208,7 @@
       "ahead": "19 shows ahead",
       "name": "Terminal 5",
       "neighborhood": "Hell's Kitchen",
-      "read": "read Jan 1, 10:27 AM",
+      "read": "read Jan 1, 4:27 PM",
       "slug": "terminal-5",
       "url": "https://www.bowerypresents.com/terminal-5"
     },
@@ -59914,7 +60224,7 @@
       "ahead": "12 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
-      "read": "read Jan 1, 10:27 AM",
+      "read": "read Jan 1, 4:27 PM",
       "slug": "the-broadway",
       "url": "https://www.thebroadway.nyc/"
     },
@@ -59922,7 +60232,7 @@
       "ahead": "3 shows ahead",
       "name": "The Brooklyn Monarch",
       "neighborhood": "East Williamsburg",
-      "read": "read Jan 1, 10:23 AM",
+      "read": "read Jan 1, 4:23 PM",
       "slug": "brooklyn-monarch",
       "url": "https://www.thebrooklynmonarch.com/"
     },
@@ -59930,7 +60240,7 @@
       "ahead": "4 shows ahead",
       "name": "The Gutter",
       "neighborhood": "Williamsburg",
-      "read": "read Jan 1, 10:27 AM",
+      "read": "read Jan 1, 4:27 PM",
       "slug": "the-gutter",
       "url": "https://gutterbarbowl.com/williamsburg"
     },
@@ -59946,7 +60256,7 @@
       "ahead": "1 show ahead",
       "name": "The Meadows",
       "neighborhood": "East Williamsburg",
-      "read": "read Jan 1, 10:27 AM",
+      "read": "read Jan 1, 4:27 PM",
       "slug": "the-meadows",
       "url": "https://www.thebrooklynmonarch.com/venues"
     },
@@ -59954,7 +60264,7 @@
       "ahead": "15 shows ahead",
       "name": "Trans-Pecos",
       "neighborhood": "Ridgewood",
-      "read": "read Jan 1, 10:27 AM",
+      "read": "read Jan 1, 4:27 PM",
       "slug": "trans-pecos",
       "url": "https://www.thetranspecos.com/"
     },
@@ -59962,7 +60272,7 @@
       "ahead": "38 shows ahead",
       "name": "TV Eye",
       "neighborhood": "Ridgewood",
-      "read": "read Jan 1, 10:27 AM",
+      "read": "read Jan 1, 4:27 PM",
       "slug": "tv-eye",
       "url": "https://tveyenyc.com/"
     },
@@ -59970,7 +60280,7 @@
       "ahead": "5 shows ahead",
       "name": "Under the K Bridge Park",
       "neighborhood": "Greenpoint",
-      "read": "read Jan 1, 10:27 AM",
+      "read": "read Jan 1, 4:27 PM",
       "slug": "under-the-k-bridge",
       "url": "https://underthekbridge.org/"
     },
@@ -59978,7 +60288,7 @@
       "ahead": "30 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
-      "read": "read Jan 1, 10:27 AM",
+      "read": "read Jan 1, 4:27 PM",
       "slug": "union-pool",
       "url": "https://www.union-pool.com/"
     },
@@ -59986,7 +60296,7 @@
       "ahead": "34 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
-      "read": "read Jan 1, 10:28 AM",
+      "read": "read Jan 1, 4:28 PM",
       "slug": "warsaw",
       "url": "https://www.warsawconcerts.com/"
     },
@@ -59994,7 +60304,7 @@
       "ahead": "50 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
-      "read": "read Jan 1, 10:28 AM",
+      "read": "read Jan 1, 4:28 PM",
       "slug": "webster-hall",
       "url": "https://www.websterhall.com/"
     }
