@@ -412,363 +412,6 @@
   },
   "shows": [
     {
-      "acts": [],
-      "date": "2027-01-01",
-      "doors": "4:30 PM",
-      "ends": "2027-01-01T20:30:00-05:00",
-      "genres": [],
-      "heading": "WaterWheel Foundation Pre-Show Celebration",
-      "id": "show-madison-square-garden-G5diZ_9LP4E5p",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Friday, January 1",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "pick": null,
-      "starts": "2027-01-01T16:30:00-05:00",
-      "tickets": "https://www.ticketmaster.com/waterwheel-foundation-preshow-celebration-new-york-new-york-01-01-2027/event/3B006577E55672D6",
-      "title": "WaterWheel Foundation Pre-Show Celebration",
-      "uid": "1159@nycmetal",
-      "venue": "madison-square-garden",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "Herbert Holler",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "host Savior Elmundo",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2027-01-01",
-      "doors": "6:00 PM",
-      "ends": "2027-01-01T22:00:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-le-poisson-rouge-72541",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Friday, January 1",
-      "particulars": [
-        "$10-$15",
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2027-01-01T18:00:00-05:00",
-      "tickets": "https://lpr.com/lpr_events/hhjan27nyc/",
-      "title": "Herbert Holler’s Freedom™ Party NYC",
-      "uid": "23491@nycmetal",
-      "venue": "le-poisson-rouge",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "weak",
-          "genres": [
-            "punk"
-          ],
-          "headliner": true,
-          "name": "M.O.T.O.",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "punk",
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Liquids",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "experimental",
-            "pop-punk"
-          ],
-          "headliner": false,
-          "name": "Nancy",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "hip-hop"
-          ],
-          "headliner": false,
-          "name": "Last Touch",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2027-01-01",
-      "doors": "7:00 PM",
-      "ends": "2027-01-01T23:00:00-05:00",
-      "genres": [
-        "punk",
-        "experimental",
-        "hip-hop",
-        "pop-punk",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-trans-pecos-202088",
-      "label": "HEAVY",
-      "liking": null,
-      "night": "Friday, January 1",
-      "particulars": [
-        "All ages"
-      ],
-      "pick": null,
-      "starts": "2027-01-01T19:00:00-05:00",
-      "tickets": "https://tickets.venuepilot.com/e/7pm-moto-liquids-nancy-last-touch-2027-01-01-trans-pecos-ridgewood-queens-e346f0",
-      "title": "M.O.T.O. / Liquids / Nancy / Last Touch",
-      "uid": "7980@nycmetal",
-      "venue": "trans-pecos",
-      "verdict": "heavy",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "New Year's Hank-O-Rama",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "weak",
-          "genres": [
-            "rock"
-          ],
-          "headliner": true,
-          "name": "The Lonesome Prairie Dogs",
-          "note": "Name-only match: a band of this name plays these genres",
-          "time": null
-        }
-      ],
-      "date": "2027-01-01",
-      "doors": "7:00 PM",
-      "ends": "2027-01-01T23:00:00-05:00",
-      "genres": [
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-bowery-electric-14427574",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Friday, January 1",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2027-01-01T19:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/new-years-hank-o-rama-bowery-palace-tickets/14427574",
-      "title": "New Year's Hank-O-Rama",
-      "uid": "10880@nycmetal",
-      "venue": "bowery-electric",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "Telescreens New Years Eve Residency Night 2",
-          "note": "Not classified yet",
-          "time": null
-        },
-        {
-          "filing": "strong",
-          "genres": [
-            "alternative",
-            "rock",
-            "indie-pop",
-            "indie-rock"
-          ],
-          "headliner": false,
-          "name": "Morning Silk",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        },
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "The Telescreens",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2027-01-01",
-      "doors": "7:00 PM",
-      "ends": "2027-01-01T23:00:00-05:00",
-      "genres": [
-        "alternative",
-        "indie-pop",
-        "indie-rock",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-alphaville-6b073ac414cafa00018468d1",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Friday, January 1",
-      "particulars": [
-        "$18.56",
-        "21+",
-        "presented by ALPHAVILLE"
-      ],
-      "pick": null,
-      "starts": "2027-01-01T19:00:00-05:00",
-      "tickets": "https://dice.fm/event/yy2dyx-telescreens-new-years-eve-residency-night-2-w-morning-silk-1st-jan-alphaville-new-york-tickets",
-      "title": "Telescreens New Years Eve Residency Night 2 w/ Morning Silk",
-      "uid": "31766@nycmetal",
-      "venue": "alphaville",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rock",
-            "alternative",
-            "progressive-rock",
-            "jazz",
-            "funk",
-            "psychedelic-rock"
-          ],
-          "headliner": true,
-          "name": "Phish",
-          "note": "Matched to a band from the New York area",
-          "time": null
-        }
-      ],
-      "date": "2027-01-01",
-      "doors": "7:30 PM",
-      "ends": "2027-01-01T23:30:00-05:00",
-      "genres": [
-        "alternative",
-        "funk",
-        "jazz",
-        "progressive-rock",
-        "psychedelic-rock",
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-madison-square-garden-G5diZ_KV3yvXL",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Friday, January 1",
-      "particulars": [
-        "OFF SALE"
-      ],
-      "pick": null,
-      "starts": "2027-01-01T19:30:00-05:00",
-      "tickets": "https://www.ticketmaster.com/phish-new-york-new-york-01-01-2027/event/3B00653D12E41F9F",
-      "title": "Phish",
-      "uid": "1160@nycmetal",
-      "venue": "madison-square-garden",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "strong",
-          "genres": [
-            "rock"
-          ],
-          "headliner": false,
-          "name": "Phish Livestream Party - 99th Show at MSG!",
-          "note": "Filed under this genre by the ticket seller",
-          "time": null
-        }
-      ],
-      "date": "2027-01-01",
-      "doors": "7:30 PM",
-      "ends": "2027-01-01T23:30:00-05:00",
-      "genres": [
-        "rock"
-      ],
-      "heading": null,
-      "id": "show-brooklyn-bowl-k7vGF__S8IIvA",
-      "label": "OTHER",
-      "liking": null,
-      "night": "Friday, January 1",
-      "particulars": [
-        "All ages",
-        "OFF SALE"
-      ],
-      "pick": null,
-      "starts": "2027-01-01T19:30:00-05:00",
-      "tickets": "https://www.ticketmaster.com/phish-livestream-party-99th-show-at-brooklyn-new-york-01-01-2027/event/0000659CD0A28045",
-      "title": "Phish Livestream Party - 99th Show at MSG!",
-      "uid": "52254@nycmetal",
-      "venue": "brooklyn-bowl",
-      "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": false,
-          "name": "New Year's Day: Soul Summit",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2027-01-01",
-      "doors": "11:00 PM",
-      "ends": "2027-01-02T03:00:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-elsewhere-6b046749d0eea600014e63e9",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Friday, January 1",
-      "particulars": [
-        "$27.85",
-        "21+",
-        "presented by Elsewhere"
-      ],
-      "pick": null,
-      "starts": "2027-01-01T23:00:00-05:00",
-      "tickets": "https://dice.fm/event/qnxvda-new-years-day-soul-summit-1st-jan-elsewhere-brooklyn-new-york-tickets",
-      "title": "New Year's Day: Soul Summit",
-      "uid": "169@nycmetal",
-      "venue": "elsewhere",
-      "verdict": "unknown",
-      "why": []
-    },
-    {
       "acts": [
         {
           "filing": "strong",
@@ -1592,6 +1235,39 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Supertall",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-01-02",
+      "doors": "9:00 PM",
+      "ends": "2027-01-03T01:00:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-night-club-101-15094853",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Saturday, January 2",
+      "particulars": [
+        "21+",
+        "SOLD OUT"
+      ],
+      "pick": null,
+      "starts": "2027-01-02T21:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/supertall-night-club-101-tickets/15094853",
+      "title": "Supertall",
+      "uid": "16171@nycmetal",
+      "venue": "night-club-101",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "weak",
           "genres": [
             "punk",
@@ -1682,38 +1358,6 @@
       "uid": "158@nycmetal",
       "venue": "cassette",
       "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "Supertall",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2027-01-02",
-      "doors": "10:00 PM",
-      "ends": "2027-01-03T02:00:00-05:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-night-club-101-15094853",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Saturday, January 2",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2027-01-02T22:00:00-05:00",
-      "tickets": "https://www.ticketweb.com/event/supertall-night-club-101-tickets/15094853",
-      "title": "Supertall",
-      "uid": "16171@nycmetal",
-      "venue": "night-club-101",
-      "verdict": "unknown",
       "why": []
     },
     {
@@ -5363,13 +5007,13 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "alternative"
           ],
           "headliner": false,
           "name": "FASHN",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         },
         {
@@ -5398,7 +5042,9 @@
       "label": "HEAVY",
       "liking": null,
       "night": "Saturday, January 9",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-01-09T18:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/catherine-elicson-perfect-100-fashn-night-club-101-tickets/15097443",
@@ -6183,7 +5829,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Saturday, January 9",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-01-09T22:00:00-05:00",
       "tickets": "https://www.ticketweb.com/event/risk-advisory-night-club-101-tickets/15098773",
@@ -7425,7 +7073,9 @@
       "label": "HEAVY",
       "liking": null,
       "night": "Monday, January 11",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-01-11T19:00:00-05:00",
       "tickets": "https://www.ticketweb.com/event/hey-wanna-get-jaded-night-club-101-tickets/15139693",
@@ -8398,7 +8048,9 @@
       "label": "UNKNOWN",
       "liking": null,
       "night": "Wednesday, January 13",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-01-13T21:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/music-with-motion-ward-night-club-101-tickets/15097223",
@@ -8855,8 +8507,7 @@
       "liking": null,
       "night": "Thursday, January 14",
       "particulars": [
-        "21+",
-        "OFF SALE"
+        "21+"
       ],
       "pick": null,
       "starts": "2027-01-14T19:00:00-05:00",
@@ -9240,7 +8891,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Thursday, January 14",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-01-14T21:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/john-errol-pleasure-systems-night-club-101-tickets/15100193",
@@ -9271,8 +8924,7 @@
       "liking": null,
       "night": "Thursday, January 14",
       "particulars": [
-        "21+",
-        "OFF SALE"
+        "21+"
       ],
       "pick": null,
       "starts": "2027-01-14T22:00:00-05:00",
@@ -10521,7 +10173,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Saturday, January 16",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-01-16T18:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/red-baraat-sarah-anjali-night-club-101-tickets/14441174",
@@ -13100,7 +12754,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Tuesday, January 19",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-01-19T18:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/after-louise-night-club-101-tickets/14393424",
@@ -13732,6 +13388,30 @@
           "name": "Blue Mena",
           "note": "Matched to a band from the New York area",
           "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": " ",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Jeff Weiss",
+          "note": "Not classified yet",
+          "time": null
+        },
+        {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Spoonerism DJs",
+          "note": "Not classified yet",
+          "time": null
         }
       ],
       "date": "2027-01-20",
@@ -13748,7 +13428,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Wednesday, January 20",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-01-20T20:00:00-05:00",
       "tickets": "https://www.ticketweb.com/event/music-with-spoonerism-night-club-101-tickets/15115703",
@@ -14444,7 +14126,9 @@
       "label": "UNKNOWN",
       "liking": null,
       "night": "Friday, January 22",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-01-22T19:00:00-05:00",
       "tickets": "https://www.ticketweb.com/event/beyond-the-basement-ii-night-club-101-tickets/15135933",
@@ -16707,7 +16391,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Sunday, January 24",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-01-24T18:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/jaden-deep-da-crimson-houndsteeth-night-club-101-tickets/15125593",
@@ -18742,7 +18428,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Thursday, January 28",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-01-28T18:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/boy-golden-night-club-101-tickets/14297584",
@@ -19188,7 +18876,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Thursday, January 28",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-01-28T21:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/better-living-t-tb-vivian-night-club-101-tickets/15106543",
@@ -19399,7 +19089,9 @@
       "label": "UNKNOWN",
       "liking": null,
       "night": "Friday, January 29",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-01-29T18:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/i-miss-you-dirty-night-club-101-tickets/15128343",
@@ -20749,7 +20441,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Saturday, January 30",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-01-30T18:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/spirit-ghost-consumables-wyyrrd-night-club-101-tickets/14408804",
@@ -21382,7 +21076,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Saturday, January 30",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-01-30T22:00:00-05:00",
       "tickets": "https://www.ticketweb.com/event/midnight-magic-night-club-101-tickets/15139613",
@@ -22403,7 +22099,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Tuesday, February 2",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-02-02T18:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/bruvvy-night-club-101-tickets/15092013",
@@ -22551,7 +22249,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Wednesday, February 3",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-02-03T18:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/capyac-nyc-residency-night-1-night-club-101-tickets/14312314",
@@ -23048,7 +22748,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Thursday, February 4",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-02-04T18:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/ruby-plume-charm-pool-night-club-101-tickets/15068263",
@@ -25664,7 +25366,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Tuesday, February 9",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-02-09T18:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/morgan-garrett-quib-silk-fence-night-club-101-tickets/14363904",
@@ -26006,7 +25710,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Wednesday, February 10",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-02-10T18:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/capyac-nyc-residency-night-2-night-club-101-tickets/14312324",
@@ -29037,6 +28743,36 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": false,
+          "name": "Music “mixer” and showcase",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-02-17",
+      "doors": "6:00 PM",
+      "ends": "2027-02-17T22:00:00-05:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-berlin-15152923",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Wednesday, February 17",
+      "particulars": [],
+      "pick": null,
+      "starts": "2027-02-17T18:00:00-05:00",
+      "tickets": "https://www.ticketweb.com/event/hot-girls-take-over-the-berlin-tickets/15152923",
+      "title": "Music “mixer” and showcase",
+      "uid": "62216@nycmetal",
+      "venue": "berlin",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "electronic"
@@ -29047,13 +28783,13 @@
           "time": null
         },
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "electronic"
           ],
           "headliner": false,
           "name": "Brothertiger",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -29068,7 +28804,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Wednesday, February 17",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-02-17T18:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/capyac-nyc-residency-night-3-night-club-101-tickets/14312334",
@@ -29290,7 +29028,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Thursday, February 18",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-02-18T18:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/cleo-reed-night-club-101-tickets/15089933",
@@ -35165,7 +34905,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Friday, March 5",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-03-05T18:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/dawuna-night-club-101-tickets/15106123",
@@ -35333,7 +35075,9 @@
       "label": "UNKNOWN",
       "liking": null,
       "night": "Friday, March 5",
-      "particulars": [],
+      "particulars": [
+        "All ages"
+      ],
       "pick": null,
       "starts": "2027-03-05T19:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/david-pannozzo-trio-featuring-steve-iridium-tickets/15131323",
@@ -35686,7 +35430,9 @@
       "label": "HEAVY",
       "liking": null,
       "night": "Saturday, March 6",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-03-06T18:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/bush-tetras-gloorp-cs-cleaners-night-club-101-tickets/15079613",
@@ -36045,15 +35791,13 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
-            "rock",
-            "blues",
-            "hard-rock"
+            "pop"
           ],
           "headliner": true,
           "name": "Tom Hambridge",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Filed under this genre by the ticket seller",
           "time": null
         },
         {
@@ -36069,23 +35813,23 @@
       "doors": "7:30 PM",
       "ends": "2027-03-06T23:30:00-05:00",
       "genres": [
-        "hard-rock",
-        "blues",
-        "rock"
+        "pop"
       ],
       "heading": null,
       "id": "show-iridium-15101033",
-      "label": "HEAVY",
+      "label": "OTHER",
       "liking": null,
       "night": "Saturday, March 6",
-      "particulars": [],
+      "particulars": [
+        "All ages"
+      ],
       "pick": null,
       "starts": "2027-03-06T19:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/tom-hambridge-5-time-grammy-iridium-tickets/15101033",
       "title": "Tom Hambridge, 5-time Grammy Award Winning Songwriter & Vocalist",
       "uid": "20846@nycmetal",
       "venue": "iridium",
-      "verdict": "heavy",
+      "verdict": "other",
       "why": []
     },
     {
@@ -37783,7 +37527,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Saturday, March 13",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-03-13T18:30:00-05:00",
       "tickets": "https://www.ticketweb.com/event/chris-cohen-stephen-steinbrink-night-club-101-tickets/15082393",
@@ -40957,7 +40703,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Saturday, March 20",
-      "particulars": [],
+      "particulars": [
+        "All ages"
+      ],
       "pick": null,
       "starts": "2027-03-20T19:30:00-04:00",
       "tickets": "https://www.ticketweb.com/event/chrissi-poland-dave-weckl-oz-iridium-tickets/14447104",
@@ -44849,14 +44597,14 @@
     {
       "acts": [
         {
-          "filing": "weak",
+          "filing": "strong",
           "genres": [
             "blues",
             "rock"
           ],
           "headliner": true,
           "name": "Tommy Castro & The Painkillers",
-          "note": "Name-only match: a band of this name plays these genres",
+          "note": "Matched to a band from the New York area",
           "time": null
         }
       ],
@@ -44872,7 +44620,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Thursday, April 1",
-      "particulars": [],
+      "particulars": [
+        "All ages"
+      ],
       "pick": null,
       "starts": "2027-04-01T19:30:00-04:00",
       "tickets": "https://www.ticketweb.com/event/tommy-castro-the-painkillers-iridium-tickets/14453214",
@@ -45198,7 +44948,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Friday, April 2",
-      "particulars": [],
+      "particulars": [
+        "All ages"
+      ],
       "pick": null,
       "starts": "2027-04-02T19:30:00-04:00",
       "tickets": "https://www.ticketweb.com/event/lindsey-webster-iridium-tickets/15131293",
@@ -47279,6 +47031,7 @@
       "liking": null,
       "night": "Thursday, April 8",
       "particulars": [
+        "21+",
         "SOLD OUT"
       ],
       "pick": null,
@@ -47530,7 +47283,9 @@
       "label": "OTHER",
       "liking": "yes",
       "night": "Thursday, April 8",
-      "particulars": [],
+      "particulars": [
+        "All ages"
+      ],
       "pick": "PICK",
       "starts": "2027-04-08T19:30:00-04:00",
       "tickets": "https://www.ticketweb.com/event/the-impossible-fusion-tour-iridium-tickets/15131303",
@@ -47870,7 +47625,9 @@
       "label": "OTHER",
       "liking": "yes",
       "night": "Friday, April 9",
-      "particulars": [],
+      "particulars": [
+        "All ages"
+      ],
       "pick": "PICK",
       "starts": "2027-04-09T19:30:00-04:00",
       "tickets": "https://www.ticketweb.com/event/the-impossible-fusion-tour-iridium-tickets/15131313",
@@ -48141,38 +47898,6 @@
       "uid": "982@nycmetal",
       "venue": "brooklyn-paramount",
       "verdict": "other",
-      "why": []
-    },
-    {
-      "acts": [
-        {
-          "filing": "unfiled",
-          "genres": [],
-          "headliner": true,
-          "name": "Sehven",
-          "note": "Not classified yet",
-          "time": null
-        }
-      ],
-      "date": "2027-04-10",
-      "doors": "7:00 PM",
-      "ends": "2027-04-10T23:00:00-04:00",
-      "genres": [],
-      "heading": null,
-      "id": "show-bowery-electric-15092293",
-      "label": "UNKNOWN",
-      "liking": null,
-      "night": "Saturday, April 10",
-      "particulars": [
-        "21+"
-      ],
-      "pick": null,
-      "starts": "2027-04-10T19:00:00-04:00",
-      "tickets": "https://www.ticketweb.com/event/sehven-bowery-palace-tickets/15092293",
-      "title": "Sehven",
-      "uid": "10898@nycmetal",
-      "venue": "bowery-electric",
-      "verdict": "unknown",
       "why": []
     },
     {
@@ -48467,6 +48192,38 @@
     {
       "acts": [
         {
+          "filing": "unfiled",
+          "genres": [],
+          "headliner": true,
+          "name": "Sehven",
+          "note": "Not classified yet",
+          "time": null
+        }
+      ],
+      "date": "2027-04-11",
+      "doors": "6:00 PM",
+      "ends": "2027-04-11T22:00:00-04:00",
+      "genres": [],
+      "heading": null,
+      "id": "show-bowery-electric-15092293",
+      "label": "UNKNOWN",
+      "liking": null,
+      "night": "Sunday, April 11",
+      "particulars": [
+        "21+"
+      ],
+      "pick": null,
+      "starts": "2027-04-11T18:00:00-04:00",
+      "tickets": "https://www.ticketweb.com/event/sehven-bowery-palace-tickets/15092293",
+      "title": "Sehven",
+      "uid": "10898@nycmetal",
+      "venue": "bowery-electric",
+      "verdict": "unknown",
+      "why": []
+    },
+    {
+      "acts": [
+        {
           "filing": "strong",
           "genres": [
             "progressive-metal",
@@ -48658,7 +48415,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Monday, April 12",
-      "particulars": [],
+      "particulars": [
+        "All ages"
+      ],
       "pick": null,
       "starts": "2027-04-12T19:30:00-04:00",
       "tickets": "https://www.ticketweb.com/event/greg-koch-the-koch-iridium-tickets/15130943",
@@ -54139,7 +53898,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Thursday, May 6",
-      "particulars": [],
+      "particulars": [
+        "21+"
+      ],
       "pick": null,
       "starts": "2027-05-06T18:30:00-04:00",
       "tickets": "https://www.ticketweb.com/event/paloma-morphy-night-club-101-tickets/14443154",
@@ -56144,7 +55905,9 @@
       "label": "OTHER",
       "liking": null,
       "night": "Thursday, May 20",
-      "particulars": [],
+      "particulars": [
+        "All ages"
+      ],
       "pick": null,
       "starts": "2027-05-20T19:30:00-04:00",
       "tickets": "https://www.ticketweb.com/event/davy-knowles-iridium-tickets/15077113",
@@ -60010,10 +59773,10 @@
   ],
   "venues": [
     {
-      "ahead": "31 shows ahead",
+      "ahead": "30 shows ahead",
       "name": "Alphaville",
       "neighborhood": "Bushwick",
-      "read": "read Jan 1, 10:23 PM",
+      "read": "read Jan 2, 4:22 AM",
       "slug": "alphaville",
       "url": "https://www.alphavillebk.com/"
     },
@@ -60021,7 +59784,7 @@
       "ahead": "96 shows ahead",
       "name": "Barclays Center",
       "neighborhood": "Prospect Heights",
-      "read": "read Jan 1, 10:24 PM",
+      "read": "read Jan 2, 4:23 AM",
       "slug": "barclays-center",
       "url": "https://www.barclayscenter.com/"
     },
@@ -60037,15 +59800,15 @@
       "ahead": "64 shows ahead",
       "name": "Beacon Theatre",
       "neighborhood": "Upper West Side",
-      "read": "read Jan 1, 10:24 PM",
+      "read": "read Jan 2, 4:23 AM",
       "slug": "beacon-theatre",
       "url": "https://www.msg.com/beacon-theatre"
     },
     {
-      "ahead": "45 shows ahead",
+      "ahead": "46 shows ahead",
       "name": "Berlin",
       "neighborhood": "East Village",
-      "read": "read Dec 30, 4:24 AM",
+      "read": "read Jan 2, 4:23 AM",
       "slug": "berlin",
       "url": "https://berlin.nyc/"
     },
@@ -60053,7 +59816,7 @@
       "ahead": "69 shows ahead",
       "name": "Bowery Ballroom",
       "neighborhood": "Lower East Side",
-      "read": "read Jan 1, 10:24 PM",
+      "read": "read Jan 2, 4:24 AM",
       "slug": "bowery-ballroom",
       "url": "https://mercuryeastpresents.com/boweryballroom/"
     },
@@ -60066,10 +59829,10 @@
       "url": "https://bronxlandia.nyc/"
     },
     {
-      "ahead": "54 shows ahead",
+      "ahead": "53 shows ahead",
       "name": "Brooklyn Bowl",
       "neighborhood": "Williamsburg",
-      "read": "read Jan 1, 10:24 PM",
+      "read": "read Jan 2, 4:25 AM",
       "slug": "brooklyn-bowl",
       "url": "https://www.brooklynbowl.com/brooklyn"
     },
@@ -60077,7 +59840,7 @@
       "ahead": "54 shows ahead",
       "name": "Brooklyn Paramount",
       "neighborhood": "Downtown Brooklyn",
-      "read": "read Jan 1, 10:24 PM",
+      "read": "read Jan 2, 4:25 AM",
       "slug": "brooklyn-paramount",
       "url": "https://www.brooklynparamount.com/"
     },
@@ -60085,7 +59848,7 @@
       "ahead": "43 shows ahead",
       "name": "Brooklyn Steel",
       "neighborhood": "East Williamsburg",
-      "read": "read Jan 1, 10:24 PM",
+      "read": "read Jan 2, 4:25 AM",
       "slug": "brooklyn-steel",
       "url": "https://www.bowerypresents.com/brooklyn-steel"
     },
@@ -60093,7 +59856,7 @@
       "ahead": "35 shows ahead",
       "name": "Cassette",
       "neighborhood": "Ridgewood",
-      "read": "read Jan 1, 10:24 PM",
+      "read": "read Jan 2, 4:25 AM",
       "slug": "cassette",
       "url": "https://dice.fm/venue/cassette-922xo"
     },
@@ -60101,7 +59864,7 @@
       "ahead": "3 shows ahead",
       "name": "Citi Field",
       "neighborhood": "Flushing",
-      "read": "read Jan 1, 10:28 PM",
+      "read": "read Jan 2, 4:30 AM",
       "slug": "citi-field",
       "url": "https://www.mlb.com/mets/ballpark"
     },
@@ -60109,15 +59872,15 @@
       "ahead": "2 shows ahead",
       "name": "Drom",
       "neighborhood": "East Village",
-      "read": "read Dec 30, 4:26 AM",
+      "read": "read Jan 2, 4:26 AM",
       "slug": "drom",
       "url": "https://dromnyc.com/"
     },
     {
-      "ahead": "16 shows ahead",
+      "ahead": "15 shows ahead",
       "name": "Elsewhere",
       "neighborhood": "Bushwick",
-      "read": "read Jan 1, 10:25 PM",
+      "read": "read Jan 2, 4:26 AM",
       "slug": "elsewhere",
       "url": "https://www.elsewhere.club/"
     },
@@ -60125,7 +59888,7 @@
       "ahead": "9 shows ahead",
       "name": "Forest Hills Stadium",
       "neighborhood": "Forest Hills",
-      "read": "read Jan 1, 10:25 PM",
+      "read": "read Jan 2, 4:26 AM",
       "slug": "forest-hills-stadium",
       "url": "https://www.foresthillsstadium.com/"
     },
@@ -60133,7 +59896,7 @@
       "ahead": "14 shows ahead",
       "name": "Gold Sounds",
       "neighborhood": "Bushwick",
-      "read": "read Jan 1, 10:25 PM",
+      "read": "read Jan 2, 4:26 AM",
       "slug": "gold-sounds",
       "url": "https://www.goldsounds.bar/"
     },
@@ -60141,7 +59904,7 @@
       "ahead": "73 shows ahead",
       "name": "Gramercy Theatre",
       "neighborhood": "Gramercy",
-      "read": "read Jan 1, 10:25 PM",
+      "read": "read Jan 2, 4:26 AM",
       "slug": "gramercy-theatre",
       "url": "https://www.thegramercytheatre.com/"
     },
@@ -60149,7 +59912,7 @@
       "ahead": "1 show ahead",
       "name": "Hammerstein Ballroom",
       "neighborhood": "Midtown",
-      "read": "read Jan 1, 10:25 PM",
+      "read": "read Jan 2, 4:26 AM",
       "slug": "hammerstein-ballroom",
       "url": "https://www.themanhattancenter.com/"
     },
@@ -60157,7 +59920,7 @@
       "ahead": "64 shows ahead",
       "name": "Irving Plaza",
       "neighborhood": "Union Square",
-      "read": "read Jan 1, 10:25 PM",
+      "read": "read Jan 2, 4:27 AM",
       "slug": "irving-plaza",
       "url": "https://www.irvingplaza.com/"
     },
@@ -60165,7 +59928,7 @@
       "ahead": "3 shows ahead",
       "name": "Kings Theatre",
       "neighborhood": "Flatbush",
-      "read": "read Jan 1, 10:25 PM",
+      "read": "read Jan 2, 4:27 AM",
       "slug": "kings-theatre",
       "url": "https://www.kingstheatre.com/"
     },
@@ -60178,10 +59941,10 @@
       "url": "https://knockdown.center/"
     },
     {
-      "ahead": "76 shows ahead",
+      "ahead": "75 shows ahead",
       "name": "Le Poisson Rouge",
       "neighborhood": "Greenwich Village",
-      "read": "read Jan 1, 10:26 PM",
+      "read": "read Jan 2, 4:27 AM",
       "slug": "le-poisson-rouge",
       "url": "https://lpr.com/"
     },
@@ -60189,15 +59952,15 @@
       "ahead": "25 shows ahead",
       "name": "Lucky 13 Saloon",
       "neighborhood": "Gowanus",
-      "read": "read Jan 1, 10:27 PM",
+      "read": "read Jan 2, 4:29 AM",
       "slug": "lucky-13-saloon",
       "url": "https://www.lucky13saloon.com/"
     },
     {
-      "ahead": "27 shows ahead",
+      "ahead": "25 shows ahead",
       "name": "Madison Square Garden",
       "neighborhood": "Midtown",
-      "read": "read Jan 1, 10:26 PM",
+      "read": "read Jan 2, 4:28 AM",
       "slug": "madison-square-garden",
       "url": "https://www.msg.com/madison-square-garden"
     },
@@ -60205,7 +59968,7 @@
       "ahead": "3 shows ahead",
       "name": "Market Hotel",
       "neighborhood": "Bushwick",
-      "read": "read Jan 1, 10:26 PM",
+      "read": "read Jan 2, 4:28 AM",
       "slug": "market-hotel",
       "url": "https://www.markethotel.org/"
     },
@@ -60213,7 +59976,7 @@
       "ahead": "89 shows ahead",
       "name": "Mercury Lounge",
       "neighborhood": "Lower East Side",
-      "read": "read Jan 1, 10:26 PM",
+      "read": "read Jan 2, 4:28 AM",
       "slug": "mercury-lounge",
       "url": "https://mercuryeastpresents.com/mercurylounge/"
     },
@@ -60221,7 +59984,7 @@
       "ahead": "41 shows ahead",
       "name": "Night Club 101",
       "neighborhood": "East Village",
-      "read": "read Dec 30, 4:29 AM",
+      "read": "read Jan 2, 4:28 AM",
       "slug": "night-club-101",
       "url": "https://www.nightclub101.com/"
     },
@@ -60229,7 +59992,7 @@
       "ahead": "8 shows ahead",
       "name": "Palladium Times Square",
       "neighborhood": "Times Square",
-      "read": "read Jan 1, 10:27 PM",
+      "read": "read Jan 2, 4:29 AM",
       "slug": "palladium-times-square",
       "url": "https://www.palladiumtimessquare.com/"
     },
@@ -60237,7 +60000,7 @@
       "ahead": "5 shows ahead",
       "name": "Pioneer Works",
       "neighborhood": "Red Hook",
-      "read": "read Jan 1, 10:27 PM",
+      "read": "read Jan 2, 4:30 AM",
       "slug": "pioneer-works",
       "url": "https://pioneerworks.org/"
     },
@@ -60245,7 +60008,7 @@
       "ahead": "27 shows ahead",
       "name": "Racket",
       "neighborhood": "Chelsea",
-      "read": "read Jan 1, 10:27 PM",
+      "read": "read Jan 2, 4:29 AM",
       "slug": "racket",
       "url": "https://www.racketnyc.com/"
     },
@@ -60261,7 +60024,7 @@
       "ahead": "30 shows ahead",
       "name": "Saint Vitus",
       "neighborhood": "Bushwick",
-      "read": "read Jan 1, 10:27 PM",
+      "read": "read Jan 2, 4:29 AM",
       "slug": "saint-vitus",
       "url": "https://www.saintvitusbar.com/"
     },
@@ -60269,7 +60032,7 @@
       "ahead": "46 shows ahead",
       "name": "Sony Hall",
       "neighborhood": "Times Square",
-      "read": "read Jan 1, 10:27 PM",
+      "read": "read Jan 2, 4:29 AM",
       "slug": "sony-hall",
       "url": "https://www.sonyhall.com/"
     },
@@ -60277,15 +60040,15 @@
       "ahead": "19 shows ahead",
       "name": "Terminal 5",
       "neighborhood": "Hell's Kitchen",
-      "read": "read Jan 1, 10:27 PM",
+      "read": "read Jan 2, 4:29 AM",
       "slug": "terminal-5",
       "url": "https://www.bowerypresents.com/terminal-5"
     },
     {
-      "ahead": "51 shows ahead",
+      "ahead": "50 shows ahead",
       "name": "The Bowery Electric",
       "neighborhood": "East Village",
-      "read": "read Dec 30, 4:25 AM",
+      "read": "read Jan 2, 4:24 AM",
       "slug": "bowery-electric",
       "url": "https://www.theboweryelectric.com/"
     },
@@ -60293,7 +60056,7 @@
       "ahead": "12 shows ahead",
       "name": "The Broadway",
       "neighborhood": "Bushwick",
-      "read": "read Jan 1, 10:27 PM",
+      "read": "read Jan 2, 4:29 AM",
       "slug": "the-broadway",
       "url": "https://www.thebroadway.nyc/"
     },
@@ -60301,7 +60064,7 @@
       "ahead": "3 shows ahead",
       "name": "The Brooklyn Monarch",
       "neighborhood": "East Williamsburg",
-      "read": "read Jan 1, 10:24 PM",
+      "read": "read Jan 2, 4:25 AM",
       "slug": "brooklyn-monarch",
       "url": "https://www.thebrooklynmonarch.com/"
     },
@@ -60309,7 +60072,7 @@
       "ahead": "4 shows ahead",
       "name": "The Gutter",
       "neighborhood": "Williamsburg",
-      "read": "read Jan 1, 10:28 PM",
+      "read": "read Jan 2, 4:30 AM",
       "slug": "the-gutter",
       "url": "https://gutterbarbowl.com/williamsburg"
     },
@@ -60317,7 +60080,7 @@
       "ahead": "29 shows ahead",
       "name": "The Iridium",
       "neighborhood": "Midtown",
-      "read": "read Dec 30, 4:27 AM",
+      "read": "read Jan 2, 4:26 AM",
       "slug": "iridium",
       "url": "https://www.theiridium.com/"
     },
@@ -60325,15 +60088,15 @@
       "ahead": "1 show ahead",
       "name": "The Meadows",
       "neighborhood": "East Williamsburg",
-      "read": "read Jan 1, 10:27 PM",
+      "read": "read Jan 2, 4:29 AM",
       "slug": "the-meadows",
       "url": "https://www.thebrooklynmonarch.com/venues"
     },
     {
-      "ahead": "15 shows ahead",
+      "ahead": "14 shows ahead",
       "name": "Trans-Pecos",
       "neighborhood": "Ridgewood",
-      "read": "read Jan 1, 10:27 PM",
+      "read": "read Jan 2, 4:29 AM",
       "slug": "trans-pecos",
       "url": "https://www.thetranspecos.com/"
     },
@@ -60341,7 +60104,7 @@
       "ahead": "38 shows ahead",
       "name": "TV Eye",
       "neighborhood": "Ridgewood",
-      "read": "read Jan 1, 10:27 PM",
+      "read": "read Jan 2, 4:29 AM",
       "slug": "tv-eye",
       "url": "https://tveyenyc.com/"
     },
@@ -60349,7 +60112,7 @@
       "ahead": "5 shows ahead",
       "name": "Under the K Bridge Park",
       "neighborhood": "Greenpoint",
-      "read": "read Jan 1, 10:28 PM",
+      "read": "read Jan 2, 4:30 AM",
       "slug": "under-the-k-bridge",
       "url": "https://underthekbridge.org/"
     },
@@ -60357,7 +60120,7 @@
       "ahead": "30 shows ahead",
       "name": "Union Pool",
       "neighborhood": "Williamsburg",
-      "read": "read Jan 1, 10:28 PM",
+      "read": "read Jan 2, 4:30 AM",
       "slug": "union-pool",
       "url": "https://www.union-pool.com/"
     },
@@ -60365,7 +60128,7 @@
       "ahead": "34 shows ahead",
       "name": "Warsaw",
       "neighborhood": "Greenpoint",
-      "read": "read Jan 1, 10:28 PM",
+      "read": "read Jan 2, 4:30 AM",
       "slug": "warsaw",
       "url": "https://www.warsawconcerts.com/"
     },
@@ -60373,7 +60136,7 @@
       "ahead": "50 shows ahead",
       "name": "Webster Hall",
       "neighborhood": "East Village",
-      "read": "read Jan 1, 10:28 PM",
+      "read": "read Jan 2, 4:30 AM",
       "slug": "webster-hall",
       "url": "https://www.websterhall.com/"
     }
